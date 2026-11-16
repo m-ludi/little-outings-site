@@ -1,7 +1,7 @@
 {
  "version": 1,
  "city": "nyc",
- "updatedAt": "2026-11-09T03:56:24+00:00",
+ "updatedAt": "2026-11-16T02:03:55+00:00",
  "events": [
   {
    "id": "lincoln-center-rain-for-babies",
@@ -64,8 +64,8 @@
     "pay-what-you-wish",
     "indoor"
    ],
-   "verified": "2026-11-03",
-   "sourceNote": "Dates, times, 45-min length, venue, pre-walker age rule, Choose-What-You-Pay and booking methods confirmed on the lincolncenter.org RAIN event page and the Lincoln Center Presents calendar. The organizer gives no age in months, so ageMaxMonths 12 is an approximation for pre-walking babies.",
+   "verified": "2026-11-16",
+   "sourceNote": "Dates, times, 45-min length, venue, pre-walker age rule, Choose-What-You-Pay and booking methods confirmed on the lincolncenter.org RAIN event page and the Lincoln Center Presents calendar. The organizer gives no age in months, so ageMaxMonths 12 is an approximation for pre-walking babies. Nov 16, 2026: event page re-fetched; six shows Nov 20-22 at 11am and 2pm unchanged, no sold-out marks.",
    "addedBy": "claude",
    "city": "nyc"
   },
@@ -105,8 +105,8 @@
     "toddlers",
     "indoor"
    ],
-   "verified": "2026-11-03",
-   "sourceNote": "Ages, party cap and the Sept 28, 11 AM release confirmed on carnegiehall.org calendar pages for the Oct 22 and Oct 24, 2026 huddle shows. Free price and Oct 20–31 run from Carnegie's 2026–27 season release PDF. The Feb 23 release for the March 2026 run is from Carnegie's Jan 8, 2026 press release. No 2027 huddle dates appear on any page I could fetch, and several Carnegie pages (including Early Childhood Concerts) blocked automated access.",
+   "verified": "2026-11-16",
+   "sourceNote": "Ages, party cap and the Sept 28, 11 AM release confirmed on carnegiehall.org calendar pages for the Oct 22 and Oct 24, 2026 huddle shows. Free price and Oct 20–31 run from Carnegie's 2026–27 season release PDF. The Feb 23 release for the March 2026 run is from Carnegie's Jan 8, 2026 press release. No 2027 huddle dates appear on any page I could fetch, and several Carnegie pages (including Early Childhood Concerts) blocked automated access. Nov 16, 2026: Oct 27, 2026 huddle calendar page and Jan 2026 press release re-checked; no 2027 dates. Family Events page fetch was blocked.",
    "addedBy": "claude",
    "city": "nyc"
   },
@@ -301,8 +301,8 @@
     "holiday",
     "indoor"
    ],
-   "verified": "2026-11-03",
-   "sourceNote": "Date (Sun Dec 6, 2026), three showtimes, 45-min length, ages and the free-for-non-walkers policy confirmed on jazz.org/wfjp and the WeBop Family Jazz Parties page. Venue and Buy Now links on the jazz.org event page. No price was shown on any page.",
+   "verified": "2026-11-16",
+   "sourceNote": "Date (Sun Dec 6, 2026), three showtimes, 45-min length, ages and the free-for-non-walkers policy confirmed on jazz.org/wfjp and the WeBop Family Jazz Parties page. Venue and Buy Now links on the jazz.org event page. No price was shown on any page. Nov 16, 2026: jazz.org event page and WeBop Family Jazz Parties page re-fetched; Dec 6 at 10:30, 12:30, 2:30, ages 8 months-8 years, about 45 min, non-walking babies free; Buy Now on all shows.",
    "addedBy": "claude",
    "city": "nyc"
   },
@@ -355,8 +355,8 @@
     "sensory-friendly",
     "indoor"
    ],
-   "verified": "2026-11-03",
-   "sourceNote": "Date, three showtimes, length, ages, venue, relaxed format and ticket-for-all policy confirmed on the chambermusicsociety.org event page and the CMS Family Programs page. Price and on-sale date not posted.",
+   "verified": "2026-11-16",
+   "sourceNote": "Date, three showtimes, length, ages, venue, relaxed format and ticket-for-all policy confirmed on the chambermusicsociety.org event page and the CMS Family Programs page. Price and on-sale date not posted. Nov 16, 2026: event page re-fetched; still no on-sale date or price (button shows a 'Not Yet On Sale/Sold Out' placeholder).",
    "addedBy": "claude",
    "city": "nyc"
   },
@@ -455,8 +455,8 @@
     "orchestra",
     "indoor"
    ],
-   "verified": "2026-11-03",
-   "sourceNote": "Dates, times, ages 3–10, venue, price tiers and $7 fee confirmed on littleorchestra.org/loskids.",
+   "verified": "2026-11-16",
+   "sourceNote": "Dates, times, ages 3–10, venue, price tiers and $7 fee confirmed on littleorchestra.org/loskids. Nov 16, 2026: littleorchestra.org/loskids re-fetched; Dec 19-20 at 11:30am and 1pm, Kaye Playhouse, ages 3-10, $60/$40/$20 + $7 fee; no sold-out note.",
    "addedBy": "claude",
    "city": "nyc"
   },
@@ -508,8 +508,8 @@
     "orchestra",
     "indoor"
    ],
-   "verified": "2026-11-03",
-   "sourceNote": "Dates, times, ages 3–10, venue, price tiers and $7 fee confirmed on littleorchestra.org/loskids.",
+   "verified": "2026-11-16",
+   "sourceNote": "Dates, times, ages 3–10, venue, price tiers and $7 fee confirmed on littleorchestra.org/loskids. Nov 16, 2026: loskids page re-fetched; Mar 6-7, 2027 details unchanged.",
    "addedBy": "claude",
    "city": "nyc"
   },
@@ -574,8 +574,8 @@
     "music",
     "indoor"
    ],
-   "verified": "2026-11-03",
-   "sourceNote": "Ages, Studio 92 location, every section's dates, times, instructors, prices and the Dec 2, 2026, 12 PM ET opening confirmed on 92ny.org/Class/The-Music-Room. The page has a 'Show More' button, so more sections may exist.",
+   "verified": "2026-11-16",
+   "sourceNote": "Ages, Studio 92 location, every section's dates, times, instructors, prices and the Dec 2, 2026, 12 PM ET opening confirmed on 92ny.org/Class/The-Music-Room. The page has a 'Show More' button, so more sections may exist. Nov 16, 2026: page re-fetched; Dec 2, 2026 12 PM ET opening, sections and prices unchanged.",
    "addedBy": "claude",
    "city": "nyc"
   },
@@ -711,8 +711,8 @@
     "preschool",
     "indoor"
    ],
-   "verified": "2026-11-03",
-   "sourceNote": "2027 dates, age groupings, venue, free lobby activities and 'not yet announced' pricing confirmed on bam.org/bkff. Last year's Dec 11, 1 PM release and prices from bam.org/bkff26. This is a film event, filed under Theater for lack of a film type.",
+   "verified": "2026-11-16",
+   "sourceNote": "2027 dates, age groupings, venue, free lobby activities and 'not yet announced' pricing confirmed on bam.org/bkff. Last year's Dec 11, 1 PM release and prices from bam.org/bkff26. This is a film event, filed under Theater for lack of a film type. Nov 16, 2026: bam.org/bkff still says to check back in 2027 for on-sale dates and prices.",
    "addedBy": "claude",
    "city": "nyc"
   },
@@ -1088,8 +1088,8 @@
     "method": "Enrollment",
     "opensAt": "2026-11-10T10:00:00-05:00",
     "closesAt": "2026-12-04T17:00:00-05:00",
-    "status": "upcoming",
-    "note": "Family-level Met Members and above can register from Wed Nov 4 at 10am ET. Everyone else can register from Tue Nov 10 at 10am ET at engage.metmuseum.org. Registration closes Dec 4 at 5pm or when classes fill."
+    "status": "open",
+    "note": "Registration is open now at engage.metmuseum.org until Fri Dec 4 at 5pm, or until classes fill. Family-level Met Members got early access."
    },
    "url": "https://www.metmuseum.org/events/programs/met-creates/childrens-classes/winter/hello-met-2-to-4",
    "description": "The Met's winter workshop for its youngest artists, ages 2 to 4. The class meets on eight Thursday mornings.",
@@ -1099,8 +1099,8 @@
     "museum",
     "indoor"
    ],
-   "verified": "2026-11-03",
-   "sourceNote": "Dates, 11 am time, ages, registration open and close dates: Met winter children's classes page and visit-guides/families/childrens-classes. The registration page could not be fetched, so price, length and caregiver rules are unconfirmed.",
+   "verified": "2026-11-16",
+   "sourceNote": "Dates, 11 am time, ages, registration open and close dates: Met winter children's classes page and visit-guides/families/childrens-classes. The registration page could not be fetched, so price, length and caregiver rules are unconfirmed. Nov 16, 2026: winter Hello, Met! page re-fetched; public registration opened Nov 10 at 10am ET and closes Dec 4, 5pm ET or when full. Dates unchanged. Fill status not shown.",
    "addedBy": "claude",
    "city": "nyc"
   },
@@ -1304,8 +1304,8 @@
     "method": "Enrollment",
     "opensAt": null,
     "closesAt": null,
-    "status": "upcoming",
-    "note": "Spring registration isn't open yet. Check cmom.org/classes for the opening date. The fall term is sold out, with a waitlist by email."
+    "status": "open",
+    "note": "Spring registration is open now. Sign up with the registration form on the classes page. Each baby comes with one caregiver."
    },
    "url": "https://cmom.org/classes/",
    "description": "A weekly caregiver-and-baby class built on singing, shaking and moving together. It supports early social skills and bonding over a 12-week spring term.",
@@ -1315,8 +1315,8 @@
     "caregiver-and-me",
     "indoor"
    ],
-   "verified": "2026-11-03",
-   "sourceNote": "Ages, day and time, term dates, 12 classes, $516, registration wording, fall sell-out: cmom.org/classes. Feb 5, 2027 is a Friday, which matches the stated schedule.",
+   "verified": "2026-11-16",
+   "sourceNote": "Ages, day and time, term dates, 12 classes, $516, registration wording, fall sell-out: cmom.org/classes. Feb 5, 2027 is a Friday, which matches the stated schedule. Nov 16, 2026: cmom.org/early-childhood-classes headed 'Spring Classes: Registration Now Open!' and listed Little Birds (0-2, Fri 9:45-10:30, Feb 5-May 21, 12 classes, $516) as open.",
    "addedBy": "claude",
    "city": "nyc"
   },
@@ -1361,8 +1361,8 @@
     "caregiver-and-me",
     "outdoor"
    ],
-   "verified": "2026-11-03",
-   "sourceNote": "Ages, Sunday 9:30-10:30 time, '12/6' date, price, one-adult rule: centralparkzoo.com early childhood programs page. The page gives no year. Sunday Dec 6, 2026 matches the stated Sunday schedule. The street address is general knowledge, not from the fetched page (its footer shows the WCS headquarters).",
+   "verified": "2026-11-16",
+   "sourceNote": "Ages, Sunday 9:30-10:30 time, '12/6' date, price, one-adult rule: centralparkzoo.com early childhood programs page. The page gives no year. Sunday Dec 6, 2026 matches the stated Sunday schedule. The street address is general knowledge, not from the fetched page (its footer shows the WCS headquarters). Nov 16, 2026: program page re-fetched; 12/6 Sun 9:30-10:30, ages 2-3, $40/$32, Book now link live.",
    "addedBy": "claude",
    "city": "nyc"
   },
@@ -1470,65 +1470,6 @@
    "city": "nyc"
   },
   {
-   "id": "bbg-fall-first-discoveries-2026",
-   "title": "Fall First Discoveries",
-   "organizer": "Brooklyn Botanic Garden",
-   "type": "Outdoors",
-   "venue": "Brooklyn Botanic Garden, Discovery Garden (Hamm Children's Learning Courtyard)",
-   "address": "990 Washington Avenue, Brooklyn, NY",
-   "neighborhood": "Prospect Heights",
-   "borough": "Brooklyn",
-   "lat": 40.6687,
-   "lng": -73.9638,
-   "ageMinMonths": 0,
-   "ageMaxMonths": 59,
-   "ageLabel": "Ages 4 and under with caregivers",
-   "sessions": [
-    {
-     "start": "2026-11-04T10:30:00-05:00",
-     "end": "2026-11-04T12:30:00-05:00"
-    },
-    {
-     "start": "2026-11-06T10:30:00-05:00",
-     "end": "2026-11-06T12:30:00-05:00"
-    },
-    {
-     "start": "2026-11-11T10:30:00-05:00",
-     "end": "2026-11-11T12:30:00-05:00"
-    },
-    {
-     "start": "2026-11-13T10:30:00-05:00",
-     "end": "2026-11-13T12:30:00-05:00"
-    }
-   ],
-   "schedule": "Wed and Fri, 10:30am–12:30pm, through Nov 13",
-   "recurring": true,
-   "priceMin": 0,
-   "priceMax": null,
-   "priceLabel": "Included with Garden admission",
-   "registration": {
-    "required": false,
-    "method": "Walk-in",
-    "opensAt": null,
-    "closesAt": null,
-    "status": "none",
-    "note": "Drop in any time during the session, no sign-up needed. It's canceled for rain or temperatures below 50°F."
-   },
-   "url": "https://www.bbg.org/visit/event/fall_first_discoveries",
-   "description": "Drop-in outdoor nature play for kids under 5 in the garden's children's area. The season wraps up Nov 13.",
-   "tags": [
-    "babies",
-    "toddlers",
-    "outdoor",
-    "nature",
-    "drop-in"
-   ],
-   "verified": "2026-11-03",
-   "sourceNote": "Run dates, days, times, ages, drop-in, weather rule, location: bbg.org Fall First Discoveries page. Street address from bbg.org/lightscape (Visitor Center).",
-   "addedBy": "claude",
-   "city": "nyc"
-  },
-  {
    "id": "brooklyn-childrens-museum-kwanzaa-2026",
    "title": "Celebrate Kwanzaa",
    "organizer": "Brooklyn Children's Museum with Asase Yaa Cultural Arts Foundation",
@@ -1586,52 +1527,6 @@
    ],
    "verified": "2026-11-03",
    "sourceNote": "Dates, 10-5 hours, per-day ticket links, partner, 19th year, address: brooklynkids.org/programs/kwanzaa. The page gives no year, but the weekdays match 2026 and the footer reads 2026. Ages and price are not listed.",
-   "addedBy": "claude",
-   "city": "nyc"
-  },
-  {
-   "id": "nypl-snfl-family-storytime-preschool-fun",
-   "title": "Family Storytime: Preschool Fun!",
-   "organizer": "New York Public Library",
-   "type": "Story time",
-   "venue": "Stavros Niarchos Foundation Library (SNFL), Children's Center",
-   "address": "455 Fifth Avenue, Lower Level, New York, NY 10016",
-   "neighborhood": "Midtown",
-   "borough": "Manhattan",
-   "lat": 40.7518,
-   "lng": -73.9814,
-   "ageMinMonths": 36,
-   "ageMaxMonths": 60,
-   "ageLabel": "Preschoolers ages 3–5",
-   "sessions": [
-    {
-     "start": "2026-11-10T16:00:00-05:00",
-     "end": "2026-11-10T17:00:00-05:00"
-    }
-   ],
-   "schedule": "Tuesdays 4–5pm",
-   "recurring": true,
-   "priceMin": 0,
-   "priceMax": 0,
-   "priceLabel": "Free",
-   "registration": {
-    "required": true,
-    "method": "Free RSVP",
-    "opensAt": "2026-11-05T00:00:00-05:00",
-    "closesAt": null,
-    "status": "upcoming",
-    "note": "Call 212-621-0208 or sign up in person. Registration opens the Thursday before each session, so Nov 5 for Nov 10. It's limited to 15 children. Please arrive on time.",
-    "timeKnown": false
-   },
-   "url": "https://www.nypl.org/events/programs/2026/10/27/family-storytime-preschool-fun",
-   "description": "A one-hour preschool storytime with songs, rhymes and read-alouds. It ends with a short craft or activity.",
-   "tags": [
-    "free",
-    "preschool",
-    "indoor"
-   ],
-   "verified": "2026-11-03",
-   "sourceNote": "The NYPL event page confirmed Tue Nov 10, 4-5pm, ages 3-5, the 15-child cap and the Thursday-before phone/in-person registration. The SNFL Children's Center page listed a Nov 3, 4pm session at the same URL.",
    "addedBy": "claude",
    "city": "nyc"
   },
@@ -1776,8 +1671,8 @@
     "caregiver-and-me",
     "indoor"
    ],
-   "verified": "2026-11-03",
-   "sourceNote": "The WeBop program page confirmed the fall term dates, $440 price, level age ranges, location and schedule (most baby/toddler sections sold out). It says nothing on winter 2027 dates or registration. jazz.org/education/public-programs confirmed the overall 8 months-7 years range.",
+   "verified": "2026-11-16",
+   "sourceNote": "The WeBop program page confirmed the fall term dates, $440 price, level age ranges, location and schedule (most baby/toddler sections sold out). It says nothing on winter 2027 dates or registration. jazz.org/education/public-programs confirmed the overall 8 months-7 years range. Nov 16, 2026: WeBop page still shows only the fall term (Sep 28-Nov 22); no winter dates.",
    "addedBy": "claude",
    "city": "nyc"
   },
@@ -1946,8 +1841,8 @@
     "method": "Enrollment",
     "opensAt": "2026-11-15T00:00:00-05:00",
     "closesAt": null,
-    "status": "upcoming",
-    "note": "Spring registration opens to all students Nov 15. Sign up online, by phone at 212-501-3360, in person (5th floor) or by email at lucymosesschool@kaufmanmusiccenter.org. Some classes allow joining mid-session.",
+    "status": "open",
+    "note": "Spring registration is open to all students. Sign up online, by phone at 212-501-3360, in person (5th floor) or by email at lucymosesschool@kaufmanmusiccenter.org. Some classes allow joining mid-session.",
     "timeKnown": false
    },
    "url": "https://www.kaufmanmusiccenter.org/lms/register/",
@@ -1959,8 +1854,8 @@
     "dance",
     "indoor"
    ],
-   "verified": "2026-11-03",
-   "sourceNote": "The Lucy Moses School 'How to Register' page lists the yearly timeline item 'November 15 – All students may register for spring semester classes' (no year or time). The early childhood program page confirmed class names and the 1.5-4 age browse. The facilities page confirmed the address.",
+   "verified": "2026-11-16",
+   "sourceNote": "The Lucy Moses School 'How to Register' page lists the yearly timeline item 'November 15 – All students may register for spring semester classes' (no year or time). The early childhood program page confirmed class names and the 1.5-4 age browse. The facilities page confirmed the address. Nov 16, 2026: status set to open because the school's yearly timeline opens spring registration to all on Nov 15. The register page showed only a bot check on Nov 16, so open status could not be seen directly.",
    "addedBy": "claude",
    "city": "nyc"
   },
@@ -2001,8 +1896,8 @@
     "caregiver-and-me",
     "free-trial"
    ],
-   "verified": "2026-11-03",
-   "sourceNote": "The BSM Early Childhood Fall 2026 page confirmed the under-3 class list, ages, days and times, $782/$408 prices, the free first-week trial and the fall cancellations. The Baby's Musical Mornings class page confirmed 17 weeks, the caregiver requirement and fall start dates (Sep 11/12, 2026). The contact page confirmed the address. No spring 2027 info was posted.",
+   "verified": "2026-11-16",
+   "sourceNote": "The BSM Early Childhood Fall 2026 page confirmed the under-3 class list, ages, days and times, $782/$408 prices, the free first-week trial and the fall cancellations. The Baby's Musical Mornings class page confirmed 17 weeks, the caregiver requirement and fall start dates (Sep 11/12, 2026). The contact page confirmed the address. No spring 2027 info was posted. Nov 16, 2026: no spring 2027 registration info on bsmny.org pages or the 2026-27 calendar PDF.",
    "addedBy": "claude",
    "city": "nyc"
   },
@@ -2136,10 +2031,10 @@
    "registration": {
     "required": true,
     "method": "Enrollment",
-    "opensAt": "2026-12-08T00:00:00-05:00",
+    "opensAt": "2026-12-15T00:00:00-05:00",
     "closesAt": null,
     "status": "upcoming",
-    "note": "Registration opens Dec 8 and closes Feb 28. Need-based tuition of $545 or $450 is available. Questions go to 718-624-8400 or info@mmdg.org.",
+    "note": "General registration opens Tue Dec 15 and closes Feb 28. Classes fill first come, first served. Tuition runs $640, $545 or $450 depending on what your family can pay, plus a $30 fee. Scholarship applications open Dec 8. Questions go to schooladmin@mmdg.org.",
     "timeKnown": false
    },
    "url": "https://markmorrisdancegroup.org/dance-center/the-school/school-calendar-policies-and-procedures/registration-and-tuition/",
@@ -2151,8 +2046,8 @@
     "live-music",
     "indoor"
    ],
-   "verified": "2026-11-03",
-   "sourceNote": "The MMDG Registration and Tuition page confirmed the spring 2027 dates (registration Dec 8, 2026-Feb 28, 2027; classes Feb 1-Jun 14, 2027) and the tuition tiers and $30 fee. The Early Childhood page confirmed ages 18 months-4 years, live music and caregiver participation. The Class Schedule page confirmed the fall section ages. The School page confirmed the address.",
+   "verified": "2026-11-16",
+   "sourceNote": "The MMDG Registration and Tuition page confirmed the spring 2027 dates (registration Dec 8, 2026-Feb 28, 2027; classes Feb 1-Jun 14, 2027) and the tuition tiers and $30 fee. The Early Childhood page confirmed ages 18 months-4 years, live music and caregiver participation. The Class Schedule page confirmed the fall section ages. The School page confirmed the address. CORRECTION Nov 16, 2026: the MMDG Registration & Tuition page (markmorrisdancegroup.org/the_school/adults/registration and ?p=21072) says 'General Registration Opens: December 15, 2026' (no time); Dec 8 is the scholarship application opening, not registration. Spring Feb 1-Jun 14, 2027; closes Feb 28. We Dance tiers $640/$545/$450 + $30 fee.",
    "addedBy": "claude",
    "city": "nyc"
   },
@@ -2927,6 +2822,351 @@
    "verified": "2026-11-05",
    "sourceNote": "Free fare, 24/7 service, rush-hour (6-9:30am, 3:30-8pm) 15-20 min frequency and 30-min service otherwise and on weekends, ~25-min trip, mandatory debarking at St. George with re-boarding via the waiting room, deck crowding note, stroller escalator warning, food concessions and terminal address from siferry.com FAQs & Trip Tips and Schedules pages.",
    "addedBy": "claude"
+  },
+  {
+   "city": "nyc",
+   "recurring": false,
+   "anytime": false,
+   "verified": "2026-11-16",
+   "addedBy": "claude",
+   "id": "nyc-lincoln-center-cosmo-2026",
+   "title": "cOsmO",
+   "organizer": "Lincoln Center Presents",
+   "type": "Theater",
+   "venue": "Clark Studio Theater, Samuel B. & David Rose Building (7th floor)",
+   "address": "165 West 65th Street, New York, NY 10023",
+   "neighborhood": "Lincoln Square",
+   "borough": "Manhattan",
+   "lat": 40.7738,
+   "lng": -73.9846,
+   "ageMinMonths": 36,
+   "ageMaxMonths": 96,
+   "ageLabel": "Ages 3 and up",
+   "sessions": [
+    {
+     "start": "2026-12-11T11:00:00-05:00",
+     "end": "2026-12-11T12:00:00-05:00"
+    },
+    {
+     "start": "2026-12-11T14:00:00-05:00",
+     "end": "2026-12-11T15:00:00-05:00"
+    },
+    {
+     "start": "2026-12-12T11:00:00-05:00",
+     "end": "2026-12-12T12:00:00-05:00"
+    },
+    {
+     "start": "2026-12-12T14:00:00-05:00",
+     "end": "2026-12-12T15:00:00-05:00"
+    },
+    {
+     "start": "2026-12-13T11:00:00-05:00",
+     "end": "2026-12-13T12:00:00-05:00"
+    },
+    {
+     "start": "2026-12-13T14:00:00-05:00",
+     "end": "2026-12-13T15:00:00-05:00"
+    }
+   ],
+   "schedule": "Fri Dec 11 to Sun Dec 13, 11am and 2pm (about 1 hour). Sunday shows are relaxed.",
+   "priceMin": null,
+   "priceMax": null,
+   "priceLabel": "Choose what you pay",
+   "registration": {
+    "required": true,
+    "method": "Tickets",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "open",
+    "note": "Book online on the event page, call CenterCharge at 212-721-6500, or visit the Alice Tully Hall or David Geffen Hall box office. Both Sunday shows are relaxed performances."
+   },
+   "url": "https://lincolncenter.org/series/lincoln-center-presents/cosmo-114",
+   "description": "A gentle puppet and clown show about tiny and huge things in our world. Soft yarn cocoons and sounds like rain, waves and a crackling fire fill the small black-box theater.",
+   "tags": [
+    "puppets",
+    "preschool",
+    "pay-what-you-wish",
+    "indoor",
+    "relaxed-performance"
+   ],
+   "sourceNote": "lincolncenter.org/series/lincoln-center-presents/cosmo-114 (fetched Nov 16, 2026): Dec 11-13, 2026 at 11am and 2pm, Sunday shows Relaxed, about 1 hour, Clark Studio Theater, Choose-What-You-Pay, booking methods, members get early access. No age given there; ages 3+ and ~40 min come from the earlier cosmo-26 page for the canceled March 2026 run, so ageMin 36 is from that page and ageMax 96 is an approximation. Ticket availability not shown."
+  },
+  {
+   "city": "nyc",
+   "recurring": true,
+   "anytime": false,
+   "verified": "2026-11-16",
+   "addedBy": "claude",
+   "id": "nyc-diller-quaile-early-childhood-spring-2027",
+   "title": "Early Childhood Music Classes (Spring 2027)",
+   "organizer": "The Diller-Quaile School of Music",
+   "type": "Class",
+   "venue": "The Diller-Quaile School of Music",
+   "address": "24 East 95th Street, New York, NY 10128",
+   "neighborhood": "Upper East Side",
+   "borough": "Manhattan",
+   "lat": 40.7864,
+   "lng": -73.9553,
+   "ageMinMonths": 3,
+   "ageMaxMonths": 71,
+   "ageLabel": "3 months to 5 years. Under-3 classes are with a grown-up",
+   "sessions": [],
+   "schedule": "Weekly, Jan 20 to May 26 (15 weeks). Baby and toddler classes run weekday mornings, preschool classes weekday afternoons.",
+   "priceMin": 1125,
+   "priceMax": 1525,
+   "priceLabel": "$1,125 to $1,525 per semester for most classes, plus a $30 fee",
+   "registration": {
+    "required": true,
+    "method": "Enrollment",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "open",
+    "note": "Spring registration is open now on the school website. A $30 registration fee applies each semester. Enrollment questions go to mcurry@diller-quaile.org."
+   },
+   "url": "https://diller-quaile.org/early-childhood-classes",
+   "description": "Weekly music classes on the Upper East Side, from singing and bouncing with babies to first instruments for 4 and 5 year olds. The youngest classes are parent-and-child.",
+   "tags": [
+    "music",
+    "babies",
+    "toddlers",
+    "preschool",
+    "caregiver-and-me",
+    "indoor"
+   ],
+   "sourceNote": "diller-quaile.org/early-childhood-classes (fetched Nov 16, 2026): spring semester Jan 20-May 26, 2027 (15 weeks), registration open now, $30 fee, address, class list with ages, times and tuition ($1,125 Music Infants to $1,525 Play the Instrument; Music & Art for Toddlers & Twos is $2,450 and not counted in the range shown). Seat availability per section not shown."
+  },
+  {
+   "city": "nyc",
+   "recurring": false,
+   "anytime": false,
+   "verified": "2026-11-16",
+   "addedBy": "claude",
+   "id": "nyc-sight-macys-holiday-windows-2026",
+   "title": "Macy's Holiday Windows",
+   "organizer": "Macy's",
+   "type": "Sights",
+   "venue": "Macy's Herald Square",
+   "address": "151 West 34th Street, New York, NY 10001",
+   "neighborhood": "Herald Square",
+   "borough": "Manhattan",
+   "lat": 40.7508,
+   "lng": -73.989,
+   "ageMinMonths": 0,
+   "ageMaxMonths": 216,
+   "ageLabel": "All ages",
+   "sessions": [
+    {
+     "start": "2026-11-19T10:00:00-05:00",
+     "end": "2027-01-04T22:00:00-05:00"
+    }
+   ],
+   "schedule": "Nov 19 to Jan 4, day and evening.",
+   "priceMin": 0,
+   "priceMax": 0,
+   "priceLabel": "Free",
+   "registration": {
+    "required": false,
+    "method": "Walk-in",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "none",
+    "note": null
+   },
+   "url": "https://www.financialcontent.com/article/bizwire-2026-10-22-theres-magic-inside-macys-this-holiday-season",
+   "description": "Macy's big holiday windows tell the story of a blue hippo from the very first parades who finds his way back to Herald Square. Small kids can press up to the glass and follow the scenes window by window.",
+   "tips": [
+    "Weekday mornings are the least crowded.",
+    "A carrier is easier than a stroller on the busy 34th Street sidewalk.",
+    "Take the B, D, F, M, N, Q, R or W to 34 St-Herald Sq."
+   ],
+   "tags": [
+    "holiday",
+    "free",
+    "window-displays",
+    "outdoor"
+   ],
+   "sourceNote": "Macy's Oct 22, 2026 Business Wire press release (read via financialcontent.com): windows unveil Nov 19 and run through Mon Jan 4; Blue Hippopotamus theme tied to the 100th Parade. Viewing hours are not given; the 10am-10pm session times are placeholders for day and evening viewing."
+  },
+  {
+   "city": "nyc",
+   "recurring": false,
+   "anytime": false,
+   "verified": "2026-11-16",
+   "addedBy": "claude",
+   "id": "nyc-macys-santaland-2026",
+   "title": "Santaland at Macy's",
+   "organizer": "Macy's",
+   "type": "Holiday",
+   "venue": "Macy's Herald Square",
+   "address": "151 West 34th Street, New York, NY 10001",
+   "neighborhood": "Herald Square",
+   "borough": "Manhattan",
+   "lat": 40.7508,
+   "lng": -73.989,
+   "ageMinMonths": 0,
+   "ageMaxMonths": 144,
+   "ageLabel": "All ages, a classic for toddlers and preschoolers",
+   "sessions": [],
+   "schedule": "Opens in late November and runs through the holidays.",
+   "priceMin": 0,
+   "priceMax": 0,
+   "priceLabel": "Free visit. A paid premium package is also offered",
+   "registration": {
+    "required": true,
+    "method": "Free RSVP",
+    "opensAt": "2026-11-20T00:00:00-05:00",
+    "timeKnown": false,
+    "closesAt": null,
+    "status": "upcoming",
+    "note": "Free reservations start Fri Nov 20 at macys.com/santa. Slots are released on a rolling basis seven days before each visit date, so check back daily. Sensory-friendly hours are available."
+   },
+   "url": "https://www.financialcontent.com/article/bizwire-2026-10-22-theres-magic-inside-macys-this-holiday-season",
+   "description": "Macy's newly redone Santaland lets kids walk through a holiday wonderland on the way to meet Santa. Calmer sensory-friendly hours suit little ones who get overwhelmed.",
+   "tags": [
+    "holiday",
+    "santa",
+    "free",
+    "indoor",
+    "sensory-friendly"
+   ],
+   "sourceNote": "Macy's Oct 22, 2026 Business Wire press release (via financialcontent.com): Santaland fully reimagined, opening November 2026 (no exact day); free reservations open Fri Nov 20, released seven days before each visit date; premium package for up to 8 (price not given); sensory-friendly hours with Child Mind Institute; booking at macys.com/santa. Release time of day, opening day and end date not published; macys.com/santa not fetched. ageMaxMonths 144 is an approximation."
+  },
+  {
+   "city": "nyc",
+   "recurring": false,
+   "anytime": false,
+   "verified": "2026-11-16",
+   "addedBy": "claude",
+   "id": "nyc-sight-transit-museum-holiday-train-show-2026",
+   "title": "Holiday Train Show at Grand Central",
+   "organizer": "New York Transit Museum",
+   "type": "Sights",
+   "venue": "New York Transit Museum Gallery & Store, Shuttle Passage, Grand Central Terminal",
+   "address": "89 East 42nd Street, New York, NY 10017",
+   "neighborhood": "Midtown East",
+   "borough": "Manhattan",
+   "lat": 40.7527,
+   "lng": -73.9772,
+   "ageMinMonths": 0,
+   "ageMaxMonths": 216,
+   "ageLabel": "All ages, toddlers love it",
+   "sessions": [
+    {
+     "start": "2026-11-13T10:00:00-05:00",
+     "end": "2027-02-28T18:00:00-05:00"
+    }
+   ],
+   "schedule": "Nov 13 to February. Mon to Fri 10am to 7:30pm, Sat and Sun 10am to 6pm. Closed major holidays.",
+   "priceMin": null,
+   "priceMax": null,
+   "priceLabel": "Walk in during gallery hours",
+   "registration": {
+    "required": false,
+    "method": "Walk-in",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "none",
+    "note": null
+   },
+   "url": "https://grandcentralterminal.com/?p=65258",
+   "description": "Model trains loop around a two-level layout that runs from a tiny Grand Central past city landmarks to the North Pole. Toddlers can watch subway and holiday trains go by at eye level.",
+   "tips": [
+    "Weekday mornings are quietest, before the lunch crowd.",
+    "The gallery is small, so a carrier is easier than a stroller.",
+    "Take the 4, 5, 6, 7 or S to Grand Central-42 St."
+   ],
+   "tags": [
+    "holiday",
+    "trains",
+    "indoor",
+    "toddlers"
+   ],
+   "sourceNote": "grandcentralterminal.com event page (?p=65258, fetched Nov 16, 2026): Holiday Train Show Nov 13, 2026 through February 2027, hours, Shuttle Passage location. Layout description from the 2025 version of the same Grand Central page. Price not listed (Transit Museum gallery is normally free, not confirmed). End day in February not given; Feb 28 used as the last possible day."
+  },
+  {
+   "city": "nyc",
+   "recurring": true,
+   "anytime": false,
+   "verified": "2026-11-16",
+   "addedBy": "claude",
+   "id": "nyc-swedish-cottage-little-reds-hood",
+   "title": "Little Red's Hood Marionette Show",
+   "organizer": "City Parks Foundation, Swedish Cottage Marionette Theatre",
+   "type": "Theater",
+   "venue": "Swedish Cottage Marionette Theatre, Central Park",
+   "address": "West 79th Street and West Drive, Central Park, New York, NY 10024",
+   "neighborhood": "Upper West Side",
+   "borough": "Manhattan",
+   "lat": 40.779,
+   "lng": -73.9696,
+   "ageMinMonths": 36,
+   "ageMaxMonths": 95,
+   "ageLabel": "Ages 3 to 7. Under 2 free",
+   "sessions": [],
+   "schedule": "Weekends, 11am and 1pm (about 45 min). Schedule may change during renovations.",
+   "priceMin": 10,
+   "priceMax": 15,
+   "priceLabel": "$10 kids, $15 adults, plus fees. Under 2 free",
+   "registration": {
+    "required": true,
+    "method": "Tickets",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "open",
+    "note": "Buy tickets online ahead of time. They don't sell tickets at the door, and tickets can't be refunded. Questions go to 646-670-7989, Wed to Sun 9am to 5pm."
+   },
+   "url": "https://cityparksfoundation.org/swedish-cottage-marionette-theatre",
+   "description": "A funny marionette take on Little Red Riding Hood, where Red is glued to her phone and the wolf just wants cupcakes. The cozy cottage theater in Central Park is a great first show for preschoolers.",
+   "tags": [
+    "puppets",
+    "preschool",
+    "central-park",
+    "indoor"
+   ],
+   "sourceNote": "cityparksfoundation.org/swedish-cottage-marionette-theatre (fetched Nov 16, 2026): Little Red's Hood now playing, weekends only during renovations, 40-45 min, ages 3-7, under 2 free, $10 child/$15 adult, advance online only, no walk-up, non-refundable, phone. Showtimes 11am and 1pm from Eventim listings (eventim.us/event/Little-Reds-Hood-100PM/688427), which show $12.37/$17.53 with fees. Specific dates not posted on the fetched pages."
+  },
+  {
+   "city": "nyc",
+   "recurring": true,
+   "anytime": true,
+   "verified": "2026-11-16",
+   "addedBy": "claude",
+   "id": "nyc-brooklyn-childrens-museum-totally-tots",
+   "title": "Totally Tots at Brooklyn Children's Museum",
+   "organizer": "Brooklyn Children's Museum",
+   "type": "Play",
+   "venue": "Brooklyn Children's Museum",
+   "address": "145 Brooklyn Avenue, Brooklyn, NY 11213",
+   "neighborhood": "Crown Heights",
+   "borough": "Brooklyn",
+   "lat": 40.6745,
+   "lng": -73.944,
+   "ageMinMonths": 0,
+   "ageMaxMonths": 71,
+   "ageLabel": "Babies to age 5, Totally Tots is for the youngest",
+   "sessions": [],
+   "schedule": "Wed to Sun 10am to 5pm (last entry 4:50pm). Closed Mon and Tue.",
+   "priceMin": null,
+   "priceMax": null,
+   "priceLabel": "Museum admission. Free or reduced for EBT/SNAP, Culture Pass and more",
+   "registration": {
+    "required": false,
+    "method": "Walk-in",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "none",
+    "note": "Booking tickets online ahead is recommended. Bring partner ID (EBT/SNAP, Culture Pass, teacher, health worker) for free or reduced entry."
+   },
+   "url": "https://www.brooklynkids.org/tickets/",
+   "description": "The museum's toddler area is a safe space to crawl, climb and pretend. Older siblings can try the NEST climber, the mini shops of World Brooklyn and drop-in art workshops in the afternoon.",
+   "tags": [
+    "play",
+    "toddlers",
+    "babies",
+    "indoor",
+    "museum"
+   ],
+   "sourceNote": "brooklynkids.org tickets page (fetched Nov 16, 2026): Wed-Sun 10-5, last entry 4:50, closed Mon-Tue, partner discounts, non-refundable. 'Play at BCM' pages (?p=8815 etc.) describe Totally Tots, NEST, World Brooklyn, ColorLab and makerspace workshops. Admission price not shown on the fetched pages. Age range is an approximation; the museum gives none."
   }
  ]
 }

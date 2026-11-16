@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-11-09T03:57:04+00:00",
+ "updatedAt": "2026-11-16T02:03:55+00:00",
  "cities": [
   {
    "id": "nyc",
@@ -12,8 +12,8 @@
    "lng": -73.984,
    "defaultArea": "midtown",
    "events": "events/nyc.json",
-   "count": 54,
-   "updatedAt": "2026-11-09T03:56:24+00:00",
+   "count": 59,
+   "updatedAt": "2026-11-16T02:03:55+00:00",
    "areas": [
     {
      "id": "upper-west-side",
@@ -230,8 +230,8 @@
    "lng": -118.2437,
    "defaultArea": "downtown",
    "events": "events/la.json",
-   "count": 11,
-   "updatedAt": "2026-11-09T03:56:10+00:00",
+   "count": 16,
+   "updatedAt": "2026-11-16T02:03:55+00:00",
    "areas": [
     {
      "id": "downtown",
@@ -357,8 +357,8 @@
    "lng": -122.4194,
    "defaultArea": "soma",
    "events": "events/sf-bay.json",
-   "count": 12,
-   "updatedAt": "2026-11-09T03:56:10+00:00",
+   "count": 13,
+   "updatedAt": "2026-11-16T02:03:55+00:00",
    "areas": [
     {
      "id": "soma",
@@ -470,8 +470,8 @@
    "lng": -87.6298,
    "defaultArea": "loop",
    "events": "events/chicago.json",
-   "count": 11,
-   "updatedAt": "2026-11-09T03:56:10+00:00",
+   "count": 14,
+   "updatedAt": "2026-11-16T02:03:55+00:00",
    "areas": [
     {
      "id": "loop",
@@ -569,8 +569,8 @@
    "lng": -104.9903,
    "defaultArea": "downtown",
    "events": "events/denver.json",
-   "count": 8,
-   "updatedAt": "2026-11-09T03:56:10+00:00",
+   "count": 11,
+   "updatedAt": "2026-11-16T02:03:55+00:00",
    "areas": [
     {
      "id": "downtown",
@@ -668,8 +668,8 @@
    "lng": -71.0589,
    "defaultArea": "back-bay",
    "events": "events/boston.json",
-   "count": 10,
-   "updatedAt": "2026-11-09T03:56:10+00:00",
+   "count": 16,
+   "updatedAt": "2026-11-16T02:03:55+00:00",
    "areas": [
     {
      "id": "back-bay",
@@ -767,8 +767,8 @@
    "lng": -75.1652,
    "defaultArea": "center-city",
    "events": "events/philadelphia.json",
-   "count": 8,
-   "updatedAt": "2026-11-09T03:56:10+00:00",
+   "count": 13,
+   "updatedAt": "2026-11-16T02:03:55+00:00",
    "areas": [
     {
      "id": "center-city",
@@ -866,8 +866,8 @@
    "lng": -77.0369,
    "defaultArea": "downtown",
    "events": "events/dc.json",
-   "count": 11,
-   "updatedAt": "2026-11-09T03:56:10+00:00",
+   "count": 13,
+   "updatedAt": "2026-11-16T02:03:55+00:00",
    "areas": [
     {
      "id": "downtown",
@@ -965,8 +965,8 @@
    "lng": -84.388,
    "defaultArea": "midtown",
    "events": "events/atlanta.json",
-   "count": 10,
-   "updatedAt": "2026-11-09T03:56:10+00:00",
+   "count": 13,
+   "updatedAt": "2026-11-16T02:03:55+00:00",
    "areas": [
     {
      "id": "midtown",
@@ -1064,8 +1064,8 @@
    "lng": -122.3321,
    "defaultArea": "downtown",
    "events": "events/seattle.json",
-   "count": 11,
-   "updatedAt": "2026-11-09T03:56:10+00:00",
+   "count": 12,
+   "updatedAt": "2026-11-16T02:03:55+00:00",
    "areas": [
     {
      "id": "downtown",
@@ -1163,8 +1163,8 @@
    "lng": -97.7431,
    "defaultArea": "downtown",
    "events": "events/austin.json",
-   "count": 12,
-   "updatedAt": "2026-11-09T03:56:10+00:00",
+   "count": 11,
+   "updatedAt": "2026-11-16T02:03:55+00:00",
    "areas": [
     {
      "id": "downtown",

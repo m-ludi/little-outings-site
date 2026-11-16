@@ -1,7 +1,7 @@
 {
  "version": 1,
  "city": "philadelphia",
- "updatedAt": "2026-11-09T03:56:10+00:00",
+ "updatedAt": "2026-11-16T02:03:55+00:00",
  "events": [
   {
    "id": "philadelphia-orchestra-sound-all-around-horn",
@@ -45,8 +45,8 @@
     "music",
     "indoor"
    ],
-   "verified": "2026-11-04",
-   "sourceNote": "Dates Dec 12-14, 2026, Commonwealth Plaza venue, host Carol Jantsch, horn player Victoria Knudtson and phone line confirmed on the philorch.ensembleartsphilly.org Horn page and the Sound All Around series page (package of 3+ saves). The page shows no per-show times. Its event metadata gives a 10:00 AM start on Dec 12 and an 11:15 AM end on Dec 14, so only the Dec 12 10 AM start is listed. Ages 2-6 from the Orchestra's 2026-27 season press release ('curated for ages two to six'). Prices not shown.",
+   "verified": "2026-11-16",
+   "sourceNote": "Dates Dec 12-14, 2026, Commonwealth Plaza venue, host Carol Jantsch, horn player Victoria Knudtson and phone line confirmed on the philorch.ensembleartsphilly.org Horn page and the Sound All Around series page (package of 3+ saves). The page shows no per-show times. Its event metadata gives a 10:00 AM start on Dec 12 and an 11:15 AM end on Dec 14, so only the Dec 12 10 AM start is listed. Ages 2-6 from the Orchestra's 2026-27 season press release ('curated for ages two to six'). Prices not shown. Rechecked 2026-11-16: Dec 12-14 at Commonwealth Plaza still listed with Buy Tickets; showtimes and prices still placeholders.",
    "addedBy": "claude"
   },
   {
@@ -170,8 +170,8 @@
     "method": "Tickets",
     "opensAt": "2026-11-09T00:00:00-05:00",
     "closesAt": null,
-    "status": "upcoming",
-    "note": "General tickets go on sale Nov 9. Members can buy now. Tickets are timed, so pick an arrival time and get there within 15 minutes of it to avoid a parking wait.",
+    "status": "open",
+    "note": "Tickets are on sale online and must be bought ahead. Tickets are timed, so pick an arrival time and get there within 15 minutes of it to avoid a parking wait.",
     "timeKnown": false
    },
    "url": "https://www.morrisarboretum.org/see-do/events/hgr-nighttime-express",
@@ -183,8 +183,8 @@
     "lights",
     "evening"
    ],
-   "verified": "2026-11-04",
-   "sourceNote": "Nights (Sat Nov 28, Dec 5, 12, 19; Sun Nov 29, Dec 6, 13, 20; Thu Dec 10, 17; Fri Dec 11, 18), 4:30-8:00 PM, prices (adult $22 / member $17, youth 3-17 $12 / member $10, 0-2 free), advance timed tickets and 'General Tickets Available November 9' (no time given) confirmed on morrisarboretum.org HGR Nighttime Express and Holiday Garden Railway pages and the homepage. The event header says Dec 10-20, but Nov 28-29 nights are also listed. Supporter+ member-only nights Dec 3-4 are left out.",
+   "verified": "2026-11-16",
+   "sourceNote": "Rechecked 2026-11-16 on morrisarboretum.org HGR Nighttime Express page: 'Tickets are now on sale', advance tickets required, same nights (Nov 28-29, Dec 5-6, 10-13, 17-20), 4:30-8pm, prices unchanged (adult $22/member $17, youth 3-17 $12/member $10, 0-2 free). General sale was posted earlier as Nov 9, no time given. No sold-out nights shown.",
    "addedBy": "claude"
   },
   {
@@ -224,10 +224,6 @@
      "end": "2026-11-25T16:00:00-05:00"
     },
     {
-     "start": "2026-11-26T10:00:00-05:00",
-     "end": "2026-11-26T16:00:00-05:00"
-    },
-    {
      "start": "2026-11-27T10:00:00-05:00",
      "end": "2026-11-27T16:00:00-05:00"
     },
@@ -250,9 +246,13 @@
     {
      "start": "2026-12-02T10:00:00-05:00",
      "end": "2026-12-02T16:00:00-05:00"
+    },
+    {
+     "start": "2026-12-03T10:00:00-05:00",
+     "end": "2026-12-03T16:00:00-05:00"
     }
    ],
-   "schedule": "Daily Nov 21 to Dec 30, 10am to 4pm (closed Dec 24 and 25)",
+   "schedule": "Daily Nov 21 to Dec 30, 10am to 4pm (closed Nov 26, Dec 24 and 25)",
    "recurring": true,
    "priceMin": 0,
    "priceMax": 22,
@@ -274,8 +274,8 @@
     "babies",
     "toddlers"
    ],
-   "verified": "2026-11-04",
-   "sourceNote": "Daily 10 AM-4 PM viewing included with general admission ($22 adults, $20 seniors, $12 youth 3-17, 2 and under free, $2 online savings), closures Dec 24, 25, 31 and Jan 1, stroller note and track description confirmed on morrisarboretum.org Holiday Garden Railway page and homepage. Opening date conflict on the organizer site: the homepage and page header say Nov 21, the FAQ says Nov 22. Sessions follow Nov 21 and cover the first 12 days. Thanksgiving hours are not stated separately.",
+   "verified": "2026-11-16",
+   "sourceNote": "Rechecked 2026-11-16 on morrisarboretum.org Holiday Garden Railway page: daily 10am-4pm, included with admission ($22 adults, $20 seniors, $12 youth 3-17, 2 and under free), no advance ticket needed, closed Dec 24, 25, 31, Jan 1 and Nov 26 (Thanksgiving, newly noted; Nov 26 session removed). Opening date still conflicts on the page: header Nov 21, FAQ Nov 22. Trains stop in heavy rain, snow or ice.",
    "addedBy": "claude"
   },
   {
@@ -324,8 +324,8 @@
     "lights",
     "evening"
    ],
-   "verified": "2026-11-04",
-   "sourceNote": "Season Nov 19, 2026 to Jan 9, 2027, select nights 5-9 PM, closed Dec 24, 25 and Jan 1, open Dec 31, advance online reservations required, prices (general $27-31, anytime $29-34, members 10-20% off, parking $22) and highlights confirmed on philadelphiazoo.org/luminature. The page names no year for Nov 19, but its Dec 31, 2026 and Sat Dec 5 cocktail walk dates fix the season. The nightly calendar lives on the ticketing site, which was not reachable, so sessions list only opening night and Dec 31. Child and under-2 pricing are not stated. The LumiNature FAQ page still shows 2025-26 dates.",
+   "verified": "2026-11-16",
+   "sourceNote": "Season Nov 19, 2026 to Jan 9, 2027, select nights 5-9 PM, closed Dec 24, 25 and Jan 1, open Dec 31, advance online reservations required, prices (general $27-31, anytime $29-34, members 10-20% off, parking $22) and highlights confirmed on philadelphiazoo.org/luminature. The page names no year for Nov 19, but its Dec 31, 2026 and Sat Dec 5 cocktail walk dates fix the season. The nightly calendar lives on the ticketing site, which was not reachable, so sessions list only opening night and Dec 31. Child and under-2 pricing are not stated. The LumiNature FAQ page still shows 2025-26 dates. Rechecked 2026-11-16: same dates, hours, prices and closures. Member value nights ($16) Nov 19-22, 24, Dec 2, 7-9, Jan 2-3.",
    "addedBy": "claude"
   },
   {
@@ -344,14 +344,6 @@
    "ageMaxMonths": 48,
    "ageLabel": "Best for 6 months to 4 years, siblings welcome",
    "sessions": [
-    {
-     "start": "2026-11-07T11:00:00-05:00",
-     "end": null
-    },
-    {
-     "start": "2026-11-14T11:00:00-05:00",
-     "end": null
-    },
     {
      "start": "2026-11-21T11:00:00-05:00",
      "end": null
@@ -466,52 +458,52 @@
    "ageLabel": "Kids with their grown-ups",
    "sessions": [
     {
-     "start": "2026-11-05T10:00:00-05:00",
-     "end": "2026-11-05T17:00:00-05:00"
-    },
-    {
-     "start": "2026-11-06T10:00:00-05:00",
-     "end": "2026-11-06T17:00:00-05:00"
-    },
-    {
-     "start": "2026-11-07T10:00:00-05:00",
-     "end": "2026-11-07T17:00:00-05:00"
-    },
-    {
-     "start": "2026-11-08T10:00:00-05:00",
-     "end": "2026-11-08T17:00:00-05:00"
-    },
-    {
-     "start": "2026-11-10T10:00:00-05:00",
-     "end": "2026-11-10T17:00:00-05:00"
-    },
-    {
-     "start": "2026-11-11T10:00:00-05:00",
-     "end": "2026-11-11T17:00:00-05:00"
-    },
-    {
-     "start": "2026-11-12T10:00:00-05:00",
-     "end": "2026-11-12T17:00:00-05:00"
-    },
-    {
-     "start": "2026-11-13T10:00:00-05:00",
-     "end": "2026-11-13T17:00:00-05:00"
-    },
-    {
-     "start": "2026-11-14T10:00:00-05:00",
-     "end": "2026-11-14T17:00:00-05:00"
-    },
-    {
-     "start": "2026-11-15T10:00:00-05:00",
-     "end": "2026-11-15T17:00:00-05:00"
-    },
-    {
      "start": "2026-11-17T10:00:00-05:00",
      "end": "2026-11-17T17:00:00-05:00"
     },
     {
      "start": "2026-11-18T10:00:00-05:00",
      "end": "2026-11-18T17:00:00-05:00"
+    },
+    {
+     "start": "2026-11-19T10:00:00-05:00",
+     "end": "2026-11-19T17:00:00-05:00"
+    },
+    {
+     "start": "2026-11-20T10:00:00-05:00",
+     "end": "2026-11-20T17:00:00-05:00"
+    },
+    {
+     "start": "2026-11-21T10:00:00-05:00",
+     "end": "2026-11-21T17:00:00-05:00"
+    },
+    {
+     "start": "2026-11-22T10:00:00-05:00",
+     "end": "2026-11-22T17:00:00-05:00"
+    },
+    {
+     "start": "2026-11-24T10:00:00-05:00",
+     "end": "2026-11-24T17:00:00-05:00"
+    },
+    {
+     "start": "2026-11-25T10:00:00-05:00",
+     "end": "2026-11-25T17:00:00-05:00"
+    },
+    {
+     "start": "2026-11-27T10:00:00-05:00",
+     "end": "2026-11-27T17:00:00-05:00"
+    },
+    {
+     "start": "2026-11-28T10:00:00-05:00",
+     "end": "2026-11-28T17:00:00-05:00"
+    },
+    {
+     "start": "2026-11-29T10:00:00-05:00",
+     "end": "2026-11-29T17:00:00-05:00"
+    },
+    {
+     "start": "2026-12-01T10:00:00-05:00",
+     "end": "2026-12-01T17:00:00-05:00"
     }
    ],
    "schedule": "Tue to Sun 10am to 5pm, closed Mondays (Oct to Mar)",
@@ -537,6 +529,261 @@
    ],
    "verified": "2026-11-04",
    "sourceNote": "October-March hours (Tue-Sun 10 AM-5 PM, always closed Mondays), free admission, occasional closures, address, three-floor Playhouse and 6.5-acre playground confirmed on the smithplayground.org homepage. The homepage states no age limits, so 0-216 is a placeholder. Sessions are the next open days by those hours. A Noon Year's Eve page exists but its details could not be loaded.",
+   "addedBy": "claude"
+  },
+  {
+   "id": "philadelphia-sight-christmas-village",
+   "city": "philadelphia",
+   "title": "Christmas Village in LOVE Park",
+   "organizer": "Christmas Village in Philadelphia",
+   "type": "Sights",
+   "venue": "LOVE Park and City Hall",
+   "address": "1500 Arch Street, Philadelphia, PA 19102",
+   "neighborhood": "Center City",
+   "borough": "Philadelphia",
+   "lat": 39.9543,
+   "lng": -75.1656,
+   "ageMinMonths": 0,
+   "ageMaxMonths": 216,
+   "ageLabel": "All ages",
+   "sessions": [
+    {
+     "start": "2026-11-21T12:00:00-05:00",
+     "end": "2026-12-27T20:00:00-05:00"
+    }
+   ],
+   "schedule": "Nov 21 to Dec 27. Sun to Thu noon to 8pm, Fri and Sat noon to 9pm. Closed Nov 23 to 25 and Dec 25",
+   "recurring": true,
+   "anytime": false,
+   "priceMin": 0,
+   "priceMax": 0,
+   "priceLabel": "Free to walk around",
+   "registration": {
+    "required": false,
+    "method": "Walk-in",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "none",
+    "note": null
+   },
+   "url": "https://philachristmas.com/",
+   "description": "A German-style holiday market of wooden huts by City Hall, with twinkly lights and treats. A two-level vintage carousel in the City Hall courtyard is a hit with little ones.",
+   "tags": [
+    "holiday",
+    "market",
+    "outdoor",
+    "carousel",
+    "free"
+   ],
+   "verified": "2026-11-16",
+   "sourceNote": "Nov 21-Dec 27, 2026, Sun-Thu 12-8pm, Fri-Sat 12-9pm, Thanksgiving 9am-5pm, Christmas Eve 12-5pm, closed Nov 23-25 and Dec 25, free admission, carousel in City Hall courtyard, kids under 12 ride SEPTA free, from philachristmas.com.",
+   "addedBy": "claude",
+   "tips": [
+    "Weekday afternoons are calmer than weekend evenings.",
+    "Look for the two-tier carousel in the City Hall courtyard.",
+    "Closed Nov 23 to 25. Thanksgiving hours are 9am to 5pm.",
+    "Kids under 12 ride SEPTA free. Suburban Station and 15th St are steps away."
+   ]
+  },
+  {
+   "id": "philadelphia-sight-dilworth-park-wintergarden",
+   "city": "philadelphia",
+   "title": "Dilworth Park Rink and Wintergarden",
+   "organizer": "Center City District",
+   "type": "Sights",
+   "venue": "Dilworth Park",
+   "address": "1 S 15th Street, Philadelphia, PA 19102",
+   "neighborhood": "Center City",
+   "borough": "Philadelphia",
+   "lat": 39.9524,
+   "lng": -75.165,
+   "ageMinMonths": 0,
+   "ageMaxMonths": 216,
+   "ageLabel": "All ages, skaters of any size",
+   "sessions": [
+    {
+     "start": "2026-11-13T12:00:00-05:00",
+     "end": "2027-02-21T21:00:00-05:00"
+    }
+   ],
+   "schedule": "Rink daily Nov 13 to Feb 21. Mon to Thu noon to 9pm, Fri noon to 11pm, Sat 11:30am to 11pm, Sun 11:30am to 9pm. Wintergarden through Mar 28",
+   "recurring": true,
+   "anytime": false,
+   "priceMin": 0,
+   "priceMax": 10,
+   "priceLabel": "Wintergarden free. Skating $8 kids 10 and under, $10 adults, rentals $11",
+   "registration": {
+    "required": false,
+    "method": "Walk-in",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "none",
+    "note": "Strolling the Wintergarden is free. Skating uses timed 90-minute sessions you can book online."
+   },
+   "url": "https://centercityphila.org/news/winter-traditions-return-to-dilworth-park",
+   "description": "An outdoor rink beside City Hall with a garden of lights and greenery next to it. Toddlers can watch the skaters or wander the lit paths while bigger kids skate.",
+   "tags": [
+    "holiday",
+    "skating",
+    "outdoor",
+    "lights"
+   ],
+   "verified": "2026-11-16",
+   "sourceNote": "Winter 2026-27 from centercityphila.org news post: rink open daily Nov 13, 2026-Feb 21, 2027, hours to Jan 3 as listed, $8 kids 10 and under, $10 adults, $11 rentals, timed 90-min sessions; Wintergarden on Greenfield Lawn Nov 13-Mar 28, no cost stated (free public park). Holiday hours not listed.",
+   "addedBy": "claude",
+   "tips": [
+    "The Wintergarden is free and great for a short stroller loop.",
+    "Book a timed skate session ahead on busy weekends.",
+    "Holiday hours differ. Weekday hours change in January.",
+    "Take the Broad Street or Market-Frankford Line to City Hall or 15th St."
+   ]
+  },
+  {
+   "id": "philadelphia-sight-franklin-square-holidays",
+   "city": "philadelphia",
+   "title": "Holidays in Franklin Square",
+   "organizer": "Historic Philadelphia",
+   "type": "Sights",
+   "venue": "Franklin Square",
+   "address": "200 N 6th Street, Philadelphia, PA 19106",
+   "neighborhood": "Old City",
+   "borough": "Philadelphia",
+   "lat": 39.9556,
+   "lng": -75.1503,
+   "ageMinMonths": 0,
+   "ageMaxMonths": 216,
+   "ageLabel": "All ages",
+   "sessions": [
+    {
+     "start": "2026-11-19T10:00:00-05:00",
+     "end": "2027-01-03T21:00:00-05:00"
+    }
+   ],
+   "schedule": "Nov 19 to Jan 3, park 10am to 9pm. Light show every 30 min from 5pm. Closed Nov 26, Dec 25 and Jan 1",
+   "recurring": true,
+   "anytime": false,
+   "priceMin": 0,
+   "priceMax": 0,
+   "priceLabel": "Light show free. Carousel and mini golf extra",
+   "registration": {
+    "required": false,
+    "method": "Walk-in",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "none",
+    "note": null
+   },
+   "url": "https://historicphiladelphia.org/?p=1461",
+   "description": "A free light show dances to music over the park's fountain every half hour after dark. The park also has a carousel and a playground, so it is easy to fill an evening with little ones.",
+   "tags": [
+    "holiday",
+    "lights",
+    "free",
+    "outdoor",
+    "carousel"
+   ],
+   "verified": "2026-11-16",
+   "sourceNote": "Nov 19, 2026-Jan 3, 2027, park daily 10am-9pm, evening festivities 5-9pm, early close 8pm Dec 24 and 31, closed Nov 26, Dec 25, Jan 1, free Electrical Spectacle every 30 min from 5pm, Parx Liberty Carousel (price not shown), Chilly Philly Mini Golf $40/30 min for up to 8, from historicphiladelphia.org Holidays in Franklin Square page.",
+   "addedBy": "claude",
+   "tips": [
+    "The 5pm and 5:30pm light shows suit early bedtimes.",
+    "Closes at 8pm on Dec 24 and Dec 31.",
+    "The carousel and mini golf cost extra. Mini golf is $40 per group.",
+    "Take the Market-Frankford Line to 5th St or 8th St."
+   ]
+  },
+  {
+   "id": "philadelphia-arden-wizard-of-oz",
+   "city": "philadelphia",
+   "title": "The Wonderful Wizard of Oz",
+   "organizer": "Arden Theatre Company",
+   "type": "Theater",
+   "venue": "Arden Theatre Company",
+   "address": "40 N 2nd Street, Philadelphia, PA 19106",
+   "neighborhood": "Old City",
+   "borough": "Philadelphia",
+   "lat": 39.9512,
+   "lng": -75.143,
+   "ageMinMonths": 60,
+   "ageMaxMonths": 216,
+   "ageLabel": "Best for ages 5 and up",
+   "sessions": [
+    {
+     "start": "2026-11-25T10:30:00-05:00",
+     "end": null
+    }
+   ],
+   "schedule": "Nov 25 to Jan 17, select days at noon, 4pm or 7pm",
+   "recurring": false,
+   "anytime": false,
+   "priceMin": null,
+   "priceMax": null,
+   "priceLabel": "See the official page for prices. Two-show bundle: kids $22.50 a show",
+   "registration": {
+    "required": true,
+    "method": "Tickets",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "open",
+    "note": "Buy online or call the box office at 215-922-1122. Groups of 10 or more save."
+   },
+   "url": "https://ardentheatre.org/production/thewonderfulwizardofoz/",
+   "description": "A fresh stage version of Dorothy's trip down the yellow brick road, made for families. Best for kids who can sit through a full play.",
+   "tags": [
+    "theater",
+    "holiday-season",
+    "indoor",
+    "kids"
+   ],
+   "verified": "2026-11-16",
+   "sourceNote": "Run Nov 25, 2026-Jan 17, 2027, listed times 12pm, 4pm, 7pm plus 10:30am on Nov 25, 'most enjoyed by families with children ages 5 and older', box office 215-922-1122, group offer, from ardentheatre.org production page. Day-by-day schedule and single-ticket prices not shown; the Children's Theatre page lists a two-show bundle at $22.50 kids / $30.50 adults / $25.50 seniors per show.",
+   "addedBy": "claude"
+  },
+  {
+   "id": "philadelphia-ballet-sensory-friendly-nutcracker",
+   "city": "philadelphia",
+   "title": "Sensory-Friendly Nutcracker",
+   "organizer": "Philadelphia Ballet",
+   "type": "Theater",
+   "venue": "Academy of Music",
+   "address": "240 S Broad Street, Philadelphia, PA 19102",
+   "neighborhood": "Avenue of the Arts",
+   "borough": "Philadelphia",
+   "lat": 39.9478,
+   "lng": -75.165,
+   "ageMinMonths": 0,
+   "ageMaxMonths": 216,
+   "ageLabel": "Families, relaxed rules for all ages",
+   "sessions": [
+    {
+     "start": "2026-12-26T12:00:00-05:00",
+     "end": null
+    }
+   ],
+   "schedule": "Sat Dec 26, noon",
+   "recurring": false,
+   "anytime": false,
+   "priceMin": null,
+   "priceMax": null,
+   "priceLabel": "See the official page for prices",
+   "registration": {
+    "required": true,
+    "method": "Tickets",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "open",
+    "note": "Buy through the ticket link on the ballet's sensory-friendly page. Pre-visit guides are posted there."
+   },
+   "url": "https://philadelphiaballet.org/season-tickets/sensory-friendly-performances/",
+   "description": "Balanchine's Nutcracker with softer sound, low house lights on and freedom to talk or move around. A quiet room is available if a little one needs a break.",
+   "tags": [
+    "ballet",
+    "holiday",
+    "sensory-friendly",
+    "indoor"
+   ],
+   "verified": "2026-11-16",
+   "sourceNote": "Sat Dec 26, 2026 at 12pm, adjusted lighting and sound, house lights low, movement and talking OK, quiet area on the lower level of the Academy of Music, loaner headphones, pre-visit materials, from philadelphiaballet.org sensory-friendly page. Venue inferred from the quiet-area note. No price or age policy shown, so 0-216 is a placeholder.",
    "addedBy": "claude"
   }
  ]

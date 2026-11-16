@@ -1,7 +1,7 @@
 {
  "version": 1,
  "city": "seattle",
- "updatedAt": "2026-11-09T03:56:10+00:00",
+ "updatedAt": "2026-11-16T02:03:55+00:00",
  "events": [
   {
    "id": "seattle-woodland-park-zoo-wildlanterns",
@@ -89,8 +89,8 @@
     "animals",
     "sensory-friendly-option"
    ],
-   "verified": "2026-11-04",
-   "sourceNote": "Nov 13 2026 to Jan 17 2027 run, 4-9pm hours with last entry 8:30pm, closed evenings (Nov 16-18, 23, 26, 30; Dec 7, 14, 24-25; Jan 4-6, 11-13), low-sensory nights, Night Owls 21+ dates (Nov 20, Dec 18, Jan 2), 20% member discount, flex and season passes and Zoomazium Nightlights (4:30-8:30pm) confirmed on zoo.org/wildlanterns/. On sale since Aug 24 2026, online-only ticketing, rain-or-shine/no refunds and entrance addresses (West 5500 Phinney Ave N, South 750 N 50th St) from the zoo's Aug 24 2026 press release at zoo.org/?p=42753. Ticket prices and infant policy live on the WildLanterns FAQ, which could not be fetched. Sessions list 12 all-ages nights and skip the Nov 20 21+ night. ZIP code and coordinates added from general knowledge.",
+   "verified": "2026-11-16",
+   "sourceNote": "Nov 13 2026 to Jan 17 2027 run, 4-9pm hours with last entry 8:30pm, closed evenings (Nov 16-18, 23, 26, 30; Dec 7, 14, 24-25; Jan 4-6, 11-13), low-sensory nights, Night Owls 21+ dates (Nov 20, Dec 18, Jan 2), 20% member discount, flex and season passes and Zoomazium Nightlights (4:30-8:30pm) confirmed on zoo.org/wildlanterns/. On sale since Aug 24 2026, online-only ticketing, rain-or-shine/no refunds and entrance addresses (West 5500 Phinney Ave N, South 750 N 50th St) from the zoo's Aug 24 2026 press release at zoo.org/?p=42753. Ticket prices and infant policy live on the WildLanterns FAQ, which could not be fetched. Sessions list 12 all-ages nights and skip the Nov 20 21+ night. ZIP code and coordinates added from general knowledge. Rechecked 2026-11-16: zoo.org/wildlanterns/faq confirms Nov 13 2026-Jan 17 2027, 4-9pm, last entry 8:30pm, 20% member discount, strollers allowed (double stroller $10 / wagon $11 rental), parking $10-$15 after 3:30pm; zoo.org/wildlanterns/events confirms low-sensory nights Nov 15, Dec 1, Jan 10 and 21+ Night Owls Nov 20, Dec 18, Jan 2. FAQ still lists no prices or free-age policy. zoo.org/wildlanterns/ itself could not be fetched this run.",
    "addedBy": "claude",
    "city": "seattle"
   },
@@ -180,8 +180,8 @@
     "timed-entry",
     "sensory-friendly-option"
    ],
-   "verified": "2026-11-04",
-   "sourceNote": "Nov 28 2026 to Jan 3 2027 dates, Dec 25 closure, general nights (first entry 4:30pm, last entry 9pm, lights out 9:30pm), $5 nights Mon-Thu Nov 30-Dec 3 and Dec 7-10 (last entry 8pm, lights out 8:30pm), $10 for ages 11+, 'Kids 10 and under are always free', date- and time-specific online tickets with 30-minute entry windows, and Tuesday Dec 8 sensory-friendly night (all lights, no live music, 200 guests per half-hour, tickets required) confirmed on bellevuebotanical.org/garden-dlights/. No on-sale date is printed. Status open is inferred from the page's 'BUY TICKETS NOW' button. Sensory night start time is not given, so Dec 8 uses the $5-night hours. The page does not say whether free kids need a ticket.",
+   "verified": "2026-11-16",
+   "sourceNote": "Nov 28 2026 to Jan 3 2027 dates, Dec 25 closure, general nights (first entry 4:30pm, last entry 9pm, lights out 9:30pm), $5 nights Mon-Thu Nov 30-Dec 3 and Dec 7-10 (last entry 8pm, lights out 8:30pm), $10 for ages 11+, 'Kids 10 and under are always free', date- and time-specific online tickets with 30-minute entry windows, and Tuesday Dec 8 sensory-friendly night (all lights, no live music, 200 guests per half-hour, tickets required) confirmed on bellevuebotanical.org/garden-dlights/. No on-sale date is printed. Status open is inferred from the page's 'BUY TICKETS NOW' button. Sensory night start time is not given, so Dec 8 uses the $5-night hours. The page does not say whether free kids need a ticket. Rechecked 2026-11-16: bellevuebotanical.org/garden-dlights/ confirms Nov 28 2026-Jan 3 2027, closed Dec 25, first entry 4:30pm, last entry 9pm (8pm value nights), $10 ages 11+ ($5 value nights Nov 30-Dec 3, Dec 7-10), 10 and under free, 30-min timed entry, Dec 8 sensory-friendly night (ticketed, half capacity). No sold-out dates shown.",
    "addedBy": "claude",
    "city": "seattle"
   },
@@ -249,7 +249,7 @@
      "end": "2026-12-31T18:00:00-08:00"
     }
    ],
-   "schedule": "Daily Nov 27 to Dec 31, 10am to 6pm, closed Dec 25",
+   "schedule": "Daily Nov 27 to Dec 31, 10am to 6pm. Open until 8pm Nov 27, closes 4pm Dec 24, closed Dec 25",
    "recurring": true,
    "priceMin": 0,
    "priceMax": 0,
@@ -260,7 +260,7 @@
     "opensAt": null,
     "closesAt": null,
     "status": "none",
-    "note": "No tickets needed. Just drop in. Kids can take a turn at the train controls from 10:30am to 5:30pm for a suggested $2 donation."
+    "note": "No tickets needed. Just drop in. Kids can take a turn at the train controls (10:30am to noon, 1 to 2:30pm and 3:30 to 5:30pm) for a suggested $2 donation."
    },
    "url": "https://www.seattlecenter.com/events/event-calendar/winterfest-train-and-village",
    "description": "A model train winds through a tiny 19th-century village inside the Armory. The display has been a holiday tradition for nearly 50 years. Grab a scavenger hunt sheet at the train station.",
@@ -271,8 +271,8 @@
     "trains",
     "drop-in"
    ],
-   "verified": "2026-11-04",
-   "sourceNote": "Nov 27-Dec 31 2026 run, 10am-6pm daily, Nov 27 open until 8pm, Dec 24 closes 4pm, Dec 25 closed, Armory South Court / Armory Food & Event Hall location, 'Free Event', $2 suggested donation for public turns at the controls, train operation 10:30am-5:30pm, scavenger hunt and nearly-50-year tradition confirmed on the seattlecenter.com event page and the Winterfest featured-events page. Street address is the Seattle Center Armory address shown on seattlechildrensmuseum.org (same building). Sessions are 12 sample days from the daily run, including both shortened days.",
+   "verified": "2026-11-16",
+   "sourceNote": "Nov 27-Dec 31 2026 run, 10am-6pm daily, Nov 27 open until 8pm, Dec 24 closes 4pm, Dec 25 closed, Armory South Court / Armory Food & Event Hall location, 'Free Event', $2 suggested donation for public turns at the controls, train operation 10:30am-5:30pm, scavenger hunt and nearly-50-year tradition confirmed on the seattlecenter.com event page and the Winterfest featured-events page. Street address is the Seattle Center Armory address shown on seattlechildrensmuseum.org (same building). Sessions are 12 sample days from the daily run, including both shortened days. Rechecked 2026-11-16: seattlecenter.com listing winterfest-train-and-village-x47959 (Dec 17 2026 date page) confirms Nov 27-Dec 31, 10am-6pm, until 8pm Nov 27, 4pm close Dec 24, closed Dec 25, free, $2 suggested donation, train-control windows 10:30-12, 1-2:30, 3:30-5:30. Schedule and note updated with those details.",
    "addedBy": "claude",
    "city": "seattle"
   },
@@ -362,8 +362,8 @@
     "preschool",
     "sensory-friendly-option"
    ],
-   "verified": "2026-11-04",
-   "sourceNote": "Nov 19 2026 to Jan 3 2027 run, Charlotte Martin Theatre at 201 Thomas St, 'All ages welcome. Content aimed at children ages 3+', approx. 65 min with 10-min intermission, performance calendar through Dec 5 (Nov 19 preview, Nov 20 opening, then the listed times), ASL Dec 5 2pm, sensory-friendly Dec 12 2pm and the Dec 27 11am access performance (sensory accommodations, ASL, audio description) confirmed on the sct.org production page, which shows Buy Tickets links per performance. The calendar after Dec 5 was not shown, so later sessions are only the stated access performances. Prices and lap-seat policy are not listed. End times left null. ageMinMonths 36 reflects the 3+ content guidance even though all ages are welcome.",
+   "verified": "2026-11-16",
+   "sourceNote": "Nov 19 2026 to Jan 3 2027 run, Charlotte Martin Theatre at 201 Thomas St, 'All ages welcome. Content aimed at children ages 3+', approx. 65 min with 10-min intermission, performance calendar through Dec 5 (Nov 19 preview, Nov 20 opening, then the listed times), ASL Dec 5 2pm, sensory-friendly Dec 12 2pm and the Dec 27 11am access performance (sensory accommodations, ASL, audio description) confirmed on the sct.org production page, which shows Buy Tickets links per performance. The calendar after Dec 5 was not shown, so later sessions are only the stated access performances. Prices and lap-seat policy are not listed. End times left null. ageMinMonths 36 reflects the 3+ content guidance even though all ages are welcome. Rechecked 2026-11-16: sct.org show page confirms Nov 19 2026-Jan 3 2027 run, ~65 min incl. 10-min intermission, aimed at 3+, ASL Dec 5 2pm, sensory-friendly Dec 12 2pm, access show Dec 27 11am, box office 206-441-3322. Calendar only shows dates through Dec 5; prices and availability not shown on the page.",
    "addedBy": "claude",
    "city": "seattle"
   },
@@ -453,8 +453,8 @@
     "animals",
     "under-3-free"
    ],
-   "verified": "2026-11-04",
-   "sourceNote": "Select Sundays and Mondays 9:30am-12pm, themed dates Nov 8-9 (Diwali), Nov 15-16 (Salmon Tales), Nov 22-23 (Shells), Nov 29-30 (Whales of the Salish Sea), Dec 6-7 (Winter Critters), Dec 13-14 (Winter Solstice, last of 2026), 'free with Aquarium admission', 'No reservations needed', adult must accompany children, confirmed on the Toddler Time program page ('Dates are subject to change'). 'Kids 3 and under are always free' from the Plan Your Visit page. The aquarium gives no age range, so 12-36 months approximates 'toddlers'.",
+   "verified": "2026-11-16",
+   "sourceNote": "Select Sundays and Mondays 9:30am-12pm, themed dates Nov 8-9 (Diwali), Nov 15-16 (Salmon Tales), Nov 22-23 (Shells), Nov 29-30 (Whales of the Salish Sea), Dec 6-7 (Winter Critters), Dec 13-14 (Winter Solstice, last of 2026), 'free with Aquarium admission', 'No reservations needed', adult must accompany children, confirmed on the Toddler Time program page ('Dates are subject to change'). 'Kids 3 and under are always free' from the Plan Your Visit page. The aquarium gives no age range, so 12-36 months approximates 'toddlers'. Rechecked 2026-11-16: seattleaquarium.org Toddler Time page confirms 9:30am-noon on Nov 15-16, 22-23, 29-30, Dec 6-7, 13-14, drop-in, free with admission. No January dates posted yet.",
    "addedBy": "claude",
    "city": "seattle"
   },
@@ -512,8 +512,8 @@
     "indoor",
     "caregiver-required"
    ],
-   "verified": "2026-11-04",
-   "sourceNote": "Class block for ages 6 mos-2 yrs (named Baby Blossoms in its registration link), Session 3 theme 'Wintry Wiggles', 'Tuesdays, Nov. 10 - Dec. 8', 10-10:45am, 'No class scheduled for Thanksgiving Week', caregiver present (18+), $125 non-members / $100 members, Museums for All 50% off, 100% non-refundable, no make-ups, Register Here button and 305 Harrison Street address confirmed on seattlechildrensmuseum.org/classes/. The four session dates are derived from that range minus Thanksgiving week. Status open is inferred from the Register button. No winter 2027 classes or registration dates are posted yet. Two other fall classes run for ages 2-4 (Wed and Sat).",
+   "verified": "2026-11-16",
+   "sourceNote": "Class block for ages 6 mos-2 yrs (named Baby Blossoms in its registration link), Session 3 theme 'Wintry Wiggles', 'Tuesdays, Nov. 10 - Dec. 8', 10-10:45am, 'No class scheduled for Thanksgiving Week', caregiver present (18+), $125 non-members / $100 members, Museums for All 50% off, 100% non-refundable, no make-ups, Register Here button and 305 Harrison Street address confirmed on seattlechildrensmuseum.org/classes/. The four session dates are derived from that range minus Thanksgiving week. Status open is inferred from the Register button. No winter 2027 classes or registration dates are posted yet. Two other fall classes run for ages 2-4 (Wed and Sat). Rechecked 2026-11-16: seattlechildrensmuseum.org/classes/ unchanged: Tue Nov 10-Dec 8, 10-10:45am, 6 mo-2 yrs, $125/$100. No winter 2027 session posted.",
    "addedBy": "claude",
    "city": "seattle"
   },
@@ -724,53 +724,6 @@
    "city": "seattle"
   },
   {
-   "id": "seattle-kcls-issaquah-rise-and-shine-story-time",
-   "title": "Rise & Shine Story Time at Issaquah Library",
-   "organizer": "King County Library System",
-   "type": "Story time",
-   "venue": "Issaquah Library",
-   "address": "10 W Sunset Way, Issaquah, WA 98027",
-   "neighborhood": "Olde Town",
-   "borough": "Issaquah",
-   "lat": 47.53,
-   "lng": -122.0359,
-   "ageMinMonths": 0,
-   "ageMaxMonths": 71,
-   "ageLabel": "Newborn to 5 years, with an adult",
-   "sessions": [
-    {
-     "start": "2026-11-12T10:30:00-08:00",
-     "end": "2026-11-12T11:00:00-08:00"
-    }
-   ],
-   "schedule": "Thu Nov 12, 10:30 to 11am, then play time",
-   "recurring": false,
-   "priceMin": 0,
-   "priceMax": 0,
-   "priceLabel": "Free",
-   "registration": {
-    "required": false,
-    "method": "Walk-in",
-    "opensAt": null,
-    "closesAt": null,
-    "status": "none",
-    "note": "No registration needed. Space is limited, so arrive a little early."
-   },
-   "url": "https://kcls.bibliocommons.com/v2/events/6a710898c7e02e3d006da0f3",
-   "description": "Stories, music, movement and rhymes that build early literacy. Up to 30 minutes of play time follows.",
-   "tags": [
-    "free",
-    "babies",
-    "toddlers",
-    "library",
-    "drop-in"
-   ],
-   "verified": "2026-11-04",
-   "sourceNote": "Thursday Nov 12 2026, 10:30-11am, Issaquah Library at 10 W Sunset Way, newborns through 5 years with an adult, no registration, 'Space is limited', up to 30 minutes of play time confirmed on the KCLS BiblioCommons event page. Only this one date was confirmed.",
-   "addedBy": "claude",
-   "city": "seattle"
-  },
-  {
    "id": "seattle-town-hall-saturday-family-concert-rhapsody-house-band",
    "title": "Saturday Family Concert: The Rhapsody House Band",
    "organizer": "Town Hall Seattle",
@@ -814,6 +767,128 @@
    ],
    "verified": "2026-11-04",
    "sourceNote": "Saturday Nov 21 2026, 11am PST, doors 10:30am, approx. 60 min, The Wyncote NW Forum at 1119 8th Ave (entrance off Seneca St), $10-$35 sliding scale for adults, 'always free for ages 22 & Under', family-friendly billing, performer description and Get Tickets link confirmed on the townhallseattle.org event page and the Saturday Family Concerts series page. Whether free youth tickets need a reservation is not stated. The series page lists no later family concerts through March 2027. End time derived from the stated 60-minute length.",
+   "addedBy": "claude",
+   "city": "seattle"
+  },
+  {
+   "id": "seattle-childrens-museum-beakers-and-brushes",
+   "title": "Beakers and Brushes: Wintry Worlds",
+   "organizer": "Seattle Children's Museum",
+   "type": "Class",
+   "venue": "Seattle Children's Museum (Seattle Center Armory)",
+   "address": "305 Harrison St, Seattle, WA 98109",
+   "neighborhood": "Lower Queen Anne",
+   "borough": "Seattle",
+   "lat": 47.6216,
+   "lng": -122.351,
+   "ageMinMonths": 24,
+   "ageMaxMonths": 48,
+   "ageLabel": "Ages 2 to 4, with a caregiver",
+   "sessions": [
+    {
+     "start": "2026-11-11T10:00:00-08:00",
+     "end": "2026-11-11T10:45:00-08:00"
+    },
+    {
+     "start": "2026-11-18T10:00:00-08:00",
+     "end": "2026-11-18T10:45:00-08:00"
+    },
+    {
+     "start": "2026-12-02T10:00:00-08:00",
+     "end": "2026-12-02T10:45:00-08:00"
+    },
+    {
+     "start": "2026-12-09T10:00:00-08:00",
+     "end": "2026-12-09T10:45:00-08:00"
+    }
+   ],
+   "schedule": "Wednesdays Nov 11 to Dec 9, 10 to 10:45am, no class Thanksgiving week",
+   "recurring": true,
+   "priceMin": 100,
+   "priceMax": 125,
+   "priceLabel": "$125 per session, $100 members. Museums for All 50% off",
+   "registration": {
+    "required": true,
+    "method": "Enrollment",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "open",
+    "note": "Register online for the whole four-week session. The session is already underway. Sales are final and missed classes cannot be made up. A caregiver stays for the class."
+   },
+   "url": "https://seattlechildrensmuseum.org/classes/",
+   "description": "A messy, hands-on class that mixes simple science with art. This session's projects follow a winter theme.",
+   "tags": [
+    "toddlers",
+    "preschool",
+    "class",
+    "indoor",
+    "art",
+    "science",
+    "caregiver-required"
+   ],
+   "verified": "2026-11-16",
+   "sourceNote": "seattlechildrensmuseum.org/classes/ (fetched 2026-11-16): Fall Session 3, Beakers and Brushes, theme Wintry Worlds, Wednesdays Nov 11-Dec 9, 10-10:45am, ages 2-4 with caregiver, $125 non-members / $100 members, Museums for All 50% off, non-refundable, no make-ups, Register Here link, no class Thanksgiving week. Session dates derived from that range minus Nov 25. Status open inferred from the Register link; the page does not say whether seats remain. Description of class content is general (page gives theme only).",
+   "addedBy": "claude",
+   "city": "seattle"
+  },
+  {
+   "id": "seattle-childrens-museum-tinker-studio",
+   "title": "Tinker Studio: Not a Box",
+   "organizer": "Seattle Children's Museum",
+   "type": "Class",
+   "venue": "Seattle Children's Museum (Seattle Center Armory)",
+   "address": "305 Harrison St, Seattle, WA 98109",
+   "neighborhood": "Lower Queen Anne",
+   "borough": "Seattle",
+   "lat": 47.6216,
+   "lng": -122.351,
+   "ageMinMonths": 24,
+   "ageMaxMonths": 48,
+   "ageLabel": "Ages 2 to 4, with a caregiver",
+   "sessions": [
+    {
+     "start": "2026-11-14T10:00:00-08:00",
+     "end": "2026-11-14T10:45:00-08:00"
+    },
+    {
+     "start": "2026-11-21T10:00:00-08:00",
+     "end": "2026-11-21T10:45:00-08:00"
+    },
+    {
+     "start": "2026-12-05T10:00:00-08:00",
+     "end": "2026-12-05T10:45:00-08:00"
+    },
+    {
+     "start": "2026-12-12T10:00:00-08:00",
+     "end": "2026-12-12T10:45:00-08:00"
+    }
+   ],
+   "schedule": "Saturdays Nov 14 to Dec 12, 10 to 10:45am, no class Thanksgiving week",
+   "recurring": true,
+   "priceMin": 100,
+   "priceMax": 125,
+   "priceLabel": "$125 per session, $100 members. Museums for All 50% off",
+   "registration": {
+    "required": true,
+    "method": "Enrollment",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "open",
+    "note": "Register online for the whole four-week session. The session is already underway. Sales are final and missed classes cannot be made up. A caregiver stays for the class."
+   },
+   "url": "https://seattlechildrensmuseum.org/classes/",
+   "description": "A Saturday building class where kids turn plain boxes into anything they can imagine. Good for little makers who like to stack, tape and pretend.",
+   "tags": [
+    "toddlers",
+    "preschool",
+    "class",
+    "indoor",
+    "weekend",
+    "building",
+    "caregiver-required"
+   ],
+   "verified": "2026-11-16",
+   "sourceNote": "seattlechildrensmuseum.org/classes/ (fetched 2026-11-16): Fall Session 3, Tinker Studio, theme 'Not a Box', Saturdays Nov 14-Dec 12, 10-10:45am, ages 2-4 with caregiver, $125 / $100 members, Museums for All 50% off, non-refundable, no make-ups, Register Here link, no class Thanksgiving week. Session dates derived from that range minus Nov 28. Status open inferred from the Register link. Description is based on the theme name only.",
    "addedBy": "claude",
    "city": "seattle"
   }

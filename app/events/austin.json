@@ -1,7 +1,7 @@
 {
  "version": 1,
  "city": "austin",
- "updatedAt": "2026-11-09T03:56:10+00:00",
+ "updatedAt": "2026-11-16T02:03:55+00:00",
  "events": [
   {
    "id": "austin-trail-of-lights",
@@ -180,8 +180,8 @@
     "timed-entry",
     "under-3-free"
    ],
-   "verified": "2026-11-04",
-   "sourceNote": "'Nov. 20 - Dec. 31, 2026' with listed nights Nov 20-22, 27-29, Dec 3-6, 10-13, 17-23, 26-31, entry 5:45-7:45pm, exhibit ends 9pm, closed Dec 24-25, prices ($30/$23 member adults, $20/$13 member youth 3-12, children 2 and under free), 'Tickets must be purchased in advance', 15-minute early-arrival rule, strollers and wagons allowed, nightly live music, free offsite parking at St. Augustine's University (5401 La Crosse Ave) with shuttle every 15 minutes, $25 onsite parking and address confirmed on wildflower.org/luminations. Per-date event pages exist on the family-events calendar. No on-sale date or sold-out notice is printed. Status open is inferred from the Tickets link. Dec 3 is billed as UT Night.",
+   "verified": "2026-11-16",
+   "sourceNote": "'Nov. 20 - Dec. 31, 2026' with listed nights Nov 20-22, 27-29, Dec 3-6, 10-13, 17-23, 26-31, entry 5:45-7:45pm, exhibit ends 9pm, closed Dec 24-25, prices ($30/$23 member adults, $20/$13 member youth 3-12, children 2 and under free), 'Tickets must be purchased in advance', 15-minute early-arrival rule, strollers and wagons allowed, nightly live music, free offsite parking at St. Augustine's University (5401 La Crosse Ave) with shuttle every 15 minutes, $25 onsite parking and address confirmed on wildflower.org/luminations. Per-date event pages exist on the family-events calendar. No on-sale date or sold-out notice is printed. Status open is inferred from the Tickets link. Dec 3 is billed as UT Night. Rechecked 2026-11-16 on wildflower.org/luminations: same nights, entry 5:45-7:45pm, prices $30/$23 adult, $20/$13 youth 3-12, 2 and under free, advance purchase required, no sold-out dates shown.",
    "addedBy": "claude",
    "city": "austin"
   },
@@ -239,59 +239,8 @@
     "indoor",
     "drop-in"
    ],
-   "verified": "2026-11-04",
-   "sourceNote": "Central Library sessions Thu Nov 5, Mon Nov 9, Thu Nov 12 and Mon Nov 16, 2-2:30pm, Children's Area (3rd Floor South), ages 0-1, 'A lapsit storytime program especially for non-walking babies 0-12 months and their caregivers', and the Nov 11 Veterans Day closure confirmed on library.austintexas.gov/events/books-and-babies. That page covered only Nov 4-16, so later dates were not confirmed. 'Free and open to the public' wording seen on APL storytime event pages.",
-   "addedBy": "claude",
-   "city": "austin"
-  },
-  {
-   "id": "austin-windsor-park-books-and-babies",
-   "title": "Books and Babies at Windsor Park Branch",
-   "organizer": "Austin Public Library",
-   "type": "Story time",
-   "venue": "Windsor Park Branch",
-   "address": "5833 Westminster Dr, Austin, TX 78723",
-   "neighborhood": "Windsor Park",
-   "borough": "Austin",
-   "lat": 30.3127,
-   "lng": -97.6918,
-   "ageMinMonths": 0,
-   "ageMaxMonths": 12,
-   "ageLabel": "Non-walking babies 0 to 12 months, with a caregiver",
-   "sessions": [
-    {
-     "start": "2026-11-06T12:30:00-06:00",
-     "end": "2026-11-06T13:30:00-06:00"
-    },
-    {
-     "start": "2026-11-13T12:30:00-06:00",
-     "end": "2026-11-13T13:30:00-06:00"
-    }
-   ],
-   "schedule": "Fridays, 12:30 to 1:30pm",
-   "recurring": true,
-   "priceMin": 0,
-   "priceMax": 0,
-   "priceLabel": "Free",
-   "registration": {
-    "required": false,
-    "method": "Walk-in",
-    "opensAt": null,
-    "closesAt": null,
-    "status": "none",
-    "note": "Free and open to all. Just drop in with your baby."
-   },
-   "url": "https://library.austintexas.gov/events/books-and-babies",
-   "description": "A lapsit story time with short stories, songs, rhymes and fingerplays. A brief playtime follows.",
-   "tags": [
-    "free",
-    "babies",
-    "library",
-    "indoor",
-    "drop-in"
-   ],
-   "verified": "2026-11-04",
-   "sourceNote": "Windsor Park Branch sessions Fri Nov 6 and Fri Nov 13, 12:30-1:30pm, ages 0-1, lapsit description and branch address confirmed on library.austintexas.gov/events/books-and-babies (page 1, Nov 4-16 only). Later dates were not confirmed.",
+   "verified": "2026-11-16",
+   "sourceNote": "Central Library sessions Thu Nov 5, Mon Nov 9, Thu Nov 12 and Mon Nov 16, 2-2:30pm, Children's Area (3rd Floor South), ages 0-1, 'A lapsit storytime program especially for non-walking babies 0-12 months and their caregivers', and the Nov 11 Veterans Day closure confirmed on library.austintexas.gov/events/books-and-babies. That page covered only Nov 4-16, so later dates were not confirmed. 'Free and open to the public' wording seen on APL storytime event pages. Rechecked 2026-11-16: the Books and Babies page still lists Central only through Mon Nov 16 (2-2:30pm); later dates not yet posted.",
    "addedBy": "claude",
    "city": "austin"
   },
@@ -347,65 +296,6 @@
    ],
    "verified": "2026-11-04",
    "sourceNote": "Toddler Music Circle at Central Library Children's Area (3rd Floor South), Fridays Nov 6, 13 and 20, 10-10:30am, audience Toddlers (1-3), listed under APL's Music & Movement program, confirmed on library.austintexas.gov/events/music-movement (page 1, Nov 4-Dec 2). No Nov 27 session is listed. Registration is not mentioned. Free status follows APL's 'Free and open to the public' program wording.",
-   "addedBy": "claude",
-   "city": "austin"
-  },
-  {
-   "id": "austin-milwood-toddler-music-circle",
-   "title": "Toddler Music Circle at Milwood Branch",
-   "organizer": "Austin Public Library",
-   "type": "Music",
-   "venue": "Milwood Branch",
-   "address": "12500 Amherst Dr, Austin, TX 78727",
-   "neighborhood": "Milwood",
-   "borough": "Austin",
-   "lat": 30.422,
-   "lng": -97.7175,
-   "ageMinMonths": 12,
-   "ageMaxMonths": 36,
-   "ageLabel": "Toddlers ages 1 to 3",
-   "sessions": [
-    {
-     "start": "2026-11-06T09:30:00-06:00",
-     "end": "2026-11-06T10:10:00-06:00"
-    },
-    {
-     "start": "2026-11-06T10:30:00-06:00",
-     "end": "2026-11-06T11:10:00-06:00"
-    },
-    {
-     "start": "2026-11-13T09:30:00-06:00",
-     "end": "2026-11-13T10:10:00-06:00"
-    },
-    {
-     "start": "2026-11-13T10:30:00-06:00",
-     "end": "2026-11-13T11:10:00-06:00"
-    }
-   ],
-   "schedule": "Fridays at 9:30am and 10:30am (40 min each)",
-   "recurring": true,
-   "priceMin": 0,
-   "priceMax": 0,
-   "priceLabel": "Free",
-   "registration": {
-    "required": false,
-    "method": "Walk-in",
-    "opensAt": null,
-    "closesAt": null,
-    "status": "none",
-    "note": "Free and open to all. Two sessions run back to back, so pick the one that fits nap time."
-   },
-   "url": "https://library.austintexas.gov/event/music-movement/toddler-music-circle-7786469",
-   "description": "A Friday morning music circle for toddlers and their grown-ups at the north Austin branch. Two sessions run each week.",
-   "tags": [
-    "free",
-    "toddlers",
-    "music",
-    "library",
-    "drop-in"
-   ],
-   "verified": "2026-11-04",
-   "sourceNote": "Toddler Music Circle at Milwood Branch, Fridays Nov 6 and Nov 13 at 9:30-10:10am and 10:30-11:10am, audience Toddlers (1-3), confirmed on library.austintexas.gov/events/music-movement (page 1, Nov 4-Dec 2). No Milwood sessions are listed for Nov 20 or Nov 27 on that page. Registration is not mentioned.",
    "addedBy": "claude",
    "city": "austin"
   },
@@ -598,28 +488,44 @@
    "ageLabel": "Babies and toddlers 0 to 36 months",
    "sessions": [
     {
-     "start": "2026-11-06T08:00:00-06:00",
-     "end": "2026-11-06T10:00:00-06:00"
-    },
-    {
-     "start": "2026-11-07T08:00:00-06:00",
-     "end": "2026-11-07T10:00:00-06:00"
-    },
-    {
-     "start": "2026-11-13T08:00:00-06:00",
-     "end": "2026-11-13T10:00:00-06:00"
-    },
-    {
-     "start": "2026-11-14T08:00:00-06:00",
-     "end": "2026-11-14T10:00:00-06:00"
-    },
-    {
      "start": "2026-11-20T08:00:00-06:00",
      "end": "2026-11-20T10:00:00-06:00"
     },
     {
      "start": "2026-11-21T08:00:00-06:00",
      "end": "2026-11-21T10:00:00-06:00"
+    },
+    {
+     "start": "2026-11-27T08:00:00-06:00",
+     "end": "2026-11-27T10:00:00-06:00"
+    },
+    {
+     "start": "2026-11-28T08:00:00-06:00",
+     "end": "2026-11-28T10:00:00-06:00"
+    },
+    {
+     "start": "2026-12-04T08:00:00-06:00",
+     "end": "2026-12-04T10:00:00-06:00"
+    },
+    {
+     "start": "2026-12-05T08:00:00-06:00",
+     "end": "2026-12-05T10:00:00-06:00"
+    },
+    {
+     "start": "2026-12-11T08:00:00-06:00",
+     "end": "2026-12-11T10:00:00-06:00"
+    },
+    {
+     "start": "2026-12-12T08:00:00-06:00",
+     "end": "2026-12-12T10:00:00-06:00"
+    },
+    {
+     "start": "2026-12-18T08:00:00-06:00",
+     "end": "2026-12-18T10:00:00-06:00"
+    },
+    {
+     "start": "2026-12-19T08:00:00-06:00",
+     "end": "2026-12-19T10:00:00-06:00"
     }
    ],
    "schedule": "Fridays and Saturdays, 8 to 10am",
@@ -644,8 +550,8 @@
     "sensory",
     "weekend"
    ],
-   "verified": "2026-11-04",
-   "sourceNote": "'For ages 0-36 months', 'On Friday and Saturday mornings from 8 - 10 AM', November & December activations (Story Time at 8:30 and 9:30 AM, Parachute Play at 9 AM, sensory stations), '$7 Member | $9 standard | $3 Museums for All tickets', not included in memberships, 'Reserve your tickets in advance', second floor and backyard location and address confirmed on thinkeryaustin.org/program/baby-bloomers/. The page gives the Fri/Sat schedule but no individual dates and no holiday exceptions. Sessions list the next three weekends from that stated schedule. The booking calendar (my.thinkeryaustin.org) could not be fetched.",
+   "verified": "2026-11-16",
+   "sourceNote": "'For ages 0-36 months', 'On Friday and Saturday mornings from 8 - 10 AM', November & December activations (Story Time at 8:30 and 9:30 AM, Parachute Play at 9 AM, sensory stations), '$7 Member | $9 standard | $3 Museums for All tickets', not included in memberships, 'Reserve your tickets in advance', second floor and backyard location and address confirmed on thinkeryaustin.org/program/baby-bloomers/. The page gives the Fri/Sat schedule but no individual dates and no holiday exceptions. Sessions list the next three weekends from that stated schedule. The booking calendar (my.thinkeryaustin.org) could not be fetched. Rechecked 2026-11-16 on thinkeryaustin.org/program/baby-bloomers: same Fri/Sat 8-10am schedule, prices and ages; November and December activations (story time 8:30 and 9:30am, parachute play 9am). No holiday exceptions listed, so sessions extended through Dec 19 from the stated weekly schedule; booking calendar not checked.",
    "addedBy": "claude",
    "city": "austin"
   },
@@ -794,10 +700,63 @@
     "nature",
     "class"
    ],
-   "verified": "2026-11-04",
-   "sourceNote": "Tour dates Nov 13, Nov 30, Dec 14 2026 and Jan 8 2027 (October dates past), 2:00pm start, about 30 minutes plus discussion, 10 families per tour, Tour Registration link, 'Public registration typically takes place in late January for the following school year', tour attendees emailed the registration date and time, ages 3-5 by Oct 1, potty-trained, 2026-27 class sections and Trailhouse location (parking at 2389 Stratford Dr under the Mopac bridge) confirmed on austintexas.gov/parks/natures-way-preschool. Tuition tables are images that could not be read. No confirmed 2027-28 registration date, so opensAt is null.",
+   "verified": "2026-11-16",
+   "sourceNote": "Tour dates Nov 13, Nov 30, Dec 14 2026 and Jan 8 2027 (October dates past), 2:00pm start, about 30 minutes plus discussion, 10 families per tour, Tour Registration link, 'Public registration typically takes place in late January for the following school year', tour attendees emailed the registration date and time, ages 3-5 by Oct 1, potty-trained, 2026-27 class sections and Trailhouse location (parking at 2389 Stratford Dr under the Mopac bridge) confirmed on austintexas.gov/parks/natures-way-preschool. Tuition tables are images that could not be read. No confirmed 2027-28 registration date, so opensAt is null. Rechecked 2026-11-16: 2027-28 registration date still not posted ('typically late January'); tours still list Nov 30, Dec 14 and Jan 8.",
    "addedBy": "claude",
    "city": "austin"
+  },
+  {
+   "recurring": false,
+   "anytime": false,
+   "addedBy": "claude",
+   "verified": "2026-11-16",
+   "city": "austin",
+   "id": "austin-zilker-holiday-tree",
+   "title": "Zilker Holiday Tree",
+   "organizer": "Austin Parks and Recreation",
+   "type": "Sights",
+   "venue": "Zilker Park",
+   "address": "2100 Barton Springs Rd., Austin, TX 78704",
+   "neighborhood": "Zilker",
+   "borough": "Austin",
+   "lat": 30.2669,
+   "lng": -97.7729,
+   "ageMinMonths": 0,
+   "ageMaxMonths": 216,
+   "ageLabel": "All ages",
+   "sessions": [
+    {
+     "start": "2026-11-29T18:00:00-06:00",
+     "end": "2027-01-01T22:00:00-06:00"
+    }
+   ],
+   "schedule": "Lit nightly Nov 29 to Jan 1, 6 to 10pm. Lighting ceremony Sun Nov 29, music from 5:15pm and lighting at 6pm",
+   "priceMin": 0,
+   "priceMax": 0,
+   "priceLabel": "Free",
+   "registration": {
+    "required": false,
+    "method": "Walk-in",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "none",
+    "note": null
+   },
+   "url": "https://www.austintexas.gov/parks/programs/zilker-holiday-tree",
+   "description": "Austin's giant tree of lights, made from strings hung off a tall moonlight tower. Kids love standing in the middle and spinning to look up while the colors swirl overhead.",
+   "tips": [
+    "Come before Dec 10 to drive up and park free. During the Trail of Lights, parking must be bought ahead.",
+    "Arrive early on lighting night, since parking is first come, first served.",
+    "A stroller is fine on the paved paths, but the grass under the tree can be bumpy."
+   ],
+   "tags": [
+    "holiday",
+    "free",
+    "lights",
+    "outdoor",
+    "evening"
+   ],
+   "sourceNote": "austintexas.gov Zilker Holiday Tree page (fetched 2026-11-16): 2026 season Nov 29 - Jan 1; lighting ceremony Sunday Nov 29, 2026 with pre-event music 5:15pm and lighting 6pm, free first-come parking for the ceremony, entry via eastbound Barton Springs Rd; drive-up nights 6-10pm park curfew, parking first come on paved lots only; Trail of Lights nights need prepaid parking passes; address Zilker Park, 2100 Barton Springs Road. 'Before Dec 10' tip combines this with the Trail of Lights dates (Dec 10-23) in the existing feed."
   }
  ]
 }

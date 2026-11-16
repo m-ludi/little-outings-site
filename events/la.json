@@ -1,7 +1,7 @@
 {
  "version": 1,
  "city": "la",
- "updatedAt": "2026-11-09T03:56:10+00:00",
+ "updatedAt": "2026-11-16T02:03:55+00:00",
  "events": [
   {
    "id": "la-zoo-lights-2026",
@@ -90,8 +90,8 @@
     "all-ages",
     "sensory-friendly"
    ],
-   "verified": "2026-11-04",
-   "sourceNote": "Run dates Nov 20 to Jan 10, 6-10pm hours, closed dates (Nov 26, 30, Dec 1, 7, 14-16, 24, 25, 31, Jan 4-7), Dec 8 Sensory-Inclusive night and Dec 17 Pride Night confirmed on lazoo.org Zoo Lights 2026 page and Events page. Tiered prices (Value Weekday $29/$19, Value Weekend $32/$22, Holiday Peak $35/$25 non-member adult/child 2-12, members $5 less), under-2 free, two timed entry times, re-entry only Dec 8, and stroller rules from the Zoo Lights FAQ. Sessions are the first 12 open nights taken from the FAQ's price-tier date lists. Skating rink needs a separate ticket. Original on-sale date not stated.",
+   "verified": "2026-11-16",
+   "sourceNote": "Run dates Nov 20 to Jan 10, 6-10pm hours, closed dates (Nov 26, 30, Dec 1, 7, 14-16, 24, 25, 31, Jan 4-7), Dec 8 Sensory-Inclusive night and Dec 17 Pride Night confirmed on lazoo.org Zoo Lights 2026 page and Events page. Tiered prices (Value Weekday $29/$19, Value Weekend $32/$22, Holiday Peak $35/$25 non-member adult/child 2-12, members $5 less), under-2 free, two timed entry times, re-entry only Dec 8, and stroller rules from the Zoo Lights FAQ. Sessions are the first 12 open nights taken from the FAQ's price-tier date lists. Skating rink needs a separate ticket. Original on-sale date not stated. Rechecked 2026-11-16 on lazoo.org Zoo Lights page: run dates, closed nights, Dec 8 sensory night and from-$19 pricing unchanged; no sold-out nights shown.",
    "addedBy": "claude"
   },
   {
@@ -180,59 +180,8 @@
     "evening",
     "all-ages"
    ],
-   "verified": "2026-11-04",
-   "sourceNote": "Run Nov 22, 2026 to Jan 9, 2027, 5:30-10pm, closed Nov 26 and Dec 25, prices (non-member adult $29-52, child $19-37; member adult $22-45, child $12-30; Anytime Tickets $65/$85), 'Children ages 2 and under are free', sell-out warning and stroller access from the Enchanted FAQ page. Run dates and $12-$52 range also on the Nov 25 event page. Nov 22-28 nightly listings (no Nov 26) seen on the Kids & Families events list. Sessions are the first 12 open nights. Child age band not stated. Member presale was in July; general on-sale date not stated.",
-   "addedBy": "claude"
-  },
-  {
-   "id": "la-descanso-little-explorers-nov-2026",
-   "city": "la",
-   "title": "Little Explorers",
-   "organizer": "Descanso Gardens",
-   "type": "Outdoors",
-   "venue": "Descanso Gardens",
-   "address": "1418 Descanso Drive, La Cañada Flintridge, CA 91011",
-   "neighborhood": "La Cañada Flintridge",
-   "borough": "La Cañada Flintridge",
-   "lat": 34.2016,
-   "lng": -118.2105,
-   "ageMinMonths": 24,
-   "ageMaxMonths": 71,
-   "ageLabel": "Ages 2 to 5 with a grown-up",
-   "sessions": [
-    {
-     "start": "2026-11-13T09:30:00-08:00",
-     "end": "2026-11-13T11:30:00-08:00"
-    },
-    {
-     "start": "2026-11-14T09:30:00-08:00",
-     "end": "2026-11-14T11:30:00-08:00"
-    }
-   ],
-   "schedule": "Fri Nov 13 and Sat Nov 14, 9:30 to 11:30am",
-   "recurring": true,
-   "priceMin": null,
-   "priceMax": null,
-   "priceLabel": "Included with garden admission. Free for members",
-   "registration": {
-    "required": false,
-    "method": "Walk-in",
-    "opensAt": null,
-    "closesAt": null,
-    "status": "none",
-    "note": "Included with a garden visit. Non-members need a general admission ticket, and members get in free."
-   },
-   "url": "https://www.descansogardens.org/event/little-explorers-august2026/2026-11-13/",
-   "description": "Arts, crafts and nature exploration for little kids out in the gardens. A new session comes around each month.",
-   "tags": [
-    "toddlers",
-    "preschool",
-    "outdoor",
-    "crafts",
-    "nature"
-   ],
-   "verified": "2026-11-04",
-   "sourceNote": "Dates, 9:30-11:30am times, 'Families with young children (aged 2-5 years old)... each month', and 'Included with admission or membership' from the Descanso Kids & Families events list. Registration requirement not stated on the listing, so treated as drop-in. Admission price not given on the pages fetched.",
+   "verified": "2026-11-16",
+   "sourceNote": "Run Nov 22, 2026 to Jan 9, 2027, 5:30-10pm, closed Nov 26 and Dec 25, prices (non-member adult $29-52, child $19-37; member adult $22-45, child $12-30; Anytime Tickets $65/$85), 'Children ages 2 and under are free', sell-out warning and stroller access from the Enchanted FAQ page. Run dates and $12-$52 range also on the Nov 25 event page. Nov 22-28 nightly listings (no Nov 26) seen on the Kids & Families events list. Sessions are the first 12 open nights. Child age band not stated. Member presale was in July; general on-sale date not stated. Rechecked 2026-11-16 on descansogardens.org Enchanted page: Nov 22 to Jan 9, 5:30-10pm, non-member adults $29-52, kids 2-12 $19-37, under 2 free, on sale, no sold-out dates listed.",
    "addedBy": "claude"
   },
   {
@@ -277,8 +226,8 @@
     "preschool",
     "outdoor"
    ],
-   "verified": "2026-11-04",
-   "sourceNote": "Date, 10-10:30am, ages 2-7 with caregiver, Magnolia Court meeting spot, included with admission or membership, and no registration required, all from the Descanso Kids & Families events list.",
+   "verified": "2026-11-16",
+   "sourceNote": "Date, 10-10:30am, ages 2-7 with caregiver, Magnolia Court meeting spot, included with admission or membership, and no registration required, all from the Descanso Kids & Families events list. Rechecked 2026-11-16 on Descanso kids & families events page: Tue Nov 24 10-10:30am, ages 2-7, Magnolia Court, no registration.",
    "addedBy": "claude"
   },
   {
@@ -632,8 +581,8 @@
     "indoor",
     "holiday"
    ],
-   "verified": "2026-11-04",
-   "sourceNote": "Dates Nov 10, 17, Dec 1, 8, 15 at 10am-12pm from the Kidspace toddler calendar and events list. 'Included with Admission' and 'free for members', play spaces adapted for 'littles', no Tuesdays during school breaks, from a Toddler Tuesday event page. Winter Frolic Nov 6, 2026 to Jan 10, 2027 from the events list, activities from the Winter Frolic page (sock skating is a separate $6 ticket). Admission price and age range not stated, so ageMaxMonths 47 is an approximation.",
+   "verified": "2026-11-16",
+   "sourceNote": "Dates Nov 10, 17, Dec 1, 8, 15 at 10am-12pm from the Kidspace toddler calendar and events list. 'Included with Admission' and 'free for members', play spaces adapted for 'littles', no Tuesdays during school breaks, from a Toddler Tuesday event page. Winter Frolic Nov 6, 2026 to Jan 10, 2027 from the events list, activities from the Winter Frolic page (sock skating is a separate $6 ticket). Admission price and age range not stated, so ageMaxMonths 47 is an approximation. Rechecked 2026-11-16 on kidspacemuseum.org calendar: Nov 17, Dec 1, 8, 15 at 10am-12pm.",
    "addedBy": "claude"
   },
   {
@@ -698,55 +647,373 @@
     "toddlers",
     "indoor"
    ],
-   "verified": "2026-11-04",
-   "sourceNote": "Weekly 'Wednesdays, 3:15 pm', 'Caregivers, babies, and young children', included with Noah's Ark admission, 'Reservations recommended' and 90-minute time slots from the Skirball program page. The page gives no specific dates, so sessions are the next six Wednesdays derived from the weekly schedule. Holiday closures, program length and admission price not stated. ageMaxMonths 47 is an approximation. Site banner says the main phone line is out of service.",
+   "verified": "2026-11-16",
+   "sourceNote": "Weekly 'Wednesdays, 3:15 pm', 'Caregivers, babies, and young children', included with Noah's Ark admission, 'Reservations recommended' and 90-minute time slots from the Skirball program page. The page gives no specific dates, so sessions are the next six Wednesdays derived from the weekly schedule. Holiday closures, program length and admission price not stated. ageMaxMonths 47 is an approximation. Site banner says the main phone line is out of service. Rechecked 2026-11-16 on skirball.org program page: Wednesdays 3:15pm, included with Noah's Ark admission, reservations recommended. Specific dates not listed on the page.",
    "addedBy": "claude"
   },
   {
-   "id": "la-aquarium-big-fish-little-fish-penguins",
+   "recurring": false,
+   "addedBy": "claude",
+   "verified": "2026-11-16",
+   "id": "la-hollywood-christmas-parade-2026",
    "city": "la",
-   "title": "Big Fish Little Fish: Penguins",
-   "organizer": "Aquarium of the Pacific",
-   "type": "Class",
-   "venue": "Aquarium of the Pacific",
-   "address": "100 Aquarium Way, Long Beach, CA 90802",
-   "neighborhood": "Downtown Long Beach",
-   "borough": "Long Beach",
-   "lat": 33.762,
-   "lng": -118.1965,
-   "ageMinMonths": 36,
-   "ageMaxMonths": 83,
-   "ageLabel": "Ages 3 to 6 with an adult",
+   "title": "Hollywood Christmas Parade",
+   "organizer": "Hollywood Christmas Parade",
+   "type": "Sights",
+   "venue": "Hollywood Boulevard and Sunset Boulevard parade route",
+   "address": "Hollywood Blvd at Vine St, Los Angeles, CA 90028",
+   "neighborhood": "Hollywood",
+   "borough": "Los Angeles",
+   "lat": 34.1016,
+   "lng": -118.3267,
+   "ageMinMonths": 0,
+   "ageMaxMonths": 216,
+   "ageLabel": "All ages",
    "sessions": [
     {
-     "start": "2026-11-14T09:00:00-08:00",
-     "end": "2026-11-14T10:30:00-08:00"
+     "start": "2026-11-29T18:00:00-08:00",
+     "end": "2026-11-29T20:00:00-08:00"
     }
    ],
-   "schedule": "Sat Nov 14, 9 to 10:30am",
+   "schedule": "Sun Nov 29, evening",
+   "priceMin": 0,
+   "priceMax": 120,
+   "priceLabel": "Free along the curb. Grandstand seats $120 adults, $60 kids under 16",
+   "registration": {
+    "required": false,
+    "method": "Walk-in",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "none",
+    "note": "Curbside viewing is free, no ticket needed. Reserved grandstand seats are sold through Ticketmaster with no refunds. Little ones can sit on a lap in the grandstand without their own seat."
+   },
+   "url": "https://thehollywoodchristmasparade.org/",
+   "description": "Marching bands, giant balloons, floats and Santa roll along Hollywood Boulevard and Sunset. Kids love spotting the balloons from the curb.",
+   "tips": [
+    "Take the Metro B Line to Hollywood/Vine or Hollywood/Highland, which open right onto the route.",
+    "Arrive early to claim a curb spot, as streets and ramps close ahead of time.",
+    "A carrier is easier than a stroller in the thick crowds."
+   ],
+   "tags": [
+    "holiday",
+    "parade",
+    "outdoor",
+    "evening",
+    "free",
+    "all-ages"
+   ],
+   "sourceNote": "Date Sun Nov 29, 2026 from thehollywoodchristmasparade.org home page. Grandstand $120/$60 regular price, lap policy, no refunds, free curbside viewing from its Tickets page. Metro stations and arrive-early tip from Getting There page. 2026 start time not posted; 6pm start taken from the 2025 parade-details page and 8pm end is approximate. Route (Hollywood Blvd Orange to Vine, Vine, Sunset) from 2025 page. Road-closures-2026 page could not be fetched."
+  },
+  {
    "recurring": false,
-   "priceMin": 30,
-   "priceMax": 110.9,
-   "priceLabel": "$110.90 per adult and child pair, $30 for members",
+   "addedBy": "claude",
+   "verified": "2026-11-16",
+   "id": "la-rose-parade-2027",
+   "city": "la",
+   "title": "Rose Parade",
+   "organizer": "Pasadena Tournament of Roses",
+   "type": "Sights",
+   "venue": "Colorado Boulevard parade route",
+   "address": "Colorado Blvd at Fair Oaks Ave, Pasadena, CA 91105",
+   "neighborhood": "Old Pasadena",
+   "borough": "Pasadena",
+   "lat": 34.1456,
+   "lng": -118.1505,
+   "ageMinMonths": 0,
+   "ageMaxMonths": 216,
+   "ageLabel": "All ages",
+   "sessions": [
+    {
+     "start": "2027-01-01T08:00:00-08:00",
+     "end": "2027-01-01T10:00:00-08:00"
+    }
+   ],
+   "schedule": "Fri Jan 1, 8 to 10am",
+   "priceMin": 0,
+   "priceMax": null,
+   "priceLabel": "Free along the curb. Grandstand seats cost extra",
+   "registration": {
+    "required": false,
+    "method": "Walk-in",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "none",
+    "note": "Watching from the curb is free with no ticket. Grandstand seats are sold through Sharp Seating, the official ticket office."
+   },
+   "url": "https://tournamentofroses.com/event/rose-parade/",
+   "description": "Flower-covered floats, marching bands and horses travel 5.5 miles down Colorado Boulevard on New Year's morning. Toddlers can watch the floats glide right past.",
+   "tips": [
+    "Take the Metro A Line to Del Mar, Memorial Park, Lake or Allen station and walk over.",
+    "Colorado Blvd closes to cars from 10pm Dec 31, so skip driving close in.",
+    "Bring layers and a carrier. The morning is chilly and the crowds are deep."
+   ],
+   "tags": [
+    "holiday",
+    "parade",
+    "outdoor",
+    "morning",
+    "free",
+    "all-ages"
+   ],
+   "sourceNote": "Date Jan 1, 2027, 8am start, 8-10am listing, route, road closures and Metro/Metrolink tips from tournamentofroses.com Rose Parade event page. Grandstand prices not shown on the page; ticket office (Sharp Seating) per visitpasadena.com guide. Curb camping rules seen only on visitpasadena.com, not added to app text."
+  },
+  {
+   "recurring": false,
+   "addedBy": "claude",
+   "verified": "2026-11-16",
+   "id": "la-rose-parade-floatfest-2027",
+   "city": "la",
+   "title": "Floatfest: Rose Parade Floats Up Close",
+   "organizer": "Pasadena Tournament of Roses",
+   "type": "Sights",
+   "venue": "Floatfest at Pasadena High School",
+   "address": "2925 E. Sierra Madre Blvd, Pasadena, CA 91107",
+   "neighborhood": "East Pasadena",
+   "borough": "Pasadena",
+   "lat": 34.1612,
+   "lng": -118.0927,
+   "ageMinMonths": 0,
+   "ageMaxMonths": 216,
+   "ageLabel": "All ages",
+   "sessions": [
+    {
+     "start": "2027-01-01T13:30:00-08:00",
+     "end": "2027-01-01T17:00:00-08:00"
+    },
+    {
+     "start": "2027-01-02T09:00:00-08:00",
+     "end": "2027-01-02T17:00:00-08:00"
+    },
+    {
+     "start": "2027-01-03T09:00:00-08:00",
+     "end": "2027-01-03T16:00:00-08:00"
+    }
+   ],
+   "schedule": "Jan 1, 1:30 to 5pm; Jan 2, 9am to 5pm; Jan 3, 9am to 4pm",
+   "priceMin": null,
+   "priceMax": null,
+   "priceLabel": "Ticket required, see the Tournament of Roses site for prices",
    "registration": {
     "required": true,
     "method": "Tickets",
     "opensAt": null,
     "closesAt": null,
     "status": "open",
-    "note": "Book and pay ahead on the event page. Cancel at least 72 hours before for a full refund. A shark-themed class follows in January."
+    "note": "Buy tickets online ahead through the Tournament of Roses ticket site. Last entry is an hour before closing. Only clear bags are allowed, and strollers are checked at the gate."
    },
-   "url": "https://www.aquariumofpacific.org/events/info/big_fish_little_fish/",
-   "description": "Kids and grown-ups touch animals in a private classroom, tour the California Terrace and play hands-on games. Aquarium admission is included.",
-   "tags": [
-    "preschool",
-    "animals",
-    "indoor",
-    "class"
+   "url": "https://tournamentofroses.com/event/floatfest-a-rose-parade-showcase/",
+   "description": "The parade floats are parked for a slow, close-up look after New Year's Day. Kids can see the flowers, seeds and petals that cover every float.",
+   "tips": [
+    "Use one of the free Park-N-Ride shuttles, since street parking nearby is very limited.",
+    "Go early on Jan 2 or 3 for smaller crowds.",
+    "The ground can be bumpy, so a carrier may beat a stroller. Wagons are not allowed."
    ],
-   "verified": "2026-11-04",
-   "sourceNote": "Nov 14, 2026 9-10:30am Penguins session with California Terrace tour, ages 3-6 with an adult, $110.90 per pair ($30 member pair, member guests $50.95 adult / $38.95 child), admission included, pre-registration and pre-payment required, 72-hour refund rule, and January Sharks theme (no date given) from the aquarium's Big Fish Little Fish page.",
-   "addedBy": "claude"
+   "tags": [
+    "holiday",
+    "outdoor",
+    "all-ages"
+   ],
+   "sourceNote": "Dates, hours, last entry, clear-bag and stroller inspection, wagon ban, Park-N-Ride shuttle lots and Sharp Seating ticket link from tournamentofroses.com Floatfest event page. Jan 2 7-9am is reserved for seniors and disabled visitors. Ticket prices not listed on the page."
+  },
+  {
+   "recurring": false,
+   "addedBy": "claude",
+   "verified": "2026-11-16",
+   "id": "la-laphil-holiday-sing-along-2026",
+   "city": "la",
+   "title": "Holiday Sing-Along at Disney Hall",
+   "organizer": "Los Angeles Philharmonic",
+   "type": "Music",
+   "venue": "Walt Disney Concert Hall",
+   "address": "111 S. Grand Avenue, Los Angeles, CA 90012",
+   "neighborhood": "Downtown LA",
+   "borough": "Los Angeles",
+   "lat": 34.0553,
+   "lng": -118.2498,
+   "ageMinMonths": 24,
+   "ageMaxMonths": 216,
+   "ageLabel": "Ages 2 and up",
+   "sessions": [
+    {
+     "start": "2026-12-19T11:30:00-08:00",
+     "end": "2026-12-19T13:30:00-08:00"
+    },
+    {
+     "start": "2026-12-19T14:30:00-08:00",
+     "end": "2026-12-19T16:30:00-08:00"
+    }
+   ],
+   "schedule": "Sat Dec 19, 11:30am or 2:30pm",
+   "priceMin": 39,
+   "priceMax": null,
+   "priceLabel": "From $39",
+   "registration": {
+    "required": true,
+    "method": "Tickets",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "open",
+    "note": "Buy tickets on the LA Phil website. Kids 2 and up are allowed, and everyone needs a ticket. All sales are final, and ticket limits may apply."
+   },
+   "url": "https://www.laphil.com/events/holiday-sing-along-2026",
+   "description": "A big holiday sing-along with a choir, a jazz combo and the hall's pipe organ. Families sing carols together in a festive, relaxed show.",
+   "tags": [
+    "holiday",
+    "music",
+    "indoor",
+    "concert"
+   ],
+   "sourceNote": "Sat Dec 19, 2026 at 11:30am and 2:30pm, about 1.5-2 hours, from $39, children ages 2 and up permitted, all sales final, from laphil.com Holiday Sing-Along 2026 pages. Ticket availability not stated; end times approximate."
+  },
+  {
+   "recurring": false,
+   "addedBy": "claude",
+   "verified": "2026-11-16",
+   "id": "la-kidspace-winter-frolic-2026",
+   "city": "la",
+   "title": "Winter Frolic at Kidspace",
+   "organizer": "Kidspace Children's Museum",
+   "type": "Play",
+   "venue": "Kidspace Children's Museum",
+   "address": "480 N. Arroyo Boulevard, Pasadena, CA 91103",
+   "neighborhood": "Arroyo Seco",
+   "borough": "Pasadena",
+   "lat": 34.1468,
+   "lng": -118.165,
+   "ageMinMonths": 12,
+   "ageMaxMonths": 120,
+   "ageLabel": "Best for toddlers and young kids",
+   "sessions": [
+    {
+     "start": "2026-11-06T10:00:00-08:00",
+     "end": "2027-01-10T17:00:00-08:00"
+    }
+   ],
+   "schedule": "Daily museum hours, Nov 6 to Jan 10, 10am to 5pm",
+   "priceMin": null,
+   "priceMax": null,
+   "priceLabel": "Included with museum admission. Sock skating $6 extra",
+   "registration": {
+    "required": true,
+    "method": "Tickets",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "open",
+    "note": "Comes with general admission, sold on the Kidspace website. The sock skating rink needs a $6 add-on ticket and space is limited."
+   },
+   "url": "https://kidspacemuseum.org/event/winter-frolic-5/",
+   "description": "The museum turns wintry with a no-ice sock skating rink and a trike ride through a giant gingerbread house. Kids can also dress up a snow family and stack pretend ice blocks.",
+   "tags": [
+    "holiday",
+    "indoor",
+    "play",
+    "toddlers"
+   ],
+   "sourceNote": "Nov 6, 2026 to Jan 10, 2027, activities, $6 sock skating, daily storytime times from kidspacemuseum.org Winter Frolic event page; 10am-5pm is the museum banner hours. Admission price not listed. Age range approximate. Museum closed Thanksgiving Day per calendar."
+  },
+  {
+   "recurring": false,
+   "addedBy": "claude",
+   "verified": "2026-11-16",
+   "id": "la-grove-christmas-snowfall-2026",
+   "city": "la",
+   "title": "Christmas at The Grove",
+   "organizer": "Caruso",
+   "type": "Sights",
+   "venue": "The Grove",
+   "address": "189 The Grove Drive, Los Angeles, CA 90036",
+   "neighborhood": "Fairfax",
+   "borough": "Los Angeles",
+   "lat": 34.0721,
+   "lng": -118.3576,
+   "ageMinMonths": 0,
+   "ageMaxMonths": 216,
+   "ageLabel": "All ages",
+   "sessions": [
+    {
+     "start": "2026-11-17T18:00:00-08:00",
+     "end": "2027-01-03T20:30:00-08:00"
+    }
+   ],
+   "schedule": "Nov 17 to Jan 3, snowfall nightly at 6pm and 8pm",
+   "priceMin": 0,
+   "priceMax": 0,
+   "priceLabel": "Free to walk around",
+   "registration": {
+    "required": false,
+    "method": "Walk-in",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "none",
+    "note": "No ticket needed to see the tree and the snowfall. Santa's Workshop visits Nov 17 to Dec 24 need a reservation on The Grove's website."
+   },
+   "url": "https://thegrovela.com/events/25th-annual-christmas-at-the-grove/",
+   "description": "A giant Christmas tree towers over the outdoor mall, and fake snow falls twice each evening. Little ones love catching the flakes.",
+   "tips": [
+    "Come for the 6pm snowfall, which is earlier and calmer than 8pm.",
+    "Weeknights are less crowded than weekends.",
+    "The paths are stroller friendly. Parking is in the Grove garage."
+   ],
+   "tags": [
+    "holiday",
+    "outdoor",
+    "evening",
+    "free",
+    "all-ages"
+   ],
+   "sourceNote": "Nightly snowfall Nov 17-Jan 3 at 6 and 8pm and Santa's Workshop Nov 17-Dec 24 with reservations from caruso.com 2026 holiday press release. Tree lighting Nov 16, 2026, free, from thegrovela.com event page. Weeknight and stroller tips are general advice."
+  },
+  {
+   "recurring": false,
+   "addedBy": "claude",
+   "verified": "2026-11-16",
+   "id": "la-americana-brand-snowfall-2026",
+   "city": "la",
+   "title": "Holiday Snowfall at the Americana at Brand",
+   "organizer": "Caruso",
+   "type": "Sights",
+   "venue": "The Americana at Brand",
+   "address": "889 Americana Way, Glendale, CA 91210",
+   "neighborhood": "Downtown Glendale",
+   "borough": "Glendale",
+   "lat": 34.1446,
+   "lng": -118.257,
+   "ageMinMonths": 0,
+   "ageMaxMonths": 216,
+   "ageLabel": "All ages",
+   "sessions": [
+    {
+     "start": "2026-11-13T19:00:00-08:00",
+     "end": "2026-12-31T20:30:00-08:00"
+    }
+   ],
+   "schedule": "Nov 13 to Dec 31, snowfall nightly at 7pm and 8pm",
+   "priceMin": 0,
+   "priceMax": 0,
+   "priceLabel": "Free to walk around",
+   "registration": {
+    "required": false,
+    "method": "Walk-in",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "none",
+    "note": "No ticket needed for the snowfall. Santa House photos run Nov 13 to Dec 24."
+   },
+   "url": "https://caruso.com/newsroom/press-releases/2026/celebrating-25-years-of-christmas-at-the-grove-and-more-caruso-welcomes-the-2026-holiday-season/",
+   "description": "Fake snow drifts over the holiday decorations twice each night at this Glendale outdoor mall. Kids can visit Santa's house too.",
+   "tips": [
+    "Aim for the 7pm snowfall if bedtime is early.",
+    "The walkways are flat and good for strollers.",
+    "Park in the Americana garage on Brand Blvd."
+   ],
+   "tags": [
+    "holiday",
+    "outdoor",
+    "evening",
+    "free",
+    "all-ages"
+   ],
+   "sourceNote": "Snowfall Nov 13-Dec 31 at 7 and 8pm and Santa House Nov 13-Dec 24 from caruso.com 2026 holiday press release (Caruso owns and runs the Americana). Parking tip is general."
   }
  ]
 }

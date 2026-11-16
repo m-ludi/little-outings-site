@@ -1,7 +1,7 @@
 {
  "version": 1,
  "city": "sf-bay",
- "updatedAt": "2026-11-09T03:56:10+00:00",
+ "updatedAt": "2026-11-16T02:03:55+00:00",
  "events": [
   {
    "id": "sf-bay-oakland-zoo-glowfari-2026",
@@ -20,38 +20,6 @@
    "ageLabel": "All ages",
    "sessions": [
     {
-     "start": "2026-11-06T16:30:00-08:00",
-     "end": "2026-11-06T21:00:00-08:00"
-    },
-    {
-     "start": "2026-11-07T16:30:00-08:00",
-     "end": "2026-11-07T21:00:00-08:00"
-    },
-    {
-     "start": "2026-11-08T16:30:00-08:00",
-     "end": "2026-11-08T21:00:00-08:00"
-    },
-    {
-     "start": "2026-11-11T16:30:00-08:00",
-     "end": "2026-11-11T21:00:00-08:00"
-    },
-    {
-     "start": "2026-11-12T16:30:00-08:00",
-     "end": "2026-11-12T21:00:00-08:00"
-    },
-    {
-     "start": "2026-11-13T16:30:00-08:00",
-     "end": "2026-11-13T21:00:00-08:00"
-    },
-    {
-     "start": "2026-11-14T16:30:00-08:00",
-     "end": "2026-11-14T21:00:00-08:00"
-    },
-    {
-     "start": "2026-11-15T16:30:00-08:00",
-     "end": "2026-11-15T21:00:00-08:00"
-    },
-    {
      "start": "2026-11-18T16:30:00-08:00",
      "end": "2026-11-18T21:00:00-08:00"
     },
@@ -66,6 +34,38 @@
     {
      "start": "2026-11-21T16:30:00-08:00",
      "end": "2026-11-21T21:00:00-08:00"
+    },
+    {
+     "start": "2026-11-22T16:30:00-08:00",
+     "end": "2026-11-22T21:00:00-08:00"
+    },
+    {
+     "start": "2026-11-23T16:30:00-08:00",
+     "end": "2026-11-23T21:00:00-08:00"
+    },
+    {
+     "start": "2026-11-24T16:30:00-08:00",
+     "end": "2026-11-24T21:00:00-08:00"
+    },
+    {
+     "start": "2026-11-25T16:30:00-08:00",
+     "end": "2026-11-25T21:00:00-08:00"
+    },
+    {
+     "start": "2026-11-27T16:30:00-08:00",
+     "end": "2026-11-27T21:00:00-08:00"
+    },
+    {
+     "start": "2026-11-28T16:30:00-08:00",
+     "end": "2026-11-28T21:00:00-08:00"
+    },
+    {
+     "start": "2026-11-29T16:30:00-08:00",
+     "end": "2026-11-29T21:00:00-08:00"
+    },
+    {
+     "start": "2026-11-30T16:30:00-08:00",
+     "end": "2026-11-30T21:00:00-08:00"
     }
    ],
    "schedule": "Most nights Nov 6 to Jan 31, entry 4:30 to 6:30pm",
@@ -89,8 +89,8 @@
     "evening",
     "all-ages"
    ],
-   "verified": "2026-11-04",
-   "sourceNote": "Run Nov 6 to Jan 31, closed Nov 9, 10, 16, 17, 26, Dec 24, 25 and Jan 4, 5, 11, 12, 18, 19, 25, 26, entry 4:30-6:30pm, exit by 9pm, Rides Area 5-9pm, timed tickets for all guests, 10% member discount, non-refundable, photosensitivity note, and 'Tickets go on each day exactly 28 days before each visit date at 9:00AM' from oaklandzoo.org/glowfari. The page's own example (Nov 28 tickets on sale Nov 1) is off by a day from that rule. Season year inferred from the closure calendar (Nov 26 = Thanksgiving 2026, Jan 4 2027 = Monday). Prices not on the page. General zoo admission is free under 2 per the Hours and Pricing page, but this is not stated for Glowfari. Sessions are the first 12 open nights.",
+   "verified": "2026-11-16",
+   "sourceNote": "Run Nov 6 to Jan 31, closed Nov 9, 10, 16, 17, 26, Dec 24, 25 and Jan 4, 5, 11, 12, 18, 19, 25, 26, entry 4:30-6:30pm, exit by 9pm, Rides Area 5-9pm, timed tickets for all guests, 10% member discount, non-refundable, photosensitivity note, and 'Tickets go on each day exactly 28 days before each visit date at 9:00AM' from oaklandzoo.org/glowfari. The page's own example (Nov 28 tickets on sale Nov 1) is off by a day from that rule. Season year inferred from the closure calendar (Nov 26 = Thanksgiving 2026, Jan 4 2027 = Monday). Prices not on the page. General zoo admission is free under 2 per the Hours and Pricing page, but this is not stated for Glowfari. Sessions are the first 12 open nights. Rechecked 2026-11-16 on oaklandzoo.org/glowfari: Nov 6-Jan 31, closed Nov 9,10,16,17,26, Dec 24,25, Jan 4,5,11,12,18,19,25,26; entry 4:30-6:30pm, exit by 9pm; tickets on sale 28 days ahead at 9am. Prices still not on the page. Sessions moved forward to the next 12 open nights.",
    "addedBy": "claude"
   },
   {
@@ -110,38 +110,6 @@
    "ageLabel": "All ages. Child tickets cover ages 2 to 11",
    "sessions": [
     {
-     "start": "2026-11-06T17:30:00-08:00",
-     "end": "2026-11-06T21:00:00-08:00"
-    },
-    {
-     "start": "2026-11-07T17:30:00-08:00",
-     "end": "2026-11-07T21:00:00-08:00"
-    },
-    {
-     "start": "2026-11-08T17:30:00-08:00",
-     "end": "2026-11-08T21:00:00-08:00"
-    },
-    {
-     "start": "2026-11-11T17:30:00-08:00",
-     "end": "2026-11-11T21:00:00-08:00"
-    },
-    {
-     "start": "2026-11-12T17:30:00-08:00",
-     "end": "2026-11-12T21:00:00-08:00"
-    },
-    {
-     "start": "2026-11-13T17:30:00-08:00",
-     "end": "2026-11-13T21:00:00-08:00"
-    },
-    {
-     "start": "2026-11-14T17:30:00-08:00",
-     "end": "2026-11-14T21:00:00-08:00"
-    },
-    {
-     "start": "2026-11-15T17:30:00-08:00",
-     "end": "2026-11-15T21:00:00-08:00"
-    },
-    {
      "start": "2026-11-18T17:30:00-08:00",
      "end": "2026-11-18T21:00:00-08:00"
     },
@@ -151,14 +119,46 @@
     },
     {
      "start": "2026-11-20T17:30:00-08:00",
-     "end": "2026-11-20T21:00:00-08:00"
+     "end": "2026-11-20T22:00:00-08:00"
     },
     {
      "start": "2026-11-21T17:30:00-08:00",
-     "end": "2026-11-21T21:00:00-08:00"
+     "end": "2026-11-21T22:00:00-08:00"
+    },
+    {
+     "start": "2026-11-22T17:30:00-08:00",
+     "end": "2026-11-22T21:00:00-08:00"
+    },
+    {
+     "start": "2026-11-25T17:30:00-08:00",
+     "end": "2026-11-25T21:00:00-08:00"
+    },
+    {
+     "start": "2026-11-26T17:30:00-08:00",
+     "end": "2026-11-26T21:00:00-08:00"
+    },
+    {
+     "start": "2026-11-27T17:30:00-08:00",
+     "end": "2026-11-27T22:00:00-08:00"
+    },
+    {
+     "start": "2026-11-28T17:30:00-08:00",
+     "end": "2026-11-28T22:00:00-08:00"
+    },
+    {
+     "start": "2026-11-29T17:30:00-08:00",
+     "end": "2026-11-29T21:00:00-08:00"
+    },
+    {
+     "start": "2026-12-02T17:30:00-08:00",
+     "end": "2026-12-02T21:00:00-08:00"
+    },
+    {
+     "start": "2026-12-03T17:30:00-08:00",
+     "end": "2026-12-03T21:00:00-08:00"
     }
    ],
-   "schedule": "Wed to Sun from Nov 6, nightly Dec 16 to Jan 3, 5:30 to 9pm",
+   "schedule": "Wed to Sun from Nov 6, nightly Dec 16 to Jan 3, 5:30 to 9pm (to 10pm Fri and Sat)",
    "recurring": false,
    "priceMin": 21,
    "priceMax": 30,
@@ -169,7 +169,7 @@
     "opensAt": null,
     "closesAt": null,
     "status": "open",
-    "note": "Buy tickets online, in the zoo app or in person. ZooLights needs its own ticket, separate from daytime zoo entry."
+    "note": "Buy tickets online, in the zoo app or in person. ZooLights needs its own ticket, separate from daytime zoo entry. If a night is canceled for weather, tickets can be used on another ZooLights night."
    },
    "url": "https://www.sfzoo.org/sf-zoo-announces-spectacular-all-new-zoolights-winter-holiday-program/",
    "description": "An all-new winter light program fills the zoo after dark. It runs every night from Dec 16 through Jan 3.",
@@ -179,8 +179,8 @@
     "evening",
     "all-ages"
    ],
-   "verified": "2026-11-04",
-   "sourceNote": "Nov 6 to Jan 3, 2027, closed Mondays and Tuesdays until Dec 16 then daily, 5:30-9pm, adults (12+) $30, children 2-11 $21, members $3 off, separate ticket from daytime admission, sold online, in person and in the app, all from the SF Zoo announcement dated Oct 2, 2026. Under-2 policy not stated. Thanksgiving and Christmas closures not stated. Sessions are the first 12 open nights.",
+   "verified": "2026-11-16",
+   "sourceNote": "Nov 6 to Jan 3, 2027, closed Mondays and Tuesdays until Dec 16 then daily, 5:30-9pm, adults (12+) $30, children 2-11 $21, members $3 off, separate ticket from daytime admission, sold online, in person and in the app, all from the SF Zoo announcement dated Oct 2, 2026. Under-2 policy not stated. Thanksgiving and Christmas closures not stated. Sessions are the first 12 open nights. Rechecked 2026-11-16 on sfzoo.org/zoolights: Nov 6-Jan 3, Wed-Sun (Mon/Tue closed through Dec 15), 5:30-9pm Wed/Thu/Sun and 5:30-10pm Fri/Sat, $30/$21, members $3 off; Nov 15 canceled for weather with tickets valid other nights. Thanksgiving not listed as closed. Sessions moved forward.",
    "addedBy": "claude"
   },
   {
@@ -245,8 +245,8 @@
     "animals",
     "class"
    ],
-   "verified": "2026-11-04",
-   "sourceNote": "Ages 2.5-5, Tue/Thu/Sat 9:30-11am, 90-minute lessons, spring session dates (S1 Jan 19-Feb 20, S2 Feb 23-Apr 3 with no classes Mar 23-27, S3 Apr 5-May 5, 2027), $175 per 5-week session or $150 members, and 'Spots go fill up quickly, register today' from the SF Zoo Little Learners page. Sessions list the first class of each weekday option for Spring S1 and S2. The page does not state when spring registration opens. Status 'open' reflects the page's current register-now link.",
+   "verified": "2026-11-16",
+   "sourceNote": "Ages 2.5-5, Tue/Thu/Sat 9:30-11am, 90-minute lessons, spring session dates (S1 Jan 19-Feb 20, S2 Feb 23-Apr 3 with no classes Mar 23-27, S3 Apr 5-May 5, 2027), $175 per 5-week session or $150 members, and 'Spots go fill up quickly, register today' from the SF Zoo Little Learners page. Sessions list the first class of each weekday option for Spring S1 and S2. The page does not state when spring registration opens. Status 'open' reflects the page's current register-now link. Rechecked 2026-11-16 on sfzoo.org/little-learners: spring session dates unchanged (S1 Jan 19-Feb 20, S2 Feb 23-Apr 3, S3 Apr 5-May 5). Spring days/times/prices still taken from the fall listing.",
    "addedBy": "claude"
   },
   {
@@ -312,8 +312,8 @@
     "toddlers",
     "preschool"
    ],
-   "verified": "2026-11-04",
-   "sourceNote": "Weekends Dec 12-13, 19-20, 26-27, 2026, 12-7pm, $23 adult / $21 child, members $11.50 / $10.50, Fairyland for All $5 per person, member free day Sat Dec 19, activities, and 'Tickets go on sale November 1, 2026' (no time given) from the Fairyland Winter Events page. opensAt uses -07:00 because midnight Nov 1 falls before the 2am switch to standard time. No age range stated.",
+   "verified": "2026-11-16",
+   "sourceNote": "Weekends Dec 12-13, 19-20, 26-27, 2026, 12-7pm, $23 adult / $21 child, members $11.50 / $10.50, Fairyland for All $5 per person, member free day Sat Dec 19, activities, and 'Tickets go on sale November 1, 2026' (no time given) from the Fairyland Winter Events page. opensAt uses -07:00 because midnight Nov 1 falls before the 2am switch to standard time. No age range stated. Rechecked 2026-11-16 on fairyland.org/winter-fun: Dec 12-13, 19-20, 26-27, noon-7pm, $23/$21, members half, FFA $5, on sale Nov 1, members free Dec 19.",
    "addedBy": "claude"
   },
   {
@@ -362,8 +362,8 @@
     "toddlers",
     "preschool"
    ],
-   "verified": "2026-11-04",
-   "sourceNote": "Thursday Dec 31, 2026, ball drops at 12pm and 3pm, activities, White Rabbit cameo, 'Included with General Admission' and a Get Tickets link from the Fairyland Winter Events page. General admission price, event hours and whether advance tickets are required not stated. Session times are the two ball-drop times.",
+   "verified": "2026-11-16",
+   "sourceNote": "Thursday Dec 31, 2026, ball drops at 12pm and 3pm, activities, White Rabbit cameo, 'Included with General Admission' and a Get Tickets link from the Fairyland Winter Events page. General admission price, event hours and whether advance tickets are required not stated. Session times are the two ball-drop times. Rechecked 2026-11-16 on fairyland.org/winter-fun: Thu Dec 31, 2026, ball drops 12pm and 3pm, included with general admission.",
    "addedBy": "claude"
   },
   {
@@ -448,8 +448,8 @@
     "indoor",
     "play"
    ],
-   "verified": "2026-11-04",
-   "sourceNote": "Open Gym Thursdays 10-11:30am, ages 6-42 months, Winter/Spring Jan 14 to May 13, 2027 (no class Apr 22), $22 public drop-in, $374 17-week pass, register ahead advice, drop-ins by capacity, caregiver must stay, from the JCCSF Playdate page. Sessions are the Thursdays in that range through March 31. Registration open date not stated. Status 'open' reflects the page's register-ahead guidance.",
+   "verified": "2026-11-16",
+   "sourceNote": "Open Gym Thursdays 10-11:30am, ages 6-42 months, Winter/Spring Jan 14 to May 13, 2027 (no class Apr 22), $22 public drop-in, $374 17-week pass, register ahead advice, drop-ins by capacity, caregiver must stay, from the JCCSF Playdate page. Sessions are the Thursdays in that range through March 31. Registration open date not stated. Status 'open' reflects the page's register-ahead guidance. Rechecked 2026-11-16 on jccsf.org Playdate page: dates, times, prices unchanged, registration open.",
    "addedBy": "claude"
   },
   {
@@ -534,8 +534,8 @@
     "class",
     "movement"
    ],
-   "verified": "2026-11-04",
-   "sourceNote": "Wednesdays 10-11:20am, 'Ages 6 weeks to pre-crawling', blocks 1/13-2/17, 3/3-4/7, 4/21-5/26, $180 per block or $35 drop-in, register the adult, from the JCCSF Playdate page. The page header reads 'January 13 - May 26, 2026', which looks like a typo for 2027 given the winter/spring 2027 semester context. Sessions are block 1 and block 2 Wednesdays through March 31. ageMaxMonths 8 approximates 'pre-crawling'. Registration open date not stated.",
+   "verified": "2026-11-16",
+   "sourceNote": "Wednesdays 10-11:20am, 'Ages 6 weeks to pre-crawling', blocks 1/13-2/17, 3/3-4/7, 4/21-5/26, $180 per block or $35 drop-in, register the adult, from the JCCSF Playdate page. The page header reads 'January 13 - May 26, 2026', which looks like a typo for 2027 given the winter/spring 2027 semester context. Sessions are block 1 and block 2 Wednesdays through March 31. ageMaxMonths 8 approximates 'pre-crawling'. Registration open date not stated. Rechecked 2026-11-16 on jccsf.org Playdate page: dates, times, prices unchanged, registration open.",
    "addedBy": "claude"
   },
   {
@@ -586,61 +586,6 @@
    ],
    "verified": "2026-11-04",
    "sourceNote": "Nov 9 and Nov 16, 10:30-11am Toddler Storytime listings and address from the OPL Main Library Children's Room page (no years on entries, but the page's holiday list names Wednesday Nov 11, 2026). Age range 18 months to 3 years from OPL's Play at the Library page. Registration requirement not stated, treated as drop-in. A Baby Bounce was listed for Wed Nov 4 only.",
-   "addedBy": "claude"
-  },
-  {
-   "id": "sf-bay-opl-montclair-toddler-storytime-baby-bounce",
-   "city": "sf-bay",
-   "title": "Toddler Storytime and Baby Bounce",
-   "organizer": "Oakland Public Library",
-   "type": "Story time",
-   "venue": "Montclair Branch Library",
-   "address": "1687 Mountain Boulevard, Oakland, CA 94611",
-   "neighborhood": "Montclair",
-   "borough": "Oakland",
-   "lat": 37.8269,
-   "lng": -122.2092,
-   "ageMinMonths": 0,
-   "ageMaxMonths": 36,
-   "ageLabel": "Babies and toddlers up to 3 years",
-   "sessions": [
-    {
-     "start": "2026-11-05T10:15:00-08:00",
-     "end": "2026-11-05T11:15:00-08:00"
-    },
-    {
-     "start": "2026-11-10T11:45:00-08:00",
-     "end": "2026-11-10T12:15:00-08:00"
-    },
-    {
-     "start": "2026-11-12T10:15:00-08:00",
-     "end": "2026-11-12T11:15:00-08:00"
-    }
-   ],
-   "schedule": "Toddlers Thu 10:15am, Baby Bounce Tue Nov 10 at 11:45am",
-   "recurring": true,
-   "priceMin": 0,
-   "priceMax": 0,
-   "priceLabel": "Free",
-   "registration": {
-    "required": false,
-    "method": "Walk-in",
-    "opensAt": null,
-    "closesAt": null,
-    "status": "none",
-    "note": "Free. Come to the Montclair branch a few minutes before start time."
-   },
-   "url": "https://oaklandlibrary.org/locations/moa/",
-   "description": "Toddler Storytime meets Thursday mornings for kids 18 months to 3. Baby Bounce is designed for the littlest library visitors.",
-   "tags": [
-    "free",
-    "babies",
-    "toddlers",
-    "indoor",
-    "story-time"
-   ],
-   "verified": "2026-11-04",
-   "sourceNote": "Toddler Storytime Nov 5 and Nov 12 at 10:15-11:15am and Baby Bounce Nov 10 at 11:45am-12:15pm plus branch address from the OPL Montclair Branch page (upcoming events list shows only the first six events). Age guidance from OPL's Play at the Library page ('kids 18 months to 3 years-old' for Toddler Storytime, Baby Bounce 'designed for the littlest of library visitors'). Registration requirement not stated, treated as drop-in.",
    "addedBy": "claude"
   },
   {
@@ -721,87 +666,8 @@
     "indoor",
     "story-time"
    ],
-   "verified": "2026-11-04",
-   "sourceNote": "Wednesday 10:30-11:00 and 11:30-12:00 'Storytime: For Babies' sessions on 11/4/2026, address, and audience from the SFPL West Portal Children's Area page. SFPL's storytime page says every location has weekly storytimes and describes the baby program, and SFPL event pages say programs are drop-in unless noted. Only 11/4 dates were listed, so sessions from Nov 18 are derived from the weekly pattern and skip Nov 11 (Veterans Day). Confirm on the SFPL calendar. ageMaxMonths 15 approximates babies below SFPL's 16-month toddler storytime cutoff.",
-   "addedBy": "claude"
-  },
-  {
-   "id": "sf-bay-cal-academy-sensory-storytime",
-   "city": "sf-bay",
-   "title": "Sensory Storytime",
-   "organizer": "California Academy of Sciences",
-   "type": "Museum",
-   "venue": "California Academy of Sciences, Science Today Station",
-   "address": "55 Music Concourse Drive, San Francisco, CA 94118",
-   "neighborhood": "Golden Gate Park",
-   "borough": "San Francisco",
-   "lat": 37.7699,
-   "lng": -122.4661,
-   "ageMinMonths": 0,
-   "ageMaxMonths": 216,
-   "ageLabel": "Open to all museum visitors",
-   "sessions": [
-    {
-     "start": "2026-11-05T10:15:00-08:00",
-     "end": null
-    },
-    {
-     "start": "2026-11-06T10:15:00-08:00",
-     "end": null
-    },
-    {
-     "start": "2026-11-07T10:15:00-08:00",
-     "end": null
-    },
-    {
-     "start": "2026-11-09T10:15:00-08:00",
-     "end": null
-    },
-    {
-     "start": "2026-11-10T10:15:00-08:00",
-     "end": null
-    },
-    {
-     "start": "2026-11-11T10:15:00-08:00",
-     "end": null
-    },
-    {
-     "start": "2026-11-12T10:15:00-08:00",
-     "end": null
-    },
-    {
-     "start": "2026-11-13T10:15:00-08:00",
-     "end": null
-    },
-    {
-     "start": "2026-11-14T10:15:00-08:00",
-     "end": null
-    }
-   ],
-   "schedule": "Daily at 10:15am",
-   "recurring": true,
-   "priceMin": null,
-   "priceMax": null,
-   "priceLabel": "Included with museum admission",
-   "registration": {
-    "required": true,
-    "method": "Tickets",
-    "opensAt": null,
-    "closesAt": null,
-    "status": "open",
-    "note": "Included with museum admission. Buy entry tickets on the Academy's website."
-   },
-   "url": "https://www.calacademy.org/daily-calendar",
-   "description": "An interactive storytime about how animals use their senses, and how kids use theirs. A kid-friendly puppet show follows daily at 11am in the East Garden.",
-   "tags": [
-    "indoor",
-    "toddlers",
-    "preschool",
-    "animals",
-    "sensory"
-   ],
-   "verified": "2026-11-04",
-   "sourceNote": "Sensory Storytime 'Daily, 10:15 a.m.' at Science Today Station and Children's Puppet Theater: Arthropod Opera 'Daily, 11 a.m.' in the East Garden, both included with admission, from the Cal Academy daily calendar for Nov 4, 2026. Sessions are derived from the daily schedule and skip Sundays, since a 2024 Academy release gave an 11am Sunday opening. Ages and admission prices not shown. Holiday programming may replace these from late November.",
+   "verified": "2026-11-16",
+   "sourceNote": "Wednesday 10:30-11:00 and 11:30-12:00 'Storytime: For Babies' sessions on 11/4/2026, address, and audience from the SFPL West Portal Children's Area page. SFPL's storytime page says every location has weekly storytimes and describes the baby program, and SFPL event pages say programs are drop-in unless noted. Only 11/4 dates were listed, so sessions from Nov 18 are derived from the weekly pattern and skip Nov 11 (Veterans Day). Confirm on the SFPL calendar. ageMaxMonths 15 approximates babies below SFPL's 16-month toddler storytime cutoff. Rechecked 2026-11-16 on the SFPL West Portal Children's Area page: Wed Nov 18 at 10:30 and 11:30 listed; later dates not yet shown there.",
    "addedBy": "claude"
   },
   {
@@ -850,6 +716,173 @@
    "verified": "2026-11-04",
    "sourceNote": "Saturday Dec 5, 2026, 10am-1pm, Live Oak Community Center address, 'Ages: 5 years and under', $10 resident / $12 non-resident per child, registration required via the city's online recreation catalog link, adult supervision rule and activities from the City of Berkeley event page. The page does not give a registration open date. Status 'open' reflects its live register link.",
    "addedBy": "claude"
+  },
+  {
+   "recurring": true,
+   "addedBy": "claude",
+   "verified": "2026-11-16",
+   "id": "sf-bay-fairyland-puppet-show-winter-2026",
+   "city": "sf-bay",
+   "title": "Puppet Show: Grandpa Bunny's Egg-Citing Day",
+   "organizer": "Children's Fairyland",
+   "type": "Theater",
+   "venue": "Children's Fairyland",
+   "address": "699 Bellevue Avenue, Oakland, CA 94610",
+   "neighborhood": "Lake Merritt",
+   "borough": "Oakland",
+   "lat": 37.809,
+   "lng": -122.2603,
+   "ageMinMonths": 12,
+   "ageMaxMonths": 96,
+   "ageLabel": "Toddlers to early grade school",
+   "sessions": [
+    {
+     "start": "2026-12-04T11:00:00-08:00",
+     "end": "2027-01-24T16:30:00-08:00"
+    }
+   ],
+   "schedule": "Dec 4 to Jan 24, 11am, 2pm and 4pm on park open days",
+   "priceMin": null,
+   "priceMax": null,
+   "priceLabel": "Included with Fairyland admission",
+   "registration": {
+    "required": true,
+    "method": "Tickets",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "open",
+    "note": "Shows come with general admission. Buy park tickets on the Fairyland website, then find a seat at the puppet theater."
+   },
+   "url": "https://fairyland.org/puppet-shows/",
+   "description": "A short, gentle puppet play in Fairyland's little outdoor theater. Easy for toddlers to sit through, with shows three times a day.",
+   "tags": [
+    "puppets",
+    "theater",
+    "outdoor",
+    "toddlers",
+    "preschool"
+   ],
+   "sourceNote": "Show title, run Dec 4, 2026-Jan 24, 2027 and 11am/2pm/4pm times every day the park is open, from fairyland.org/puppet-shows. Included-with-admission is based on Fairyland's general practice; the page does not state price. Ages approximate. Winter open days not fully confirmed (park calendar only read through Dec 5)."
+  },
+  {
+   "recurring": true,
+   "addedBy": "claude",
+   "verified": "2026-11-16",
+   "id": "sf-bay-fairyland-toddler-storytime",
+   "city": "sf-bay",
+   "title": "Toddler Storytime at Fairyland",
+   "organizer": "Children's Fairyland",
+   "type": "Story time",
+   "venue": "Children's Fairyland",
+   "address": "699 Bellevue Avenue, Oakland, CA 94610",
+   "neighborhood": "Lake Merritt",
+   "borough": "Oakland",
+   "lat": 37.809,
+   "lng": -122.2603,
+   "ageMinMonths": 12,
+   "ageMaxMonths": 60,
+   "ageLabel": "Toddlers and preschoolers",
+   "sessions": [
+    {
+     "start": "2026-11-20T10:30:00-08:00",
+     "end": null
+    },
+    {
+     "start": "2026-11-20T15:00:00-08:00",
+     "end": null
+    },
+    {
+     "start": "2026-11-27T10:30:00-08:00",
+     "end": null
+    },
+    {
+     "start": "2026-11-27T15:00:00-08:00",
+     "end": null
+    }
+   ],
+   "schedule": "Fridays at 10:30am and 3pm",
+   "priceMin": null,
+   "priceMax": null,
+   "priceLabel": "Included with Fairyland admission",
+   "registration": {
+    "required": true,
+    "method": "Tickets",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "open",
+    "note": "No separate sign-up. Storytime comes with a Fairyland admission ticket, sold on the Fairyland website."
+   },
+   "url": "https://fairyland.org/toddler-storytime/",
+   "description": "Stories, songs and early reading fun for little ones, followed by a romp around the storybook park.",
+   "tags": [
+    "story-time",
+    "toddlers",
+    "preschool",
+    "outdoor"
+   ],
+   "sourceNote": "Fridays 10:30am and 3pm, included in park admission, from fairyland.org/toddler-storytime. Nov 20 and 27 dates seen on the Fairyland park calendar; no December storytimes visible in the calendar through Dec 5. Ages approximate."
+  },
+  {
+   "recurring": true,
+   "addedBy": "claude",
+   "verified": "2026-11-16",
+   "id": "sf-bay-alameda-winter-tots-2027",
+   "city": "sf-bay",
+   "title": "Winter Tots Preschool Program",
+   "organizer": "City of Alameda Recreation & Parks",
+   "type": "Class",
+   "venue": "McKinley Park (also Godfrey and Woodstock parks)",
+   "address": "2165 Buena Vista Avenue, Alameda, CA 94501",
+   "neighborhood": "Alameda",
+   "borough": "Alameda",
+   "lat": 37.7745,
+   "lng": -122.2508,
+   "ageMinMonths": 36,
+   "ageMaxMonths": 71,
+   "ageLabel": "Ages 3 to 5",
+   "sessions": [
+    {
+     "start": "2027-01-04T09:00:00-08:00",
+     "end": "2027-01-04T12:00:00-08:00"
+    },
+    {
+     "start": "2027-01-05T09:00:00-08:00",
+     "end": "2027-01-05T12:00:00-08:00"
+    },
+    {
+     "start": "2027-01-06T09:00:00-08:00",
+     "end": "2027-01-06T12:00:00-08:00"
+    },
+    {
+     "start": "2027-01-07T09:00:00-08:00",
+     "end": "2027-01-07T12:00:00-08:00"
+    },
+    {
+     "start": "2027-01-08T09:00:00-08:00",
+     "end": "2027-01-08T12:00:00-08:00"
+    }
+   ],
+   "schedule": "Jan 4 to Apr 9, 9am to noon, Mon/Wed/Fri or Tue/Thu",
+   "priceMin": 741,
+   "priceMax": 1112,
+   "priceLabel": "$741 for Tue/Thu, $1,112 for Mon/Wed/Fri, payment plans available",
+   "registration": {
+    "required": true,
+    "method": "Enrollment",
+    "opensAt": "2026-12-07T00:00:00-08:00",
+    "closesAt": null,
+    "status": "upcoming",
+    "note": "Sign up online in the City of Alameda recreation catalog. Fall students get first pick. Full payment is due online; email the department for a payment plan. No refunds for missed days.",
+    "timeKnown": false
+   },
+   "url": "https://www.alamedaca.gov/Departments/Recreation-Parks/Winter-Tots-Ages-3-to-Pre-K",
+   "description": "A play-based morning program for preschoolers at three Alameda parks. Kids get circle time, crafts and outdoor play with the same group all term.",
+   "tags": [
+    "preschool",
+    "class",
+    "outdoor"
+   ],
+   "sourceNote": "Winter 2027: Jan 4-Apr 9 (no class Jan 18, Feb 15-19), 9am-12pm, MWF or TTh at Godfrey (281 Beach Rd), McKinley (2165 Buena Vista Ave) or Woodstock (355 Cypress St) parks, ages 3-5, $1,112/$741 full pay, registration opens Dec 7, 2026 with fall priority, via Active Communities, from alamedaca.gov Winter Tots page. Opening time not posted. Activity description (circle time, crafts) is generic; McKinley lat/lng approximate."
   }
  ]
 }

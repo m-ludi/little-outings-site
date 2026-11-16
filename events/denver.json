@@ -1,7 +1,7 @@
 {
  "version": 1,
  "city": "denver",
- "updatedAt": "2026-11-09T03:56:10+00:00",
+ "updatedAt": "2026-11-16T02:03:55+00:00",
  "events": [
   {
    "id": "denver-zoo-lights",
@@ -33,8 +33,8 @@
     "method": "Tickets",
     "opensAt": "2026-11-05T09:00:00-07:00",
     "closesAt": null,
-    "status": "upcoming",
-    "note": "Public tickets go on sale Thu Nov 5 at 9am. Members got early access starting Nov 2 and save 10%. Closed Thanksgiving and Christmas."
+    "status": "open",
+    "note": "Tickets are on sale now on the zoo's website. Members save 10%. Closed Thanksgiving and Christmas. Kids 2 and under are free."
    },
    "url": "https://denverzoo.org/events/zoo-lights/",
    "description": "The zoo's 35th season of holiday lights, on select nights from late November through Jan 3.",
@@ -44,8 +44,8 @@
     "evening",
     "all-ages"
    ],
-   "verified": "2026-11-04",
-   "sourceNote": "denverzoo.org Zoo Lights 35 page: 'November 23-January 3' select nights, Sun-Thu 4:30-9pm, Fri-Sat 4:30-10pm, closed Thanksgiving and Christmas. Adults and seniors $29.95, youth $22.95, youth 2 and under free. Value nights $25.95 adult and $18.95 youth. Members $26.95 adult and $20.65 youth (10% off). Member priority from Nov 2, tickets 'released to the public on Nov 5 at 9:00 a.m.' No year printed on the dates, but the page is the 35th season, copyright 2026, and Nov 2 (Mon) and Nov 5 (Thu) match 2026. Only the first date of the range is listed as a session because the specific select nights are on the ticket calendar.",
+   "verified": "2026-11-16",
+   "sourceNote": "denverzoo.org Zoo Lights 35 page: 'November 23-January 3' select nights, Sun-Thu 4:30-9pm, Fri-Sat 4:30-10pm, closed Thanksgiving and Christmas. Adults and seniors $29.95, youth $22.95, youth 2 and under free. Value nights $25.95 adult and $18.95 youth. Members $26.95 adult and $20.65 youth (10% off). Member priority from Nov 2, tickets 'released to the public on Nov 5 at 9:00 a.m.' No year printed on the dates, but the page is the 35th season, copyright 2026, and Nov 2 (Mon) and Nov 5 (Thu) match 2026. Only the first date of the range is listed as a session because the specific select nights are on the ticket calendar. Rechecked 2026-11-16 on denverzoo.org/events/zoo-lights: banner 'Zoo Lights Tickets on Sale Now', same dates, hours and prices; value nights Nov 29-Dec 2, Dec 6, 8-9, 13-16, Jan 2-3. Public on-sale was Nov 5 so status set to open.",
    "addedBy": "claude",
    "city": "denver"
   },
@@ -79,8 +79,8 @@
     "method": "Tickets",
     "opensAt": "2026-11-05T09:00:00-07:00",
     "closesAt": null,
-    "status": "upcoming",
-    "note": "Tickets go on sale to the public Thu Nov 5 at 9am. Members can buy from Nov 2 and save 10%."
+    "status": "open",
+    "note": "Tickets are on sale now on the zoo's website. Members save 10%. Sensory kits are available on request."
    },
    "url": "https://denverzoo.org/events/zoo-lights-sensory-friendly-night/",
    "description": "A calmer Zoo Lights night with no strobing, more light around campus and low-volume music, including on the carousel and train. Crowds are smaller.",
@@ -91,8 +91,8 @@
     "evening",
     "all-ages"
    ],
-   "verified": "2026-11-04",
-   "sourceNote": "denverzoo.org sensory-friendly night page: 'December 31', 4:30-9:00pm, adults and seniors $25.95, youth $18.95, kids two and under free, members 10% off ($23.35 and $17.05), on sale Nov 5 with member priority Nov 2 and a banner saying public release Nov 5 at 9:00am. No strobing, increased light, low-volume music including the Conservation Carousel and Denver Zoo Railroad, reduced crowds, aimed at guests with sensory processing disorders. The page shows no year, so 2026 is taken from the current Zoo Lights 35 on-sale dates.",
+   "verified": "2026-11-16",
+   "sourceNote": "denverzoo.org sensory-friendly night page: 'December 31', 4:30-9:00pm, adults and seniors $25.95, youth $18.95, kids two and under free, members 10% off ($23.35 and $17.05), on sale Nov 5 with member priority Nov 2 and a banner saying public release Nov 5 at 9:00am. No strobing, increased light, low-volume music including the Conservation Carousel and Denver Zoo Railroad, reduced crowds, aimed at guests with sensory processing disorders. The page shows no year, so 2026 is taken from the current Zoo Lights 35 on-sale dates. Rechecked 2026-11-16: page shows a Get Tickets button (my.denverzoo.org 2026-zoolights), same date, time and prices, plus quiet rooms and sensory kits on request. Public sale began Nov 5, so status open.",
    "addedBy": "claude",
    "city": "denver"
   },
@@ -162,8 +162,8 @@
     "method": "Tickets",
     "opensAt": "2026-11-09T10:00:00-07:00",
     "closesAt": null,
-    "status": "upcoming",
-    "note": "Public tickets go on sale Mon Nov 9 at 10am, and the online queue opens at 9:30am. Member presales run Nov 4 to 6 at 10am by level. Prices change by date and time."
+    "status": "open",
+    "note": "Buy timed tickets on the Gardens' website, the only official seller. Prices change by date and time, so earlier is cheaper. Arrive within 30 minutes of your ticket time."
    },
    "url": "https://www.botanicgardens.org/events/public-events/blossoms-light",
    "description": "Holiday lights fill the York Street gardens every evening of the season. Arrive within 30 minutes of the time on the ticket.",
@@ -173,8 +173,8 @@
     "evening",
     "all-ages"
    ],
-   "verified": "2026-11-04",
-   "sourceNote": "botanicgardens.org Blossoms of Light page and Winter/Holiday Events page: Nov 20-Jan 10, 4:30-9pm (grounds cleared 9:45pm), closed Nov 26 and Dec 25. Adult $19-$45, member $16-$38, free for children 2 and younger, plan-ahead pricing by date and time, membership does not guarantee a ticket. Presales at 10am: Wed Nov 4 (President's Circle through Gardens Plus), Thu Nov 5 (Friends & Family), Fri Nov 6 (Dual Plus, Individual Plus). Public Mon Nov 9 at 10am, queue opens 9:30am. Years not printed, but the weekdays match 2026 and the footer is 2026. Strollers can be checked out first come, first served. Sessions list the first 10 open nights.",
+   "verified": "2026-11-16",
+   "sourceNote": "botanicgardens.org Blossoms of Light page and Winter/Holiday Events page: Nov 20-Jan 10, 4:30-9pm (grounds cleared 9:45pm), closed Nov 26 and Dec 25. Adult $19-$45, member $16-$38, free for children 2 and younger, plan-ahead pricing by date and time, membership does not guarantee a ticket. Presales at 10am: Wed Nov 4 (President's Circle through Gardens Plus), Thu Nov 5 (Friends & Family), Fri Nov 6 (Dual Plus, Individual Plus). Public Mon Nov 9 at 10am, queue opens 9:30am. Years not printed, but the weekdays match 2026 and the footer is 2026. Strollers can be checked out first come, first served. Sessions list the first 10 open nights. Rechecked 2026-11-16 on botanicgardens.org Blossoms of Light page: same dates, prices $19-$45 (members $16-$38), walk takes about 60-75 minutes. Public sale opened Nov 9, so status open; no sold-out dates shown.",
    "addedBy": "claude",
    "city": "denver"
   },
@@ -200,16 +200,16 @@
    ],
    "schedule": "Tue Dec 1, 5–8pm",
    "recurring": false,
-   "priceMin": null,
-   "priceMax": null,
-   "priceLabel": "See the official page for prices",
+   "priceMin": 22,
+   "priceMax": 27,
+   "priceLabel": "$22–$27, members $18–$23. Free for kids 2 and under",
    "registration": {
     "required": true,
     "method": "Tickets",
-    "opensAt": null,
+    "opensAt": "2026-11-09T10:00:00-07:00",
     "closesAt": null,
-    "status": "upcoming",
-    "note": "Everyone over age 2 needs a ticket. Buying ahead is the best way to get a preferred entry time. Members get discounted prices."
+    "status": "open",
+    "note": "Buy timed tickets on the Gardens' website. Everyone over age 2 needs a ticket. Members pay less but are not guaranteed a spot, and fewer tickets are sold this night."
    },
    "url": "https://www.botanicgardens.org/events/special-events/blossoms-light-sensory-friendly-night",
    "description": "A relaxed evening at Blossoms of Light. The brightest light and sound effects are toned down and fewer tickets are sold.",
@@ -220,8 +220,8 @@
     "evening",
     "all-ages"
    ],
-   "verified": "2026-11-04",
-   "sourceNote": "botanicgardens.org sensory-friendly night page: Tuesday, Dec. 1, 5-8pm (grounds cleared 9pm per the Winter/Holiday Events page), 'Ticket prices TBA', tickets required for everyone over age 2, advance purchase recommended, light and sound adjusted to subdue the highest sensory features, reduced capacity, membership gives discounted prices but does not guarantee a ticket. On-sale date for this night not stated, so opensAt is null. Year not printed. Dec 1 is a Tuesday in 2026.",
+   "verified": "2026-11-16",
+   "sourceNote": "botanicgardens.org sensory-friendly night page: Tuesday, Dec. 1, 5-8pm (grounds cleared 9pm per the Winter/Holiday Events page), 'Ticket prices TBA', tickets required for everyone over age 2, advance purchase recommended, light and sound adjusted to subdue the highest sensory features, reduced capacity, membership gives discounted prices but does not guarantee a ticket. On-sale date for this night not stated, so opensAt is null. Year not printed. Dec 1 is a Tuesday in 2026. Rechecked 2026-11-16: sensory night page and main Blossoms page now list $22-$27, members $18-$23, kids 2 and under free. The Winter/Holiday Events page lists this night among the holiday events whose public sale opened Mon Nov 9 at 10am, so opensAt set to that and status open.",
    "addedBy": "claude",
    "city": "denver"
   },
@@ -291,16 +291,16 @@
    ],
    "schedule": "Select nights Nov 21 to Jan 3, 5–8:30pm",
    "recurring": false,
-   "priceMin": null,
-   "priceMax": null,
-   "priceLabel": "See the official page for prices",
+   "priceMin": 13.5,
+   "priceMax": 30,
+   "priceLabel": "$13.50–$30, members $11.50–$25.50. Free for kids 2 and under",
    "registration": {
     "required": true,
     "method": "Tickets",
     "opensAt": "2026-11-09T10:00:00-07:00",
     "closesAt": null,
-    "status": "upcoming",
-    "note": "Public tickets go on sale Mon Nov 9 at 10am, and the online queue opens at 9:30am. Members buy first, Nov 4 to 6. Everyone 3 and up needs a ticket."
+    "status": "open",
+    "note": "Buy timed tickets on the Gardens' website, the only official seller. Popular nights cost more. Everyone 3 and up needs a ticket, members included."
    },
    "url": "https://www.botanicgardens.org/winter-holiday-events-information",
    "description": "A walk-through holiday light trail at the Gardens' Chatfield Farms site in Littleton.",
@@ -310,8 +310,8 @@
     "evening",
     "all-ages"
    ],
-   "verified": "2026-11-04",
-   "sourceNote": "botanicgardens.org Winter/Holiday Events page: Trail of Lights at Chatfield Farms, 8500 West Deer Creek Canyon Road, Littleton, Nov 21-Jan 3, 5-8:30pm (grounds cleared 9:15pm), closed Nov 26, Nov 30, Dec 1, Dec 7, Dec 8 and Dec 25. On-sale schedule for holiday events at 10am: Nov 4, 5, 6 member tiers and Mon Nov 9 public, queue opens 9:30am. Everyone ages 3 and up, including members, needs a ticket for special events. Prices not listed. Sessions list the first 12 open nights.",
+   "verified": "2026-11-16",
+   "sourceNote": "botanicgardens.org Winter/Holiday Events page: Trail of Lights at Chatfield Farms, 8500 West Deer Creek Canyon Road, Littleton, Nov 21-Jan 3, 5-8:30pm (grounds cleared 9:15pm), closed Nov 26, Nov 30, Dec 1, Dec 7, Dec 8 and Dec 25. On-sale schedule for holiday events at 10am: Nov 4, 5, 6 member tiers and Mon Nov 9 public, queue opens 9:30am. Everyone ages 3 and up, including members, needs a ticket for special events. Prices not listed. Sessions list the first 12 open nights. Rechecked 2026-11-16 on botanicgardens.org Trail of Lights page: $13.50-$30 general, $11.50-$25.50 members, children 2 and younger free, plan-ahead pricing, same dates and closures, trail closes 9:15pm. Public sale opened Nov 9, so status open; no sold-out dates shown.",
    "addedBy": "claude",
    "city": "denver"
   },
@@ -573,6 +573,160 @@
    "sourceNote": "Both the 'Mondays at the Museum' and 'Tuesdays at the Museum' event pages on mychildsmuseum.org list Early Learners' Programming in Bloom at 10:15am, drop-in daily activities for children newborn-36 months and their caregivers, each day different. Session length not stated. Other weekdays were not checked, so only Monday and Tuesday sessions are listed. Schedule subject to change.",
    "addedBy": "claude",
    "city": "denver"
+  },
+  {
+   "recurring": false,
+   "anytime": false,
+   "addedBy": "claude",
+   "verified": "2026-11-16",
+   "city": "denver",
+   "id": "denver-parade-of-lights",
+   "title": "9NEWS Parade of Lights",
+   "organizer": "Downtown Denver Partnership",
+   "type": "Sights",
+   "venue": "Downtown Denver parade route",
+   "address": "Civic Center Park, 101 W. 14th Ave. Pkwy, Denver, CO 80204",
+   "neighborhood": "Downtown",
+   "borough": "Denver",
+   "lat": 39.7393,
+   "lng": -104.9873,
+   "ageMinMonths": 0,
+   "ageMaxMonths": 216,
+   "ageLabel": "All ages",
+   "sessions": [
+    {
+     "start": "2026-12-05T18:00:00-07:00",
+     "end": "2026-12-05T19:00:00-07:00"
+    }
+   ],
+   "schedule": "Sat Dec 5, early evening. The TV broadcast runs 6 to 7pm",
+   "priceMin": 0,
+   "priceMax": null,
+   "priceLabel": "Free along the route. Grandstand seats cost extra",
+   "registration": {
+    "required": false,
+    "method": "Walk-in",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "none",
+    "note": "Free to watch from the sidewalk. Grandstand and VIP seats are sold online if you want a guaranteed view."
+   },
+   "url": "https://www.downtowndenver.com/parade-of-lights",
+   "description": "Glowing floats, giant balloons and marching bands roll through downtown on a December evening. Kids love the lit-up characters and the music.",
+   "tips": [
+    "The route changed this year and now turns onto Curtis Street, so check the route map first.",
+    "A carrier or warm stroller cover helps, since it gets cold fast after dark.",
+    "Take light rail or park well away from the route to skip street closures."
+   ],
+   "tags": [
+    "holiday",
+    "free",
+    "parade",
+    "outdoor",
+    "evening"
+   ],
+   "sourceNote": "downtowndenver.com/parade-of-lights (fetched 2026-11-16): 2026 parade Saturday, December 5, 2026; free; grandstand/VIP tickets via Eventbrite, prices not listed; route changed to turn left from 17th St onto Curtis St; KUSA broadcast 6-7pm on 12/5/26. No start time printed, so the 6-7pm session follows the live broadcast window and is approximate. Only one night is listed (no Friday parade shown). Address/lat-lng is Civic Center Park as a central route reference."
+  },
+  {
+   "recurring": false,
+   "anytime": false,
+   "addedBy": "claude",
+   "verified": "2026-11-16",
+   "city": "denver",
+   "id": "denver-mile-high-tree",
+   "title": "Mile High Tree",
+   "organizer": "Visit Denver",
+   "type": "Sights",
+   "venue": "Tivoli Quad, Auraria Campus",
+   "address": "1000 Larimer St., Denver, CO 80204",
+   "neighborhood": "Downtown",
+   "borough": "Denver",
+   "lat": 39.7458,
+   "lng": -105.005,
+   "ageMinMonths": 0,
+   "ageMaxMonths": 216,
+   "ageLabel": "All ages",
+   "sessions": [
+    {
+     "start": "2026-11-20T17:00:00-07:00",
+     "end": "2026-12-31T22:00:00-07:00"
+    }
+   ],
+   "schedule": "Nightly Nov 20 to Dec 31, 5 to 10pm. Light shows every 15 minutes. Drone show nightly at 7pm",
+   "priceMin": 0,
+   "priceMax": 0,
+   "priceLabel": "Free",
+   "registration": {
+    "required": false,
+    "method": "Walk-in",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "none",
+    "note": null
+   },
+   "url": "https://visitdenver.com/milehighholidays/mile-high-tree/",
+   "description": "A 110-foot tree made of LED lights that you can walk right inside. Every 15 minutes it plays a light and music show, which little ones watch from underneath.",
+   "tips": [
+    "Go right at 5pm for the first shows and shorter lines to step inside.",
+    "Stay for the 7pm drone show, and the Christkindlmarket is on the same lawn.",
+    "Campus lots start at $10. Light rail stops at Auraria are a short walk."
+   ],
+   "tags": [
+    "holiday",
+    "free",
+    "lights",
+    "outdoor",
+    "evening"
+   ],
+   "sourceNote": "visitdenver.com Mile High Tree page (fetched 2026-11-16): 'Dates: Nov. 20-Dec. 31, 2026', lighting 5:30pm Nov 20, hours 5-10pm nightly, Tivoli Quad on Auraria Campus, free, 110-foot tree with 60,000 LEDs and room for up to 140 people inside, light and music shows every 15 minutes, NYE countdown at 9pm, parking $10 surface lots, $15 5th/7th St garages, $30 Tivoli garage. Drone shows nightly 7pm Nov 20-Dec 31 and Christkindlmarket Nov 20-Dec 23 on the same campus. Light rail tip is general knowledge of Auraria stations, not from the page."
+  },
+  {
+   "recurring": false,
+   "anytime": false,
+   "addedBy": "claude",
+   "verified": "2026-11-16",
+   "city": "denver",
+   "id": "denver-childrens-museum-noon-years-eve",
+   "title": "Noon Year's Eve at the Children's Museum",
+   "organizer": "Children's Museum of Denver at Marsico Campus",
+   "type": "Holiday",
+   "venue": "Children's Museum of Denver at Marsico Campus",
+   "address": "2121 Children's Museum Dr., Denver, CO 80211",
+   "neighborhood": "Jefferson Park",
+   "borough": "Denver",
+   "lat": 39.7516,
+   "lng": -105.0115,
+   "ageMinMonths": 0,
+   "ageMaxMonths": 96,
+   "ageLabel": "Babies to young kids, with an adult",
+   "sessions": [
+    {
+     "start": "2026-12-31T09:00:00-07:00",
+     "end": "2026-12-31T16:00:00-07:00"
+    }
+   ],
+   "schedule": "Thu Dec 31, 9am to 4pm. Ball drops every hour on the hour, 10am to 3pm",
+   "priceMin": 0,
+   "priceMax": 19.75,
+   "priceLabel": "With admission. Under 1 free, age 1 $17.75, ages 2 to 59 $19.75",
+   "registration": {
+    "required": false,
+    "method": "Walk-in",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "none",
+    "note": "Buy admission at the museum that day. Tickets are not sold online and it is first come, first served. Members get in free. Every adult must come with a child."
+   },
+   "url": "https://www.mychildsmuseum.org/events/EventDetail/noon-year's-eve-2026",
+   "description": "A New Year's countdown sized for little kids, with a ball drop every hour so nobody has to stay up late. There is music, winter play like sock skating and sledding, and party surprises.",
+   "tags": [
+    "holiday",
+    "new-year",
+    "indoor",
+    "toddlers",
+    "preschool"
+   ],
+   "sourceNote": "mychildsmuseum.org Noon Year's Eve event page (fetched 2026-11-16): Thursday, December 31, 2026, museum 9am-4pm, ball drops at the top of every hour 10am-3pm on the outdoor plaza in the SNOW DAYS seasonal experience, music, sock skating, sledding; included with admission (under 1 free, age 1 and 60+ $17.75, ages 2-59 $19.75, members free); tickets bought at the museum the day of, first come first served; no adults without a child. Age max 96 months is an editorial choice for a children's museum."
   }
  ]
 }
