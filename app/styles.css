@@ -305,3 +305,6 @@ dialog.full { padding: 0; border: 0; margin: 0; width: 100vw; max-width: 100vw; 
   .reshead .sortsel { width: 100%; }
   .reshead .sortsel select { flex: 1; }
 }
+
+/* Event name in the local language (Tokyo, Seoul) */
+.localname { margin-top: 4px; color: var(--ink-2); font-size: 14px; line-height: 1.35; }
