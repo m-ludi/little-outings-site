@@ -1,7 +1,7 @@
 {
  "version": 1,
  "city": "sf-bay",
- "updatedAt": "2026-11-16T02:03:55+00:00",
+ "updatedAt": "2026-11-23T02:03:11+00:00",
  "events": [
   {
    "id": "sf-bay-oakland-zoo-glowfari-2026",
@@ -19,26 +19,6 @@
    "ageMaxMonths": 216,
    "ageLabel": "All ages",
    "sessions": [
-    {
-     "start": "2026-11-18T16:30:00-08:00",
-     "end": "2026-11-18T21:00:00-08:00"
-    },
-    {
-     "start": "2026-11-19T16:30:00-08:00",
-     "end": "2026-11-19T21:00:00-08:00"
-    },
-    {
-     "start": "2026-11-20T16:30:00-08:00",
-     "end": "2026-11-20T21:00:00-08:00"
-    },
-    {
-     "start": "2026-11-21T16:30:00-08:00",
-     "end": "2026-11-21T21:00:00-08:00"
-    },
-    {
-     "start": "2026-11-22T16:30:00-08:00",
-     "end": "2026-11-22T21:00:00-08:00"
-    },
     {
      "start": "2026-11-23T16:30:00-08:00",
      "end": "2026-11-23T21:00:00-08:00"
@@ -66,6 +46,26 @@
     {
      "start": "2026-11-30T16:30:00-08:00",
      "end": "2026-11-30T21:00:00-08:00"
+    },
+    {
+     "start": "2026-12-01T16:30:00-08:00",
+     "end": "2026-12-01T21:00:00-08:00"
+    },
+    {
+     "start": "2026-12-02T16:30:00-08:00",
+     "end": "2026-12-02T21:00:00-08:00"
+    },
+    {
+     "start": "2026-12-03T16:30:00-08:00",
+     "end": "2026-12-03T21:00:00-08:00"
+    },
+    {
+     "start": "2026-12-04T16:30:00-08:00",
+     "end": "2026-12-04T21:00:00-08:00"
+    },
+    {
+     "start": "2026-12-05T16:30:00-08:00",
+     "end": "2026-12-05T21:00:00-08:00"
     }
    ],
    "schedule": "Most nights Nov 6 to Jan 31, entry 4:30 to 6:30pm",
@@ -89,8 +89,8 @@
     "evening",
     "all-ages"
    ],
-   "verified": "2026-11-16",
-   "sourceNote": "Run Nov 6 to Jan 31, closed Nov 9, 10, 16, 17, 26, Dec 24, 25 and Jan 4, 5, 11, 12, 18, 19, 25, 26, entry 4:30-6:30pm, exit by 9pm, Rides Area 5-9pm, timed tickets for all guests, 10% member discount, non-refundable, photosensitivity note, and 'Tickets go on each day exactly 28 days before each visit date at 9:00AM' from oaklandzoo.org/glowfari. The page's own example (Nov 28 tickets on sale Nov 1) is off by a day from that rule. Season year inferred from the closure calendar (Nov 26 = Thanksgiving 2026, Jan 4 2027 = Monday). Prices not on the page. General zoo admission is free under 2 per the Hours and Pricing page, but this is not stated for Glowfari. Sessions are the first 12 open nights. Rechecked 2026-11-16 on oaklandzoo.org/glowfari: Nov 6-Jan 31, closed Nov 9,10,16,17,26, Dec 24,25, Jan 4,5,11,12,18,19,25,26; entry 4:30-6:30pm, exit by 9pm; tickets on sale 28 days ahead at 9am. Prices still not on the page. Sessions moved forward to the next 12 open nights.",
+   "verified": "2026-11-23",
+   "sourceNote": "Run Nov 6 to Jan 31, closed Nov 9, 10, 16, 17, 26, Dec 24, 25 and Jan 4, 5, 11, 12, 18, 19, 25, 26, entry 4:30-6:30pm, exit by 9pm, Rides Area 5-9pm, timed tickets for all guests, 10% member discount, non-refundable, photosensitivity note, and 'Tickets go on each day exactly 28 days before each visit date at 9:00AM' from oaklandzoo.org/glowfari. The page's own example (Nov 28 tickets on sale Nov 1) is off by a day from that rule. Season year inferred from the closure calendar (Nov 26 = Thanksgiving 2026, Jan 4 2027 = Monday). Prices not on the page. General zoo admission is free under 2 per the Hours and Pricing page, but this is not stated for Glowfari. Sessions are the first 12 open nights. Rechecked 2026-11-16 on oaklandzoo.org/glowfari: Nov 6-Jan 31, closed Nov 9,10,16,17,26, Dec 24,25, Jan 4,5,11,12,18,19,25,26; entry 4:30-6:30pm, exit by 9pm; tickets on sale 28 days ahead at 9am. Prices still not on the page. Sessions moved forward to the next 12 open nights. Rechecked 2026-11-23: oaklandzoo.org/glowfari unchanged: Nov 6-Jan 31, same closed nights, first ticket 4:30pm, last 6:30pm, tickets on sale 28 days ahead at 9am. The page now also says last entry 7pm while the FAQ says entrances close 7:30pm. Prices still not listed. Sessions moved to the next 12 open nights.",
    "addedBy": "claude"
   },
   {
@@ -109,26 +109,6 @@
    "ageMaxMonths": 216,
    "ageLabel": "All ages. Child tickets cover ages 2 to 11",
    "sessions": [
-    {
-     "start": "2026-11-18T17:30:00-08:00",
-     "end": "2026-11-18T21:00:00-08:00"
-    },
-    {
-     "start": "2026-11-19T17:30:00-08:00",
-     "end": "2026-11-19T21:00:00-08:00"
-    },
-    {
-     "start": "2026-11-20T17:30:00-08:00",
-     "end": "2026-11-20T22:00:00-08:00"
-    },
-    {
-     "start": "2026-11-21T17:30:00-08:00",
-     "end": "2026-11-21T22:00:00-08:00"
-    },
-    {
-     "start": "2026-11-22T17:30:00-08:00",
-     "end": "2026-11-22T21:00:00-08:00"
-    },
     {
      "start": "2026-11-25T17:30:00-08:00",
      "end": "2026-11-25T21:00:00-08:00"
@@ -312,8 +292,8 @@
     "toddlers",
     "preschool"
    ],
-   "verified": "2026-11-16",
-   "sourceNote": "Weekends Dec 12-13, 19-20, 26-27, 2026, 12-7pm, $23 adult / $21 child, members $11.50 / $10.50, Fairyland for All $5 per person, member free day Sat Dec 19, activities, and 'Tickets go on sale November 1, 2026' (no time given) from the Fairyland Winter Events page. opensAt uses -07:00 because midnight Nov 1 falls before the 2am switch to standard time. No age range stated. Rechecked 2026-11-16 on fairyland.org/winter-fun: Dec 12-13, 19-20, 26-27, noon-7pm, $23/$21, members half, FFA $5, on sale Nov 1, members free Dec 19.",
+   "verified": "2026-11-23",
+   "sourceNote": "Weekends Dec 12-13, 19-20, 26-27, 2026, 12-7pm, $23 adult / $21 child, members $11.50 / $10.50, Fairyland for All $5 per person, member free day Sat Dec 19, activities, and 'Tickets go on sale November 1, 2026' (no time given) from the Fairyland Winter Events page. opensAt uses -07:00 because midnight Nov 1 falls before the 2am switch to standard time. No age range stated. Rechecked 2026-11-16 on fairyland.org/winter-fun: Dec 12-13, 19-20, 26-27, noon-7pm, $23/$21, members half, FFA $5, on sale Nov 1, members free Dec 19. Rechecked 2026-11-23: fairyland.org event-calendar page for Dec 20 confirms Dec 12-13, 19-20, 26-27, noon-7pm, $23/$21, members $11.50/$10.50, FL4A $5, puppet shows 2, 4 and 6pm, Black Santa daily. No sold-out notice.",
    "addedBy": "claude"
   },
   {
@@ -539,56 +519,6 @@
    "addedBy": "claude"
   },
   {
-   "id": "sf-bay-opl-main-toddler-storytime",
-   "city": "sf-bay",
-   "title": "Toddler Storytime",
-   "organizer": "Oakland Public Library",
-   "type": "Story time",
-   "venue": "Main Library Children's Room",
-   "address": "125 14th Street, Oakland, CA 94612",
-   "neighborhood": "Downtown Oakland",
-   "borough": "Oakland",
-   "lat": 37.8019,
-   "lng": -122.2654,
-   "ageMinMonths": 18,
-   "ageMaxMonths": 36,
-   "ageLabel": "Toddlers 18 months to 3 years",
-   "sessions": [
-    {
-     "start": "2026-11-09T10:30:00-08:00",
-     "end": "2026-11-09T11:00:00-08:00"
-    },
-    {
-     "start": "2026-11-16T10:30:00-08:00",
-     "end": "2026-11-16T11:00:00-08:00"
-    }
-   ],
-   "schedule": "Mondays, 10:30 to 11am",
-   "recurring": true,
-   "priceMin": 0,
-   "priceMax": 0,
-   "priceLabel": "Free",
-   "registration": {
-    "required": false,
-    "method": "Walk-in",
-    "opensAt": null,
-    "closesAt": null,
-    "status": "none",
-    "note": "Free. Head to the Children's Room at the Main Library."
-   },
-   "url": "https://oaklandlibrary.org/locations/xxj/",
-   "description": "A short storytime made for toddlers and their grown-ups in the Main Library's Children's Room.",
-   "tags": [
-    "free",
-    "toddlers",
-    "indoor",
-    "story-time"
-   ],
-   "verified": "2026-11-04",
-   "sourceNote": "Nov 9 and Nov 16, 10:30-11am Toddler Storytime listings and address from the OPL Main Library Children's Room page (no years on entries, but the page's holiday list names Wednesday Nov 11, 2026). Age range 18 months to 3 years from OPL's Play at the Library page. Registration requirement not stated, treated as drop-in. A Baby Bounce was listed for Wed Nov 4 only.",
-   "addedBy": "claude"
-  },
-  {
    "id": "sf-bay-sfpl-west-portal-storytime-babies",
    "city": "sf-bay",
    "title": "Storytime: For Babies",
@@ -604,14 +534,6 @@
    "ageMaxMonths": 15,
    "ageLabel": "Infants and their caregivers",
    "sessions": [
-    {
-     "start": "2026-11-18T10:30:00-08:00",
-     "end": "2026-11-18T11:00:00-08:00"
-    },
-    {
-     "start": "2026-11-18T11:30:00-08:00",
-     "end": "2026-11-18T12:00:00-08:00"
-    },
     {
      "start": "2026-11-25T10:30:00-08:00",
      "end": "2026-11-25T11:00:00-08:00"
@@ -714,13 +636,13 @@
     "indoor"
    ],
    "verified": "2026-11-04",
-   "sourceNote": "Saturday Dec 5, 2026, 10am-1pm, Live Oak Community Center address, 'Ages: 5 years and under', $10 resident / $12 non-resident per child, registration required via the city's online recreation catalog link, adult supervision rule and activities from the City of Berkeley event page. The page does not give a registration open date. Status 'open' reflects its live register link.",
+   "sourceNote": "Saturday Dec 5, 2026, 10am-1pm, Live Oak Community Center address, 'Ages: 5 years and under', $10 resident / $12 non-resident per child, registration required via the city's online recreation catalog link, adult supervision rule and activities from the City of Berkeley event page. The page does not give a registration open date. Status 'open' reflects its live register link. 2026-11-23: the 2026 event page could not be refetched (only the 2025 page was reachable), so details were not rechecked this week.",
    "addedBy": "claude"
   },
   {
    "recurring": true,
    "addedBy": "claude",
-   "verified": "2026-11-16",
+   "verified": "2026-11-23",
    "id": "sf-bay-fairyland-puppet-show-winter-2026",
    "city": "sf-bay",
    "title": "Puppet Show: Grandpa Bunny's Egg-Citing Day",
@@ -762,7 +684,7 @@
     "toddlers",
     "preschool"
    ],
-   "sourceNote": "Show title, run Dec 4, 2026-Jan 24, 2027 and 11am/2pm/4pm times every day the park is open, from fairyland.org/puppet-shows. Included-with-admission is based on Fairyland's general practice; the page does not state price. Ages approximate. Winter open days not fully confirmed (park calendar only read through Dec 5)."
+   "sourceNote": "Show title, run Dec 4, 2026-Jan 24, 2027 and 11am/2pm/4pm times every day the park is open, from fairyland.org/puppet-shows. Included-with-admission is based on Fairyland's general practice; the page does not state price. Ages approximate. Winter open days not fully confirmed (park calendar only read through Dec 5). Rechecked 2026-11-23: fairyland.org/puppet-shows still shows Grandpa Bunny's Egg-Citing Day, Dec 4 2026-Jan 24 2027, 11am/2pm/4pm every day the park is open. Price still not stated on that page."
   },
   {
    "recurring": true,
@@ -783,14 +705,6 @@
    "ageMaxMonths": 60,
    "ageLabel": "Toddlers and preschoolers",
    "sessions": [
-    {
-     "start": "2026-11-20T10:30:00-08:00",
-     "end": null
-    },
-    {
-     "start": "2026-11-20T15:00:00-08:00",
-     "end": null
-    },
     {
      "start": "2026-11-27T10:30:00-08:00",
      "end": null
@@ -825,7 +739,7 @@
   {
    "recurring": true,
    "addedBy": "claude",
-   "verified": "2026-11-16",
+   "verified": "2026-11-23",
    "id": "sf-bay-alameda-winter-tots-2027",
    "city": "sf-bay",
    "title": "Winter Tots Preschool Program",
@@ -882,7 +796,231 @@
     "class",
     "outdoor"
    ],
-   "sourceNote": "Winter 2027: Jan 4-Apr 9 (no class Jan 18, Feb 15-19), 9am-12pm, MWF or TTh at Godfrey (281 Beach Rd), McKinley (2165 Buena Vista Ave) or Woodstock (355 Cypress St) parks, ages 3-5, $1,112/$741 full pay, registration opens Dec 7, 2026 with fall priority, via Active Communities, from alamedaca.gov Winter Tots page. Opening time not posted. Activity description (circle time, crafts) is generic; McKinley lat/lng approximate."
+   "sourceNote": "Winter 2027: Jan 4-Apr 9 (no class Jan 18, Feb 15-19), 9am-12pm, MWF or TTh at Godfrey (281 Beach Rd), McKinley (2165 Buena Vista Ave) or Woodstock (355 Cypress St) parks, ages 3-5, $1,112/$741 full pay, registration opens Dec 7, 2026 with fall priority, via Active Communities, from alamedaca.gov Winter Tots page. Opening time not posted. Activity description (circle time, crafts) is generic; McKinley lat/lng approximate. Rechecked 2026-11-23: alamedaca.gov Winter Tots page unchanged: registration opens Dec 7, 2026, no time posted, Fall 2026 students get priority; Jan 4-Apr 9, 2027, no class Jan 18 and Feb 15-19; fees unchanged. Status kept upcoming, timeKnown false."
+  },
+  {
+   "id": "sf-bay-dickens-christmas-fair-2026",
+   "city": "sf-bay",
+   "title": "Great Dickens Christmas Fair",
+   "organizer": "Great Dickens Christmas Fair",
+   "type": "Holiday",
+   "venue": "Cow Palace",
+   "address": "2600 Geneva Avenue, Daly City, CA 94014",
+   "neighborhood": "Cow Palace",
+   "borough": "Daly City",
+   "lat": 37.7066,
+   "lng": -122.4196,
+   "ageMinMonths": 0,
+   "ageMaxMonths": 216,
+   "ageLabel": "All ages. Under 5 free",
+   "sessions": [
+    {
+     "start": "2026-11-27T10:00:00-08:00",
+     "end": "2026-11-27T18:00:00-08:00"
+    },
+    {
+     "start": "2026-11-28T10:00:00-08:00",
+     "end": "2026-11-28T18:00:00-08:00"
+    },
+    {
+     "start": "2026-11-29T10:00:00-08:00",
+     "end": "2026-11-29T18:00:00-08:00"
+    },
+    {
+     "start": "2026-12-05T10:00:00-08:00",
+     "end": "2026-12-05T18:00:00-08:00"
+    },
+    {
+     "start": "2026-12-06T10:00:00-08:00",
+     "end": "2026-12-06T18:00:00-08:00"
+    },
+    {
+     "start": "2026-12-12T10:00:00-08:00",
+     "end": "2026-12-12T18:00:00-08:00"
+    },
+    {
+     "start": "2026-12-13T10:00:00-08:00",
+     "end": "2026-12-13T18:00:00-08:00"
+    },
+    {
+     "start": "2026-12-19T10:00:00-08:00",
+     "end": "2026-12-19T18:00:00-08:00"
+    },
+    {
+     "start": "2026-12-20T10:00:00-08:00",
+     "end": "2026-12-20T18:00:00-08:00"
+    }
+   ],
+   "schedule": "Weekends through Dec 20, plus Fri Nov 27, 10am to 6pm",
+   "recurring": false,
+   "priceMin": 0,
+   "priceMax": 50,
+   "priceLabel": "Adults $50, kids 5 to 12 $30, under 5 free. Cheaper twilight entry after 3pm. Parking $20",
+   "registration": {
+    "required": true,
+    "method": "Tickets",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "open",
+    "note": "Buy tickets online ahead of time. Tickets are non-refundable but can be passed to someone else. Kids under 5 get in free."
+   },
+   "url": "https://dickensfair.com/tickets/",
+   "description": "The Cow Palace halls turn into a Victorian London Christmas, with costumed characters, music and holiday shops. There is a children's tour of the make-believe city.",
+   "tags": [
+    "holiday",
+    "indoor",
+    "weekend",
+    "all-ages",
+    "under-5-free"
+   ],
+   "verified": "2026-11-23",
+   "sourceNote": "2026 run (five weekends Nov 21-Dec 20 plus the Friday after Thanksgiving), 10am-6pm, twilight entry 3-6pm, prices (adult 13+ $50, youth 5-12 $30, under 5 free, adult twilight $35, child twilight $20), online-only non-refundable transferable tickets, $20 parking from dickensfair.com home and Tickets pages. \"Children's Tour of London\" and \"Family Fun\" named on the homepage without detail. Prices before fees. Sessions are the remaining fair days from Nov 27.",
+   "addedBy": "claude"
+  },
+  {
+   "id": "sf-bay-filoli-holidays-2026",
+   "city": "sf-bay",
+   "title": "Holidays at Filoli",
+   "organizer": "Filoli",
+   "type": "Sights",
+   "venue": "Filoli",
+   "address": "86 Cañada Road, Woodside, CA 94062",
+   "neighborhood": "Woodside",
+   "borough": "Woodside",
+   "lat": 37.4704,
+   "lng": -122.3108,
+   "ageMinMonths": 0,
+   "ageMaxMonths": 216,
+   "ageLabel": "All ages",
+   "sessions": [
+    {
+     "start": "2026-11-14T10:00:00-08:00",
+     "end": "2027-01-10T22:00:00-08:00"
+    }
+   ],
+   "schedule": "Nov 14 to Jan 10. Daytime 10am to 3:30pm. Holiday Lights 4 to 10pm (no lights on Dec 12)",
+   "recurring": false,
+   "priceMin": null,
+   "priceMax": null,
+   "priceLabel": "Paid admission. Members get daytime entry included",
+   "registration": {
+    "required": true,
+    "method": "Tickets",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "open",
+    "note": "Buy daytime or Holiday Lights tickets on the Filoli website. Members get daytime admission included."
+   },
+   "url": "https://filoli.org/?p=19741",
+   "description": "The historic house and gardens are dressed up for the holidays. By day, kids can find Thistlewyck, a tiny village with little residents at the Family Farm. In the evening, the gardens glow with lights.",
+   "tags": [
+    "holiday",
+    "outdoor",
+    "gardens",
+    "evening",
+    "all-ages"
+   ],
+   "verified": "2026-11-23",
+   "sourceNote": "Holidays at Filoli Nov 13 2026-Jan 10 2027; Holiday Daytime Nov 14-Jan 10, 10am-3:30pm; Holiday Lights 4-10pm, Nov 14-Dec 11 and Dec 13-Jan 10 (no Dec 12); Thistlewyck at the Family Farm included with daytime admission; member daytime admission, from filoli.org Thistlewyck and Holiday Lights pages. Prices, under-age free policy and timed-entry rules were not on those pages (tickets page not reachable), so prices are null. Lat/lng approximate.",
+   "addedBy": "claude",
+   "tips": [
+    "Go in the daytime with toddlers to see Thistlewyck at the Family Farm, which is included with daytime entry.",
+    "Holiday Lights runs 4 to 10pm, so an early slot works best for little ones.",
+    "There is no Holiday Lights evening on Dec 12."
+   ]
+  },
+  {
+   "id": "sf-bay-golden-gate-park-tree-lighting-2026",
+   "city": "sf-bay",
+   "title": "Golden Gate Park Holiday Tree Lighting",
+   "organizer": "City and County of San Francisco",
+   "type": "Holiday",
+   "venue": "McLaren Lodge, Golden Gate Park",
+   "address": "501 Stanyan Street, San Francisco, CA 94117",
+   "neighborhood": "Golden Gate Park",
+   "borough": "San Francisco",
+   "lat": 37.7717,
+   "lng": -122.4545,
+   "ageMinMonths": 0,
+   "ageMaxMonths": 216,
+   "ageLabel": "All ages",
+   "sessions": [
+    {
+     "start": "2026-12-03T16:00:00-08:00",
+     "end": "2026-12-03T20:00:00-08:00"
+    }
+   ],
+   "schedule": "Thu Dec 3, 4 to 8pm",
+   "recurring": false,
+   "priceMin": null,
+   "priceMax": null,
+   "priceLabel": "Rides and food are sold at the event",
+   "registration": {
+    "required": false,
+    "method": "Walk-in",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "none",
+    "note": "No sign-up. Head to McLaren Lodge at the east end of the park."
+   },
+   "url": "https://sf.gov/shopdineholidays",
+   "description": "The 97th yearly lighting of the holiday tree outside McLaren Lodge, with carnival rides and food. A festive early-evening outing for the whole family.",
+   "tags": [
+    "holiday",
+    "outdoor",
+    "evening",
+    "all-ages"
+   ],
+   "verified": "2026-11-23",
+   "sourceNote": "97th annual Golden Gate Park Holiday Tree Lighting, Thu Dec 3, 4-8pm, McLaren Lodge, carnival rides and food for sale, from sf.gov Shop and Dine holidays page (2026 dates; Dec 3 2026 is a Thursday). Admission cost not stated on the page; price left null. Address/lat-lng from general knowledge of McLaren Lodge.",
+   "addedBy": "claude"
+  },
+  {
+   "id": "sf-bay-civic-center-tree-lighting-2026",
+   "city": "sf-bay",
+   "title": "Civic Center Tree Lighting",
+   "organizer": "City and County of San Francisco",
+   "type": "Holiday",
+   "venue": "Civic Center Plaza",
+   "address": "Civic Center Plaza, San Francisco, CA 94102",
+   "neighborhood": "Civic Center",
+   "borough": "San Francisco",
+   "lat": 37.7794,
+   "lng": -122.4177,
+   "ageMinMonths": 0,
+   "ageMaxMonths": 216,
+   "ageLabel": "All ages",
+   "sessions": [
+    {
+     "start": "2026-12-02T16:00:00-08:00",
+     "end": "2026-12-02T19:00:00-08:00"
+    }
+   ],
+   "schedule": "Wed Dec 2, 4 to 7pm. Tree lights up around 5:30pm",
+   "recurring": false,
+   "priceMin": 0,
+   "priceMax": 0,
+   "priceLabel": "Free",
+   "registration": {
+    "required": false,
+    "method": "Walk-in",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "none",
+    "note": "Free, no ticket needed. You can RSVP online if you want a reminder."
+   },
+   "url": "https://sf.gov/shopdineholidays",
+   "description": "A free evening party in front of City Hall that ends with the big tree lighting up. Come early to get close.",
+   "tags": [
+    "free",
+    "holiday",
+    "outdoor",
+    "evening",
+    "all-ages"
+   ],
+   "verified": "2026-11-23",
+   "sourceNote": "Civic Center Tree Lighting, Wed Dec 2, event 4-7pm, lighting around 5:30pm, free, no ticket needed, RSVP for reminders, from sf.gov Shop and Dine holidays page (2026 dates; Dec 2 2026 is a Wednesday). Lat/lng approximate.",
+   "addedBy": "claude"
   }
  ]
 }

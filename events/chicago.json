@@ -1,7 +1,7 @@
 {
  "version": 1,
  "city": "chicago",
- "updatedAt": "2026-11-16T02:03:55+00:00",
+ "updatedAt": "2026-11-23T02:03:11+00:00",
  "events": [
   {
    "id": "chicago-lincoln-park-zoo-zoolights-free-mondays",
@@ -43,10 +43,10 @@
    "registration": {
     "required": true,
     "method": "Free RSVP",
-    "opensAt": "2026-11-16T11:00:00-06:00",
+    "opensAt": "2026-11-23T11:00:00-06:00",
     "closesAt": null,
     "status": "upcoming",
-    "note": "Free Monday tickets are released one week ahead at 11am CT. Tickets for Nov 23 drop Mon Nov 16. Every person in the group needs a ticket. Dec 21 and Dec 28 are not free nights."
+    "note": "Free tickets for each Monday are released one week ahead at 11am CT. Nov 30 tickets drop Mon Nov 23, Dec 7 tickets drop Nov 30, and Dec 14 tickets drop Dec 7. Every person in the group needs a ticket. Dec 21 and Dec 28 are not free nights."
    },
    "url": "https://www.lpzoo.org/event/zoolights/",
    "description": "Lincoln Park Zoo glows with holiday light displays every evening of the season. On most Mondays, entry is free with a reservation.",
@@ -57,8 +57,8 @@
     "evening",
     "all-ages"
    ],
-   "verified": "2026-11-16",
-   "sourceNote": "lpzoo.org ZooLights page: season Nov 20, 2026 to Jan 3, 2027, 4:30-9pm with last entry 8pm. Closed Nov 26, Dec 1, 8, 15, 24, 25. Free with required reservation on Mondays except Dec 21 and 28. 'Tickets for Free Admission Mondays will be released one week in advance at 11 a.m. CT.' Every individual including children must have a ticket. Other nights: fixed-date tickets $7-$12 in advance, $20 day-of or flexible. Monday session dates derived from the season dates and listed exceptions. opensAt is the release for the Nov 23 night (Nov 30 releases Nov 23, and so on). Address is the zoo's administrative address from the Hours & Location page. Rechecked 2026-11-16 on lpzoo.org ZooLights page: same season, closures, free Mondays Nov 23, Nov 30, Dec 7, Dec 14 (not Dec 21, 28) and the one-week-ahead 11am CT release. Kept as upcoming because the Nov 23 release is 11am today.",
+   "verified": "2026-11-23",
+   "sourceNote": "lpzoo.org ZooLights page: season Nov 20, 2026 to Jan 3, 2027, 4:30-9pm with last entry 8pm. Closed Nov 26, Dec 1, 8, 15, 24, 25. Free with required reservation on Mondays except Dec 21 and 28. 'Tickets for Free Admission Mondays will be released one week in advance at 11 a.m. CT.' Every individual including children must have a ticket. Other nights: fixed-date tickets $7-$12 in advance, $20 day-of or flexible. Monday session dates derived from the season dates and listed exceptions. opensAt is the release for the Nov 23 night (Nov 30 releases Nov 23, and so on). Address is the zoo's administrative address from the Hours & Location page. Rechecked 2026-11-16 on lpzoo.org ZooLights page: same season, closures, free Mondays Nov 23, Nov 30, Dec 7, Dec 14 (not Dec 21, 28) and the one-week-ahead 11am CT release. Kept as upcoming because the Nov 23 release is 11am today. 2026-11-23 refresh: lpzoo.org ZooLights page still lists free Mondays Nov 23, Nov 30, Dec 7, Dec 14 (none Dec 21/28), tickets released one week in advance at 11am CT, reservation required; season Nov 20-Jan 3, 4:30-9pm, last entry 8pm. opensAt moved to the next release (Mon Nov 23 11am for the Nov 30 night). Availability of the Nov 23 night not shown.",
    "addedBy": "claude",
    "city": "chicago"
   },
@@ -104,8 +104,8 @@
     "evening",
     "all-ages"
    ],
-   "verified": "2026-11-16",
-   "sourceNote": "Date (Tuesday, November 24, ticket link carries date=2026-11-24), 4:30-9pm, $7, ticket required for all guests and the light and music changes confirmed on the lpzoo.org event page and the main ZooLights page. No age rule is given. Status 'open' is based on the live ticket link on the event page. Rechecked 2026-11-16: main ZooLights page still lists the Tue Nov 24 sensory-friendly night as a ticketed event with static or slowed lights and softer music; no sold-out notice.",
+   "verified": "2026-11-23",
+   "sourceNote": "Date (Tuesday, November 24, ticket link carries date=2026-11-24), 4:30-9pm, $7, ticket required for all guests and the light and music changes confirmed on the lpzoo.org event page and the main ZooLights page. No age rule is given. Status 'open' is based on the live ticket link on the event page. Rechecked 2026-11-16: main ZooLights page still lists the Tue Nov 24 sensory-friendly night as a ticketed event with static or slowed lights and softer music; no sold-out notice. Rechecked 2026-11-23 on the main ZooLights page: still listed Tue Nov 24, 4:30-9pm, static/off blinking lights, low music; no sold-out notice.",
    "addedBy": "claude",
    "city": "chicago"
   },
@@ -210,8 +210,8 @@
     "enrollment",
     "winter"
    ],
-   "verified": "2026-11-16",
-   "sourceNote": "chicagoparkdistrict.com Programs 101 table: Winter 2027 programs posted online Mon 11/30/26. Online registration Mon 12/7/26 at 9am (parks west of California Ave and all virtual programs), Tue 12/8/26 at 9am (parks east of California Ave), Tue 12/8/26 at noon (Gymnastics Center). In-person registration 12/12/26 or 12/14/26, varies by park. Winter runs 1/4/27-3/14/27. Spring 2027: posted 2/22/27, online registration 3/1/27 (west) and 3/2/27 (east), no time given, programs 3/29/27-6/6/27. Wish lists open two weeks before the first online day. The page names no specific tot programs or ages, so ages 0-216 reflect the whole catalog. Lat/lng is city center. opensAt is the earlier (west zone) opening. Rechecked 2026-11-16 on Programs 101: Winter 2027 dates unchanged (view 11/30, online 12/7 9am west, 12/8 9am east, 12/8 noon gymnastics, in person 12/12 or 12/14, programs 1/4-3/14/27).",
+   "verified": "2026-11-23",
+   "sourceNote": "chicagoparkdistrict.com Programs 101 table: Winter 2027 programs posted online Mon 11/30/26. Online registration Mon 12/7/26 at 9am (parks west of California Ave and all virtual programs), Tue 12/8/26 at 9am (parks east of California Ave), Tue 12/8/26 at noon (Gymnastics Center). In-person registration 12/12/26 or 12/14/26, varies by park. Winter runs 1/4/27-3/14/27. Spring 2027: posted 2/22/27, online registration 3/1/27 (west) and 3/2/27 (east), no time given, programs 3/29/27-6/6/27. Wish lists open two weeks before the first online day. The page names no specific tot programs or ages, so ages 0-216 reflect the whole catalog. Lat/lng is city center. opensAt is the earlier (west zone) opening. Rechecked 2026-11-16 on Programs 101: Winter 2027 dates unchanged (view 11/30, online 12/7 9am west, 12/8 9am east, 12/8 noon gymnastics, in person 12/12 or 12/14, programs 1/4-3/14/27). Rechecked 2026-11-23 on chicagoparkdistrict.com/programs-101: Winter 2027 online registration Mon 12/7/26 9am (west of California Ave and virtual), Tue 12/8/26 9am (east of California), Tue 12/8 noon (gymnastics); in-person 12/12 or 12/14 by park; programs viewable 11/30/26; session 1/4/27-3/14/27. opensAt unchanged.",
    "addedBy": "claude",
    "city": "chicago"
   },
@@ -265,8 +265,8 @@
     "stroller-friendly",
     "sensory-friendly"
    ],
-   "verified": "2026-11-04",
-   "sourceNote": "Season Nov 13, 2026 to Jan 3, 2027 from the chicagobotanic.org press release. Lightscape FAQ: most evenings 4:30-10:30pm (last entry 8:45pm), select dates 4:30-9:30pm (last entry 7:45pm), 15-minute entry windows, children 2 and younger free, strollers allowed except 21+ nights, about 1.3 miles and 45-75 minutes, Sensory Night Dec 2 (social story and free sensory backpacks), Family Nights Dec 9 and Dec 16, Saturdays and holiday dates in high demand, $3 fee on paid nonmember tickets. The press release describes Jingle Jam Family Nights with Santa. No exact prices or on-sale dates are published. Session ends omitted because closing time varies by date. Sessions list opening night plus the sensory and family nights only.",
+   "verified": "2026-11-23",
+   "sourceNote": "Season Nov 13, 2026 to Jan 3, 2027 from the chicagobotanic.org press release. Lightscape FAQ: most evenings 4:30-10:30pm (last entry 8:45pm), select dates 4:30-9:30pm (last entry 7:45pm), 15-minute entry windows, children 2 and younger free, strollers allowed except 21+ nights, about 1.3 miles and 45-75 minutes, Sensory Night Dec 2 (social story and free sensory backpacks), Family Nights Dec 9 and Dec 16, Saturdays and holiday dates in high demand, $3 fee on paid nonmember tickets. The press release describes Jingle Jam Family Nights with Santa. No exact prices or on-sale dates are published. Session ends omitted because closing time varies by date. Sessions list opening night plus the sensory and family nights only. Rechecked 2026-11-23 on chicagobotanic.org/lightscape: Sensory Friendly night Dec 2, Jingle Jam family nights Dec 9 and 16, prices vary with many dates under $30; no sold-out notes.",
    "addedBy": "claude",
    "city": "chicago"
   },
@@ -362,55 +362,6 @@
    "city": "chicago"
   },
   {
-   "id": "chicago-morton-arboretum-illumination",
-   "title": "Illumination",
-   "organizer": "The Morton Arboretum",
-   "type": "Holiday",
-   "venue": "The Morton Arboretum",
-   "address": "4100 Illinois Route 53, Lisle, IL 60532",
-   "neighborhood": "Lisle",
-   "borough": "Lisle",
-   "lat": 41.8164,
-   "lng": -88.069,
-   "ageMinMonths": 0,
-   "ageMaxMonths": 216,
-   "ageLabel": "All ages",
-   "sessions": [
-    {
-     "start": "2026-11-14T16:30:00-06:00"
-    },
-    {
-     "start": "2026-11-17T16:30:00-06:00"
-    }
-   ],
-   "schedule": "Evenings from 4:30pm, Nov 14 to Jan 2. Sensory Night Tue Nov 17",
-   "recurring": false,
-   "priceMin": 17.6,
-   "priceMax": null,
-   "priceLabel": "Adults from $22, members from $17.60. Prices vary by date",
-   "registration": {
-    "required": true,
-    "method": "Tickets",
-    "opensAt": null,
-    "closesAt": null,
-    "status": "open",
-    "note": "Timed tickets are on sale now, and popular dates and times sell out. The entry time is printed on each ticket. The Pine Whistle Railroad needs a separate ticket."
-   },
-   "url": "https://mortonarb.org/explore/activities/exhibitions/illumination/",
-   "description": "A one-mile paved trail of light displays among the trees, easy to roll with a stroller. Sensory Night has static lights, quieter music and fewer people.",
-   "tags": [
-    "holiday",
-    "outdoor",
-    "evening",
-    "stroller-friendly",
-    "sensory-friendly"
-   ],
-   "verified": "2026-11-04",
-   "sourceNote": "mortonarb.org Illumination page: Sat Nov 14, 2026 through Sat Jan 2, 2027, opens each evening at 4:30pm, one-mile ADA paved path walkable and rollable for strollers, tickets sold while a date and time is not sold out, Sensory Night Tuesday Nov 17. Press release: adult tickets from $17.60 members and $22 nonmembers, member on-sale Oct 1 at 9am CT, public on-sale Oct 15 at 9am CT, Sensory Night is limited-capacity with static lights and lower-volume music. A free-under-age rule is stated only for the Pine Whistle Railroad add-on ($7 members, $9 public, 3 and younger free), so no child price is listed here. Closing time not stated, so session ends omitted.",
-   "addedBy": "claude",
-   "city": "chicago"
-  },
-  {
    "id": "chicago-childrens-theatre-beatrix-potter-holiday-party",
    "title": "The Beatrix Potter Holiday Party",
    "organizer": "Chicago Children's Theatre",
@@ -496,8 +447,8 @@
     "preschool",
     "indoor"
    ],
-   "verified": "2026-11-16",
-   "sourceNote": "chicagochildrenstheatre.org event page: runs Dec 5-Dec 27, 2026, public shows Saturdays and Sundays at 9:30am and 11:30am (school shows Wed-Fri), Pritzker Family Studio Theatre at 100 S. Racine, ideal for ages up to 8, 75 minutes (subject to change), lap seats $13 plus fees for 18 months and under by phone or at the box office day-of. Stories: Jeremy Fisher, The Tailor of Gloucester, Mrs. Tittlemouse, Peter Rabbit. Full ticket prices and on-sale date not shown. Status 'open' based on the live 'Pick your show' link. Sessions list the first 12 public shows (Dec 26-27 also fall in the run). Rechecked 2026-11-16 on chicagochildrenstheatre.org 2026 event page: opens Dec 5, runs to Dec 27, 2026, Sat and Sun 9:30 and 11:30am, lap seats $13 plus fees, 75 minutes. No sold-out shows noted.",
+   "verified": "2026-11-23",
+   "sourceNote": "chicagochildrenstheatre.org event page: runs Dec 5-Dec 27, 2026, public shows Saturdays and Sundays at 9:30am and 11:30am (school shows Wed-Fri), Pritzker Family Studio Theatre at 100 S. Racine, ideal for ages up to 8, 75 minutes (subject to change), lap seats $13 plus fees for 18 months and under by phone or at the box office day-of. Stories: Jeremy Fisher, The Tailor of Gloucester, Mrs. Tittlemouse, Peter Rabbit. Full ticket prices and on-sale date not shown. Status 'open' based on the live 'Pick your show' link. Sessions list the first 12 public shows (Dec 26-27 also fall in the run). Rechecked 2026-11-16 on chicagochildrenstheatre.org 2026 event page: opens Dec 5, runs to Dec 27, 2026, Sat and Sun 9:30 and 11:30am, lap seats $13 plus fees, 75 minutes. No sold-out shows noted. Rechecked 2026-11-23 on chicagochildrenstheatre.org: Dec 5-27, Sat/Sun 9:30 and 11:30am, 75 min, lap seats 18 months and under $13 by phone or box office, 100 S. Racine. No sold-out notes on the page.",
    "addedBy": "claude",
    "city": "chicago"
   },
@@ -648,59 +599,6 @@
    "addedBy": "claude",
    "verified": "2026-11-16",
    "city": "chicago",
-   "id": "chicago-mag-mile-lights-festival",
-   "title": "Magnificent Mile Lights Festival and Parade",
-   "organizer": "The Magnificent Mile Association",
-   "type": "Sights",
-   "venue": "Pioneer Court and North Michigan Avenue",
-   "address": "401 N. Michigan Ave., Chicago, IL 60611",
-   "neighborhood": "Streeterville",
-   "borough": "Chicago",
-   "lat": 41.8897,
-   "lng": -87.6243,
-   "ageMinMonths": 0,
-   "ageMaxMonths": 216,
-   "ageLabel": "All ages",
-   "sessions": [
-    {
-     "start": "2026-11-21T11:00:00-06:00",
-     "end": "2026-11-21T19:00:00-06:00"
-    }
-   ],
-   "schedule": "Sat Nov 21. Family activities 11am to 4pm at Pioneer Court. Parade at 5:30pm, then fireworks over the river",
-   "priceMin": 0,
-   "priceMax": 0,
-   "priceLabel": "Free",
-   "registration": {
-    "required": false,
-    "method": "Walk-in",
-    "opensAt": null,
-    "closesAt": null,
-    "status": "none",
-    "note": null
-   },
-   "url": "https://www.themagnificentmile.com/lights-festival",
-   "description": "Michigan Avenue kicks off the season with a daytime family stage, then an evening parade with Mickey and Minnie leading the way. Lights switch on block by block as the parade passes, and fireworks finish the night over the river.",
-   "tips": [
-    "Stake out a curb spot near the river end by 4:30pm for the parade and fireworks together.",
-    "Streets start closing around 3pm, so take the CTA rather than drive.",
-    "A carrier is easier than a stroller in the parade crowd. Dress warm for standing."
-   ],
-   "tags": [
-    "holiday",
-    "free",
-    "parade",
-    "outdoor",
-    "evening"
-   ],
-   "sourceNote": "themagnificentmile.com/lights-festival (fetched 2026-11-16): 35th annual festival Saturday Nov 21; Lights Festival Lane at Pioneer Court 11am-4pm with free entertainment and family activities; parade steps off 5:30pm from Oak St and Michigan Ave heading south, grand marshals Mickey and Minnie; fireworks over the river at Michigan Ave after the parade; street closures from as early as 3pm; TV broadcast Sun Nov 22 6-7pm ABC 7. Page also has a stale 2025 sweepstakes block mentioning Nov 22. Cost not stated on the page; free is the long-standing public-street format. Session end 7pm is approximate (after fireworks). Address is Pioneer Court."
-  },
-  {
-   "recurring": false,
-   "anytime": false,
-   "addedBy": "claude",
-   "verified": "2026-11-16",
-   "city": "chicago",
    "id": "chicago-navy-pier-winter-wonderfest",
    "title": "Winter WonderFest at Navy Pier",
    "organizer": "Navy Pier",
@@ -800,6 +698,222 @@
     "rainy-day"
    ],
    "sourceNote": "garfieldconservatory.org flower shows page (fetched 2026-11-16): '2026-2027 Winter Flower Show will be on display November 25, 2026 through January 3, 2027', show name and details 'to come', included with general admission. Visit page: Chicago residents free with proof of address; non-residents adults $10, seniors $5, children 7-17 $5 (children under 7 implied free since no price is listed); ticketed timed entry, advance reservations strongly recommended, walk-ins if capacity allows; hours Wed 10am-8pm, Thu-Sun 10am-5pm, closed Mon-Tue, holiday hours may differ; Green Line Conservatory stop; free lot; strollers allowed. Method set to Free RSVP since reservation is free for residents."
+  },
+  {
+   "id": "chicago-morton-arboretum-illumination",
+   "title": "Illumination",
+   "organizer": "The Morton Arboretum",
+   "type": "Sights",
+   "venue": "The Morton Arboretum",
+   "address": "4100 Illinois Route 53, Lisle, IL 60532",
+   "neighborhood": "Lisle",
+   "borough": "Lisle",
+   "lat": 41.8164,
+   "lng": -88.069,
+   "ageMinMonths": 0,
+   "ageMaxMonths": 216,
+   "ageLabel": "All ages",
+   "sessions": [
+    {
+     "start": "2026-11-14T16:30:00-06:00",
+     "end": "2027-01-02T21:30:00-06:00"
+    }
+   ],
+   "schedule": "Nightly Nov 14 to Jan 2, with timed entry starting at 4:30pm",
+   "priceMin": 17.6,
+   "priceMax": null,
+   "priceLabel": "Adults from $22, members from $17.60. Prices vary by date",
+   "registration": {
+    "required": true,
+    "method": "Tickets",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "open",
+    "note": "Buy a timed ticket online for a set date and entry time. Arrive within 30 minutes of the time on your ticket. Popular nights sell out, and earlier purchases cost less. The Pine Whistle Railroad needs a separate ticket."
+   },
+   "url": "https://mortonarb.org/explore/activities/exhibitions/illumination/",
+   "description": "A one-mile paved loop of light displays set among the Arboretum's trees, with music and glowing tunnels. The path is easy to push a stroller on.",
+   "tags": [
+    "holiday",
+    "outdoor",
+    "evening",
+    "stroller-friendly",
+    "lights"
+   ],
+   "verified": "2026-11-23",
+   "sourceNote": "Re-added 2026-11-23 as one session (prune dropped it because sessions were single start dates). mortonarb.org Illumination page: Sat Nov 14, 2026 through Sat Jan 2, 2027, trail opens 4:30pm, enter within 30 minutes after ticket time, one-mile paved path rollable for strollers, prices vary by date and time and buying earlier is cheaper, Pine Whistle Railroad add-on $9/$7 members, 3 and younger free. Press release: adults from $17.60 members, $22 nonmembers. No child price or closing time published; session end 9:30pm is approximate (concessions close 9pm, Sensory Night ran to 9:30pm). Weather closures possible.",
+   "addedBy": "claude",
+   "city": "chicago",
+   "tips": [
+    "Weeknights and the first entry times are usually calmer than weekends close to Christmas.",
+    "Bring the stroller. The whole trail is paved and smooth.",
+    "Dress warm. You walk outside for about an hour, so a blanket or bunting helps for babies.",
+    "Book the train ride add-on at the same time. Kids 3 and under ride it free."
+   ],
+   "recurring": false,
+   "anytime": false
+  },
+  {
+   "organizer": "Chicago Children's Museum",
+   "venue": "Chicago Children's Museum at Navy Pier",
+   "address": "700 E. Grand Ave., Chicago, IL 60611",
+   "neighborhood": "Streeterville",
+   "borough": "Chicago",
+   "lat": 41.8917,
+   "lng": -87.6086,
+   "url": "https://www.chicagochildrensmuseum.org/",
+   "addedBy": "claude",
+   "verified": "2026-11-23",
+   "city": "chicago",
+   "anytime": false,
+   "id": "chicago-childrens-museum-thanksgiving-week-of-play",
+   "title": "Thanksgiving Week of Play",
+   "type": "Play",
+   "ageMinMonths": 0,
+   "ageMaxMonths": 120,
+   "ageLabel": "Best for babies to age 10. Kids under 1 get in free",
+   "sessions": [
+    {
+     "start": "2026-11-23T10:00:00-06:00",
+     "end": "2026-11-23T17:00:00-06:00"
+    },
+    {
+     "start": "2026-11-24T10:00:00-06:00",
+     "end": "2026-11-24T17:00:00-06:00"
+    },
+    {
+     "start": "2026-11-25T10:00:00-06:00",
+     "end": "2026-11-25T17:00:00-06:00"
+    },
+    {
+     "start": "2026-11-27T10:00:00-06:00",
+     "end": "2026-11-27T17:00:00-06:00"
+    },
+    {
+     "start": "2026-11-28T10:00:00-06:00",
+     "end": "2026-11-28T17:00:00-06:00"
+    },
+    {
+     "start": "2026-11-29T10:00:00-06:00",
+     "end": "2026-11-29T17:00:00-06:00"
+    }
+   ],
+   "schedule": "Nov 23 to 29, 10am to 5pm. Closed Thanksgiving Day",
+   "recurring": false,
+   "priceMin": 21,
+   "priceMax": 25,
+   "priceLabel": "$21 for Illinois residents, $25 for others. Under 1 free",
+   "registration": {
+    "required": true,
+    "method": "Tickets",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "open",
+    "note": "Buy timed tickets online ahead, since holiday week is busy. Last entry is an hour before closing. Each group needs at least one adult. Bring proof of Illinois address for the resident price."
+   },
+   "description": "The museum stays open all day during Thanksgiving week, including the usually closed Tuesday. Kids can climb, build and splash, with a fall forest activity added for the week.",
+   "tags": [
+    "indoor",
+    "holiday-week",
+    "toddlers",
+    "museum"
+   ],
+   "sourceNote": "chicagochildrensmuseum.org home and hours-tickets-and-faq pages (2026-11-23): Thanksgiving Week of Play Nov 23-29, 10am-5pm, closed Nov 26; admission $21 IL residents with proof, $25 non-residents, under 1 free; final admission 60 min before close; one adult and one child required. Navy Pier location page mentions a Fantastical Fall Forest activity. The hours page lists 10-5 explicitly only for 11/23-11/25; Nov 27-29 are Fri-Sun, which are 10-5 regular hours anyway."
+  },
+  {
+   "organizer": "Chicago Children's Museum",
+   "venue": "Chicago Children's Museum at Navy Pier",
+   "address": "700 E. Grand Ave., Chicago, IL 60611",
+   "neighborhood": "Streeterville",
+   "borough": "Chicago",
+   "lat": 41.8917,
+   "lng": -87.6086,
+   "url": "https://www.chicagochildrensmuseum.org/play-for-all",
+   "addedBy": "claude",
+   "verified": "2026-11-23",
+   "city": "chicago",
+   "anytime": false,
+   "id": "chicago-childrens-museum-play-for-all-december",
+   "title": "Play For All Morning",
+   "type": "Play",
+   "ageMinMonths": 0,
+   "ageMaxMonths": 120,
+   "ageLabel": "For children with disabilities and their families",
+   "sessions": [
+    {
+     "start": "2026-12-06T10:00:00-06:00",
+     "end": "2026-12-06T17:00:00-06:00"
+    }
+   ],
+   "schedule": "Sun Dec 6. Quiet early hour 10 to 11am, then open to everyone until 5pm",
+   "recurring": false,
+   "priceMin": 0,
+   "priceMax": 0,
+   "priceLabel": "Free for the first 250 registered families",
+   "registration": {
+    "required": true,
+    "method": "Free RSVP",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "open",
+    "note": "Register ahead on the museum's Play For All page to get free entry. Only the first 250 families who register get in free."
+   },
+   "description": "The museum opens an hour early just for kids with disabilities and their families, so they can explore before the crowds arrive. Exhibits and programs are set up to be inclusive and multisensory.",
+   "tags": [
+    "free",
+    "sensory-friendly",
+    "inclusive",
+    "indoor",
+    "museum"
+   ],
+   "sourceNote": "chicagochildrensmuseum.org/play-for-all (2026-11-23): Sunday Dec 6, 2026 listed; opens 10am for Play For All guests and members, 11am for the public; Sunday hours 10-5; first 250 children and families with disabilities who register get free admission; pre-registration required. No age range stated. Registration assumed open (live Register link)."
+  },
+  {
+   "id": "chicago-ypt-pigeon-holiday-extravaganza",
+   "title": "The Pigeon Gets a Big Time Holiday Extravaganza",
+   "organizer": "Young People's Theatre of Chicago",
+   "type": "Theater",
+   "venue": "Greenhouse Theater Center",
+   "address": "2257 N. Lincoln Ave., Chicago, IL 60614",
+   "neighborhood": "Lincoln Park",
+   "borough": "Chicago",
+   "lat": 41.9227,
+   "lng": -87.6466,
+   "ageMinMonths": 36,
+   "ageMaxMonths": 144,
+   "ageLabel": "Best for ages 3 and up",
+   "sessions": [
+    {
+     "start": "2026-11-21T11:00:00-06:00",
+     "end": "2026-12-20T12:00:00-06:00"
+    }
+   ],
+   "schedule": "Runs through Sun Dec 20. Pick a date and showtime when you buy. About 60 minutes",
+   "recurring": false,
+   "anytime": false,
+   "priceMin": 22.95,
+   "priceMax": 38.95,
+   "priceLabel": "Kids 12 and under from $22.95, adults from $32.95",
+   "registration": {
+    "required": true,
+    "method": "Tickets",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "open",
+    "note": "Buy tickets through the theatre's site or the Greenhouse box office. Peak showtimes cost a few dollars more than Super-Saver ones."
+   },
+   "url": "https://yptchi.org/pigeon-holiday-extravaganza",
+   "description": "Mo Willems' bossy Pigeon stars in a silly holiday stage show. It is an hour long, which suits preschoolers.",
+   "tags": [
+    "theater",
+    "holiday",
+    "indoor",
+    "preschool"
+   ],
+   "verified": "2026-11-23",
+   "addedBy": "claude",
+   "city": "chicago",
+   "sourceNote": "yptchi.org/pigeon-holiday-extravaganza and /buy-tickets-1 (2026-11-23): run Nov 21-Dec 20, 2026, best for 3+, 60 min, Peak $38.95 adult / $26.95 child 12 and under, Super-Saver $32.95 / $22.95, venue Greenhouse Theater Center 2257 N. Lincoln. Organizer page gives no showtimes; Choose Chicago lists Sat/Sun 11am, so entered as one span session. Box office 773-404-7336."
   }
  ]
 }

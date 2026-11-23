@@ -1,7 +1,7 @@
 {
  "version": 1,
  "city": "dc",
- "updatedAt": "2026-11-16T02:03:55+00:00",
+ "updatedAt": "2026-11-23T02:03:11+00:00",
  "events": [
   {
    "id": "dc-national-zoo-zoolights",
@@ -206,52 +206,6 @@
    "city": "dc"
   },
   {
-   "id": "dc-dcpl-chevy-chase-baby-lap-time",
-   "title": "Baby Lap Time",
-   "organizer": "DC Public Library",
-   "type": "Story time",
-   "venue": "Chevy Chase Neighborhood Library",
-   "address": "5625 Connecticut Ave NW, Washington, DC 20015",
-   "neighborhood": "Chevy Chase",
-   "borough": "Washington",
-   "lat": 38.9653,
-   "lng": -77.0764,
-   "ageMinMonths": 0,
-   "ageMaxMonths": 12,
-   "ageLabel": "Babies with a grown-up",
-   "sessions": [
-    {
-     "start": "2026-11-16T10:00:00-05:00",
-     "end": "2026-11-16T10:30:00-05:00"
-    }
-   ],
-   "schedule": "Mondays, 10-10:30am",
-   "recurring": true,
-   "priceMin": 0,
-   "priceMax": 0,
-   "priceLabel": "Free",
-   "registration": {
-    "required": false,
-    "method": "Walk-in",
-    "opensAt": null,
-    "closesAt": null,
-    "status": "none",
-    "note": "Free. Arrive a few minutes early to get settled before songs start."
-   },
-   "url": "https://dclibrary.libnet.info/event/17314949",
-   "description": "A Monday morning lap-time for babies and caregivers near the Maryland line. Expect songs, rhymes and gentle bounces.",
-   "tags": [
-    "free",
-    "babies",
-    "indoor",
-    "library"
-   ],
-   "verified": "2026-11-16",
-   "sourceNote": "DCPL sidebar on event pages 7466471 and 13133889 lists 'Baby Lap Time' at Chevy Chase Neighborhood Library on Mon Nov 9 and Mon Nov 16, 10-10:30am. No subtitle or age shown for this branch, so the 0-12 month range follows DCPL's pre-walker Baby Lap Time description. Walk-in is assumed. Street address and coordinates are from general knowledge. Rechecked 2026-11-16: DCPL sidebar lists Mon Nov 16, 10-10:30am (event 17314949), not cancelled. Later dates not yet visible.",
-   "addedBy": "claude",
-   "city": "dc"
-  },
-  {
    "id": "dc-national-childrens-museum",
    "title": "National Children's Museum",
    "organizer": "National Children's Museum",
@@ -382,310 +336,10 @@
     "indoor",
     "preschool"
    ],
-   "verified": "2026-11-04",
-   "sourceNote": "Smithsonian Associates Discovery Theater listing (smithsonianassociates.org/ticketing/programs/discovery-theater) shows Little Red & Gingerbread on Wed Dec 9, 2026, 10-10:45am, ages 3 to 7, In-Person Discovery Theater, page 1 of 6 only, so later dates were not seen. discoverytheater.org says the 2026-27 season is on sale. Ripley Center venue and the everyone-needs-a-ticket rule come from other Smithsonian Associates Discovery Theater show pages. No 2026-27 prices seen.",
+   "verified": "2026-11-23",
+   "sourceNote": "Smithsonian Associates Discovery Theater listing (smithsonianassociates.org/ticketing/programs/discovery-theater) shows Little Red & Gingerbread on Wed Dec 9, 2026, 10-10:45am, ages 3 to 7, In-Person Discovery Theater, page 1 of 6 only, so later dates were not seen. discoverytheater.org says the 2026-27 season is on sale. Ripley Center venue and the everyone-needs-a-ticket rule come from other Smithsonian Associates Discovery Theater show pages. No 2026-27 prices seen. Rechecked 2026-11-23 on the smithsonianassociates.org Discovery Theater listing: Wed Dec 9, 10-10:45am, ages 3-7, code DT16091, no sold-out mark.",
    "addedBy": "claude",
    "city": "dc"
-  },
-  {
-   "id": "dc-dcpl-georgetown-baby-toddler-story-time",
-   "city": "dc",
-   "title": "Baby & Toddler Story Time (sign-up)",
-   "organizer": "DC Public Library",
-   "type": "Story time",
-   "venue": "Georgetown Neighborhood Library",
-   "address": "3260 R St NW, Washington, DC 20007",
-   "neighborhood": "Georgetown",
-   "borough": "Washington",
-   "lat": 38.9137,
-   "lng": -77.066,
-   "ageMinMonths": 0,
-   "ageMaxMonths": 24,
-   "ageLabel": "Babies and toddlers up to 2",
-   "sessions": [
-    {
-     "start": "2026-11-18T10:00:00-05:00",
-     "end": "2026-11-18T10:30:00-05:00"
-    },
-    {
-     "start": "2026-11-18T11:00:00-05:00",
-     "end": "2026-11-18T11:30:00-05:00"
-    }
-   ],
-   "schedule": "Wednesdays at 10am and 11am",
-   "recurring": true,
-   "anytime": false,
-   "priceMin": 0,
-   "priceMax": 0,
-   "priceLabel": "Free",
-   "registration": {
-    "required": true,
-    "method": "Free RSVP",
-    "opensAt": "2026-11-16T09:00:00-05:00",
-    "closesAt": null,
-    "status": "open",
-    "note": "Register online on the Georgetown branch page. Sign-up opens Monday at 9am for that Wednesday. One name per family, one session per day, no walk-ins or waitlist."
-   },
-   "url": "https://dclibrary.libnet.info/event/17285993",
-   "description": "Songs, rhymes and short books for babies and young toddlers with their grown-ups. Spots are limited, so it stays small and calm.",
-   "tags": [
-    "free",
-    "babies",
-    "toddlers",
-    "indoor",
-    "library",
-    "registration"
-   ],
-   "verified": "2026-11-16",
-   "sourceNote": "DCPL event-page sidebar (seen on dclibrary.libnet.info/event/15279221, read 2026-11-16) lists Georgetown Baby & Toddler Story Time Wed Nov 18 at 10-10:30am (17285993) and 11-11:30am (17285992), pre-registration only, no walk-ins, registration opens Mon Nov 16 9:00am. Rules (register online at dclibrary.org/georgetown two days ahead, one name per group, no waitlist, one session per day, ages 0-2) from the branch's Jan 2026 event page 15395918. Address from general knowledge. Whether the Nov 18 slots are already full is not known.",
-   "addedBy": "claude"
-  },
-  {
-   "id": "dc-dcpl-northeast-baby-toddler-story-time",
-   "city": "dc",
-   "title": "Baby & Toddler Story Time",
-   "organizer": "DC Public Library",
-   "type": "Story time",
-   "venue": "Northeast Neighborhood Library",
-   "address": "330 7th St NE, Washington, DC 20002",
-   "neighborhood": "Capitol Hill",
-   "borough": "Washington",
-   "lat": 38.8946,
-   "lng": -76.9963,
-   "ageMinMonths": 0,
-   "ageMaxMonths": 36,
-   "ageLabel": "Birth to 3 with a grown-up",
-   "sessions": [
-    {
-     "start": "2026-11-17T09:15:00-05:00",
-     "end": "2026-11-17T09:45:00-05:00"
-    }
-   ],
-   "schedule": "Tuesdays, 9:15am to 9:45am",
-   "recurring": true,
-   "anytime": false,
-   "priceMin": 0,
-   "priceMax": 0,
-   "priceLabel": "Free",
-   "registration": {
-    "required": true,
-    "method": "Walk-in",
-    "opensAt": null,
-    "closesAt": null,
-    "status": "none",
-    "note": "Free tickets are handed out on the sidewalk by the ramp entrance before it starts. Space is limited, so come early."
-   },
-   "url": "https://dclibrary.libnet.info/event/15279254",
-   "description": "An early-morning story time on Capitol Hill with songs, books and bounces for babies and toddlers.",
-   "tags": [
-    "free",
-    "babies",
-    "toddlers",
-    "indoor",
-    "library"
-   ],
-   "verified": "2026-11-16",
-   "sourceNote": "DCPL event-page sidebar (seen on dclibrary.libnet.info/event/15279221, read 2026-11-16) lists Northeast Baby & Toddler Story Time Tue Nov 17 9:15-9:45am (15279254); Oct 27 and Nov 3 also listed. Ticket rule (handed out on the sidewalk by the accessible ramp, space limited), ages birth-3 and address from the branch's Jan 2026 event page 15279221.",
-   "addedBy": "claude"
-  },
-  {
-   "id": "dc-dcpl-mt-pleasant-baby-lap-time",
-   "city": "dc",
-   "title": "Baby Lap Time",
-   "organizer": "DC Public Library",
-   "type": "Story time",
-   "venue": "Mt. Pleasant Neighborhood Library",
-   "address": "3160 16th St NW, Washington, DC 20010",
-   "neighborhood": "Mount Pleasant",
-   "borough": "Washington",
-   "lat": 38.9298,
-   "lng": -77.0365,
-   "ageMinMonths": 0,
-   "ageMaxMonths": 12,
-   "ageLabel": "Babies who are not walking yet",
-   "sessions": [
-    {
-     "start": "2026-11-17T13:00:00-05:00",
-     "end": "2026-11-17T13:30:00-05:00"
-    }
-   ],
-   "schedule": "Tuesdays, 1pm to 1:30pm",
-   "recurring": true,
-   "anytime": false,
-   "priceMin": 0,
-   "priceMax": 0,
-   "priceLabel": "Free",
-   "registration": {
-    "required": false,
-    "method": "Walk-in",
-    "opensAt": null,
-    "closesAt": null,
-    "status": "none",
-    "note": "Free. Just come a few minutes early to settle in."
-   },
-   "url": "https://dclibrary.libnet.info/event/15040272",
-   "description": "A short lap-time for babies who are not walking yet. Caregivers hold their baby for rhymes, lifts and lullabies.",
-   "tags": [
-    "free",
-    "babies",
-    "indoor",
-    "library"
-   ],
-   "verified": "2026-11-16",
-   "sourceNote": "DCPL event-page sidebar (seen on dclibrary.libnet.info/event/15279221, read 2026-11-16) lists 'Baby Lap Time - For pre-walkers!' at Mt. Pleasant Tue Nov 17 1-1:30pm (15040272). Only one date seen; weekly pattern assumed from DCPL's recurring program. Walk-in assumed. Address from general knowledge.",
-   "addedBy": "claude"
-  },
-  {
-   "id": "dc-dcpl-southwest-family-story-time",
-   "city": "dc",
-   "title": "Family Story Time",
-   "organizer": "DC Public Library",
-   "type": "Story time",
-   "venue": "Southwest Neighborhood Library",
-   "address": "900 Wesley Pl SW, Washington, DC 20024",
-   "neighborhood": "Southwest Waterfront",
-   "borough": "Washington",
-   "lat": 38.8792,
-   "lng": -77.0152,
-   "ageMinMonths": 0,
-   "ageMaxMonths": 60,
-   "ageLabel": "Ages 0 to 5 and siblings",
-   "sessions": [
-    {
-     "start": "2026-11-17T10:30:00-05:00",
-     "end": "2026-11-17T11:00:00-05:00"
-    }
-   ],
-   "schedule": "Tuesdays, 10:30am to 11am",
-   "recurring": true,
-   "anytime": false,
-   "priceMin": 0,
-   "priceMax": 0,
-   "priceLabel": "Free",
-   "registration": {
-    "required": false,
-    "method": "Walk-in",
-    "opensAt": null,
-    "closesAt": null,
-    "status": "none",
-    "note": "Free. Just come a few minutes early to settle in."
-   },
-   "url": "https://dclibrary.libnet.info/event/17427548",
-   "description": "Stories, songs and movement for the whole family near the Wharf. Babies, toddlers and older siblings are all welcome.",
-   "tags": [
-    "free",
-    "toddlers",
-    "preschool",
-    "indoor",
-    "library"
-   ],
-   "verified": "2026-11-16",
-   "sourceNote": "DCPL event-page sidebar (seen on dclibrary.libnet.info/event/15279221, read 2026-11-16) lists Southwest Family Story Time Tue Nov 17 10:30-11am (17427548); Tue Oct 27 also listed. Ages per DCPL Family Story Time (all ages). Walk-in assumed. Address from general knowledge.",
-   "addedBy": "claude"
-  },
-  {
-   "id": "dc-dcpl-tenley-family-story-time",
-   "city": "dc",
-   "title": "Family Story Time",
-   "organizer": "DC Public Library",
-   "type": "Story time",
-   "venue": "Tenley-Friendship Neighborhood Library",
-   "address": "4450 Wisconsin Ave NW, Washington, DC 20016",
-   "neighborhood": "Tenleytown",
-   "borough": "Washington",
-   "lat": 38.9478,
-   "lng": -77.0807,
-   "ageMinMonths": 0,
-   "ageMaxMonths": 60,
-   "ageLabel": "Ages 0 to 5 and siblings",
-   "sessions": [
-    {
-     "start": "2026-11-18T10:00:00-05:00",
-     "end": "2026-11-18T10:30:00-05:00"
-    },
-    {
-     "start": "2026-11-18T10:45:00-05:00",
-     "end": "2026-11-18T11:15:00-05:00"
-    }
-   ],
-   "schedule": "Wednesdays at 10am and 10:45am",
-   "recurring": true,
-   "anytime": false,
-   "priceMin": 0,
-   "priceMax": 0,
-   "priceLabel": "Free",
-   "registration": {
-    "required": false,
-    "method": "Walk-in",
-    "opensAt": null,
-    "closesAt": null,
-    "status": "none",
-    "note": "Free. Just come a few minutes early to settle in."
-   },
-   "url": "https://dclibrary.libnet.info/event/17501982",
-   "description": "A lively story time with picture books and songs, offered twice each Wednesday morning so you can pick the slot that fits nap time.",
-   "tags": [
-    "free",
-    "toddlers",
-    "preschool",
-    "indoor",
-    "library"
-   ],
-   "verified": "2026-11-16",
-   "sourceNote": "DCPL event-page sidebar (seen on dclibrary.libnet.info/event/15279221, read 2026-11-16) lists Tenley-Friendship Family Story Time Wed Nov 18 at 10-10:30am (17501982) and 10:45-11:15am (17501974). Walk-in assumed. Address from general knowledge.",
-   "addedBy": "claude"
-  },
-  {
-   "id": "dc-dcpl-chevy-chase-family-story-time",
-   "city": "dc",
-   "title": "Family Story Time",
-   "organizer": "DC Public Library",
-   "type": "Story time",
-   "venue": "Chevy Chase Neighborhood Library",
-   "address": "5625 Connecticut Ave NW, Washington, DC 20015",
-   "neighborhood": "Chevy Chase",
-   "borough": "Washington",
-   "lat": 38.9653,
-   "lng": -77.0764,
-   "ageMinMonths": 0,
-   "ageMaxMonths": 60,
-   "ageLabel": "Ages 0 to 5 and siblings",
-   "sessions": [
-    {
-     "start": "2026-11-18T10:30:00-05:00",
-     "end": "2026-11-18T11:00:00-05:00"
-    },
-    {
-     "start": "2026-11-18T11:30:00-05:00",
-     "end": "2026-11-18T12:00:00-05:00"
-    }
-   ],
-   "schedule": "Wednesdays at 10:30am and 11:30am",
-   "recurring": true,
-   "anytime": false,
-   "priceMin": 0,
-   "priceMax": 0,
-   "priceLabel": "Free",
-   "registration": {
-    "required": false,
-    "method": "Walk-in",
-    "opensAt": null,
-    "closesAt": null,
-    "status": "none",
-    "note": "Free. Just come a few minutes early to settle in."
-   },
-   "url": "https://dclibrary.libnet.info/event/16718651",
-   "description": "Books, songs and fingerplays for little kids and their families, with two sessions each Wednesday morning.",
-   "tags": [
-    "free",
-    "toddlers",
-    "preschool",
-    "indoor",
-    "library"
-   ],
-   "verified": "2026-11-16",
-   "sourceNote": "DCPL event-page sidebar (seen on dclibrary.libnet.info/event/15279221, read 2026-11-16) lists Chevy Chase Family Story Time Wed Nov 18 at 10:30-11am (16718651) and 11:30am-12pm (16718660). Walk-in assumed. Address as in the existing Chevy Chase entry.",
-   "addedBy": "claude"
   },
   {
    "id": "dc-union-market-library-storytime",
@@ -735,6 +389,614 @@
    "verified": "2026-11-16",
    "sourceNote": "Union Market District event page: Storytime with DC Public Library, monthly 2026 dates through Dec 3, 10:30-11:30am, birth to 5, free, at La Cosecha upstairs in the Balcon, led by Northeast Library staff. No 2027 dates listed. Street address and coordinates from general knowledge.",
    "addedBy": "claude"
+  },
+  {
+   "id": "dc-dcpl-chevy-chase-baby-lap-time",
+   "title": "Baby Lap Time",
+   "organizer": "DC Public Library",
+   "type": "Story time",
+   "venue": "Chevy Chase Neighborhood Library",
+   "address": "5625 Connecticut Ave NW, Washington, DC 20015",
+   "neighborhood": "Chevy Chase",
+   "borough": "Washington",
+   "lat": 38.9653,
+   "lng": -77.0764,
+   "ageMinMonths": 0,
+   "ageMaxMonths": 12,
+   "ageLabel": "Babies with a grown-up",
+   "sessions": [
+    {
+     "start": "2026-11-30T10:00:00-05:00",
+     "end": "2026-11-30T10:30:00-05:00"
+    },
+    {
+     "start": "2026-12-07T10:00:00-05:00",
+     "end": "2026-12-07T10:30:00-05:00"
+    }
+   ],
+   "schedule": "Mondays, 10-10:30am",
+   "recurring": true,
+   "priceMin": 0,
+   "priceMax": 0,
+   "priceLabel": "Free",
+   "registration": {
+    "required": false,
+    "method": "Walk-in",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "none",
+    "note": "Free. Arrive a few minutes early to get settled before songs start."
+   },
+   "url": "https://dclibrary.libnet.info/event/17314949",
+   "description": "A Monday morning lap-time for babies and caregivers near the Maryland line. Expect songs, rhymes and gentle bounces.",
+   "tags": [
+    "free",
+    "babies",
+    "indoor",
+    "library"
+   ],
+   "verified": "2026-11-23",
+   "sourceNote": "DCPL sidebar on event pages 7466471 and 13133889 lists 'Baby Lap Time' at Chevy Chase Neighborhood Library on Mon Nov 9 and Mon Nov 16, 10-10:30am. No subtitle or age shown for this branch, so the 0-12 month range follows DCPL's pre-walker Baby Lap Time description. Walk-in is assumed. Street address and coordinates are from general knowledge. Rechecked 2026-11-16: DCPL sidebar lists Mon Nov 16, 10-10:30am (event 17314949), not cancelled. Later dates not yet visible. Rechecked 2026-11-23 on the DCPL 'Upcoming events' sidebar (Nov 13-Dec 13, 2026) shown on dclibrary.libnet.info/event/17864150. The sidebar text did not render program titles, so the series is matched by branch, room and time slot to the dates found on 2026-11-16. Chevy Chase Meeting Room 1 shows Mon 10-10:30am on Nov 23, Nov 30 and Dec 7.",
+   "addedBy": "claude",
+   "city": "dc"
+  },
+  {
+   "id": "dc-dcpl-georgetown-baby-toddler-story-time",
+   "city": "dc",
+   "title": "Baby & Toddler Story Time (sign-up)",
+   "organizer": "DC Public Library",
+   "type": "Story time",
+   "venue": "Georgetown Neighborhood Library",
+   "address": "3260 R St NW, Washington, DC 20007",
+   "neighborhood": "Georgetown",
+   "borough": "Washington",
+   "lat": 38.9137,
+   "lng": -77.066,
+   "ageMinMonths": 0,
+   "ageMaxMonths": 24,
+   "ageLabel": "Babies and toddlers up to 2",
+   "sessions": [
+    {
+     "start": "2026-12-02T10:00:00-05:00",
+     "end": "2026-12-02T10:30:00-05:00"
+    },
+    {
+     "start": "2026-12-02T11:00:00-05:00",
+     "end": "2026-12-02T11:30:00-05:00"
+    },
+    {
+     "start": "2026-12-09T10:00:00-05:00",
+     "end": "2026-12-09T10:30:00-05:00"
+    },
+    {
+     "start": "2026-12-09T11:00:00-05:00",
+     "end": "2026-12-09T11:30:00-05:00"
+    }
+   ],
+   "schedule": "Wednesdays at 10am and 11am (no session Nov 25)",
+   "recurring": true,
+   "anytime": false,
+   "priceMin": 0,
+   "priceMax": 0,
+   "priceLabel": "Free",
+   "registration": {
+    "required": true,
+    "method": "Free RSVP",
+    "opensAt": "2026-11-30T09:00:00-05:00",
+    "closesAt": null,
+    "status": "upcoming",
+    "note": "Register online on the Georgetown branch page. Sign-up opens Monday at 9am for that Wednesday. One name per family, one session per day, no walk-ins or waitlist."
+   },
+   "url": "https://dclibrary.libnet.info/event/17285993",
+   "description": "Songs, rhymes and short books for babies and young toddlers with their grown-ups. Spots are limited, so it stays small and calm.",
+   "tags": [
+    "free",
+    "babies",
+    "toddlers",
+    "indoor",
+    "library",
+    "registration"
+   ],
+   "verified": "2026-11-23",
+   "sourceNote": "DCPL event-page sidebar (seen on dclibrary.libnet.info/event/15279221, read 2026-11-16) lists Georgetown Baby & Toddler Story Time Wed Nov 18 at 10-10:30am (17285993) and 11-11:30am (17285992), pre-registration only, no walk-ins, registration opens Mon Nov 16 9:00am. Rules (register online at dclibrary.org/georgetown two days ahead, one name per group, no waitlist, one session per day, ages 0-2) from the branch's Jan 2026 event page 15395918. Address from general knowledge. Whether the Nov 18 slots are already full is not known. Rechecked 2026-11-23 on the DCPL 'Upcoming events' sidebar (Nov 13-Dec 13, 2026) shown on dclibrary.libnet.info/event/17864150. The sidebar text did not render program titles, so the series is matched by branch, room and time slot to the dates found on 2026-11-16. Georgetown shows Wed Dec 2 and Dec 9 at 10-10:30am and 11-11:30am, each marked 'Registration opens Monday, November 30 2026 at 9:00am' / 'Monday, December 7 2026 at 9:00am'. No Wed Nov 25 slot listed (Thanksgiving week). opensAt set to the next release, Nov 30 9am.",
+   "addedBy": "claude"
+  },
+  {
+   "id": "dc-dcpl-northeast-baby-toddler-story-time",
+   "city": "dc",
+   "title": "Baby & Toddler Story Time",
+   "organizer": "DC Public Library",
+   "type": "Story time",
+   "venue": "Northeast Neighborhood Library",
+   "address": "330 7th St NE, Washington, DC 20002",
+   "neighborhood": "Capitol Hill",
+   "borough": "Washington",
+   "lat": 38.8946,
+   "lng": -76.9963,
+   "ageMinMonths": 0,
+   "ageMaxMonths": 36,
+   "ageLabel": "Birth to 3 with a grown-up",
+   "sessions": [
+    {
+     "start": "2026-11-24T09:15:00-05:00",
+     "end": "2026-11-24T09:45:00-05:00"
+    },
+    {
+     "start": "2026-12-01T09:15:00-05:00",
+     "end": "2026-12-01T09:45:00-05:00"
+    },
+    {
+     "start": "2026-12-08T09:15:00-05:00",
+     "end": "2026-12-08T09:45:00-05:00"
+    }
+   ],
+   "schedule": "Tuesdays, 9:15am to 9:45am",
+   "recurring": true,
+   "anytime": false,
+   "priceMin": 0,
+   "priceMax": 0,
+   "priceLabel": "Free",
+   "registration": {
+    "required": true,
+    "method": "Walk-in",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "none",
+    "note": "Free tickets are handed out on the sidewalk by the ramp entrance before it starts. Space is limited, so come early."
+   },
+   "url": "https://dclibrary.libnet.info/event/15279254",
+   "description": "An early-morning story time on Capitol Hill with songs, books and bounces for babies and toddlers.",
+   "tags": [
+    "free",
+    "babies",
+    "toddlers",
+    "indoor",
+    "library"
+   ],
+   "verified": "2026-11-23",
+   "sourceNote": "DCPL event-page sidebar (seen on dclibrary.libnet.info/event/15279221, read 2026-11-16) lists Northeast Baby & Toddler Story Time Tue Nov 17 9:15-9:45am (15279254); Oct 27 and Nov 3 also listed. Ticket rule (handed out on the sidewalk by the accessible ramp, space limited), ages birth-3 and address from the branch's Jan 2026 event page 15279221. Rechecked 2026-11-23 on the DCPL 'Upcoming events' sidebar (Nov 13-Dec 13, 2026) shown on dclibrary.libnet.info/event/17864150. The sidebar text did not render program titles, so the series is matched by branch, room and time slot to the dates found on 2026-11-16. Northeast Meeting Room 1 shows Tue 9:15-9:45am on Nov 24, Dec 1 and Dec 8.",
+   "addedBy": "claude"
+  },
+  {
+   "id": "dc-dcpl-mt-pleasant-baby-lap-time",
+   "city": "dc",
+   "title": "Baby Lap Time",
+   "organizer": "DC Public Library",
+   "type": "Story time",
+   "venue": "Mt. Pleasant Neighborhood Library",
+   "address": "3160 16th St NW, Washington, DC 20010",
+   "neighborhood": "Mount Pleasant",
+   "borough": "Washington",
+   "lat": 38.9298,
+   "lng": -77.0365,
+   "ageMinMonths": 0,
+   "ageMaxMonths": 12,
+   "ageLabel": "Babies who are not walking yet",
+   "sessions": [
+    {
+     "start": "2026-11-24T13:00:00-05:00",
+     "end": "2026-11-24T13:30:00-05:00"
+    },
+    {
+     "start": "2026-12-01T13:00:00-05:00",
+     "end": "2026-12-01T13:30:00-05:00"
+    }
+   ],
+   "schedule": "Tuesdays, 1pm to 1:30pm",
+   "recurring": true,
+   "anytime": false,
+   "priceMin": 0,
+   "priceMax": 0,
+   "priceLabel": "Free",
+   "registration": {
+    "required": false,
+    "method": "Walk-in",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "none",
+    "note": "Free. Just come a few minutes early to settle in."
+   },
+   "url": "https://dclibrary.libnet.info/event/15040272",
+   "description": "A short lap-time for babies who are not walking yet. Caregivers hold their baby for rhymes, lifts and lullabies.",
+   "tags": [
+    "free",
+    "babies",
+    "indoor",
+    "library"
+   ],
+   "verified": "2026-11-23",
+   "sourceNote": "DCPL event-page sidebar (seen on dclibrary.libnet.info/event/15279221, read 2026-11-16) lists 'Baby Lap Time - For pre-walkers!' at Mt. Pleasant Tue Nov 17 1-1:30pm (15040272). Only one date seen; weekly pattern assumed from DCPL's recurring program. Walk-in assumed. Address from general knowledge. Rechecked 2026-11-23 on the DCPL 'Upcoming events' sidebar (Nov 13-Dec 13, 2026) shown on dclibrary.libnet.info/event/17864150. The sidebar text did not render program titles, so the series is matched by branch, room and time slot to the dates found on 2026-11-16. Mt. Pleasant shows Tue 1-1:30pm on Nov 24 and Dec 1 (no Dec 8 slot seen).",
+   "addedBy": "claude"
+  },
+  {
+   "id": "dc-dcpl-southwest-family-story-time",
+   "city": "dc",
+   "title": "Family Story Time",
+   "organizer": "DC Public Library",
+   "type": "Story time",
+   "venue": "Southwest Neighborhood Library",
+   "address": "900 Wesley Pl SW, Washington, DC 20024",
+   "neighborhood": "Southwest Waterfront",
+   "borough": "Washington",
+   "lat": 38.8792,
+   "lng": -77.0152,
+   "ageMinMonths": 0,
+   "ageMaxMonths": 60,
+   "ageLabel": "Ages 0 to 5 and siblings",
+   "sessions": [
+    {
+     "start": "2026-11-24T10:30:00-05:00",
+     "end": "2026-11-24T11:00:00-05:00"
+    },
+    {
+     "start": "2026-12-01T10:30:00-05:00",
+     "end": "2026-12-01T11:00:00-05:00"
+    },
+    {
+     "start": "2026-12-08T10:30:00-05:00",
+     "end": "2026-12-08T11:00:00-05:00"
+    }
+   ],
+   "schedule": "Tuesdays, 10:30am to 11am",
+   "recurring": true,
+   "anytime": false,
+   "priceMin": 0,
+   "priceMax": 0,
+   "priceLabel": "Free",
+   "registration": {
+    "required": false,
+    "method": "Walk-in",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "none",
+    "note": "Free. Just come a few minutes early to settle in."
+   },
+   "url": "https://dclibrary.libnet.info/event/17427548",
+   "description": "Stories, songs and movement for the whole family near the Wharf. Babies, toddlers and older siblings are all welcome.",
+   "tags": [
+    "free",
+    "toddlers",
+    "preschool",
+    "indoor",
+    "library"
+   ],
+   "verified": "2026-11-23",
+   "sourceNote": "DCPL event-page sidebar (seen on dclibrary.libnet.info/event/15279221, read 2026-11-16) lists Southwest Family Story Time Tue Nov 17 10:30-11am (17427548); Tue Oct 27 also listed. Ages per DCPL Family Story Time (all ages). Walk-in assumed. Address from general knowledge. Rechecked 2026-11-23 on the DCPL 'Upcoming events' sidebar (Nov 13-Dec 13, 2026) shown on dclibrary.libnet.info/event/17864150. The sidebar text did not render program titles, so the series is matched by branch, room and time slot to the dates found on 2026-11-16. Southwest Large Meeting Room shows Tue 10:30-11am on Nov 24, Dec 1 and Dec 8.",
+   "addedBy": "claude"
+  },
+  {
+   "id": "dc-dcpl-tenley-family-story-time",
+   "city": "dc",
+   "title": "Family Story Time",
+   "organizer": "DC Public Library",
+   "type": "Story time",
+   "venue": "Tenley-Friendship Neighborhood Library",
+   "address": "4450 Wisconsin Ave NW, Washington, DC 20016",
+   "neighborhood": "Tenleytown",
+   "borough": "Washington",
+   "lat": 38.9478,
+   "lng": -77.0807,
+   "ageMinMonths": 0,
+   "ageMaxMonths": 60,
+   "ageLabel": "Ages 0 to 5 and siblings",
+   "sessions": [
+    {
+     "start": "2026-11-25T10:00:00-05:00",
+     "end": "2026-11-25T10:30:00-05:00"
+    },
+    {
+     "start": "2026-11-25T10:45:00-05:00",
+     "end": "2026-11-25T11:15:00-05:00"
+    },
+    {
+     "start": "2026-12-02T10:00:00-05:00",
+     "end": "2026-12-02T10:30:00-05:00"
+    },
+    {
+     "start": "2026-12-02T10:45:00-05:00",
+     "end": "2026-12-02T11:15:00-05:00"
+    },
+    {
+     "start": "2026-12-09T10:00:00-05:00",
+     "end": "2026-12-09T10:30:00-05:00"
+    },
+    {
+     "start": "2026-12-09T10:45:00-05:00",
+     "end": "2026-12-09T11:15:00-05:00"
+    }
+   ],
+   "schedule": "Wednesdays at 10am and 10:45am",
+   "recurring": true,
+   "anytime": false,
+   "priceMin": 0,
+   "priceMax": 0,
+   "priceLabel": "Free",
+   "registration": {
+    "required": false,
+    "method": "Walk-in",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "none",
+    "note": "Free. Just come a few minutes early to settle in."
+   },
+   "url": "https://dclibrary.libnet.info/event/17501982",
+   "description": "A lively story time with picture books and songs, offered twice each Wednesday morning so you can pick the slot that fits nap time.",
+   "tags": [
+    "free",
+    "toddlers",
+    "preschool",
+    "indoor",
+    "library"
+   ],
+   "verified": "2026-11-23",
+   "sourceNote": "DCPL event-page sidebar (seen on dclibrary.libnet.info/event/15279221, read 2026-11-16) lists Tenley-Friendship Family Story Time Wed Nov 18 at 10-10:30am (17501982) and 10:45-11:15am (17501974). Walk-in assumed. Address from general knowledge. Rechecked 2026-11-23 on the DCPL 'Upcoming events' sidebar (Nov 13-Dec 13, 2026) shown on dclibrary.libnet.info/event/17864150. The sidebar text did not render program titles, so the series is matched by branch, room and time slot to the dates found on 2026-11-16. Tenley-Friendship shows Wed 10-10:30am and 10:45-11:15am on Nov 25, Dec 2 and Dec 9.",
+   "addedBy": "claude"
+  },
+  {
+   "id": "dc-dcpl-chevy-chase-family-story-time",
+   "city": "dc",
+   "title": "Family Story Time",
+   "organizer": "DC Public Library",
+   "type": "Story time",
+   "venue": "Chevy Chase Neighborhood Library",
+   "address": "5625 Connecticut Ave NW, Washington, DC 20015",
+   "neighborhood": "Chevy Chase",
+   "borough": "Washington",
+   "lat": 38.9653,
+   "lng": -77.0764,
+   "ageMinMonths": 0,
+   "ageMaxMonths": 60,
+   "ageLabel": "Ages 0 to 5 and siblings",
+   "sessions": [
+    {
+     "start": "2026-11-25T10:30:00-05:00",
+     "end": "2026-11-25T11:00:00-05:00"
+    },
+    {
+     "start": "2026-11-25T11:30:00-05:00",
+     "end": "2026-11-25T12:00:00-05:00"
+    },
+    {
+     "start": "2026-12-02T10:30:00-05:00",
+     "end": "2026-12-02T11:00:00-05:00"
+    },
+    {
+     "start": "2026-12-02T11:30:00-05:00",
+     "end": "2026-12-02T12:00:00-05:00"
+    },
+    {
+     "start": "2026-12-09T10:30:00-05:00",
+     "end": "2026-12-09T11:00:00-05:00"
+    },
+    {
+     "start": "2026-12-09T11:30:00-05:00",
+     "end": "2026-12-09T12:00:00-05:00"
+    }
+   ],
+   "schedule": "Wednesdays at 10:30am and 11:30am",
+   "recurring": true,
+   "anytime": false,
+   "priceMin": 0,
+   "priceMax": 0,
+   "priceLabel": "Free",
+   "registration": {
+    "required": false,
+    "method": "Walk-in",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "none",
+    "note": "Free. Just come a few minutes early to settle in."
+   },
+   "url": "https://dclibrary.libnet.info/event/16718651",
+   "description": "Books, songs and fingerplays for little kids and their families, with two sessions each Wednesday morning.",
+   "tags": [
+    "free",
+    "toddlers",
+    "preschool",
+    "indoor",
+    "library"
+   ],
+   "verified": "2026-11-23",
+   "sourceNote": "DCPL event-page sidebar (seen on dclibrary.libnet.info/event/15279221, read 2026-11-16) lists Chevy Chase Family Story Time Wed Nov 18 at 10:30-11am (16718651) and 11:30am-12pm (16718660). Walk-in assumed. Address as in the existing Chevy Chase entry. Rechecked 2026-11-23 on the DCPL 'Upcoming events' sidebar (Nov 13-Dec 13, 2026) shown on dclibrary.libnet.info/event/17864150. The sidebar text did not render program titles, so the series is matched by branch, room and time slot to the dates found on 2026-11-16. Chevy Chase Meeting Room 1 shows Wed 10:30-11am and 11:30am-12pm on Nov 25, Dec 2 and Dec 9.",
+   "addedBy": "claude"
+  },
+  {
+   "borough": "Washington",
+   "recurring": false,
+   "anytime": false,
+   "verified": "2026-11-23",
+   "addedBy": "claude",
+   "city": "dc",
+   "id": "dc-sight-downtowndc-holiday-market",
+   "title": "DowntownDC Holiday Market",
+   "organizer": "DowntownDC Business Improvement District",
+   "type": "Sights",
+   "venue": "F Street NW between 7th and 9th Streets",
+   "address": "F St NW between 7th St and 9th St NW, Washington, DC 20004",
+   "neighborhood": "Penn Quarter",
+   "lat": 38.8973,
+   "lng": -77.0229,
+   "ageMinMonths": 0,
+   "ageMaxMonths": 216,
+   "ageLabel": "All ages",
+   "sessions": [
+    {
+     "start": "2026-11-13T12:00:00-05:00",
+     "end": "2026-12-23T20:00:00-05:00"
+    }
+   ],
+   "schedule": "Through Dec 23. Mon to Thu noon-8pm, Fri and Sat 11am-9pm, Sun 11am-8pm. Closed Thanksgiving",
+   "priceMin": 0,
+   "priceMax": 0,
+   "priceLabel": "Free to walk around",
+   "registration": {
+    "required": false,
+    "method": "Walk-in",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "none",
+    "note": "No tickets needed. Just walk in during market hours."
+   },
+   "url": "https://downtowndc.org/holiday-market/",
+   "description": "An open-air street market of holiday stalls with live music on a small stage. Little ones can burn off energy in the reindeer games play corner next to the stage.",
+   "tags": [
+    "free",
+    "holiday",
+    "market",
+    "outdoor"
+   ],
+   "tips": [
+    "Take Metro to Gallery Place-Chinatown and use the 7th and F Street exit.",
+    "Weekday afternoons are calmer for strollers than Friday and Saturday evenings.",
+    "Restrooms are on 8th Street behind the Winter Chalet bar.",
+    "The market is closed on Thanksgiving Day."
+   ],
+   "sourceNote": "downtowndc.org/holiday-market and its FAQ page (read 2026-11-23): Nov 13-Dec 23, 2026 (meta description still says Nov 21), hours Mon-Thu 12-8pm, Fri-Sat 11am-9pm, Sun 11am-8pm, closed Thanksgiving, free entry, Rudolph Reindeer Games play area by the stage, restrooms on 8th St, Gallery Place Metro exits. Coordinates approximate (F St at 8th St)."
+  },
+  {
+   "borough": "Washington",
+   "recurring": false,
+   "anytime": false,
+   "verified": "2026-11-23",
+   "addedBy": "claude",
+   "city": "dc",
+   "id": "dc-wharf-holiday-boat-parade-2026",
+   "title": "Holiday Boat Parade at The Wharf",
+   "organizer": "The Wharf",
+   "type": "Holiday",
+   "venue": "The Wharf",
+   "address": "760 Maine Ave SW, Washington, DC 20024",
+   "neighborhood": "Southwest Waterfront",
+   "lat": 38.879,
+   "lng": -77.0237,
+   "ageMinMonths": 0,
+   "ageMaxMonths": 216,
+   "ageLabel": "All ages",
+   "sessions": [
+    {
+     "start": "2026-12-05T17:00:00-05:00",
+     "end": "2026-12-05T20:15:00-05:00"
+    }
+   ],
+   "schedule": "Sat Dec 5. Activities 5-8pm, boats at 7pm, fireworks at 8pm",
+   "priceMin": 0,
+   "priceMax": 0,
+   "priceLabel": "Free",
+   "registration": {
+    "required": false,
+    "method": "Walk-in",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "none",
+    "note": "Free and no tickets needed. A paid adult VIP area is sold separately."
+   },
+   "url": "https://www.wharfdc.com/boatparade/",
+   "description": "Lit-up boats sail past on the Washington Channel, followed by fireworks. Before the parade there are photos with Santa, ornament decorating, s'mores and a holiday music class for little kids.",
+   "tags": [
+    "free",
+    "holiday",
+    "outdoor",
+    "parade",
+    "fireworks",
+    "evening"
+   ],
+   "sourceNote": "wharfdc.com/boatparade (read 2026-11-23): Sat Dec 5, 2026, festivities 5-8pm, boats arrive 7pm, fireworks 8pm, after party 8:15pm, free with no tickets, VIP sold separately on Eventbrite, kid activities (ornaments and games at M Street Landing, Santa photos in The Grove, s'mores, City Sing And Play music class), garages fill fast, Waterfront Metro or free shuttle from L'Enfant Plaza. End time set to after fireworks."
+  },
+  {
+   "borough": "Washington",
+   "recurring": false,
+   "anytime": false,
+   "verified": "2026-11-23",
+   "addedBy": "claude",
+   "city": "dc",
+   "id": "dc-nbm-winter-skate-spectacular",
+   "title": "Winter Skate Spectacular",
+   "organizer": "National Building Museum",
+   "type": "Play",
+   "venue": "National Building Museum, Great Hall",
+   "address": "401 F St NW, Washington, DC 20001",
+   "neighborhood": "Judiciary Square",
+   "lat": 38.8977,
+   "lng": -77.0177,
+   "ageMinMonths": 36,
+   "ageMaxMonths": 216,
+   "ageLabel": "Young skaters with a grown-up. Kids 6 and under need an adult on the ice",
+   "sessions": [
+    {
+     "start": "2026-12-17T10:00:00-05:00",
+     "end": "2027-01-10T17:00:00-05:00"
+    }
+   ],
+   "schedule": "Dec 17 to Jan 10, Thu to Mon 10am-5pm, 45-minute sessions. Closed Christmas",
+   "priceMin": 12,
+   "priceMax": 15,
+   "priceLabel": "Adults $15, kids $12, skate rental $5",
+   "registration": {
+    "required": true,
+    "method": "Tickets",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "open",
+    "note": "Book a skate time online. Kids 6 and under must skate with a ticketed adult in skates. Everyone signs a waiver. Sales are final."
+   },
+   "url": "https://nbm.org/skate-spectacular/",
+   "description": "An indoor skating rink set up in the museum's huge columned hall. Sessions are short, which suits first-time preschool skaters. A Noon Year's Eve party is held on Dec 31.",
+   "tags": [
+    "indoor",
+    "skating",
+    "holiday",
+    "winter-break"
+   ],
+   "sourceNote": "nbm.org/skate-spectacular (read 2026-11-23): rink Dec 17, 2026-Jan 10, 2027, museum hours Thu-Mon 10am-5pm, closed Christmas, 45-min sessions, adults $15, youth/seniors $12, rental $5, children 6 and under need a ticketed chaperone in skates, waiver, tickets via orders.nbm.org, Noon Year's Eve Bash Dec 31 (time not given). Skating session times not listed. No minimum age stated; 36 months is a placeholder."
+  },
+  {
+   "borough": "Washington",
+   "recurring": false,
+   "anytime": false,
+   "verified": "2026-11-23",
+   "addedBy": "claude",
+   "city": "dc",
+   "id": "dc-nmah-dcpl-story-time-dec-2026",
+   "title": "Story Time at the American History Museum",
+   "organizer": "National Museum of American History with DC Public Library",
+   "type": "Story time",
+   "venue": "National Museum of American History, Coulter Performance Plaza (1st floor west)",
+   "address": "1300 Constitution Ave NW, Washington, DC 20560",
+   "neighborhood": "National Mall",
+   "lat": 38.8913,
+   "lng": -77.03,
+   "ageMinMonths": 0,
+   "ageMaxMonths": 60,
+   "ageLabel": "Ages 5 and under with a grown-up",
+   "sessions": [
+    {
+     "start": "2026-12-16T10:45:00-05:00",
+     "end": "2026-12-16T11:15:00-05:00"
+    }
+   ],
+   "schedule": "Wed Dec 16, 10:45am to 11:15am",
+   "priceMin": 0,
+   "priceMax": 0,
+   "priceLabel": "Free",
+   "registration": {
+    "required": false,
+    "method": "Walk-in",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "none",
+    "note": "Free museum entry. Head to the performance plaza on the first floor, west side."
+   },
+   "url": "https://www.smithsonianmag.com/blogs/national-museum-american-history/2026/11/17/were-decking-the-halls-and-inviting-the-muppets-for-some-holiday-fun/",
+   "description": "A half-hour of interactive stories and songs led by DC Public Library staff inside the museum. Afterward, the hands-on Wegmans Wonderplace play space for little kids is nearby, and the decorated Doll's House is on the same floor.",
+   "tags": [
+    "free",
+    "story time",
+    "museum",
+    "indoor",
+    "toddlers",
+    "preschool"
+   ],
+   "sourceNote": "Smithsonian NMAH blog post dated 2026-11-17 (read 2026-11-23): Story Time with D.C. Public Library Wed Dec 16, 10:45-11:15am, Wallace H. Coulter Performance Plaza, First Floor West, for ages 5 and under with grown-ups; Wonderplace open daily except Dec 24-25; Doll's House decorated from Dec 1; museum free, 10am-5:30pm. No registration mentioned, so walk-in assumed. Coordinates from general knowledge."
   }
  ]
 }

@@ -1,67 +1,8 @@
 {
  "version": 1,
  "city": "boston",
- "updatedAt": "2026-11-16T02:03:55+00:00",
+ "updatedAt": "2026-11-23T02:03:11+00:00",
  "events": [
-  {
-   "id": "boston-puppet-showplace-nest",
-   "city": "boston",
-   "title": "NEST: A Multilingual Story",
-   "organizer": "Puppet Showplace Theater (Happy Theater)",
-   "type": "Theater",
-   "venue": "Puppet Showplace Theater",
-   "address": "32 Station Street, Brookline, MA 02445",
-   "neighborhood": "Brookline Village",
-   "borough": "Brookline",
-   "lat": 42.3319,
-   "lng": -71.1163,
-   "ageMinMonths": 12,
-   "ageMaxMonths": 72,
-   "ageLabel": "Best for ages 1 to 6, all ages welcome",
-   "sessions": [
-    {
-     "start": "2026-11-21T09:30:00-05:00",
-     "end": "2026-11-21T10:10:00-05:00"
-    },
-    {
-     "start": "2026-11-21T11:30:00-05:00",
-     "end": "2026-11-21T12:10:00-05:00"
-    },
-    {
-     "start": "2026-11-22T09:30:00-05:00",
-     "end": "2026-11-22T10:10:00-05:00"
-    },
-    {
-     "start": "2026-11-22T11:30:00-05:00",
-     "end": "2026-11-22T12:10:00-05:00"
-    }
-   ],
-   "schedule": "Sat Nov 21 and Sun Nov 22, 9:30am and 11:30am (40 min)",
-   "recurring": false,
-   "priceMin": 18.5,
-   "priceMax": 18.5,
-   "priceLabel": "$18.50 plus $3 fee, members $14.50, $3 with Card to Culture",
-   "registration": {
-    "required": true,
-    "method": "Tickets",
-    "opensAt": null,
-    "closesAt": null,
-    "status": "open",
-    "note": "Tickets are on sale on the event page. One price covers every age. Card to Culture holders (WIC, EBT, MassHealth, ConnectorCare) pay $3."
-   },
-   "url": "https://www.puppetshowplace.org/calendar/2026/11/21/nest-a-multilingual-story-for-ages-1-6-by-happy-theater",
-   "description": "A baby bird and a forest fairy explore the seasons with hand puppets and live classical guitar. Simple words come in English, French, Spanish and Russian.",
-   "tags": [
-    "toddlers",
-    "preschool",
-    "puppets",
-    "multilingual",
-    "indoor"
-   ],
-   "verified": "2026-11-16",
-   "sourceNote": "Dates, times, 40-min run time, ages 1-6, prices ($18.50 general admission plus $3 service fee, $14.50 members, $3 Card to Culture), venue and 30-min post-show meet-the-puppets activity confirmed on the puppetshowplace.org NEST event page and the theater's November 2026 calendar. Page does not show sold-out status. Rechecked 2026-11-16 on the NEST event page and the Mainstage Shows list: dates, times and prices unchanged.",
-   "addedBy": "claude"
-  },
   {
    "id": "boston-puppet-showplace-cinderella",
    "city": "boston",
@@ -132,8 +73,8 @@
     "thanksgiving",
     "indoor"
    ],
-   "verified": "2026-11-16",
-   "sourceNote": "Dates, times, 45-min run time, ages (especially 4-8), prices, box office contact, venue and post-show activities confirmed on the puppetshowplace.org Cinderella event page and the November 2026 calendar. Page does not show sold-out status. Rechecked 2026-11-16 on the Mainstage Shows list: Nov 27-29 times and ages 4-8 unchanged.",
+   "verified": "2026-11-23",
+   "sourceNote": "Dates, times, 45-min run time, ages (especially 4-8), prices, box office contact, venue and post-show activities confirmed on the puppetshowplace.org Cinderella event page and the November 2026 calendar. Page does not show sold-out status. Rechecked 2026-11-16 on the Mainstage Shows list: Nov 27-29 times and ages 4-8 unchanged. Rechecked 2026-11-23 on the puppetshowplace.org Mainstage Shows list: dates, times and ages unchanged, not marked sold out.",
    "addedBy": "claude"
   },
   {
@@ -656,8 +597,8 @@
     "holiday",
     "indoor"
    ],
-   "verified": "2026-11-16",
-   "sourceNote": "Dates Dec 5-6, 2026 at 10:30am and 1pm, about 40 min, best for ages 3-6, $18.50 GA / $14.50 members plus $3 fee, $3 Card to Culture, from the puppetshowplace.org event page and Mainstage Shows list. Sold-out status not shown.",
+   "verified": "2026-11-23",
+   "sourceNote": "Dates Dec 5-6, 2026 at 10:30am and 1pm, about 40 min, best for ages 3-6, $18.50 GA / $14.50 members plus $3 fee, $3 Card to Culture, from the puppetshowplace.org event page and Mainstage Shows list. Sold-out status not shown. Rechecked 2026-11-23 on the puppetshowplace.org Mainstage Shows list: dates, times and ages unchanged, not marked sold out.",
    "addedBy": "claude"
   },
   {
@@ -724,8 +665,8 @@
     "holiday",
     "indoor"
    ],
-   "verified": "2026-11-16",
-   "sourceNote": "Showtimes Dec 11-13, 2026, 40 min, ages 3-8 recommended, prices ($18.50 GA, $14.50 members, $3 fee, $3 Card to Culture) and 30-min meet-the-puppets from the puppetshowplace.org event page.",
+   "verified": "2026-11-23",
+   "sourceNote": "Showtimes Dec 11-13, 2026, 40 min, ages 3-8 recommended, prices ($18.50 GA, $14.50 members, $3 fee, $3 Card to Culture) and 30-min meet-the-puppets from the puppetshowplace.org event page. Rechecked 2026-11-23 on the puppetshowplace.org Mainstage Shows list: dates, times and ages unchanged, not marked sold out.",
    "addedBy": "claude"
   },
   {
@@ -817,8 +758,8 @@
     "music",
     "indoor"
    ],
-   "verified": "2026-11-16",
-   "sourceNote": "Dates/times Dec 18-24, 2026 (Dec 24 also has a 1pm show not listed because of the 12-session cap), 45 min, ages 2-9, $18.50 GA / $14.50 members plus $3 fee, Dec 18 4pm PWYC, from the puppetshowplace.org event page.",
+   "verified": "2026-11-23",
+   "sourceNote": "Dates/times Dec 18-24, 2026 (Dec 24 also has a 1pm show not listed because of the 12-session cap), 45 min, ages 2-9, $18.50 GA / $14.50 members plus $3 fee, Dec 18 4pm PWYC, from the puppetshowplace.org event page. Rechecked 2026-11-23 on the puppetshowplace.org Mainstage Shows list: dates, times and ages unchanged, not marked sold out.",
    "addedBy": "claude"
   },
   {
@@ -973,6 +914,217 @@
    "verified": "2026-11-16",
    "sourceNote": "Fri Dec 4, 2026 at 1:30pm, about 1h20 with a 20-min intermission, accommodations (partial house lights, no strobes, noise and movement OK, quiet spaces, lobby kids' activities at 12pm, ASL ushers, audio description) and contact lines from bostonballet.org sensory-friendly page. Venue inferred from the page's lobby info (Citizens Opera House). No price or age policy shown, so ages 0-216 are a placeholder. Site noted online sales were briefly down for maintenance.",
    "addedBy": "claude"
+  },
+  {
+   "city": "boston",
+   "organizer": "Puppet Showplace Theater (Tanglewood Marionettes)",
+   "type": "Theater",
+   "venue": "Puppet Showplace Theater",
+   "address": "32 Station Street, Brookline, MA 02445",
+   "neighborhood": "Brookline Village",
+   "borough": "Brookline",
+   "lat": 42.3319,
+   "lng": -71.1163,
+   "recurring": false,
+   "priceMin": null,
+   "priceMax": null,
+   "priceLabel": "Ticket prices are on the theater's site",
+   "verified": "2026-11-23",
+   "addedBy": "claude",
+   "id": "boston-puppet-showplace-hansel-gretel",
+   "title": "Hansel and Gretel",
+   "ageMinMonths": 48,
+   "ageMaxMonths": 108,
+   "ageLabel": "Best for ages 4 to 9",
+   "sessions": [
+    {
+     "start": "2026-12-27T10:30:00-05:00",
+     "end": null
+    },
+    {
+     "start": "2026-12-27T13:00:00-05:00",
+     "end": null
+    },
+    {
+     "start": "2026-12-28T10:30:00-05:00",
+     "end": null
+    },
+    {
+     "start": "2026-12-28T13:00:00-05:00",
+     "end": null
+    },
+    {
+     "start": "2026-12-29T10:30:00-05:00",
+     "end": null
+    },
+    {
+     "start": "2026-12-29T13:00:00-05:00",
+     "end": null
+    },
+    {
+     "start": "2026-12-30T10:30:00-05:00",
+     "end": null
+    },
+    {
+     "start": "2026-12-30T13:00:00-05:00",
+     "end": null
+    }
+   ],
+   "schedule": "Dec 27 to 30, 10:30am and 1pm",
+   "registration": {
+    "required": true,
+    "method": "Tickets",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "open",
+    "note": "Buy tickets on the theater's calendar page. Every adult and every child over 12 months needs a ticket."
+   },
+   "url": "https://www.puppetshowplace.org/calendar/2026/12/27/hansel-and-gretel-by-tanglewood-marionettes",
+   "description": "The fairy tale of two children and a candy house, told with string marionettes during school vacation week. Best for preschoolers who can sit through a story.",
+   "tags": [
+    "preschool",
+    "puppets",
+    "winter-break",
+    "indoor"
+   ],
+   "sourceNote": "puppetshowplace.org Mainstage Shows list (read 2026-11-23): Vacation Week Palooza, Hansel and Gretel by Tanglewood Marionettes, ages 4-9, Dec 27-30 at 10:30am and 1pm, tickets required for everyone over 12 months. Event page could not be fetched, so run time and price are not confirmed (other shows here are about 40-45 min)."
+  },
+  {
+   "city": "boston",
+   "organizer": "Puppet Showplace Theater (Elizabeth Dapo)",
+   "type": "Theater",
+   "venue": "Puppet Showplace Theater",
+   "address": "32 Station Street, Brookline, MA 02445",
+   "neighborhood": "Brookline Village",
+   "borough": "Brookline",
+   "lat": 42.3319,
+   "lng": -71.1163,
+   "recurring": false,
+   "priceMin": null,
+   "priceMax": null,
+   "priceLabel": "Ticket prices are on the theater's site",
+   "verified": "2026-11-23",
+   "addedBy": "claude",
+   "id": "boston-puppet-showplace-rapunzel",
+   "title": "Rapunzel",
+   "ageMinMonths": 48,
+   "ageMaxMonths": 96,
+   "ageLabel": "Best for ages 4 to 8",
+   "sessions": [
+    {
+     "start": "2027-01-01T10:30:00-05:00",
+     "end": null
+    },
+    {
+     "start": "2027-01-01T13:00:00-05:00",
+     "end": null
+    },
+    {
+     "start": "2027-01-01T15:00:00-05:00",
+     "end": null
+    },
+    {
+     "start": "2027-01-02T10:30:00-05:00",
+     "end": null
+    },
+    {
+     "start": "2027-01-02T13:00:00-05:00",
+     "end": null
+    },
+    {
+     "start": "2027-01-02T15:00:00-05:00",
+     "end": null
+    },
+    {
+     "start": "2027-01-03T10:30:00-05:00",
+     "end": null
+    },
+    {
+     "start": "2027-01-03T13:00:00-05:00",
+     "end": null
+    },
+    {
+     "start": "2027-01-03T15:00:00-05:00",
+     "end": null
+    }
+   ],
+   "schedule": "Jan 1 to 3, 10:30am, 1pm and 3pm",
+   "registration": {
+    "required": true,
+    "method": "Tickets",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "open",
+    "note": "Buy tickets on the theater's calendar page. Every adult and every child over 12 months needs a ticket."
+   },
+   "url": "https://www.puppetshowplace.org/calendar/2027/01/01/rapunzel-by-elizabeth-dapo",
+   "description": "The tower-and-long-hair story performed with glove puppets over New Year's weekend.",
+   "tags": [
+    "preschool",
+    "puppets",
+    "winter-break",
+    "indoor"
+   ],
+   "sourceNote": "puppetshowplace.org Mainstage Shows list (read 2026-11-23): Vacation Week Palooza, Rapunzel by Elizabeth Dapo, glove puppets, ages 4-8, Jan 1-3, 2027 at 10:30am, 1pm and 3pm. Event page could not be fetched, so run time and price are not confirmed."
+  },
+  {
+   "city": "boston",
+   "organizer": "Puppet Showplace Theater (Harry LaCoste)",
+   "type": "Theater",
+   "venue": "Puppet Showplace Theater",
+   "address": "32 Station Street, Brookline, MA 02445",
+   "neighborhood": "Brookline Village",
+   "borough": "Brookline",
+   "lat": 42.3319,
+   "lng": -71.1163,
+   "recurring": false,
+   "priceMin": null,
+   "priceMax": null,
+   "priceLabel": "Ticket prices are on the theater's site",
+   "verified": "2026-11-23",
+   "addedBy": "claude",
+   "id": "boston-puppet-showplace-good-news-gus",
+   "title": "The Good News Gus Show",
+   "ageMinMonths": 24,
+   "ageMaxMonths": 84,
+   "ageLabel": "Best for ages 2 to 7",
+   "sessions": [
+    {
+     "start": "2027-01-23T10:30:00-05:00",
+     "end": null
+    },
+    {
+     "start": "2027-01-23T13:00:00-05:00",
+     "end": null
+    },
+    {
+     "start": "2027-01-24T10:30:00-05:00",
+     "end": null
+    },
+    {
+     "start": "2027-01-24T13:00:00-05:00",
+     "end": null
+    }
+   ],
+   "schedule": "Sat Jan 23 and Sun Jan 24, 10:30am and 1pm",
+   "registration": {
+    "required": true,
+    "method": "Tickets",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "open",
+    "note": "Buy tickets on the theater's calendar page. Every adult and every child over 12 months needs a ticket."
+   },
+   "url": "https://www.puppetshowplace.org/calendar/2027/01/23/the-good-news-gus-show-by-harry-lacoste",
+   "description": "A cheerful hand-puppet show with live music, pitched at toddlers and preschoolers.",
+   "tags": [
+    "toddlers",
+    "preschool",
+    "puppets",
+    "music",
+    "indoor"
+   ],
+   "sourceNote": "puppetshowplace.org Mainstage Shows list (read 2026-11-23): The Good News Gus Show by Harry LaCoste, hand puppets and live music, ages 2-7, Jan 23-24, 2027 at 10:30am and 1pm. Event page could not be fetched, so run time and price are not confirmed."
   }
  ]
 }

@@ -1,7 +1,7 @@
 {
  "version": 1,
  "city": "philadelphia",
- "updatedAt": "2026-11-16T02:03:55+00:00",
+ "updatedAt": "2026-11-23T02:03:11+00:00",
  "events": [
   {
    "id": "philadelphia-orchestra-sound-all-around-horn",
@@ -458,30 +458,6 @@
    "ageLabel": "Kids with their grown-ups",
    "sessions": [
     {
-     "start": "2026-11-17T10:00:00-05:00",
-     "end": "2026-11-17T17:00:00-05:00"
-    },
-    {
-     "start": "2026-11-18T10:00:00-05:00",
-     "end": "2026-11-18T17:00:00-05:00"
-    },
-    {
-     "start": "2026-11-19T10:00:00-05:00",
-     "end": "2026-11-19T17:00:00-05:00"
-    },
-    {
-     "start": "2026-11-20T10:00:00-05:00",
-     "end": "2026-11-20T17:00:00-05:00"
-    },
-    {
-     "start": "2026-11-21T10:00:00-05:00",
-     "end": "2026-11-21T17:00:00-05:00"
-    },
-    {
-     "start": "2026-11-22T10:00:00-05:00",
-     "end": "2026-11-22T17:00:00-05:00"
-    },
-    {
      "start": "2026-11-24T10:00:00-05:00",
      "end": "2026-11-24T17:00:00-05:00"
     },
@@ -504,6 +480,30 @@
     {
      "start": "2026-12-01T10:00:00-05:00",
      "end": "2026-12-01T17:00:00-05:00"
+    },
+    {
+     "start": "2026-12-02T10:00:00-05:00",
+     "end": "2026-12-02T17:00:00-05:00"
+    },
+    {
+     "start": "2026-12-03T10:00:00-05:00",
+     "end": "2026-12-03T17:00:00-05:00"
+    },
+    {
+     "start": "2026-12-04T10:00:00-05:00",
+     "end": "2026-12-04T17:00:00-05:00"
+    },
+    {
+     "start": "2026-12-05T10:00:00-05:00",
+     "end": "2026-12-05T17:00:00-05:00"
+    },
+    {
+     "start": "2026-12-06T10:00:00-05:00",
+     "end": "2026-12-06T17:00:00-05:00"
+    },
+    {
+     "start": "2026-12-08T10:00:00-05:00",
+     "end": "2026-12-08T17:00:00-05:00"
     }
    ],
    "schedule": "Tue to Sun 10am to 5pm, closed Mondays (Oct to Mar)",
@@ -528,7 +528,7 @@
     "playground"
    ],
    "verified": "2026-11-04",
-   "sourceNote": "October-March hours (Tue-Sun 10 AM-5 PM, always closed Mondays), free admission, occasional closures, address, three-floor Playhouse and 6.5-acre playground confirmed on the smithplayground.org homepage. The homepage states no age limits, so 0-216 is a placeholder. Sessions are the next open days by those hours. A Noon Year's Eve page exists but its details could not be loaded.",
+   "sourceNote": "October-March hours (Tue-Sun 10 AM-5 PM, always closed Mondays), free admission, occasional closures, address, three-floor Playhouse and 6.5-acre playground confirmed on the smithplayground.org homepage. The homepage states no age limits, so 0-216 is a placeholder. Sessions are the next open days by those hours. A Noon Year's Eve page exists but its details could not be loaded. 2026-11-23: sessions rolled forward to the next open days by the same posted hours (Thanksgiving Nov 26 left out as a likely closure, not confirmed); hours not rechecked this run.",
    "addedBy": "claude"
   },
   {

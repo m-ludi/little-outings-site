@@ -1,7 +1,7 @@
 {
  "version": 1,
  "city": "la",
- "updatedAt": "2026-11-16T02:03:55+00:00",
+ "updatedAt": "2026-11-23T02:03:11+00:00",
  "events": [
   {
    "id": "la-zoo-lights-2026",
@@ -19,18 +19,6 @@
    "ageMaxMonths": 216,
    "ageLabel": "All ages. Children under 2 are free",
    "sessions": [
-    {
-     "start": "2026-11-20T18:00:00-08:00",
-     "end": "2026-11-20T22:00:00-08:00"
-    },
-    {
-     "start": "2026-11-21T18:00:00-08:00",
-     "end": "2026-11-21T22:00:00-08:00"
-    },
-    {
-     "start": "2026-11-22T18:00:00-08:00",
-     "end": "2026-11-22T22:00:00-08:00"
-    },
     {
      "start": "2026-11-23T18:00:00-08:00",
      "end": "2026-11-23T22:00:00-08:00"
@@ -66,6 +54,18 @@
     {
      "start": "2026-12-04T18:00:00-08:00",
      "end": "2026-12-04T22:00:00-08:00"
+    },
+    {
+     "start": "2026-12-05T18:00:00-08:00",
+     "end": "2026-12-05T22:00:00-08:00"
+    },
+    {
+     "start": "2026-12-06T18:00:00-08:00",
+     "end": "2026-12-06T22:00:00-08:00"
+    },
+    {
+     "start": "2026-12-08T18:00:00-08:00",
+     "end": "2026-12-08T22:00:00-08:00"
     }
    ],
    "schedule": "Select nights Nov 20 to Jan 10, 6 to 10pm",
@@ -90,8 +90,8 @@
     "all-ages",
     "sensory-friendly"
    ],
-   "verified": "2026-11-16",
-   "sourceNote": "Run dates Nov 20 to Jan 10, 6-10pm hours, closed dates (Nov 26, 30, Dec 1, 7, 14-16, 24, 25, 31, Jan 4-7), Dec 8 Sensory-Inclusive night and Dec 17 Pride Night confirmed on lazoo.org Zoo Lights 2026 page and Events page. Tiered prices (Value Weekday $29/$19, Value Weekend $32/$22, Holiday Peak $35/$25 non-member adult/child 2-12, members $5 less), under-2 free, two timed entry times, re-entry only Dec 8, and stroller rules from the Zoo Lights FAQ. Sessions are the first 12 open nights taken from the FAQ's price-tier date lists. Skating rink needs a separate ticket. Original on-sale date not stated. Rechecked 2026-11-16 on lazoo.org Zoo Lights page: run dates, closed nights, Dec 8 sensory night and from-$19 pricing unchanged; no sold-out nights shown.",
+   "verified": "2026-11-23",
+   "sourceNote": "Run dates Nov 20 to Jan 10, 6-10pm hours, closed dates (Nov 26, 30, Dec 1, 7, 14-16, 24, 25, 31, Jan 4-7), Dec 8 Sensory-Inclusive night and Dec 17 Pride Night confirmed on lazoo.org Zoo Lights 2026 page and Events page. Tiered prices (Value Weekday $29/$19, Value Weekend $32/$22, Holiday Peak $35/$25 non-member adult/child 2-12, members $5 less), under-2 free, two timed entry times, re-entry only Dec 8, and stroller rules from the Zoo Lights FAQ. Sessions are the first 12 open nights taken from the FAQ's price-tier date lists. Skating rink needs a separate ticket. Original on-sale date not stated. Rechecked 2026-11-16 on lazoo.org Zoo Lights page: run dates, closed nights, Dec 8 sensory night and from-$19 pricing unchanged; no sold-out nights shown. Rechecked 2026-11-23: lazoo.org Zoo Lights page: Nov 20-Jan 10, closed Nov 26, 30, Dec 1, 7, 14-16, 24, 25, 31, Jan 4-7; from $19; sensory-inclusive night Tue Dec 8; Pride Night Dec 17; box office 5:45-8:45pm on event nights; date changes online for $5. No sold-out nights shown. Sessions moved to the next 12 open nights.",
    "addedBy": "claude"
   },
   {
@@ -110,10 +110,6 @@
    "ageMaxMonths": 216,
    "ageLabel": "All ages. Children 2 and under are free",
    "sessions": [
-    {
-     "start": "2026-11-22T17:30:00-08:00",
-     "end": "2026-11-22T22:00:00-08:00"
-    },
     {
      "start": "2026-11-23T17:30:00-08:00",
      "end": "2026-11-23T22:00:00-08:00"
@@ -247,10 +243,6 @@
    "ageLabel": "Made for ages 0 to 18 months. All are welcome",
    "sessions": [
     {
-     "start": "2026-11-18T10:30:00-08:00",
-     "end": "2026-11-18T11:00:00-08:00"
-    },
-    {
      "start": "2026-12-02T10:30:00-08:00",
      "end": "2026-12-02T11:00:00-08:00"
     },
@@ -338,14 +330,6 @@
    "ageLabel": "Babies and toddlers with a grown-up",
    "sessions": [
     {
-     "start": "2026-11-09T10:30:00-08:00",
-     "end": null
-    },
-    {
-     "start": "2026-11-16T10:30:00-08:00",
-     "end": null
-    },
-    {
      "start": "2026-11-23T10:30:00-08:00",
      "end": null
     },
@@ -412,10 +396,6 @@
    "ageMaxMonths": 36,
    "ageLabel": "Toddlers 18 months to 3 years",
    "sessions": [
-    {
-     "start": "2026-11-18T10:00:00-08:00",
-     "end": "2026-11-18T10:45:00-08:00"
-    },
     {
      "start": "2026-11-25T10:00:00-08:00",
      "end": "2026-11-25T10:45:00-08:00"
@@ -539,14 +519,6 @@
    "ageLabel": "Geared to toddlers. The museum is open to all ages",
    "sessions": [
     {
-     "start": "2026-11-10T10:00:00-08:00",
-     "end": "2026-11-10T12:00:00-08:00"
-    },
-    {
-     "start": "2026-11-17T10:00:00-08:00",
-     "end": "2026-11-17T12:00:00-08:00"
-    },
-    {
      "start": "2026-12-01T10:00:00-08:00",
      "end": "2026-12-01T12:00:00-08:00"
     },
@@ -601,14 +573,6 @@
    "ageMaxMonths": 47,
    "ageLabel": "Babies, toddlers and young children with caregivers",
    "sessions": [
-    {
-     "start": "2026-11-11T15:15:00-08:00",
-     "end": null
-    },
-    {
-     "start": "2026-11-18T15:15:00-08:00",
-     "end": null
-    },
     {
      "start": "2026-11-25T15:15:00-08:00",
      "end": null
