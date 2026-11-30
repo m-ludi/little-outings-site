@@ -1,7 +1,7 @@
 {
  "version": 1,
  "city": "sf-bay",
- "updatedAt": "2026-11-23T02:03:11+00:00",
+ "updatedAt": "2026-11-30T01:56:30+00:00",
  "events": [
   {
    "id": "sf-bay-oakland-zoo-glowfari-2026",
@@ -19,30 +19,6 @@
    "ageMaxMonths": 216,
    "ageLabel": "All ages",
    "sessions": [
-    {
-     "start": "2026-11-23T16:30:00-08:00",
-     "end": "2026-11-23T21:00:00-08:00"
-    },
-    {
-     "start": "2026-11-24T16:30:00-08:00",
-     "end": "2026-11-24T21:00:00-08:00"
-    },
-    {
-     "start": "2026-11-25T16:30:00-08:00",
-     "end": "2026-11-25T21:00:00-08:00"
-    },
-    {
-     "start": "2026-11-27T16:30:00-08:00",
-     "end": "2026-11-27T21:00:00-08:00"
-    },
-    {
-     "start": "2026-11-28T16:30:00-08:00",
-     "end": "2026-11-28T21:00:00-08:00"
-    },
-    {
-     "start": "2026-11-29T16:30:00-08:00",
-     "end": "2026-11-29T21:00:00-08:00"
-    },
     {
      "start": "2026-11-30T16:30:00-08:00",
      "end": "2026-11-30T21:00:00-08:00"
@@ -66,6 +42,30 @@
     {
      "start": "2026-12-05T16:30:00-08:00",
      "end": "2026-12-05T21:00:00-08:00"
+    },
+    {
+     "start": "2026-12-06T16:30:00-08:00",
+     "end": "2026-12-06T21:00:00-08:00"
+    },
+    {
+     "start": "2026-12-07T16:30:00-08:00",
+     "end": "2026-12-07T21:00:00-08:00"
+    },
+    {
+     "start": "2026-12-08T16:30:00-08:00",
+     "end": "2026-12-08T21:00:00-08:00"
+    },
+    {
+     "start": "2026-12-09T16:30:00-08:00",
+     "end": "2026-12-09T21:00:00-08:00"
+    },
+    {
+     "start": "2026-12-10T16:30:00-08:00",
+     "end": "2026-12-10T21:00:00-08:00"
+    },
+    {
+     "start": "2026-12-11T16:30:00-08:00",
+     "end": "2026-12-11T21:00:00-08:00"
     }
    ],
    "schedule": "Most nights Nov 6 to Jan 31, entry 4:30 to 6:30pm",
@@ -89,8 +89,8 @@
     "evening",
     "all-ages"
    ],
-   "verified": "2026-11-23",
-   "sourceNote": "Run Nov 6 to Jan 31, closed Nov 9, 10, 16, 17, 26, Dec 24, 25 and Jan 4, 5, 11, 12, 18, 19, 25, 26, entry 4:30-6:30pm, exit by 9pm, Rides Area 5-9pm, timed tickets for all guests, 10% member discount, non-refundable, photosensitivity note, and 'Tickets go on each day exactly 28 days before each visit date at 9:00AM' from oaklandzoo.org/glowfari. The page's own example (Nov 28 tickets on sale Nov 1) is off by a day from that rule. Season year inferred from the closure calendar (Nov 26 = Thanksgiving 2026, Jan 4 2027 = Monday). Prices not on the page. General zoo admission is free under 2 per the Hours and Pricing page, but this is not stated for Glowfari. Sessions are the first 12 open nights. Rechecked 2026-11-16 on oaklandzoo.org/glowfari: Nov 6-Jan 31, closed Nov 9,10,16,17,26, Dec 24,25, Jan 4,5,11,12,18,19,25,26; entry 4:30-6:30pm, exit by 9pm; tickets on sale 28 days ahead at 9am. Prices still not on the page. Sessions moved forward to the next 12 open nights. Rechecked 2026-11-23: oaklandzoo.org/glowfari unchanged: Nov 6-Jan 31, same closed nights, first ticket 4:30pm, last 6:30pm, tickets on sale 28 days ahead at 9am. The page now also says last entry 7pm while the FAQ says entrances close 7:30pm. Prices still not listed. Sessions moved to the next 12 open nights.",
+   "verified": "2026-11-30",
+   "sourceNote": "Run Nov 6 to Jan 31, closed Nov 9, 10, 16, 17, 26, Dec 24, 25 and Jan 4, 5, 11, 12, 18, 19, 25, 26, entry 4:30-6:30pm, exit by 9pm, Rides Area 5-9pm, timed tickets for all guests, 10% member discount, non-refundable, photosensitivity note, and 'Tickets go on each day exactly 28 days before each visit date at 9:00AM' from oaklandzoo.org/glowfari. The page's own example (Nov 28 tickets on sale Nov 1) is off by a day from that rule. Season year inferred from the closure calendar (Nov 26 = Thanksgiving 2026, Jan 4 2027 = Monday). Prices not on the page. General zoo admission is free under 2 per the Hours and Pricing page, but this is not stated for Glowfari. Sessions are the first 12 open nights. Rechecked 2026-11-16 on oaklandzoo.org/glowfari: Nov 6-Jan 31, closed Nov 9,10,16,17,26, Dec 24,25, Jan 4,5,11,12,18,19,25,26; entry 4:30-6:30pm, exit by 9pm; tickets on sale 28 days ahead at 9am. Prices still not on the page. Sessions moved forward to the next 12 open nights. Rechecked 2026-11-23: oaklandzoo.org/glowfari unchanged: Nov 6-Jan 31, same closed nights, first ticket 4:30pm, last 6:30pm, tickets on sale 28 days ahead at 9am. The page now also says last entry 7pm while the FAQ says entrances close 7:30pm. Prices still not listed. Sessions moved to the next 12 open nights. Nov 30, 2026: oaklandzoo.org Glowfari 2026-27 page: Nov 6-Jan 31, closed Nov 9, 10, 16, 17, 26, Dec 24, 25, Jan 4, 5, 11, 12, 18, 19, 25, 26; entry 4:30-6:30pm, exit by 9pm; tickets on sale 9am 28 days ahead. Prices still not listed; no sold-out notice. Sessions moved to the next 12 open nights.",
    "addedBy": "claude"
   },
   {
@@ -110,32 +110,52 @@
    "ageLabel": "All ages. Child tickets cover ages 2 to 11",
    "sessions": [
     {
-     "start": "2026-11-25T17:30:00-08:00",
-     "end": "2026-11-25T21:00:00-08:00"
-    },
-    {
-     "start": "2026-11-26T17:30:00-08:00",
-     "end": "2026-11-26T21:00:00-08:00"
-    },
-    {
-     "start": "2026-11-27T17:30:00-08:00",
-     "end": "2026-11-27T22:00:00-08:00"
-    },
-    {
-     "start": "2026-11-28T17:30:00-08:00",
-     "end": "2026-11-28T22:00:00-08:00"
-    },
-    {
-     "start": "2026-11-29T17:30:00-08:00",
-     "end": "2026-11-29T21:00:00-08:00"
-    },
-    {
      "start": "2026-12-02T17:30:00-08:00",
      "end": "2026-12-02T21:00:00-08:00"
     },
     {
      "start": "2026-12-03T17:30:00-08:00",
      "end": "2026-12-03T21:00:00-08:00"
+    },
+    {
+     "start": "2026-12-04T17:30:00-08:00",
+     "end": "2026-12-04T22:00:00-08:00"
+    },
+    {
+     "start": "2026-12-05T17:30:00-08:00",
+     "end": "2026-12-05T22:00:00-08:00"
+    },
+    {
+     "start": "2026-12-06T17:30:00-08:00",
+     "end": "2026-12-06T21:00:00-08:00"
+    },
+    {
+     "start": "2026-12-09T17:30:00-08:00",
+     "end": "2026-12-09T21:00:00-08:00"
+    },
+    {
+     "start": "2026-12-10T17:30:00-08:00",
+     "end": "2026-12-10T21:00:00-08:00"
+    },
+    {
+     "start": "2026-12-11T17:30:00-08:00",
+     "end": "2026-12-11T22:00:00-08:00"
+    },
+    {
+     "start": "2026-12-12T17:30:00-08:00",
+     "end": "2026-12-12T22:00:00-08:00"
+    },
+    {
+     "start": "2026-12-13T17:30:00-08:00",
+     "end": "2026-12-13T21:00:00-08:00"
+    },
+    {
+     "start": "2026-12-16T17:30:00-08:00",
+     "end": "2026-12-16T21:00:00-08:00"
+    },
+    {
+     "start": "2026-12-17T17:30:00-08:00",
+     "end": "2026-12-17T21:00:00-08:00"
     }
    ],
    "schedule": "Wed to Sun from Nov 6, nightly Dec 16 to Jan 3, 5:30 to 9pm (to 10pm Fri and Sat)",
@@ -159,8 +179,8 @@
     "evening",
     "all-ages"
    ],
-   "verified": "2026-11-16",
-   "sourceNote": "Nov 6 to Jan 3, 2027, closed Mondays and Tuesdays until Dec 16 then daily, 5:30-9pm, adults (12+) $30, children 2-11 $21, members $3 off, separate ticket from daytime admission, sold online, in person and in the app, all from the SF Zoo announcement dated Oct 2, 2026. Under-2 policy not stated. Thanksgiving and Christmas closures not stated. Sessions are the first 12 open nights. Rechecked 2026-11-16 on sfzoo.org/zoolights: Nov 6-Jan 3, Wed-Sun (Mon/Tue closed through Dec 15), 5:30-9pm Wed/Thu/Sun and 5:30-10pm Fri/Sat, $30/$21, members $3 off; Nov 15 canceled for weather with tickets valid other nights. Thanksgiving not listed as closed. Sessions moved forward.",
+   "verified": "2026-11-30",
+   "sourceNote": "Nov 6 to Jan 3, 2027, closed Mondays and Tuesdays until Dec 16 then daily, 5:30-9pm, adults (12+) $30, children 2-11 $21, members $3 off, separate ticket from daytime admission, sold online, in person and in the app, all from the SF Zoo announcement dated Oct 2, 2026. Under-2 policy not stated. Thanksgiving and Christmas closures not stated. Sessions are the first 12 open nights. Rechecked 2026-11-16 on sfzoo.org/zoolights: Nov 6-Jan 3, Wed-Sun (Mon/Tue closed through Dec 15), 5:30-9pm Wed/Thu/Sun and 5:30-10pm Fri/Sat, $30/$21, members $3 off; Nov 15 canceled for weather with tickets valid other nights. Thanksgiving not listed as closed. Sessions moved forward. Nov 30, 2026: sfzoo.org/zoolights: Nov 6-Jan 3, Wed-Sun (Mon/Tue private rentals Nov 9-Dec 15), 5:30-9pm Wed/Thu/Sun, to 10pm Fri/Sat; $30/$21, members $3 off. Closed Thanksgiving Day and Sun Nov 29 for weather. Under-2 policy still not stated. Sessions moved to the next 12 open nights.",
    "addedBy": "claude"
   },
   {
@@ -535,14 +555,6 @@
    "ageLabel": "Infants and their caregivers",
    "sessions": [
     {
-     "start": "2026-11-25T10:30:00-08:00",
-     "end": "2026-11-25T11:00:00-08:00"
-    },
-    {
-     "start": "2026-11-25T11:30:00-08:00",
-     "end": "2026-11-25T12:00:00-08:00"
-    },
-    {
      "start": "2026-12-02T10:30:00-08:00",
      "end": "2026-12-02T11:00:00-08:00"
     },
@@ -588,8 +600,8 @@
     "indoor",
     "story-time"
    ],
-   "verified": "2026-11-16",
-   "sourceNote": "Wednesday 10:30-11:00 and 11:30-12:00 'Storytime: For Babies' sessions on 11/4/2026, address, and audience from the SFPL West Portal Children's Area page. SFPL's storytime page says every location has weekly storytimes and describes the baby program, and SFPL event pages say programs are drop-in unless noted. Only 11/4 dates were listed, so sessions from Nov 18 are derived from the weekly pattern and skip Nov 11 (Veterans Day). Confirm on the SFPL calendar. ageMaxMonths 15 approximates babies below SFPL's 16-month toddler storytime cutoff. Rechecked 2026-11-16 on the SFPL West Portal Children's Area page: Wed Nov 18 at 10:30 and 11:30 listed; later dates not yet shown there.",
+   "verified": "2026-11-30",
+   "sourceNote": "Wednesday 10:30-11:00 and 11:30-12:00 'Storytime: For Babies' sessions on 11/4/2026, address, and audience from the SFPL West Portal Children's Area page. SFPL's storytime page says every location has weekly storytimes and describes the baby program, and SFPL event pages say programs are drop-in unless noted. Only 11/4 dates were listed, so sessions from Nov 18 are derived from the weekly pattern and skip Nov 11 (Veterans Day). Confirm on the SFPL calendar. ageMaxMonths 15 approximates babies below SFPL's 16-month toddler storytime cutoff. Rechecked 2026-11-16 on the SFPL West Portal Children's Area page: Wed Nov 18 at 10:30 and 11:30 listed; later dates not yet shown there. Nov 30, 2026: sfpl.org West Portal location page lists Storytime: For Babies Wed Dec 2, 10:30-11am (only the next date shown; 11:30 slot not shown this time). Later dates still derived from the weekly pattern.",
    "addedBy": "claude"
   },
   {
@@ -689,57 +701,7 @@
   {
    "recurring": true,
    "addedBy": "claude",
-   "verified": "2026-11-16",
-   "id": "sf-bay-fairyland-toddler-storytime",
-   "city": "sf-bay",
-   "title": "Toddler Storytime at Fairyland",
-   "organizer": "Children's Fairyland",
-   "type": "Story time",
-   "venue": "Children's Fairyland",
-   "address": "699 Bellevue Avenue, Oakland, CA 94610",
-   "neighborhood": "Lake Merritt",
-   "borough": "Oakland",
-   "lat": 37.809,
-   "lng": -122.2603,
-   "ageMinMonths": 12,
-   "ageMaxMonths": 60,
-   "ageLabel": "Toddlers and preschoolers",
-   "sessions": [
-    {
-     "start": "2026-11-27T10:30:00-08:00",
-     "end": null
-    },
-    {
-     "start": "2026-11-27T15:00:00-08:00",
-     "end": null
-    }
-   ],
-   "schedule": "Fridays at 10:30am and 3pm",
-   "priceMin": null,
-   "priceMax": null,
-   "priceLabel": "Included with Fairyland admission",
-   "registration": {
-    "required": true,
-    "method": "Tickets",
-    "opensAt": null,
-    "closesAt": null,
-    "status": "open",
-    "note": "No separate sign-up. Storytime comes with a Fairyland admission ticket, sold on the Fairyland website."
-   },
-   "url": "https://fairyland.org/toddler-storytime/",
-   "description": "Stories, songs and early reading fun for little ones, followed by a romp around the storybook park.",
-   "tags": [
-    "story-time",
-    "toddlers",
-    "preschool",
-    "outdoor"
-   ],
-   "sourceNote": "Fridays 10:30am and 3pm, included in park admission, from fairyland.org/toddler-storytime. Nov 20 and 27 dates seen on the Fairyland park calendar; no December storytimes visible in the calendar through Dec 5. Ages approximate."
-  },
-  {
-   "recurring": true,
-   "addedBy": "claude",
-   "verified": "2026-11-23",
+   "verified": "2026-11-30",
    "id": "sf-bay-alameda-winter-tots-2027",
    "city": "sf-bay",
    "title": "Winter Tots Preschool Program",
@@ -796,7 +758,7 @@
     "class",
     "outdoor"
    ],
-   "sourceNote": "Winter 2027: Jan 4-Apr 9 (no class Jan 18, Feb 15-19), 9am-12pm, MWF or TTh at Godfrey (281 Beach Rd), McKinley (2165 Buena Vista Ave) or Woodstock (355 Cypress St) parks, ages 3-5, $1,112/$741 full pay, registration opens Dec 7, 2026 with fall priority, via Active Communities, from alamedaca.gov Winter Tots page. Opening time not posted. Activity description (circle time, crafts) is generic; McKinley lat/lng approximate. Rechecked 2026-11-23: alamedaca.gov Winter Tots page unchanged: registration opens Dec 7, 2026, no time posted, Fall 2026 students get priority; Jan 4-Apr 9, 2027, no class Jan 18 and Feb 15-19; fees unchanged. Status kept upcoming, timeKnown false."
+   "sourceNote": "Winter 2027: Jan 4-Apr 9 (no class Jan 18, Feb 15-19), 9am-12pm, MWF or TTh at Godfrey (281 Beach Rd), McKinley (2165 Buena Vista Ave) or Woodstock (355 Cypress St) parks, ages 3-5, $1,112/$741 full pay, registration opens Dec 7, 2026 with fall priority, via Active Communities, from alamedaca.gov Winter Tots page. Opening time not posted. Activity description (circle time, crafts) is generic; McKinley lat/lng approximate. Rechecked 2026-11-23: alamedaca.gov Winter Tots page unchanged: registration opens Dec 7, 2026, no time posted, Fall 2026 students get priority; Jan 4-Apr 9, 2027, no class Jan 18 and Feb 15-19; fees unchanged. Status kept upcoming, timeKnown false. Nov 30, 2026: alamedaca.gov Winter Tots page unchanged: registration opens Dec 7, 2026, no time posted; Fall 2026 students get priority; Jan 4-Apr 9, no class Jan 18, Feb 15-19; fees $1,112 MWF / $741 TTh. Status kept upcoming, timeKnown false."
   },
   {
    "id": "sf-bay-dickens-christmas-fair-2026",
@@ -814,18 +776,6 @@
    "ageMaxMonths": 216,
    "ageLabel": "All ages. Under 5 free",
    "sessions": [
-    {
-     "start": "2026-11-27T10:00:00-08:00",
-     "end": "2026-11-27T18:00:00-08:00"
-    },
-    {
-     "start": "2026-11-28T10:00:00-08:00",
-     "end": "2026-11-28T18:00:00-08:00"
-    },
-    {
-     "start": "2026-11-29T10:00:00-08:00",
-     "end": "2026-11-29T18:00:00-08:00"
-    },
     {
      "start": "2026-12-05T10:00:00-08:00",
      "end": "2026-12-05T18:00:00-08:00"
@@ -971,8 +921,8 @@
     "evening",
     "all-ages"
    ],
-   "verified": "2026-11-23",
-   "sourceNote": "97th annual Golden Gate Park Holiday Tree Lighting, Thu Dec 3, 4-8pm, McLaren Lodge, carnival rides and food for sale, from sf.gov Shop and Dine holidays page (2026 dates; Dec 3 2026 is a Thursday). Admission cost not stated on the page; price left null. Address/lat-lng from general knowledge of McLaren Lodge.",
+   "verified": "2026-11-30",
+   "sourceNote": "97th annual Golden Gate Park Holiday Tree Lighting, Thu Dec 3, 4-8pm, McLaren Lodge, carnival rides and food for sale, from sf.gov Shop and Dine holidays page (2026 dates; Dec 3 2026 is a Thursday). Admission cost not stated on the page; price left null. Address/lat-lng from general knowledge of McLaren Lodge. Nov 30, 2026: sf.gov Shop and Dine holidays page unchanged: Civic Center Wed Dec 2 4-7pm (lighting ~5:30pm, free, no ticket); Golden Gate Park Thu Dec 3 4-8pm at McLaren Lodge with carnival rides, games, cookie decorating, food for sale.",
    "addedBy": "claude"
   },
   {
@@ -1018,9 +968,291 @@
     "evening",
     "all-ages"
    ],
-   "verified": "2026-11-23",
-   "sourceNote": "Civic Center Tree Lighting, Wed Dec 2, event 4-7pm, lighting around 5:30pm, free, no ticket needed, RSVP for reminders, from sf.gov Shop and Dine holidays page (2026 dates; Dec 2 2026 is a Wednesday). Lat/lng approximate.",
+   "verified": "2026-11-30",
+   "sourceNote": "Civic Center Tree Lighting, Wed Dec 2, event 4-7pm, lighting around 5:30pm, free, no ticket needed, RSVP for reminders, from sf.gov Shop and Dine holidays page (2026 dates; Dec 2 2026 is a Wednesday). Lat/lng approximate. Nov 30, 2026: sf.gov Shop and Dine holidays page unchanged: Civic Center Wed Dec 2 4-7pm (lighting ~5:30pm, free, no ticket); Golden Gate Park Thu Dec 3 4-8pm at McLaren Lodge with carnival rides, games, cookie decorating, food for sale.",
    "addedBy": "claude"
+  },
+  {
+   "recurring": true,
+   "addedBy": "claude",
+   "verified": "2026-11-30",
+   "id": "sf-bay-fairyland-toddler-storytime",
+   "city": "sf-bay",
+   "title": "Toddler Storytime at Fairyland",
+   "organizer": "Children's Fairyland",
+   "type": "Story time",
+   "venue": "Children's Fairyland",
+   "address": "699 Bellevue Avenue, Oakland, CA 94610",
+   "neighborhood": "Lake Merritt",
+   "borough": "Oakland",
+   "lat": 37.809,
+   "lng": -122.2603,
+   "ageMinMonths": 12,
+   "ageMaxMonths": 60,
+   "ageLabel": "Toddlers and preschoolers",
+   "sessions": [
+    {
+     "start": "2026-12-04T10:30:00-08:00",
+     "end": null
+    },
+    {
+     "start": "2026-12-04T15:00:00-08:00",
+     "end": null
+    },
+    {
+     "start": "2026-12-11T10:30:00-08:00",
+     "end": null
+    },
+    {
+     "start": "2026-12-11T15:00:00-08:00",
+     "end": null
+    },
+    {
+     "start": "2026-12-18T10:30:00-08:00",
+     "end": null
+    },
+    {
+     "start": "2026-12-18T15:00:00-08:00",
+     "end": null
+    },
+    {
+     "start": "2027-01-08T10:30:00-08:00",
+     "end": null
+    },
+    {
+     "start": "2027-01-08T15:00:00-08:00",
+     "end": null
+    },
+    {
+     "start": "2027-01-15T10:30:00-08:00",
+     "end": null
+    },
+    {
+     "start": "2027-01-15T15:00:00-08:00",
+     "end": null
+    },
+    {
+     "start": "2027-01-22T10:30:00-08:00",
+     "end": null
+    },
+    {
+     "start": "2027-01-22T15:00:00-08:00",
+     "end": null
+    }
+   ],
+   "schedule": "Fridays at 10:30am and 3pm",
+   "priceMin": 0,
+   "priceMax": 20,
+   "priceLabel": "Included with Fairyland admission: kids $18, adults $20, under 1 free",
+   "registration": {
+    "required": true,
+    "method": "Tickets",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "open",
+    "note": "No separate sign-up. Storytime comes with a Fairyland admission ticket, sold on the Fairyland website."
+   },
+   "url": "https://fairyland.org/toddler-storytime/",
+   "description": "Stories, songs and early reading fun for little ones, followed by a romp around the storybook park.",
+   "tags": [
+    "story-time",
+    "toddlers",
+    "preschool",
+    "outdoor"
+   ],
+   "sourceNote": "Fridays 10:30am and 3pm, included in park admission, from fairyland.org/toddler-storytime. Nov 20 and 27 dates seen on the Fairyland park calendar; no December storytimes visible in the calendar through Dec 5. Ages approximate. Nov 30, 2026: fairyland.org Toddler Storytime page: Fridays 10:30am and 3pm, included in park admission, no age range. fairyland.org/visit: park open Fri-Sun 10am-4pm weather permitting; admission under 1 free, kids 1-17 $18, adults $20. Restored with Fridays Dec 4-Jan 22, skipping Dec 25 and Jan 1 as likely holiday closures (not confirmed). Specific winter dates are derived from the weekly schedule."
+  },
+  {
+   "recurring": false,
+   "addedBy": "claude",
+   "verified": "2026-11-30",
+   "city": "sf-bay",
+   "id": "sf-bay-badm-noon-years-eve-2026",
+   "title": "Noon Year's Eve at the Discovery Museum",
+   "type": "Holiday",
+   "venue": "Bay Area Discovery Museum",
+   "address": "557 McReynolds Road, Sausalito, CA 94965",
+   "neighborhood": "Fort Baker",
+   "borough": "Sausalito",
+   "lat": 37.8329,
+   "lng": -122.4766,
+   "organizer": "Bay Area Discovery Museum",
+   "ageMinMonths": 0,
+   "ageMaxMonths": 96,
+   "ageLabel": "Young kids and families. Babies under 1 free",
+   "sessions": [
+    {
+     "start": "2026-12-31T09:00:00-08:00",
+     "end": "2026-12-31T14:00:00-08:00"
+    }
+   ],
+   "schedule": "Thu Dec 31, 9am to 2pm, ball drop at noon",
+   "priceMin": 0,
+   "priceMax": 35,
+   "priceLabel": "$35, members $10, babies under 1 free",
+   "registration": {
+    "required": true,
+    "method": "Tickets",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "open",
+    "note": "Tickets are needed for everyone, members included. Buy online ahead, since space is limited. All sales are final. Parking is free."
+   },
+   "url": "https://bayareadiscoverymuseum.org/events/noon-years-eve/",
+   "description": "Little ones ring in the new year at noon with music, crafts, a dance party and a kid-sized countdown to the ball drop, with the Golden Gate Bridge as a backdrop.",
+   "tags": [
+    "holiday",
+    "indoor",
+    "outdoor",
+    "toddlers",
+    "preschool"
+   ],
+   "sourceNote": "Nov 30, 2026: bayareadiscoverymuseum.org Noon Years Eve page: Thu Dec 31 2026, 9am-2pm, no Member Hour, $35 general, $10 members, Discovery Circle free, EBT/WIC $10 at event (limit 4), under 1 free, tickets required for members, limited capacity, non-refundable, free parking. Age range not stated; ageMaxMonths approximate."
+  },
+  {
+   "recurring": true,
+   "addedBy": "claude",
+   "verified": "2026-11-30",
+   "city": "sf-bay",
+   "id": "sf-bay-badm-snow-days-2026",
+   "title": "Snow Days at the Discovery Museum",
+   "type": "Play",
+   "venue": "Bay Area Discovery Museum",
+   "address": "557 McReynolds Road, Sausalito, CA 94965",
+   "neighborhood": "Fort Baker",
+   "borough": "Sausalito",
+   "lat": 37.8329,
+   "lng": -122.4766,
+   "organizer": "Bay Area Discovery Museum",
+   "ageMinMonths": 0,
+   "ageMaxMonths": 96,
+   "ageLabel": "Young kids with a grown-up",
+   "sessions": [
+    {
+     "start": "2026-12-05T11:00:00-08:00",
+     "end": "2026-12-05T12:00:00-08:00"
+    },
+    {
+     "start": "2026-12-05T14:00:00-08:00",
+     "end": "2026-12-05T15:00:00-08:00"
+    },
+    {
+     "start": "2026-12-06T11:00:00-08:00",
+     "end": "2026-12-06T12:00:00-08:00"
+    },
+    {
+     "start": "2026-12-06T14:00:00-08:00",
+     "end": "2026-12-06T15:00:00-08:00"
+    },
+    {
+     "start": "2026-12-12T11:00:00-08:00",
+     "end": "2026-12-12T12:00:00-08:00"
+    },
+    {
+     "start": "2026-12-12T14:00:00-08:00",
+     "end": "2026-12-12T15:00:00-08:00"
+    },
+    {
+     "start": "2026-12-13T11:00:00-08:00",
+     "end": "2026-12-13T12:00:00-08:00"
+    },
+    {
+     "start": "2026-12-13T14:00:00-08:00",
+     "end": "2026-12-13T15:00:00-08:00"
+    },
+    {
+     "start": "2026-12-19T11:00:00-08:00",
+     "end": "2026-12-19T12:00:00-08:00"
+    },
+    {
+     "start": "2026-12-19T14:00:00-08:00",
+     "end": "2026-12-19T15:00:00-08:00"
+    },
+    {
+     "start": "2026-12-20T11:00:00-08:00",
+     "end": "2026-12-20T12:00:00-08:00"
+    },
+    {
+     "start": "2026-12-20T14:00:00-08:00",
+     "end": "2026-12-20T15:00:00-08:00"
+    }
+   ],
+   "schedule": "Saturdays and Sundays, December to February, 11am to noon and 2 to 3pm",
+   "priceMin": null,
+   "priceMax": null,
+   "priceLabel": "Included with museum admission",
+   "registration": {
+    "required": true,
+    "method": "Tickets",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "open",
+    "note": "Comes with general admission. Book museum tickets on the museum's online calendar. The museum is open Wednesday to Sunday."
+   },
+   "url": "https://bayareadiscoverymuseum.org/events/winter-at-bay-area-discovery-museum/",
+   "description": "Snowfall play on winter weekends, plus an iceless skating pond, a toddler area and a play railway inside the museum.",
+   "tags": [
+    "play",
+    "outdoor",
+    "toddlers",
+    "preschool",
+    "weekend",
+    "holiday"
+   ],
+   "sourceNote": "Nov 30, 2026: bayareadiscoverymuseum.org Winter page: Snow Days December-February, Sat and Sun 11am-12pm and 2-3pm; iceless skating, Tot Spot (42 inches and under), All Aboard; open Wed-Sun 10am-4pm. Admission price not listed on that page. Sessions are the first six December weekend days. Christmas-week weekend hours not checked."
+  },
+  {
+   "recurring": false,
+   "addedBy": "claude",
+   "verified": "2026-11-30",
+   "city": "sf-bay",
+   "id": "sf-bay-lightscape-2026",
+   "title": "Lightscape at the Botanical Garden",
+   "organizer": "Gardens of Golden Gate Park",
+   "type": "Sights",
+   "venue": "San Francisco Botanical Garden",
+   "address": "1199 9th Avenue, San Francisco, CA 94122",
+   "neighborhood": "Golden Gate Park",
+   "borough": "San Francisco",
+   "lat": 37.7676,
+   "lng": -122.4686,
+   "ageMinMonths": 0,
+   "ageMaxMonths": 216,
+   "ageLabel": "All ages. Kids 4 and under free",
+   "sessions": [
+    {
+     "start": "2026-11-20T17:00:00-08:00",
+     "end": "2027-01-03T20:15:00-08:00"
+    }
+   ],
+   "schedule": "Select nights through Jan 3, timed entry from 5pm",
+   "priceMin": 0,
+   "priceMax": 32,
+   "priceLabel": "Adults $32, youth 5 to 17 $20, 4 and under free",
+   "registration": {
+    "required": true,
+    "method": "Tickets",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "open",
+    "note": "Buy timed tickets online ahead, since most nights sell out. Kids 4 and under are free but still need a ticket. Same-day tickets cost $5 more."
+   },
+   "url": "https://gggp.org/?p=13949",
+   "description": "A one-mile glowing light trail winds through the botanical garden after dark. The paved route is easy with a stroller.",
+   "tips": [
+    "Pick the earliest entry slot so little ones are home by bedtime.",
+    "The paved trail has gentle slopes, so strollers work well.",
+    "Allow at least 45 minutes for the walk.",
+    "Book ahead. Walk-up tickets are limited."
+   ],
+   "tags": [
+    "holiday",
+    "outdoor",
+    "evening",
+    "all-ages",
+    "under-5-free"
+   ],
+   "sourceNote": "Nov 30, 2026: gggp.org Lightscape 2026 page: season through Jan 3; 15-min entry windows (e.g. 5:00-5:15pm); adult $32, youth 5-17 $20, 4 and under free but ticket needed; strollers allowed on paved route; most nights sell out; same-day +$5. sf.gov holidays page gives Nov 20-Jan 3. Closed nights and nightly end time not on the 2026 page; 8:15pm end taken from the 2025 SF Rec & Park notice. Lat/lng approximate."
   }
  ]
 }

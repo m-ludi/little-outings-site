@@ -1,82 +1,8 @@
 {
  "version": 1,
  "city": "boston",
- "updatedAt": "2026-11-23T02:03:11+00:00",
+ "updatedAt": "2026-11-30T01:56:30+00:00",
  "events": [
-  {
-   "id": "boston-puppet-showplace-cinderella",
-   "city": "boston",
-   "title": "Cinderella",
-   "organizer": "Puppet Showplace Theater (Tanglewood Marionettes)",
-   "type": "Theater",
-   "venue": "Puppet Showplace Theater",
-   "address": "32 Station Street, Brookline, MA 02445",
-   "neighborhood": "Brookline Village",
-   "borough": "Brookline",
-   "lat": 42.3319,
-   "lng": -71.1163,
-   "ageMinMonths": 48,
-   "ageMaxMonths": 96,
-   "ageLabel": "Best for ages 4 to 8, all ages welcome",
-   "sessions": [
-    {
-     "start": "2026-11-27T10:30:00-05:00",
-     "end": "2026-11-27T11:15:00-05:00"
-    },
-    {
-     "start": "2026-11-27T13:00:00-05:00",
-     "end": "2026-11-27T13:45:00-05:00"
-    },
-    {
-     "start": "2026-11-27T15:00:00-05:00",
-     "end": "2026-11-27T15:45:00-05:00"
-    },
-    {
-     "start": "2026-11-28T10:30:00-05:00",
-     "end": "2026-11-28T11:15:00-05:00"
-    },
-    {
-     "start": "2026-11-28T13:00:00-05:00",
-     "end": "2026-11-28T13:45:00-05:00"
-    },
-    {
-     "start": "2026-11-28T15:00:00-05:00",
-     "end": "2026-11-28T15:45:00-05:00"
-    },
-    {
-     "start": "2026-11-29T10:30:00-05:00",
-     "end": "2026-11-29T11:15:00-05:00"
-    },
-    {
-     "start": "2026-11-29T13:00:00-05:00",
-     "end": "2026-11-29T13:45:00-05:00"
-    }
-   ],
-   "schedule": "Nov 27 to 29, 10:30am and 1pm, plus 3pm Fri and Sat (45 min)",
-   "recurring": false,
-   "priceMin": 18.5,
-   "priceMax": 18.5,
-   "priceLabel": "$18.50 plus $3 fee, members $14.50, $3 with Card to Culture",
-   "registration": {
-    "required": true,
-    "method": "Tickets",
-    "opensAt": null,
-    "closesAt": null,
-    "status": "open",
-    "note": "Tickets are on sale on the event page. Box office questions go to 617-731-6400 or boxoffice@puppetshowplace.org."
-   },
-   "url": "https://www.puppetshowplace.org/calendar/2026/11/27/cinderella-by-tanglewood-marionettes",
-   "description": "The classic fairy tale told with more than a dozen costumed marionettes over Thanksgiving weekend. Families can meet the puppeteers and try a dress-up station after the show.",
-   "tags": [
-    "preschool",
-    "puppets",
-    "thanksgiving",
-    "indoor"
-   ],
-   "verified": "2026-11-23",
-   "sourceNote": "Dates, times, 45-min run time, ages (especially 4-8), prices, box office contact, venue and post-show activities confirmed on the puppetshowplace.org Cinderella event page and the November 2026 calendar. Page does not show sold-out status. Rechecked 2026-11-16 on the Mainstage Shows list: Nov 27-29 times and ages 4-8 unchanged. Rechecked 2026-11-23 on the puppetshowplace.org Mainstage Shows list: dates, times and ages unchanged, not marked sold out.",
-   "addedBy": "claude"
-  },
   {
    "id": "boston-pops-holiday-pops-kids-matinee",
    "city": "boston",
@@ -143,8 +69,8 @@
     "toddlers",
     "indoor"
    ],
-   "verified": "2026-11-16",
-   "sourceNote": "Seven 11:00 AM dates (Dec 6, 12, 13, 19, 20, 23, 24), Symphony Hall, approx. one-hour run time with no intermission, free under-2 tickets by calling 617-266-1200, phone hours and meet-Santa note confirmed on bso.org/events/kids-matinee-2026. Prices and a formal age range are not stated. Dec 6 shows a Buy Tickets link. Other dates show a 'Tickets will be available on' line with the date left blank, so their on-sale date is unknown. Rechecked 2026-11-16: same seven 11am dates, about one hour, under-2 free by phone, meet Santa after. Dec 24 is flagged best availability. Prices still not shown.",
+   "verified": "2026-11-30",
+   "sourceNote": "Seven 11:00 AM dates (Dec 6, 12, 13, 19, 20, 23, 24), Symphony Hall, approx. one-hour run time with no intermission, free under-2 tickets by calling 617-266-1200, phone hours and meet-Santa note confirmed on bso.org/events/kids-matinee-2026. Prices and a formal age range are not stated. Dec 6 shows a Buy Tickets link. Other dates show a 'Tickets will be available on' line with the date left blank, so their on-sale date is unknown. Rechecked 2026-11-16: same seven 11am dates, about one hour, under-2 free by phone, meet Santa after. Dec 24 is flagged best availability. Prices still not shown. Nov 30, 2026: bso.org kids-matinee-2026 page: same seven 11am dates; Dec 12, 13, 19, 20 marked Limited Availability, Dec 23 Best Availability, none sold out. Under-2 free by phone unchanged. Prices still not shown.",
    "addedBy": "claude"
   },
   {
@@ -163,10 +89,6 @@
    "ageMaxMonths": 12,
    "ageLabel": "Babies who are not walking yet",
    "sessions": [
-    {
-     "start": "2026-11-16T10:30:00-05:00",
-     "end": "2026-11-16T11:15:00-05:00"
-    },
     {
      "start": "2026-11-30T10:30:00-05:00",
      "end": "2026-11-30T11:15:00-05:00"
@@ -203,52 +125,6 @@
    ],
    "verified": "2026-11-04",
    "sourceNote": "Monday 10:30-11:15 AM sessions (Nov 9, 16, 30, Dec 7, 14), location, 'no registration required', format and the not-yet-walking rule confirmed on the Brookline Library LibCal Babytime page (Nov 2 session) and its listed series dates. No Nov 23 date is listed. The library gives no age in months, so ageMaxMonths 12 approximates babies not yet walking.",
-   "addedBy": "claude"
-  },
-  {
-   "id": "boston-cambridge-library-baby-lapsit-main",
-   "city": "boston",
-   "title": "Baby Lapsit",
-   "organizer": "Cambridge Public Library",
-   "type": "Story time",
-   "venue": "Main Library, Rey Room",
-   "address": "449 Broadway, Cambridge, MA 02138",
-   "neighborhood": "Mid-Cambridge",
-   "borough": "Cambridge",
-   "lat": 42.3736,
-   "lng": -71.1111,
-   "ageMinMonths": 0,
-   "ageMaxMonths": 18,
-   "ageLabel": "Babies 0 to 18 months with a caregiver",
-   "sessions": [
-    {
-     "start": "2026-11-25T10:00:00-05:00",
-     "end": "2026-11-25T10:30:00-05:00"
-    }
-   ],
-   "schedule": "Wednesday mornings, 10am to 10:30am, next on Nov 25",
-   "recurring": true,
-   "priceMin": 0,
-   "priceMax": 0,
-   "priceLabel": "Free",
-   "registration": {
-    "required": true,
-    "method": "Walk-in",
-    "opensAt": null,
-    "closesAt": null,
-    "status": "none",
-    "note": "Free tickets go out first come, first served on the day. The whole party must be there to get one. Room for 15 babies. The program starts on time."
-   },
-   "url": "https://www.cambridgema.gov/departments/cambridgepubliclibrary/calendar/2026/11/25/babylapsitmain",
-   "description": "Bounces and rhymes for babies and their grown-ups. Each session helps little ones build language and motor skills.",
-   "tags": [
-    "free",
-    "babies",
-    "library",
-    "indoor"
-   ],
-   "verified": "2026-11-04",
-   "sourceNote": "Nov 25, 2026 10:00-10:30 AM session, Rey Room location, ages 0-18 months, same-day first-come tickets and 15-baby cap confirmed on the cambridgema.gov event page. A Nov 4 session (also Wednesday) and earlier Wednesday pages (Aug 5, Aug 12, Sep 2, Sep 16) show the Wednesday pattern, but the city calendar is script-driven and Nov 11 and Nov 18 pages could not be loaded, so only Nov 25 is listed as a session.",
    "addedBy": "claude"
   },
   {
@@ -447,8 +323,8 @@
     "captioned",
     "indoor"
    ],
-   "verified": "2026-11-16",
-   "sourceNote": "Rechecked 2026-11-16 on wheelockfamilytheatre.org: run Nov 14-Dec 13, 2026, about 60 minutes with no intermission (earlier note said 75 min with intermission, now corrected), ages 4 and up, 2pm Sat/Sun shows mentioned, access performances Dec 6 2pm and Dec 11 7:30pm, open captions at every show. Full show list and prices are on OvationTix, not checked.",
+   "verified": "2026-11-30",
+   "sourceNote": "Rechecked 2026-11-16 on wheelockfamilytheatre.org: run Nov 14-Dec 13, 2026, about 60 minutes with no intermission (earlier note said 75 min with intermission, now corrected), ages 4 and up, 2pm Sat/Sun shows mentioned, access performances Dec 6 2pm and Dec 11 7:30pm, open captions at every show. Full show list and prices are on OvationTix, not checked. Nov 30, 2026: wheelockfamilytheatre.org Finding Nemo page: run Nov 14-Dec 13, about 60 min, ages 4+; access performances listed Dec 6 2pm, Dec 9 10:30am (student matinee), Dec 11 7:30pm. No sold-out notice; prices not on page.",
    "addedBy": "claude"
   },
   {
@@ -467,46 +343,6 @@
    "ageMaxMonths": 216,
    "ageLabel": "Babies to big kids, under 12 months free",
    "sessions": [
-    {
-     "start": "2026-11-18T09:00:00-05:00",
-     "end": "2026-11-18T16:00:00-05:00"
-    },
-    {
-     "start": "2026-11-19T09:00:00-05:00",
-     "end": "2026-11-19T16:00:00-05:00"
-    },
-    {
-     "start": "2026-11-20T09:00:00-05:00",
-     "end": "2026-11-20T16:00:00-05:00"
-    },
-    {
-     "start": "2026-11-21T09:00:00-05:00",
-     "end": "2026-11-21T16:00:00-05:00"
-    },
-    {
-     "start": "2026-11-22T09:00:00-05:00",
-     "end": "2026-11-22T16:00:00-05:00"
-    },
-    {
-     "start": "2026-11-23T09:00:00-05:00",
-     "end": "2026-11-23T16:00:00-05:00"
-    },
-    {
-     "start": "2026-11-25T09:00:00-05:00",
-     "end": "2026-11-25T16:00:00-05:00"
-    },
-    {
-     "start": "2026-11-27T09:00:00-05:00",
-     "end": "2026-11-27T16:00:00-05:00"
-    },
-    {
-     "start": "2026-11-28T09:00:00-05:00",
-     "end": "2026-11-28T16:00:00-05:00"
-    },
-    {
-     "start": "2026-11-29T09:00:00-05:00",
-     "end": "2026-11-29T16:00:00-05:00"
-    },
     {
      "start": "2026-11-30T09:00:00-05:00",
      "end": "2026-11-30T16:00:00-05:00"
@@ -911,8 +747,8 @@
     "sensory-friendly",
     "indoor"
    ],
-   "verified": "2026-11-16",
-   "sourceNote": "Fri Dec 4, 2026 at 1:30pm, about 1h20 with a 20-min intermission, accommodations (partial house lights, no strobes, noise and movement OK, quiet spaces, lobby kids' activities at 12pm, ASL ushers, audio description) and contact lines from bostonballet.org sensory-friendly page. Venue inferred from the page's lobby info (Citizens Opera House). No price or age policy shown, so ages 0-216 are a placeholder. Site noted online sales were briefly down for maintenance.",
+   "verified": "2026-11-30",
+   "sourceNote": "Fri Dec 4, 2026 at 1:30pm, about 1h20 with a 20-min intermission, accommodations (partial house lights, no strobes, noise and movement OK, quiet spaces, lobby kids' activities at 12pm, ASL ushers, audio description) and contact lines from bostonballet.org sensory-friendly page. Venue inferred from the page's lobby info (Citizens Opera House). No price or age policy shown, so ages 0-216 are a placeholder. Site noted online sales were briefly down for maintenance. Nov 30, 2026: bostonballet.org sensory-friendly page: Fri Dec 4, 2026 1:30pm, 1h20 with 20-min intermission, lobby activities from noon. Not marked sold out. Site notice said online sales system under maintenance; tickets@bostonballet.org / 617-695-6955.",
    "addedBy": "claude"
   },
   {
@@ -1125,6 +961,121 @@
     "indoor"
    ],
    "sourceNote": "puppetshowplace.org Mainstage Shows list (read 2026-11-23): The Good News Gus Show by Harry LaCoste, hand puppets and live music, ages 2-7, Jan 23-24, 2027 at 10:30am and 1pm. Event page could not be fetched, so run time and price are not confirmed."
+  },
+  {
+   "id": "boston-cambridge-library-baby-lapsit-main",
+   "city": "boston",
+   "title": "Baby Lapsit",
+   "organizer": "Cambridge Public Library",
+   "type": "Story time",
+   "venue": "Main Library, Rey Room",
+   "address": "449 Broadway, Cambridge, MA 02138",
+   "neighborhood": "Mid-Cambridge",
+   "borough": "Cambridge",
+   "lat": 42.3736,
+   "lng": -71.1111,
+   "ageMinMonths": 0,
+   "ageMaxMonths": 18,
+   "ageLabel": "Babies 0 to 18 months with a caregiver",
+   "sessions": [
+    {
+     "start": "2026-12-02T10:00:00-05:00",
+     "end": "2026-12-02T10:30:00-05:00"
+    },
+    {
+     "start": "2026-12-09T10:00:00-05:00",
+     "end": "2026-12-09T10:30:00-05:00"
+    },
+    {
+     "start": "2026-12-16T10:00:00-05:00",
+     "end": "2026-12-16T10:30:00-05:00"
+    },
+    {
+     "start": "2026-12-23T10:00:00-05:00",
+     "end": "2026-12-23T10:30:00-05:00"
+    },
+    {
+     "start": "2026-12-30T10:00:00-05:00",
+     "end": "2026-12-30T10:30:00-05:00"
+    }
+   ],
+   "schedule": "Wednesdays 10am to 10:30am, Dec 2 to Dec 30",
+   "recurring": true,
+   "priceMin": 0,
+   "priceMax": 0,
+   "priceLabel": "Free",
+   "registration": {
+    "required": true,
+    "method": "Walk-in",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "none",
+    "note": "Free tickets go out first come, first served on the day. The whole party must be there to get one. Room for 15 babies. The program starts on time."
+   },
+   "url": "https://cambridgepl.libcal.com/event/15756148",
+   "description": "Bounces and rhymes for babies and their grown-ups. Each session helps little ones build language and motor skills.",
+   "tags": [
+    "free",
+    "babies",
+    "library",
+    "indoor"
+   ],
+   "verified": "2026-11-30",
+   "sourceNote": "Nov 25, 2026 10:00-10:30 AM session, Rey Room location, ages 0-18 months, same-day first-come tickets and 15-baby cap confirmed on the cambridgema.gov event page. A Nov 4 session (also Wednesday) and earlier Wednesday pages (Aug 5, Aug 12, Sep 2, Sep 16) show the Wednesday pattern, but the city calendar is script-driven and Nov 11 and Nov 18 pages could not be loaded, so only Nov 25 is listed as a session. Nov 30, 2026: Restored after prune. cambridgepl.libcal.com series page (event 15756142) lists Wednesday Baby Lapsit (Main), Rey Room, 10-10:30am, ages 0-18 months, same-day first-come tickets, 15 babies, with dates Dec 2, 9, 16, 23, 30, 2026 (event ids 15756148-15756152). No January dates listed yet.",
+   "addedBy": "claude"
+  },
+  {
+   "id": "boston-stone-zoo-zoolights",
+   "city": "boston",
+   "title": "ZooLights at Stone Zoo",
+   "organizer": "Zoo New England",
+   "type": "Sights",
+   "venue": "Stone Zoo",
+   "address": "149 Pond Street, Stoneham, MA 02180",
+   "neighborhood": "Stoneham",
+   "borough": "Stoneham",
+   "lat": 42.4566,
+   "lng": -71.0904,
+   "ageMinMonths": 0,
+   "ageMaxMonths": 216,
+   "ageLabel": "All ages, under 2 free",
+   "sessions": [
+    {
+     "start": "2026-11-30T16:00:00-05:00",
+     "end": "2027-01-03T21:30:00-05:00"
+    }
+   ],
+   "schedule": "Evenings through Jan 3, 4pm to 9:30pm, last entry 8:30pm. Closed Christmas Day",
+   "recurring": true,
+   "anytime": false,
+   "priceMin": null,
+   "priceMax": null,
+   "priceLabel": "Prices change by date, cheapest online a day ahead. Under 2 free. $10 with EBT or WIC",
+   "registration": {
+    "required": true,
+    "method": "Tickets",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "open",
+    "note": "Buy a timed ticket online for a set date and entry time. Tickets cannot be refunded or moved to another date. Busy evenings can sell out."
+   },
+   "url": "https://www.zoonewengland.org/engage/zoolights/",
+   "description": "The small zoo is lit up after dark with a model train, a candy-themed trail and some animals still out. Santa and the reindeer drop in on some nights.",
+   "tags": [
+    "holiday",
+    "lights",
+    "outdoor",
+    "zoo"
+   ],
+   "tips": [
+    "Go right at 4pm for the shortest lines and an earlier bedtime.",
+    "Buy tickets at least a day ahead for the best price.",
+    "Daytime zoo tickets do not cover the evening, since the zoo closes from 3pm to 4pm.",
+    "Pack warm layers and a carrier for the darker paths."
+   ],
+   "verified": "2026-11-30",
+   "addedBy": "claude",
+   "sourceNote": "Nov 30, 2026: zoonewengland.org/engage/zoolights page: Nov 20-Jan 3, closed Thanksgiving and Christmas, 4-9:30pm, last entry 8:30pm, zoo closes 3pm and reopens for event, plan-ahead daily pricing (no fixed prices shown), under 2 free, EBT/WIC $10 up to 4 tickets, timed non-refundable tickets, Santa on select dates, model train, Yukon Creek candy area, may sell out. Street address and coordinates from general knowledge (not on page)."
   }
  ]
 }

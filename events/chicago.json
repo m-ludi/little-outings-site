@@ -1,7 +1,7 @@
 {
  "version": 1,
  "city": "chicago",
- "updatedAt": "2026-11-23T02:03:11+00:00",
+ "updatedAt": "2026-11-30T01:56:30+00:00",
  "events": [
   {
    "id": "chicago-lincoln-park-zoo-zoolights-free-mondays",
@@ -19,10 +19,6 @@
    "ageLabel": "All ages. Every guest, kids included, needs a ticket",
    "sessions": [
     {
-     "start": "2026-11-23T16:30:00-06:00",
-     "end": "2026-11-23T21:00:00-06:00"
-    },
-    {
      "start": "2026-11-30T16:30:00-06:00",
      "end": "2026-11-30T21:00:00-06:00"
     },
@@ -35,7 +31,7 @@
      "end": "2026-12-14T21:00:00-06:00"
     }
    ],
-   "schedule": "Mondays Nov 23, Nov 30, Dec 7 and Dec 14, 4:30–9pm (last entry 8pm)",
+   "schedule": "Mondays Nov 30, Dec 7 and Dec 14, 4:30–9pm (last entry 8pm)",
    "recurring": true,
    "priceMin": 0,
    "priceMax": 0,
@@ -43,10 +39,10 @@
    "registration": {
     "required": true,
     "method": "Free RSVP",
-    "opensAt": "2026-11-23T11:00:00-06:00",
+    "opensAt": "2026-11-30T11:00:00-06:00",
     "closesAt": null,
     "status": "upcoming",
-    "note": "Free tickets for each Monday are released one week ahead at 11am CT. Nov 30 tickets drop Mon Nov 23, Dec 7 tickets drop Nov 30, and Dec 14 tickets drop Dec 7. Every person in the group needs a ticket. Dec 21 and Dec 28 are not free nights."
+    "note": "Free tickets for each Monday come out one week ahead at 11am CT. Dec 7 tickets drop Mon Nov 30 and Dec 14 tickets drop Mon Dec 7. Everyone in the group, kids too, needs a ticket. Dec 21 and Dec 28 are regular paid nights."
    },
    "url": "https://www.lpzoo.org/event/zoolights/",
    "description": "Lincoln Park Zoo glows with holiday light displays every evening of the season. On most Mondays, entry is free with a reservation.",
@@ -57,55 +53,8 @@
     "evening",
     "all-ages"
    ],
-   "verified": "2026-11-23",
-   "sourceNote": "lpzoo.org ZooLights page: season Nov 20, 2026 to Jan 3, 2027, 4:30-9pm with last entry 8pm. Closed Nov 26, Dec 1, 8, 15, 24, 25. Free with required reservation on Mondays except Dec 21 and 28. 'Tickets for Free Admission Mondays will be released one week in advance at 11 a.m. CT.' Every individual including children must have a ticket. Other nights: fixed-date tickets $7-$12 in advance, $20 day-of or flexible. Monday session dates derived from the season dates and listed exceptions. opensAt is the release for the Nov 23 night (Nov 30 releases Nov 23, and so on). Address is the zoo's administrative address from the Hours & Location page. Rechecked 2026-11-16 on lpzoo.org ZooLights page: same season, closures, free Mondays Nov 23, Nov 30, Dec 7, Dec 14 (not Dec 21, 28) and the one-week-ahead 11am CT release. Kept as upcoming because the Nov 23 release is 11am today. 2026-11-23 refresh: lpzoo.org ZooLights page still lists free Mondays Nov 23, Nov 30, Dec 7, Dec 14 (none Dec 21/28), tickets released one week in advance at 11am CT, reservation required; season Nov 20-Jan 3, 4:30-9pm, last entry 8pm. opensAt moved to the next release (Mon Nov 23 11am for the Nov 30 night). Availability of the Nov 23 night not shown.",
-   "addedBy": "claude",
-   "city": "chicago"
-  },
-  {
-   "id": "chicago-lincoln-park-zoo-zoolights-sensory-friendly-night",
-   "title": "ZooLights Sensory-Friendly Night",
-   "organizer": "Lincoln Park Zoo",
-   "type": "Holiday",
-   "venue": "Lincoln Park Zoo",
-   "address": "2001 N. Clark St., Chicago, IL 60614",
-   "neighborhood": "Lincoln Park",
-   "borough": "Chicago",
-   "lat": 41.9212,
-   "lng": -87.634,
-   "ageMinMonths": 0,
-   "ageMaxMonths": 216,
-   "ageLabel": "All ages",
-   "sessions": [
-    {
-     "start": "2026-11-24T16:30:00-06:00",
-     "end": "2026-11-24T21:00:00-06:00"
-    }
-   ],
-   "schedule": "Tue Nov 24, 4:30–9pm",
-   "recurring": false,
-   "priceMin": 7,
-   "priceMax": 7,
-   "priceLabel": "$7 per person",
-   "registration": {
-    "required": true,
-    "method": "Tickets",
-    "opensAt": null,
-    "closesAt": null,
-    "status": "open",
-    "note": "Buy a dated ticket online before the visit. Every guest needs a ticket to enter. Tickets can be shown on a phone."
-   },
-   "url": "https://www.lpzoo.org/event/sensory-friendly-night-at-zoolights-presented-by-comed-and-invesco-qqq/",
-   "description": "A calmer ZooLights evening. Blinking and moving lights are held still or slowed way down, and music is softened or turned off.",
-   "tags": [
-    "sensory-friendly",
-    "holiday",
-    "outdoor",
-    "evening",
-    "all-ages"
-   ],
-   "verified": "2026-11-23",
-   "sourceNote": "Date (Tuesday, November 24, ticket link carries date=2026-11-24), 4:30-9pm, $7, ticket required for all guests and the light and music changes confirmed on the lpzoo.org event page and the main ZooLights page. No age rule is given. Status 'open' is based on the live ticket link on the event page. Rechecked 2026-11-16: main ZooLights page still lists the Tue Nov 24 sensory-friendly night as a ticketed event with static or slowed lights and softer music; no sold-out notice. Rechecked 2026-11-23 on the main ZooLights page: still listed Tue Nov 24, 4:30-9pm, static/off blinking lights, low music; no sold-out notice.",
+   "verified": "2026-11-30",
+   "sourceNote": "lpzoo.org ZooLights page: season Nov 20, 2026 to Jan 3, 2027, 4:30-9pm with last entry 8pm. Closed Nov 26, Dec 1, 8, 15, 24, 25. Free with required reservation on Mondays except Dec 21 and 28. 'Tickets for Free Admission Mondays will be released one week in advance at 11 a.m. CT.' Every individual including children must have a ticket. Other nights: fixed-date tickets $7-$12 in advance, $20 day-of or flexible. Monday session dates derived from the season dates and listed exceptions. opensAt is the release for the Nov 23 night (Nov 30 releases Nov 23, and so on). Address is the zoo's administrative address from the Hours & Location page. Rechecked 2026-11-16 on lpzoo.org ZooLights page: same season, closures, free Mondays Nov 23, Nov 30, Dec 7, Dec 14 (not Dec 21, 28) and the one-week-ahead 11am CT release. Kept as upcoming because the Nov 23 release is 11am today. 2026-11-23 refresh: lpzoo.org ZooLights page still lists free Mondays Nov 23, Nov 30, Dec 7, Dec 14 (none Dec 21/28), tickets released one week in advance at 11am CT, reservation required; season Nov 20-Jan 3, 4:30-9pm, last entry 8pm. opensAt moved to the next release (Mon Nov 23 11am for the Nov 30 night). Availability of the Nov 23 night not shown. Nov 30, 2026: lpzoo.org/event/zoolights rechecked: free Mondays still Nov 23, Nov 30, Dec 7, Dec 14 (not Dec 21/28); tickets released one week in advance at 11am CT; season Nov 20, 2026-Jan 3, 2027, 4:30-9pm, last entry 8pm; closed Nov 26, Dec 1, 8, 15, 24, 25. Paid nights $7-$12 advance, $20 day-of/flexible. Page notes donation tickets all claimed and limited gate tickets. Past Nov 23 session removed; opensAt is the Nov 30 11am CT release for the Dec 7 night (run time was Sun Nov 29 evening CT, so still upcoming). Next release after that: Mon Dec 7 11am for Dec 14.",
    "addedBy": "claude",
    "city": "chicago"
   },
@@ -201,7 +150,7 @@
     "opensAt": "2026-12-07T09:00:00-06:00",
     "closesAt": null,
     "status": "upcoming",
-    "note": "Programs post online Mon Nov 30. Online sign-up opens Mon Dec 7 at 9am for parks west of California Ave and Tue Dec 8 at 9am for parks east of it. Create an account first. Spring sign-up opens Mar 1 and 2, 2027."
+    "note": "Programs are viewable online now. Online sign-up opens Mon Dec 7 at 9am for parks west of California Ave and virtual programs, and Tue Dec 8 at 9am for parks east of it. Gymnastics Center opens Tue Dec 8 at noon. In-person sign-up is Dec 12 or Dec 14, depending on the park. Make an account first."
    },
    "url": "https://www.chicagoparkdistrict.com/programs-101",
    "description": "Winter classes at neighborhood parks all over the city. Browse the catalog and build a wish list before sign-up day.",
@@ -210,8 +159,8 @@
     "enrollment",
     "winter"
    ],
-   "verified": "2026-11-23",
-   "sourceNote": "chicagoparkdistrict.com Programs 101 table: Winter 2027 programs posted online Mon 11/30/26. Online registration Mon 12/7/26 at 9am (parks west of California Ave and all virtual programs), Tue 12/8/26 at 9am (parks east of California Ave), Tue 12/8/26 at noon (Gymnastics Center). In-person registration 12/12/26 or 12/14/26, varies by park. Winter runs 1/4/27-3/14/27. Spring 2027: posted 2/22/27, online registration 3/1/27 (west) and 3/2/27 (east), no time given, programs 3/29/27-6/6/27. Wish lists open two weeks before the first online day. The page names no specific tot programs or ages, so ages 0-216 reflect the whole catalog. Lat/lng is city center. opensAt is the earlier (west zone) opening. Rechecked 2026-11-16 on Programs 101: Winter 2027 dates unchanged (view 11/30, online 12/7 9am west, 12/8 9am east, 12/8 noon gymnastics, in person 12/12 or 12/14, programs 1/4-3/14/27). Rechecked 2026-11-23 on chicagoparkdistrict.com/programs-101: Winter 2027 online registration Mon 12/7/26 9am (west of California Ave and virtual), Tue 12/8/26 9am (east of California), Tue 12/8 noon (gymnastics); in-person 12/12 or 12/14 by park; programs viewable 11/30/26; session 1/4/27-3/14/27. opensAt unchanged.",
+   "verified": "2026-11-30",
+   "sourceNote": "chicagoparkdistrict.com Programs 101 table: Winter 2027 programs posted online Mon 11/30/26. Online registration Mon 12/7/26 at 9am (parks west of California Ave and all virtual programs), Tue 12/8/26 at 9am (parks east of California Ave), Tue 12/8/26 at noon (Gymnastics Center). In-person registration 12/12/26 or 12/14/26, varies by park. Winter runs 1/4/27-3/14/27. Spring 2027: posted 2/22/27, online registration 3/1/27 (west) and 3/2/27 (east), no time given, programs 3/29/27-6/6/27. Wish lists open two weeks before the first online day. The page names no specific tot programs or ages, so ages 0-216 reflect the whole catalog. Lat/lng is city center. opensAt is the earlier (west zone) opening. Rechecked 2026-11-16 on Programs 101: Winter 2027 dates unchanged (view 11/30, online 12/7 9am west, 12/8 9am east, 12/8 noon gymnastics, in person 12/12 or 12/14, programs 1/4-3/14/27). Rechecked 2026-11-23 on chicagoparkdistrict.com/programs-101: Winter 2027 online registration Mon 12/7/26 9am (west of California Ave and virtual), Tue 12/8/26 9am (east of California), Tue 12/8 noon (gymnastics); in-person 12/12 or 12/14 by park; programs viewable 11/30/26; session 1/4/27-3/14/27. opensAt unchanged. Nov 30, 2026: chicagoparkdistrict.com/programs-101 rechecked: Winter 2027 viewable Mon 11/30/26; online Mon 12/7/26 9am (west of California + virtual), Tue 12/8/26 9am (east), Tue 12/8 noon (Gymnastics Center); in person 12/12 or 12/14/26 by park; programs 1/4/27-3/14/27. opensAt unchanged.",
    "addedBy": "claude",
    "city": "chicago"
   },
@@ -230,9 +179,6 @@
    "ageMaxMonths": 216,
    "ageLabel": "All ages. Kids 2 and under are free",
    "sessions": [
-    {
-     "start": "2026-11-13T16:30:00-06:00"
-    },
     {
      "start": "2026-12-02T16:30:00-06:00"
     },
@@ -285,34 +231,6 @@
    "ageMaxMonths": 216,
    "ageLabel": "All ages",
    "sessions": [
-    {
-     "start": "2026-11-21T15:00:00-06:00",
-     "end": "2026-11-21T21:00:00-06:00"
-    },
-    {
-     "start": "2026-11-22T15:00:00-06:00",
-     "end": "2026-11-22T21:00:00-06:00"
-    },
-    {
-     "start": "2026-11-23T15:00:00-06:00",
-     "end": "2026-11-23T21:00:00-06:00"
-    },
-    {
-     "start": "2026-11-24T15:00:00-06:00",
-     "end": "2026-11-24T21:00:00-06:00"
-    },
-    {
-     "start": "2026-11-25T15:00:00-06:00",
-     "end": "2026-11-25T21:00:00-06:00"
-    },
-    {
-     "start": "2026-11-27T15:00:00-06:00",
-     "end": "2026-11-27T21:00:00-06:00"
-    },
-    {
-     "start": "2026-11-28T15:00:00-06:00",
-     "end": "2026-11-28T21:00:00-06:00"
-    },
     {
      "start": "2026-11-29T15:00:00-06:00",
      "end": "2026-11-29T21:00:00-06:00"
@@ -752,73 +670,6 @@
    ],
    "recurring": false,
    "anytime": false
-  },
-  {
-   "organizer": "Chicago Children's Museum",
-   "venue": "Chicago Children's Museum at Navy Pier",
-   "address": "700 E. Grand Ave., Chicago, IL 60611",
-   "neighborhood": "Streeterville",
-   "borough": "Chicago",
-   "lat": 41.8917,
-   "lng": -87.6086,
-   "url": "https://www.chicagochildrensmuseum.org/",
-   "addedBy": "claude",
-   "verified": "2026-11-23",
-   "city": "chicago",
-   "anytime": false,
-   "id": "chicago-childrens-museum-thanksgiving-week-of-play",
-   "title": "Thanksgiving Week of Play",
-   "type": "Play",
-   "ageMinMonths": 0,
-   "ageMaxMonths": 120,
-   "ageLabel": "Best for babies to age 10. Kids under 1 get in free",
-   "sessions": [
-    {
-     "start": "2026-11-23T10:00:00-06:00",
-     "end": "2026-11-23T17:00:00-06:00"
-    },
-    {
-     "start": "2026-11-24T10:00:00-06:00",
-     "end": "2026-11-24T17:00:00-06:00"
-    },
-    {
-     "start": "2026-11-25T10:00:00-06:00",
-     "end": "2026-11-25T17:00:00-06:00"
-    },
-    {
-     "start": "2026-11-27T10:00:00-06:00",
-     "end": "2026-11-27T17:00:00-06:00"
-    },
-    {
-     "start": "2026-11-28T10:00:00-06:00",
-     "end": "2026-11-28T17:00:00-06:00"
-    },
-    {
-     "start": "2026-11-29T10:00:00-06:00",
-     "end": "2026-11-29T17:00:00-06:00"
-    }
-   ],
-   "schedule": "Nov 23 to 29, 10am to 5pm. Closed Thanksgiving Day",
-   "recurring": false,
-   "priceMin": 21,
-   "priceMax": 25,
-   "priceLabel": "$21 for Illinois residents, $25 for others. Under 1 free",
-   "registration": {
-    "required": true,
-    "method": "Tickets",
-    "opensAt": null,
-    "closesAt": null,
-    "status": "open",
-    "note": "Buy timed tickets online ahead, since holiday week is busy. Last entry is an hour before closing. Each group needs at least one adult. Bring proof of Illinois address for the resident price."
-   },
-   "description": "The museum stays open all day during Thanksgiving week, including the usually closed Tuesday. Kids can climb, build and splash, with a fall forest activity added for the week.",
-   "tags": [
-    "indoor",
-    "holiday-week",
-    "toddlers",
-    "museum"
-   ],
-   "sourceNote": "chicagochildrensmuseum.org home and hours-tickets-and-faq pages (2026-11-23): Thanksgiving Week of Play Nov 23-29, 10am-5pm, closed Nov 26; admission $21 IL residents with proof, $25 non-residents, under 1 free; final admission 60 min before close; one adult and one child required. Navy Pier location page mentions a Fantastical Fall Forest activity. The hours page lists 10-5 explicitly only for 11/23-11/25; Nov 27-29 are Fri-Sun, which are 10-5 regular hours anyway."
   },
   {
    "organizer": "Chicago Children's Museum",

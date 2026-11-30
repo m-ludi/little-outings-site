@@ -1,7 +1,7 @@
 {
  "version": 1,
  "city": "philadelphia",
- "updatedAt": "2026-11-23T02:03:11+00:00",
+ "updatedAt": "2026-11-30T01:56:30+00:00",
  "events": [
   {
    "id": "philadelphia-orchestra-sound-all-around-horn",
@@ -45,8 +45,8 @@
     "music",
     "indoor"
    ],
-   "verified": "2026-11-16",
-   "sourceNote": "Dates Dec 12-14, 2026, Commonwealth Plaza venue, host Carol Jantsch, horn player Victoria Knudtson and phone line confirmed on the philorch.ensembleartsphilly.org Horn page and the Sound All Around series page (package of 3+ saves). The page shows no per-show times. Its event metadata gives a 10:00 AM start on Dec 12 and an 11:15 AM end on Dec 14, so only the Dec 12 10 AM start is listed. Ages 2-6 from the Orchestra's 2026-27 season press release ('curated for ages two to six'). Prices not shown. Rechecked 2026-11-16: Dec 12-14 at Commonwealth Plaza still listed with Buy Tickets; showtimes and prices still placeholders.",
+   "verified": "2026-11-30",
+   "sourceNote": "Dates Dec 12-14, 2026, Commonwealth Plaza venue, host Carol Jantsch, horn player Victoria Knudtson and phone line confirmed on the philorch.ensembleartsphilly.org Horn page and the Sound All Around series page (package of 3+ saves). The page shows no per-show times. Its event metadata gives a 10:00 AM start on Dec 12 and an 11:15 AM end on Dec 14, so only the Dec 12 10 AM start is listed. Ages 2-6 from the Orchestra's 2026-27 season press release ('curated for ages two to six'). Prices not shown. Rechecked 2026-11-16: Dec 12-14 at Commonwealth Plaza still listed with Buy Tickets; showtimes and prices still placeholders. Nov 30, 2026: Horn page still shows Dec 12-14 at Commonwealth Plaza with Buy Tickets, no sold-out notice; showtimes and prices still placeholders.",
    "addedBy": "claude"
   },
   {
@@ -111,14 +111,6 @@
    "ageMaxMonths": 216,
    "ageLabel": "All ages, free for kids 2 and under",
    "sessions": [
-    {
-     "start": "2026-11-28T16:30:00-05:00",
-     "end": "2026-11-28T20:00:00-05:00"
-    },
-    {
-     "start": "2026-11-29T16:30:00-05:00",
-     "end": "2026-11-29T20:00:00-05:00"
-    },
     {
      "start": "2026-12-05T16:30:00-05:00",
      "end": "2026-12-05T20:00:00-05:00"
@@ -204,38 +196,6 @@
    "ageLabel": "All ages, free for kids 2 and under",
    "sessions": [
     {
-     "start": "2026-11-21T10:00:00-05:00",
-     "end": "2026-11-21T16:00:00-05:00"
-    },
-    {
-     "start": "2026-11-22T10:00:00-05:00",
-     "end": "2026-11-22T16:00:00-05:00"
-    },
-    {
-     "start": "2026-11-23T10:00:00-05:00",
-     "end": "2026-11-23T16:00:00-05:00"
-    },
-    {
-     "start": "2026-11-24T10:00:00-05:00",
-     "end": "2026-11-24T16:00:00-05:00"
-    },
-    {
-     "start": "2026-11-25T10:00:00-05:00",
-     "end": "2026-11-25T16:00:00-05:00"
-    },
-    {
-     "start": "2026-11-27T10:00:00-05:00",
-     "end": "2026-11-27T16:00:00-05:00"
-    },
-    {
-     "start": "2026-11-28T10:00:00-05:00",
-     "end": "2026-11-28T16:00:00-05:00"
-    },
-    {
-     "start": "2026-11-29T10:00:00-05:00",
-     "end": "2026-11-29T16:00:00-05:00"
-    },
-    {
      "start": "2026-11-30T10:00:00-05:00",
      "end": "2026-11-30T16:00:00-05:00"
     },
@@ -250,6 +210,38 @@
     {
      "start": "2026-12-03T10:00:00-05:00",
      "end": "2026-12-03T16:00:00-05:00"
+    },
+    {
+     "start": "2026-12-04T10:00:00-05:00",
+     "end": "2026-12-04T16:00:00-05:00"
+    },
+    {
+     "start": "2026-12-05T10:00:00-05:00",
+     "end": "2026-12-05T16:00:00-05:00"
+    },
+    {
+     "start": "2026-12-06T10:00:00-05:00",
+     "end": "2026-12-06T16:00:00-05:00"
+    },
+    {
+     "start": "2026-12-07T10:00:00-05:00",
+     "end": "2026-12-07T16:00:00-05:00"
+    },
+    {
+     "start": "2026-12-08T10:00:00-05:00",
+     "end": "2026-12-08T16:00:00-05:00"
+    },
+    {
+     "start": "2026-12-09T10:00:00-05:00",
+     "end": "2026-12-09T16:00:00-05:00"
+    },
+    {
+     "start": "2026-12-10T10:00:00-05:00",
+     "end": "2026-12-10T16:00:00-05:00"
+    },
+    {
+     "start": "2026-12-11T10:00:00-05:00",
+     "end": "2026-12-11T16:00:00-05:00"
     }
    ],
    "schedule": "Daily Nov 21 to Dec 30, 10am to 4pm (closed Nov 26, Dec 24 and 25)",
@@ -274,8 +266,8 @@
     "babies",
     "toddlers"
    ],
-   "verified": "2026-11-16",
-   "sourceNote": "Rechecked 2026-11-16 on morrisarboretum.org Holiday Garden Railway page: daily 10am-4pm, included with admission ($22 adults, $20 seniors, $12 youth 3-17, 2 and under free), no advance ticket needed, closed Dec 24, 25, 31, Jan 1 and Nov 26 (Thanksgiving, newly noted; Nov 26 session removed). Opening date still conflicts on the page: header Nov 21, FAQ Nov 22. Trains stop in heavy rain, snow or ice.",
+   "verified": "2026-11-30",
+   "sourceNote": "Rechecked 2026-11-16 on morrisarboretum.org Holiday Garden Railway page: daily 10am-4pm, included with admission ($22 adults, $20 seniors, $12 youth 3-17, 2 and under free), no advance ticket needed, closed Dec 24, 25, 31, Jan 1 and Nov 26 (Thanksgiving, newly noted; Nov 26 session removed). Opening date still conflicts on the page: header Nov 21, FAQ Nov 22. Trains stop in heavy rain, snow or ice. Nov 30, 2026: Past sessions rolled forward to the next 12 open days (Nov 30-Dec 11) using the daily 10am-4pm pattern from the Nov 16 check; not re-fetched this run.",
    "addedBy": "claude"
   },
   {
@@ -294,10 +286,6 @@
    "ageMaxMonths": 216,
    "ageLabel": "Families",
    "sessions": [
-    {
-     "start": "2026-11-19T17:00:00-05:00",
-     "end": "2026-11-19T21:00:00-05:00"
-    },
     {
      "start": "2026-12-31T17:00:00-05:00",
      "end": "2026-12-31T21:00:00-05:00"
@@ -344,10 +332,6 @@
    "ageMaxMonths": 48,
    "ageLabel": "Best for 6 months to 4 years, siblings welcome",
    "sessions": [
-    {
-     "start": "2026-11-21T11:00:00-05:00",
-     "end": null
-    },
     {
      "start": "2026-12-05T11:00:00-05:00",
      "end": null
@@ -457,26 +441,6 @@
    "ageMaxMonths": 216,
    "ageLabel": "Kids with their grown-ups",
    "sessions": [
-    {
-     "start": "2026-11-24T10:00:00-05:00",
-     "end": "2026-11-24T17:00:00-05:00"
-    },
-    {
-     "start": "2026-11-25T10:00:00-05:00",
-     "end": "2026-11-25T17:00:00-05:00"
-    },
-    {
-     "start": "2026-11-27T10:00:00-05:00",
-     "end": "2026-11-27T17:00:00-05:00"
-    },
-    {
-     "start": "2026-11-28T10:00:00-05:00",
-     "end": "2026-11-28T17:00:00-05:00"
-    },
-    {
-     "start": "2026-11-29T10:00:00-05:00",
-     "end": "2026-11-29T17:00:00-05:00"
-    },
     {
      "start": "2026-12-01T10:00:00-05:00",
      "end": "2026-12-01T17:00:00-05:00"
@@ -693,53 +657,6 @@
    ]
   },
   {
-   "id": "philadelphia-arden-wizard-of-oz",
-   "city": "philadelphia",
-   "title": "The Wonderful Wizard of Oz",
-   "organizer": "Arden Theatre Company",
-   "type": "Theater",
-   "venue": "Arden Theatre Company",
-   "address": "40 N 2nd Street, Philadelphia, PA 19106",
-   "neighborhood": "Old City",
-   "borough": "Philadelphia",
-   "lat": 39.9512,
-   "lng": -75.143,
-   "ageMinMonths": 60,
-   "ageMaxMonths": 216,
-   "ageLabel": "Best for ages 5 and up",
-   "sessions": [
-    {
-     "start": "2026-11-25T10:30:00-05:00",
-     "end": null
-    }
-   ],
-   "schedule": "Nov 25 to Jan 17, select days at noon, 4pm or 7pm",
-   "recurring": false,
-   "anytime": false,
-   "priceMin": null,
-   "priceMax": null,
-   "priceLabel": "See the official page for prices. Two-show bundle: kids $22.50 a show",
-   "registration": {
-    "required": true,
-    "method": "Tickets",
-    "opensAt": null,
-    "closesAt": null,
-    "status": "open",
-    "note": "Buy online or call the box office at 215-922-1122. Groups of 10 or more save."
-   },
-   "url": "https://ardentheatre.org/production/thewonderfulwizardofoz/",
-   "description": "A fresh stage version of Dorothy's trip down the yellow brick road, made for families. Best for kids who can sit through a full play.",
-   "tags": [
-    "theater",
-    "holiday-season",
-    "indoor",
-    "kids"
-   ],
-   "verified": "2026-11-16",
-   "sourceNote": "Run Nov 25, 2026-Jan 17, 2027, listed times 12pm, 4pm, 7pm plus 10:30am on Nov 25, 'most enjoyed by families with children ages 5 and older', box office 215-922-1122, group offer, from ardentheatre.org production page. Day-by-day schedule and single-ticket prices not shown; the Children's Theatre page lists a two-show bundle at $22.50 kids / $30.50 adults / $25.50 seniors per show.",
-   "addedBy": "claude"
-  },
-  {
    "id": "philadelphia-ballet-sensory-friendly-nutcracker",
    "city": "philadelphia",
    "title": "Sensory-Friendly Nutcracker",
@@ -785,6 +702,253 @@
    "verified": "2026-11-16",
    "sourceNote": "Sat Dec 26, 2026 at 12pm, adjusted lighting and sound, house lights low, movement and talking OK, quiet area on the lower level of the Academy of Music, loaner headphones, pre-visit materials, from philadelphiaballet.org sensory-friendly page. Venue inferred from the quiet-area note. No price or age policy shown, so 0-216 is a placeholder.",
    "addedBy": "claude"
+  },
+  {
+   "id": "philadelphia-arden-wizard-of-oz",
+   "city": "philadelphia",
+   "title": "The Wonderful Wizard of Oz",
+   "organizer": "Arden Theatre Company",
+   "type": "Theater",
+   "venue": "Arden Theatre Company",
+   "address": "40 N 2nd Street, Philadelphia, PA 19106",
+   "neighborhood": "Old City",
+   "borough": "Philadelphia",
+   "lat": 39.9512,
+   "lng": -75.143,
+   "ageMinMonths": 60,
+   "ageMaxMonths": 216,
+   "ageLabel": "Best for ages 5 and up",
+   "sessions": [
+    {
+     "start": "2026-11-30T12:00:00-05:00",
+     "end": "2027-01-17T21:00:00-05:00"
+    }
+   ],
+   "schedule": "Through Jan 17, select days at noon, 4pm or 7pm",
+   "recurring": false,
+   "anytime": false,
+   "priceMin": null,
+   "priceMax": null,
+   "priceLabel": "See the official page for prices. Groups of 10 to 19 pay $25 a ticket",
+   "registration": {
+    "required": true,
+    "method": "Tickets",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "open",
+    "note": "Buy online or call the box office at 215-922-1122, open daily 10am to 6pm. Groups of 10 or more save. ASL-interpreted show Sat Jan 16 at 4pm."
+   },
+   "url": "https://ardentheatre.org/production/thewonderfulwizardofoz/",
+   "description": "A fresh stage version of Dorothy's trip down the yellow brick road, made for families. Best for kids who can sit through a full play.",
+   "tags": [
+    "theater",
+    "holiday-season",
+    "indoor",
+    "kids"
+   ],
+   "verified": "2026-11-30",
+   "sourceNote": "Run Nov 25, 2026-Jan 17, 2027, listed times 12pm, 4pm, 7pm plus 10:30am on Nov 25, 'most enjoyed by families with children ages 5 and older', box office 215-922-1122, group offer, from ardentheatre.org production page. Day-by-day schedule and single-ticket prices not shown; the Children's Theatre page lists a two-show bundle at $22.50 kids / $30.50 adults / $25.50 seniors per show. Nov 30, 2026: Restored after prune as one session spanning the run. ardentheatre.org production page: Nov 25, 2026-Jan 17, 2027, public shows at 12pm, 4pm, 7pm, ages 5+, group code $25 for 10-19, ASL Jan 14 10:30am (student) and Jan 16 4pm, caption glasses from Dec 12, box office 215-922-1122 daily 10-6. No sold-out notice. Single-ticket prices not shown. End time approximate.",
+   "addedBy": "claude"
+  },
+  {
+   "id": "philadelphia-longwood-christmas-2026",
+   "city": "philadelphia",
+   "title": "A Longwood Christmas",
+   "organizer": "Longwood Gardens",
+   "type": "Sights",
+   "venue": "Longwood Gardens",
+   "address": "1001 Longwood Road, Kennett Square, PA 19348",
+   "neighborhood": "Kennett Square",
+   "borough": "Chester County",
+   "lat": 39.871,
+   "lng": -75.675,
+   "ageMinMonths": 0,
+   "ageMaxMonths": 216,
+   "ageLabel": "All ages, 4 and under free",
+   "sessions": [
+    {
+     "start": "2026-11-30T10:00:00-05:00",
+     "end": "2027-01-10T23:00:00-05:00"
+    }
+   ],
+   "schedule": "Daily through Jan 10, 10am to 11pm",
+   "recurring": true,
+   "anytime": false,
+   "priceMin": 0,
+   "priceMax": 52,
+   "priceLabel": "Adults $45 to $52, ages 5 to 15 $25 to $32 by date, 4 and under free",
+   "registration": {
+    "required": true,
+    "method": "Tickets",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "open",
+    "note": "Buy a timed entry ticket online for your date. Prices are higher on peak days. Members also need a free timed reservation."
+   },
+   "url": "https://longwoodgardens.org/events-performances/longwood-christmas",
+   "description": "Huge gardens and a glass conservatory filled with lights and decorated trees. Little ones love the model trains and the fountains that dance to Christmas music.",
+   "tags": [
+    "holiday",
+    "lights",
+    "trains",
+    "outdoor",
+    "indoor"
+   ],
+   "tips": [
+    "Go on a weekday for lower prices and smaller crowds.",
+    "The fountain show runs at 10:15am and then every 15 minutes from noon.",
+    "Strollers can be rented on site.",
+    "It is about an hour by car from Center City."
+   ],
+   "verified": "2026-11-30",
+   "addedBy": "claude",
+   "sourceNote": "Nov 30, 2026: longwoodgardens.org Longwood Christmas page (Nov 20, 2026-Jan 10, 2027, 10am-11pm daily, timed tickets, member reservations, Garden Railway, Open Air Theatre fountain shows 10:15am and every 15 min from 12pm) and /visit page (Christmas non-peak adults $45 youth 5-15 $25, peak $52/$32, 4 and under free, stroller rentals listed under Accessibility). Coordinates approximate."
+  },
+  {
+   "id": "philadelphia-sesame-place-very-furry-christmas",
+   "city": "philadelphia",
+   "title": "A Very Furry Christmas at Sesame Place",
+   "organizer": "Sesame Place Philadelphia",
+   "type": "Holiday",
+   "venue": "Sesame Place Philadelphia",
+   "address": "100 Sesame Road, Langhorne, PA 19047",
+   "neighborhood": "Langhorne",
+   "borough": "Bucks County",
+   "lat": 40.1854,
+   "lng": -74.8717,
+   "ageMinMonths": 0,
+   "ageMaxMonths": 96,
+   "ageLabel": "Made for little kids",
+   "sessions": [
+    {
+     "start": "2026-11-30T11:00:00-05:00",
+     "end": "2027-01-03T18:00:00-05:00"
+    }
+   ],
+   "schedule": "Select days through Jan 3. Check the park calendar for hours",
+   "recurring": true,
+   "anytime": false,
+   "priceMin": null,
+   "priceMax": null,
+   "priceLabel": "See the official page for prices",
+   "registration": {
+    "required": true,
+    "method": "Tickets",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "open",
+    "note": "Buy park tickets online for your date. The park is only open on select days, so check the calendar first. Dining with Elmo is booked separately."
+   },
+   "url": "https://sesameplace.com/philadelphia/events/a-very-furry-christmas/",
+   "description": "The Sesame Street theme park dressed for the holidays, with a Christmas parade, a singing light-up tree and Santa in his workshop. Hanukkah and Kwanzaa celebrations run on some dates too.",
+   "tags": [
+    "holiday",
+    "lights",
+    "characters",
+    "outdoor",
+    "toddlers"
+   ],
+   "verified": "2026-11-30",
+   "addedBy": "claude",
+   "sourceNote": "Nov 30, 2026: sesameplace.com/philadelphia A Very Furry Christmas page and park-hours page: Nov 14, 2026-Jan 3, 2027 on select dates; Hanukkah Dec 4-12, Kwanzaa Dec 26-Jan 1, NYE fireworks Dec 31; parade, 1-2-3 Christmas Tree show, Santa, Dine with Elmo. Daily calendar did not render; session hours are placeholders from a one-day banner (11am-6pm). Prices and under-2 policy not shown."
+  },
+  {
+   "id": "philadelphia-orchestra-childrens-holiday-spectacular-2026",
+   "city": "philadelphia",
+   "title": "Children's Holiday Spectacular",
+   "organizer": "The Philadelphia Orchestra (Ensemble Arts Philly)",
+   "type": "Music",
+   "venue": "Marian Anderson Hall, Kimmel Center",
+   "address": "300 South Broad Street, Philadelphia, PA 19102",
+   "neighborhood": "Avenue of the Arts",
+   "borough": "Philadelphia",
+   "lat": 39.9466,
+   "lng": -75.1652,
+   "ageMinMonths": 0,
+   "ageMaxMonths": 216,
+   "ageLabel": "All ages",
+   "sessions": [
+    {
+     "start": "2026-12-05T11:30:00-05:00",
+     "end": null
+    }
+   ],
+   "schedule": "Sat Dec 5, 11:30am",
+   "recurring": false,
+   "anytime": false,
+   "priceMin": null,
+   "priceMax": null,
+   "priceLabel": "See the official page for prices. Family series packages from $24 a show",
+   "registration": {
+    "required": true,
+    "method": "Tickets",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "open",
+    "note": "Buy online or call 215-893-1999. You can also buy at the Academy of Music box office on Broad Street."
+   },
+   "url": "https://www.ensembleartsphilly.org/blogs-and-press/press-releases/2026-2027-family-discovery-series",
+   "description": "A morning holiday concert by the full orchestra with sing-alongs and seasonal favorites. Expect a few surprise guests on stage.",
+   "tags": [
+    "holiday",
+    "music",
+    "indoor",
+    "kids"
+   ],
+   "verified": "2026-11-30",
+   "addedBy": "claude",
+   "sourceNote": "Nov 30, 2026: ensembleartsphilly.org 2026-27 Family Discovery Series press release: Sat Dec 5, 2026, 11:30am, Marian Anderson Hall, sing-alongs and guests, 'designed for all ages', packages from $24/show, 215-893-1999. Also listed in BroadwayWorld 2026 holiday programming article. The event page still showed the 2024 edition, so single prices, run time and sold-out status are unknown. On-sale status assumed open."
+  },
+  {
+   "id": "philadelphia-tuba-christmas-2026",
+   "city": "philadelphia",
+   "title": "Tuba Christmas",
+   "organizer": "Ensemble Arts Philly",
+   "type": "Music",
+   "venue": "Commonwealth Plaza, Kimmel Center",
+   "address": "300 South Broad Street, Philadelphia, PA 19102",
+   "neighborhood": "Avenue of the Arts",
+   "borough": "Philadelphia",
+   "lat": 39.9466,
+   "lng": -75.1652,
+   "ageMinMonths": 0,
+   "ageMaxMonths": 216,
+   "ageLabel": "All ages",
+   "sessions": [
+    {
+     "start": "2026-12-20T12:00:00-05:00",
+     "end": null
+    },
+    {
+     "start": "2026-12-20T18:00:00-05:00",
+     "end": null
+    }
+   ],
+   "schedule": "Sun Dec 20, noon and 6pm",
+   "recurring": false,
+   "anytime": false,
+   "priceMin": 0,
+   "priceMax": 0,
+   "priceLabel": "Free",
+   "registration": {
+    "required": true,
+    "method": "Free RSVP",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "open",
+    "note": "Free. RSVP online on the event page."
+   },
+   "url": "https://www.ensembleartsphilly.org/tickets-and-events/free-events/tuba-christmas",
+   "description": "More than a hundred tuba and brass players fill the plaza with holiday songs. The big warm sound is fun for babies and toddlers to feel up close.",
+   "tags": [
+    "free",
+    "holiday",
+    "music",
+    "indoor"
+   ],
+   "verified": "2026-11-30",
+   "addedBy": "claude",
+   "sourceNote": "Nov 30, 2026: ensembleartsphilly.org Tuba Christmas page: Sun Dec 20, 2026, free performances at 12pm and 6pm, Commonwealth Plaza, RSVP to Attend link, 100+ brass players. Run time not stated."
   }
  ]
 }

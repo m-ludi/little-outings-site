@@ -1,7 +1,7 @@
 {
  "version": 1,
  "city": "austin",
- "updatedAt": "2026-11-23T02:03:11+00:00",
+ "updatedAt": "2026-11-30T01:56:30+00:00",
  "events": [
   {
    "id": "austin-trail-of-lights",
@@ -89,8 +89,8 @@
     "free",
     "stroller-friendly"
    ],
-   "verified": "2026-11-23",
-   "sourceNote": "'The Trail of Lights runs December 10th - 23rd, 2026 from 7:00pm to 10:00 pm', $8 GA for ages 12+ on Dec 12 and 18-23, free GA Dec 10, 11 and 13-17 with 'No advance ticket is required for GA entry', ZIP/Platinum 6pm early entry with limited supply, prepaid online parking only ('No parking will be sold onsite'), strollers and small wagons allowed, accessibility early entry at 6pm via the Lou Neff Rd ADA entrance, Zilker Park address and the smallest-crowds tip (weekday in the week of 12/10) confirmed on austintrailoflights.org event FAQs, the free-night FAQ and the ticket types page. 'Children 11 and under are always free to enter with a ticketed adult' from the ticket types page. Passes went on sale 'the beginning of October' (no exact date). Sessions list Dec 10-21. Dec 22 and 23 also run. Rechecked 2026-11-23 on austintrailoflights.org/event-faqs: Dec 10-23 7-10pm, free GA Dec 10, 11, 13-17, $8 GA ages 12+ on Dec 12 and 18-23, ZIP early entry 6pm, prepaid parking only, strollers allowed. Unchanged.",
+   "verified": "2026-11-30",
+   "sourceNote": "'The Trail of Lights runs December 10th - 23rd, 2026 from 7:00pm to 10:00 pm', $8 GA for ages 12+ on Dec 12 and 18-23, free GA Dec 10, 11 and 13-17 with 'No advance ticket is required for GA entry', ZIP/Platinum 6pm early entry with limited supply, prepaid online parking only ('No parking will be sold onsite'), strollers and small wagons allowed, accessibility early entry at 6pm via the Lou Neff Rd ADA entrance, Zilker Park address and the smallest-crowds tip (weekday in the week of 12/10) confirmed on austintrailoflights.org event FAQs, the free-night FAQ and the ticket types page. 'Children 11 and under are always free to enter with a ticketed adult' from the ticket types page. Passes went on sale 'the beginning of October' (no exact date). Sessions list Dec 10-21. Dec 22 and 23 also run. Rechecked 2026-11-23 on austintrailoflights.org/event-faqs: Dec 10-23 7-10pm, free GA Dec 10, 11, 13-17, $8 GA ages 12+ on Dec 12 and 18-23, ZIP early entry 6pm, prepaid parking only, strollers allowed. Unchanged. Nov 30, 2026: CultureMap 2026 article rechecked (official site not fetched this run): Dec 10-23, free nights Dec 10-11 and 13-17, $8 paid nights, kids under 12 free, parking $25 prepaid. Unchanged.",
    "addedBy": "claude",
    "city": "austin"
   },
@@ -109,14 +109,6 @@
    "ageMaxMonths": 216,
    "ageLabel": "All ages. Kids 2 and under free",
    "sessions": [
-    {
-     "start": "2026-11-27T17:45:00-06:00",
-     "end": "2026-11-27T21:00:00-06:00"
-    },
-    {
-     "start": "2026-11-28T17:45:00-06:00",
-     "end": "2026-11-28T21:00:00-06:00"
-    },
     {
      "start": "2026-11-29T17:45:00-06:00",
      "end": "2026-11-29T21:00:00-06:00"
@@ -201,10 +193,6 @@
    "ageLabel": "Ages 4 and under",
    "sessions": [
     {
-     "start": "2026-11-09T09:30:00-06:00",
-     "end": null
-    },
-    {
      "start": "2026-12-14T09:30:00-06:00",
      "end": null
     },
@@ -264,10 +252,6 @@
    "ageLabel": "All ages, family-friendly",
    "sessions": [
     {
-     "start": "2026-11-14T10:00:00-06:00",
-     "end": "2026-11-14T14:00:00-06:00"
-    },
-    {
      "start": "2026-12-05T10:00:00-06:00",
      "end": null
     },
@@ -318,14 +302,6 @@
    "ageMaxMonths": 36,
    "ageLabel": "Babies and toddlers 0 to 36 months",
    "sessions": [
-    {
-     "start": "2026-11-27T08:00:00-06:00",
-     "end": "2026-11-27T10:00:00-06:00"
-    },
-    {
-     "start": "2026-11-28T08:00:00-06:00",
-     "end": "2026-11-28T10:00:00-06:00"
-    },
     {
      "start": "2026-12-04T08:00:00-06:00",
      "end": "2026-12-04T10:00:00-06:00"
@@ -485,10 +461,6 @@
    "ageLabel": "Ages 3 to 5 by Oct 1, potty-trained",
    "sessions": [
     {
-     "start": "2026-11-13T14:00:00-06:00",
-     "end": "2026-11-13T14:30:00-06:00"
-    },
-    {
      "start": "2026-11-30T14:00:00-06:00",
      "end": "2026-11-30T14:30:00-06:00"
     },
@@ -501,7 +473,7 @@
      "end": "2027-01-08T14:30:00-06:00"
     }
    ],
-   "schedule": "Tours Nov 13, Nov 30, Dec 14 and Jan 8 at 2pm (30 min)",
+   "schedule": "Tours Nov 30, Dec 14 and Jan 8 at 2pm (30 min)",
    "recurring": false,
    "priceMin": null,
    "priceMax": null,
@@ -523,8 +495,8 @@
     "nature",
     "class"
    ],
-   "verified": "2026-11-23",
-   "sourceNote": "Tour dates Nov 13, Nov 30, Dec 14 2026 and Jan 8 2027 (October dates past), 2:00pm start, about 30 minutes plus discussion, 10 families per tour, Tour Registration link, 'Public registration typically takes place in late January for the following school year', tour attendees emailed the registration date and time, ages 3-5 by Oct 1, potty-trained, 2026-27 class sections and Trailhouse location (parking at 2389 Stratford Dr under the Mopac bridge) confirmed on austintexas.gov/parks/natures-way-preschool. Tuition tables are images that could not be read. No confirmed 2027-28 registration date, so opensAt is null. Rechecked 2026-11-16: 2027-28 registration date still not posted ('typically late January'); tours still list Nov 30, Dec 14 and Jan 8. Rechecked 2026-11-23: still 'Public registration typically takes place in late January for the following school year'; no exact date posted. Tours Nov 30, Dec 14, Jan 8 at 2pm still listed.",
+   "verified": "2026-11-30",
+   "sourceNote": "Tour dates Nov 13, Nov 30, Dec 14 2026 and Jan 8 2027 (October dates past), 2:00pm start, about 30 minutes plus discussion, 10 families per tour, Tour Registration link, 'Public registration typically takes place in late January for the following school year', tour attendees emailed the registration date and time, ages 3-5 by Oct 1, potty-trained, 2026-27 class sections and Trailhouse location (parking at 2389 Stratford Dr under the Mopac bridge) confirmed on austintexas.gov/parks/natures-way-preschool. Tuition tables are images that could not be read. No confirmed 2027-28 registration date, so opensAt is null. Rechecked 2026-11-16: 2027-28 registration date still not posted ('typically late January'); tours still list Nov 30, Dec 14 and Jan 8. Rechecked 2026-11-23: still 'Public registration typically takes place in late January for the following school year'; no exact date posted. Tours Nov 30, Dec 14, Jan 8 at 2pm still listed. Nov 30, 2026: austintexas.gov/parks/natures-way-preschool rechecked: still \"Public registration typically takes place in late January for the following school year\", no date or time posted; tours Nov 30, Dec 14, Jan 8 at 2pm (~30 min plus discussion); ages 3-5 by Oct 1. Past Nov 13 tour removed. opensAt still null.",
    "addedBy": "claude",
    "city": "austin"
   },
@@ -817,7 +789,7 @@
    "recurring": false,
    "anytime": false,
    "addedBy": "claude",
-   "verified": "2026-11-23",
+   "verified": "2026-11-30",
    "city": "austin",
    "borough": "Austin",
    "id": "austin-holiday-sing-along-and-stroll",
@@ -860,7 +832,7 @@
     "santa",
     "music"
    ],
-   "sourceNote": "Downtown Austin Alliance with KUT/KUTX, Sat Dec 5 2026 5-8pm on Congress Ave between 10th and 11th, free, stage music 5-5:45, sing-along 6-7, tree lighting countdown 7pm, music until 8, ~40-vendor market, photos with Santa and CapMetro Holiday Bus, confirmed on downtownaustin.com/holidaystroll on 2026-11-23. No transit or stroller info given. Coordinates approximate."
+   "sourceNote": "Downtown Austin Alliance with KUT/KUTX, Sat Dec 5 2026 5-8pm on Congress Ave between 10th and 11th, free, stage music 5-5:45, sing-along 6-7, tree lighting countdown 7pm, music until 8, ~40-vendor market, photos with Santa and CapMetro Holiday Bus, confirmed on downtownaustin.com/holidaystroll on 2026-11-23. No transit or stroller info given. Coordinates approximate. Nov 30, 2026: Rechecked on kut.org (co-presenter) 2026-11-12 post: Sat Dec 5, 2026, 5-8pm, Congress Ave between 10th and 11th, free; market 5pm, sing-along 6pm, Capitol tree lighting 7pm; Santa photos, CapMetro Holiday Bus; free parking at Capitol Visitors Garage (1201 San Jacinto) and Garage F. Unchanged."
   },
   {
    "recurring": false,

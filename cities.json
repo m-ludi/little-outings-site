@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-11-23T02:03:17+00:00",
+ "updatedAt": "2026-11-30T01:56:39+00:00",
  "cities": [
   {
    "id": "nyc",
@@ -17,7 +17,7 @@
    "lang": "en",
    "events": "events/nyc.json",
    "count": 63,
-   "updatedAt": "2026-11-23T02:03:11+00:00",
+   "updatedAt": "2026-11-30T01:56:30+00:00",
    "areas": [
     {
      "id": "upper-west-side",
@@ -239,7 +239,7 @@
    "lang": "en",
    "events": "events/la.json",
    "count": 16,
-   "updatedAt": "2026-11-23T02:03:11+00:00",
+   "updatedAt": "2026-11-30T01:56:30+00:00",
    "areas": [
     {
      "id": "downtown",
@@ -369,8 +369,8 @@
    "units": "mi",
    "lang": "en",
    "events": "events/sf-bay.json",
-   "count": 16,
-   "updatedAt": "2026-11-23T02:03:11+00:00",
+   "count": 19,
+   "updatedAt": "2026-11-30T01:56:30+00:00",
    "areas": [
     {
      "id": "soma",
@@ -486,8 +486,8 @@
    "units": "mi",
    "lang": "en",
    "events": "events/chicago.json",
-   "count": 16,
-   "updatedAt": "2026-11-23T02:03:11+00:00",
+   "count": 14,
+   "updatedAt": "2026-11-30T01:56:30+00:00",
    "areas": [
     {
      "id": "loop",
@@ -589,8 +589,8 @@
    "units": "mi",
    "lang": "en",
    "events": "events/denver.json",
-   "count": 11,
-   "updatedAt": "2026-11-23T02:03:11+00:00",
+   "count": 16,
+   "updatedAt": "2026-11-30T01:56:30+00:00",
    "areas": [
     {
      "id": "downtown",
@@ -693,7 +693,7 @@
    "lang": "en",
    "events": "events/boston.json",
    "count": 18,
-   "updatedAt": "2026-11-23T02:03:11+00:00",
+   "updatedAt": "2026-11-30T01:56:30+00:00",
    "areas": [
     {
      "id": "back-bay",
@@ -795,8 +795,8 @@
    "units": "mi",
    "lang": "en",
    "events": "events/philadelphia.json",
-   "count": 13,
-   "updatedAt": "2026-11-23T02:03:11+00:00",
+   "count": 17,
+   "updatedAt": "2026-11-30T01:56:30+00:00",
    "areas": [
     {
      "id": "center-city",
@@ -898,8 +898,8 @@
    "units": "mi",
    "lang": "en",
    "events": "events/dc.json",
-   "count": 17,
-   "updatedAt": "2026-11-23T02:03:11+00:00",
+   "count": 18,
+   "updatedAt": "2026-11-30T01:56:30+00:00",
    "areas": [
     {
      "id": "downtown",
@@ -1001,8 +1001,8 @@
    "units": "mi",
    "lang": "en",
    "events": "events/atlanta.json",
-   "count": 15,
-   "updatedAt": "2026-11-23T02:03:11+00:00",
+   "count": 17,
+   "updatedAt": "2026-11-30T01:56:30+00:00",
    "areas": [
     {
      "id": "midtown",
@@ -1104,8 +1104,8 @@
    "units": "mi",
    "lang": "en",
    "events": "events/seattle.json",
-   "count": 16,
-   "updatedAt": "2026-11-23T02:03:11+00:00",
+   "count": 19,
+   "updatedAt": "2026-11-30T01:56:30+00:00",
    "areas": [
     {
      "id": "downtown",
@@ -1208,7 +1208,7 @@
    "lang": "en",
    "events": "events/austin.json",
    "count": 14,
-   "updatedAt": "2026-11-23T02:03:11+00:00",
+   "updatedAt": "2026-11-30T01:56:30+00:00",
    "areas": [
     {
      "id": "downtown",

@@ -1,7 +1,7 @@
 {
  "version": 1,
  "city": "la",
- "updatedAt": "2026-11-23T02:03:11+00:00",
+ "updatedAt": "2026-11-30T01:56:30+00:00",
  "events": [
   {
    "id": "la-zoo-lights-2026",
@@ -19,30 +19,6 @@
    "ageMaxMonths": 216,
    "ageLabel": "All ages. Children under 2 are free",
    "sessions": [
-    {
-     "start": "2026-11-23T18:00:00-08:00",
-     "end": "2026-11-23T22:00:00-08:00"
-    },
-    {
-     "start": "2026-11-24T18:00:00-08:00",
-     "end": "2026-11-24T22:00:00-08:00"
-    },
-    {
-     "start": "2026-11-25T18:00:00-08:00",
-     "end": "2026-11-25T22:00:00-08:00"
-    },
-    {
-     "start": "2026-11-27T18:00:00-08:00",
-     "end": "2026-11-27T22:00:00-08:00"
-    },
-    {
-     "start": "2026-11-28T18:00:00-08:00",
-     "end": "2026-11-28T22:00:00-08:00"
-    },
-    {
-     "start": "2026-11-29T18:00:00-08:00",
-     "end": "2026-11-29T22:00:00-08:00"
-    },
     {
      "start": "2026-12-02T18:00:00-08:00",
      "end": "2026-12-02T22:00:00-08:00"
@@ -66,6 +42,30 @@
     {
      "start": "2026-12-08T18:00:00-08:00",
      "end": "2026-12-08T22:00:00-08:00"
+    },
+    {
+     "start": "2026-12-09T18:00:00-08:00",
+     "end": "2026-12-09T22:00:00-08:00"
+    },
+    {
+     "start": "2026-12-10T18:00:00-08:00",
+     "end": "2026-12-10T22:00:00-08:00"
+    },
+    {
+     "start": "2026-12-11T18:00:00-08:00",
+     "end": "2026-12-11T22:00:00-08:00"
+    },
+    {
+     "start": "2026-12-12T18:00:00-08:00",
+     "end": "2026-12-12T22:00:00-08:00"
+    },
+    {
+     "start": "2026-12-13T18:00:00-08:00",
+     "end": "2026-12-13T22:00:00-08:00"
+    },
+    {
+     "start": "2026-12-17T18:00:00-08:00",
+     "end": "2026-12-17T22:00:00-08:00"
     }
    ],
    "schedule": "Select nights Nov 20 to Jan 10, 6 to 10pm",
@@ -90,8 +90,8 @@
     "all-ages",
     "sensory-friendly"
    ],
-   "verified": "2026-11-23",
-   "sourceNote": "Run dates Nov 20 to Jan 10, 6-10pm hours, closed dates (Nov 26, 30, Dec 1, 7, 14-16, 24, 25, 31, Jan 4-7), Dec 8 Sensory-Inclusive night and Dec 17 Pride Night confirmed on lazoo.org Zoo Lights 2026 page and Events page. Tiered prices (Value Weekday $29/$19, Value Weekend $32/$22, Holiday Peak $35/$25 non-member adult/child 2-12, members $5 less), under-2 free, two timed entry times, re-entry only Dec 8, and stroller rules from the Zoo Lights FAQ. Sessions are the first 12 open nights taken from the FAQ's price-tier date lists. Skating rink needs a separate ticket. Original on-sale date not stated. Rechecked 2026-11-16 on lazoo.org Zoo Lights page: run dates, closed nights, Dec 8 sensory night and from-$19 pricing unchanged; no sold-out nights shown. Rechecked 2026-11-23: lazoo.org Zoo Lights page: Nov 20-Jan 10, closed Nov 26, 30, Dec 1, 7, 14-16, 24, 25, 31, Jan 4-7; from $19; sensory-inclusive night Tue Dec 8; Pride Night Dec 17; box office 5:45-8:45pm on event nights; date changes online for $5. No sold-out nights shown. Sessions moved to the next 12 open nights.",
+   "verified": "2026-11-30",
+   "sourceNote": "Run dates Nov 20 to Jan 10, 6-10pm hours, closed dates (Nov 26, 30, Dec 1, 7, 14-16, 24, 25, 31, Jan 4-7), Dec 8 Sensory-Inclusive night and Dec 17 Pride Night confirmed on lazoo.org Zoo Lights 2026 page and Events page. Tiered prices (Value Weekday $29/$19, Value Weekend $32/$22, Holiday Peak $35/$25 non-member adult/child 2-12, members $5 less), under-2 free, two timed entry times, re-entry only Dec 8, and stroller rules from the Zoo Lights FAQ. Sessions are the first 12 open nights taken from the FAQ's price-tier date lists. Skating rink needs a separate ticket. Original on-sale date not stated. Rechecked 2026-11-16 on lazoo.org Zoo Lights page: run dates, closed nights, Dec 8 sensory night and from-$19 pricing unchanged; no sold-out nights shown. Rechecked 2026-11-23: lazoo.org Zoo Lights page: Nov 20-Jan 10, closed Nov 26, 30, Dec 1, 7, 14-16, 24, 25, 31, Jan 4-7; from $19; sensory-inclusive night Tue Dec 8; Pride Night Dec 17; box office 5:45-8:45pm on event nights; date changes online for $5. No sold-out nights shown. Sessions moved to the next 12 open nights. Nov 30, 2026: lazoo.org Zoo Lights page: Nov 20-Jan 10, closed Nov 26, 30, Dec 1, 7, 14-16, 24, 25, 31, Jan 4-7; from $19; sensory-inclusive night Tue Dec 8; box office 5:45-8:45pm. No sold-out nights shown. Sessions moved to the next 12 open nights.",
    "addedBy": "claude"
   },
   {
@@ -111,30 +111,6 @@
    "ageLabel": "All ages. Children 2 and under are free",
    "sessions": [
     {
-     "start": "2026-11-23T17:30:00-08:00",
-     "end": "2026-11-23T22:00:00-08:00"
-    },
-    {
-     "start": "2026-11-24T17:30:00-08:00",
-     "end": "2026-11-24T22:00:00-08:00"
-    },
-    {
-     "start": "2026-11-25T17:30:00-08:00",
-     "end": "2026-11-25T22:00:00-08:00"
-    },
-    {
-     "start": "2026-11-27T17:30:00-08:00",
-     "end": "2026-11-27T22:00:00-08:00"
-    },
-    {
-     "start": "2026-11-28T17:30:00-08:00",
-     "end": "2026-11-28T22:00:00-08:00"
-    },
-    {
-     "start": "2026-11-29T17:30:00-08:00",
-     "end": "2026-11-29T22:00:00-08:00"
-    },
-    {
      "start": "2026-11-30T17:30:00-08:00",
      "end": "2026-11-30T22:00:00-08:00"
     },
@@ -153,6 +129,34 @@
     {
      "start": "2026-12-04T17:30:00-08:00",
      "end": "2026-12-04T22:00:00-08:00"
+    },
+    {
+     "start": "2026-12-05T17:30:00-08:00",
+     "end": "2026-12-05T22:00:00-08:00"
+    },
+    {
+     "start": "2026-12-06T17:30:00-08:00",
+     "end": "2026-12-06T22:00:00-08:00"
+    },
+    {
+     "start": "2026-12-07T17:30:00-08:00",
+     "end": "2026-12-07T22:00:00-08:00"
+    },
+    {
+     "start": "2026-12-08T17:30:00-08:00",
+     "end": "2026-12-08T22:00:00-08:00"
+    },
+    {
+     "start": "2026-12-09T17:30:00-08:00",
+     "end": "2026-12-09T22:00:00-08:00"
+    },
+    {
+     "start": "2026-12-10T17:30:00-08:00",
+     "end": "2026-12-10T22:00:00-08:00"
+    },
+    {
+     "start": "2026-12-11T17:30:00-08:00",
+     "end": "2026-12-11T22:00:00-08:00"
     }
    ],
    "schedule": "Nightly Nov 22 to Jan 9, 5:30 to 10pm (closed Nov 26 and Dec 25)",
@@ -176,54 +180,8 @@
     "evening",
     "all-ages"
    ],
-   "verified": "2026-11-16",
-   "sourceNote": "Run Nov 22, 2026 to Jan 9, 2027, 5:30-10pm, closed Nov 26 and Dec 25, prices (non-member adult $29-52, child $19-37; member adult $22-45, child $12-30; Anytime Tickets $65/$85), 'Children ages 2 and under are free', sell-out warning and stroller access from the Enchanted FAQ page. Run dates and $12-$52 range also on the Nov 25 event page. Nov 22-28 nightly listings (no Nov 26) seen on the Kids & Families events list. Sessions are the first 12 open nights. Child age band not stated. Member presale was in July; general on-sale date not stated. Rechecked 2026-11-16 on descansogardens.org Enchanted page: Nov 22 to Jan 9, 5:30-10pm, non-member adults $29-52, kids 2-12 $19-37, under 2 free, on sale, no sold-out dates listed.",
-   "addedBy": "claude"
-  },
-  {
-   "id": "la-descanso-little-bookworms-nov-2026",
-   "city": "la",
-   "title": "Little Bookworms",
-   "organizer": "Descanso Gardens",
-   "type": "Story time",
-   "venue": "Descanso Gardens, Magnolia Court",
-   "address": "1418 Descanso Drive, La Cañada Flintridge, CA 91011",
-   "neighborhood": "La Cañada Flintridge",
-   "borough": "La Cañada Flintridge",
-   "lat": 34.2016,
-   "lng": -118.2105,
-   "ageMinMonths": 24,
-   "ageMaxMonths": 95,
-   "ageLabel": "Ages 2 to 7 with a caregiver",
-   "sessions": [
-    {
-     "start": "2026-11-24T10:00:00-08:00",
-     "end": "2026-11-24T10:30:00-08:00"
-    }
-   ],
-   "schedule": "Tue Nov 24, 10 to 10:30am",
-   "recurring": false,
-   "priceMin": null,
-   "priceMax": null,
-   "priceLabel": "Included with garden admission. Free for members",
-   "registration": {
-    "required": false,
-    "method": "Walk-in",
-    "opensAt": null,
-    "closesAt": null,
-    "status": "none",
-    "note": "No registration needed. Meet at Magnolia Court. Non-members need a garden admission ticket."
-   },
-   "url": "https://www.descansogardens.org/event/little-bookworms-october2026/2026-11-24/",
-   "description": "A short outdoor story time in the gardens for little listeners and their grown-ups.",
-   "tags": [
-    "story-time",
-    "toddlers",
-    "preschool",
-    "outdoor"
-   ],
-   "verified": "2026-11-16",
-   "sourceNote": "Date, 10-10:30am, ages 2-7 with caregiver, Magnolia Court meeting spot, included with admission or membership, and no registration required, all from the Descanso Kids & Families events list. Rechecked 2026-11-16 on Descanso kids & families events page: Tue Nov 24 10-10:30am, ages 2-7, Magnolia Court, no registration.",
+   "verified": "2026-11-30",
+   "sourceNote": "Run Nov 22, 2026 to Jan 9, 2027, 5:30-10pm, closed Nov 26 and Dec 25, prices (non-member adult $29-52, child $19-37; member adult $22-45, child $12-30; Anytime Tickets $65/$85), 'Children ages 2 and under are free', sell-out warning and stroller access from the Enchanted FAQ page. Run dates and $12-$52 range also on the Nov 25 event page. Nov 22-28 nightly listings (no Nov 26) seen on the Kids & Families events list. Sessions are the first 12 open nights. Child age band not stated. Member presale was in July; general on-sale date not stated. Rechecked 2026-11-16 on descansogardens.org Enchanted page: Nov 22 to Jan 9, 5:30-10pm, non-member adults $29-52, kids 2-12 $19-37, under 2 free, on sale, no sold-out dates listed. Nov 30, 2026: Descanso Kids & Families events list shows Enchanted nightly Nov 29-Dec 4, 5:30-10pm, $12-$52, run Nov 22-Jan 9. Sessions moved to the next 12 nights.",
    "addedBy": "claude"
   },
   {
@@ -285,6 +243,10 @@
     {
      "start": "2027-02-17T10:30:00-08:00",
      "end": "2027-02-17T11:00:00-08:00"
+    },
+    {
+     "start": "2027-02-24T10:30:00-08:00",
+     "end": "2027-02-24T11:00:00-08:00"
     }
    ],
    "schedule": "Most Wednesdays, 10:30 to 11am",
@@ -309,8 +271,8 @@
     "indoor",
     "story-time"
    ],
-   "verified": "2026-11-04",
-   "sourceNote": "All 12 dates, 10:30-11am times, Community Room, address and 'designed especially for children ages 0 to 18 months, but all are welcome' from the LAPL event page, which lists dates 11/4/2026 to 2/24/2027 and skips 11/11 (Veterans Day closure), 11/25 and 12/30. The 11/4 session was left out as same-day. Registration requirement not stated on the page, treated as drop-in.",
+   "verified": "2026-11-30",
+   "sourceNote": "All 12 dates, 10:30-11am times, Community Room, address and 'designed especially for children ages 0 to 18 months, but all are welcome' from the LAPL event page, which lists dates 11/4/2026 to 2/24/2027 and skips 11/11 (Veterans Day closure), 11/25 and 12/30. The 11/4 session was left out as same-day. Registration requirement not stated on the page, treated as drop-in. Nov 30, 2026: lapl.org Venice event page lists Wednesdays 10:30-11am Dec 2, 9, 16, 23, Jan 6-27, Feb 3-24, Mar 3, 10; ages 0-18 months, all welcome. No registration info.",
    "addedBy": "claude"
   },
   {
@@ -329,10 +291,6 @@
    "ageMaxMonths": 35,
    "ageLabel": "Babies and toddlers with a grown-up",
    "sessions": [
-    {
-     "start": "2026-11-23T10:30:00-08:00",
-     "end": null
-    },
     {
      "start": "2026-11-30T10:30:00-08:00",
      "end": null
@@ -376,8 +334,8 @@
     "indoor",
     "story-time"
    ],
-   "verified": "2026-11-04",
-   "sourceNote": "Weekly Monday 10:30am dates 11/9/2026 to 12/28/2026, branch address and 'stories, songs, and fingerplays' description from the LAPL event page. Audience tag is 'Babies and Toddlers' with no stated range, so ageMaxMonths 35 is an approximation. End time and registration requirement not stated, treated as drop-in.",
+   "verified": "2026-11-30",
+   "sourceNote": "Weekly Monday 10:30am dates 11/9/2026 to 12/28/2026, branch address and 'stories, songs, and fingerplays' description from the LAPL event page. Audience tag is 'Babies and Toddlers' with no stated range, so ageMaxMonths 35 is an approximation. End time and registration requirement not stated, treated as drop-in. Nov 30, 2026: lapl.org event page lists Mondays 10:30am Nov 30, Dec 7, 14, 21, 28 (weekly until Dec 28). No January dates yet. Registration not mentioned.",
    "addedBy": "claude"
   },
   {
@@ -396,10 +354,6 @@
    "ageMaxMonths": 36,
    "ageLabel": "Toddlers 18 months to 3 years",
    "sessions": [
-    {
-     "start": "2026-11-25T10:00:00-08:00",
-     "end": "2026-11-25T10:45:00-08:00"
-    },
     {
      "start": "2026-12-02T10:00:00-08:00",
      "end": "2026-12-02T10:45:00-08:00"
@@ -427,6 +381,26 @@
     {
      "start": "2027-01-13T10:00:00-08:00",
      "end": "2027-01-13T10:45:00-08:00"
+    },
+    {
+     "start": "2027-01-20T10:00:00-08:00",
+     "end": "2027-01-20T10:45:00-08:00"
+    },
+    {
+     "start": "2027-01-27T10:00:00-08:00",
+     "end": "2027-01-27T10:45:00-08:00"
+    },
+    {
+     "start": "2027-02-03T10:00:00-08:00",
+     "end": "2027-02-03T10:45:00-08:00"
+    },
+    {
+     "start": "2027-02-10T10:00:00-08:00",
+     "end": "2027-02-10T10:45:00-08:00"
+    },
+    {
+     "start": "2027-02-17T10:00:00-08:00",
+     "end": "2027-02-17T10:45:00-08:00"
     }
    ],
    "schedule": "Wednesdays, 10 to 10:45am",
@@ -451,8 +425,8 @@
     "story-time",
     "music"
    ],
-   "verified": "2026-11-04",
-   "sourceNote": "Weekly Wednesday 10-10:45am dates through 1/13/2027 (no 11/11 session), ages 18 months to 3 years, branch address from the LAPL event page. The 11/4 session was left out as same-day. Registration requirement not stated on the page, treated as drop-in. Page lists the branch as 'West Los Angeles'.",
+   "verified": "2026-11-30",
+   "sourceNote": "Weekly Wednesday 10-10:45am dates through 1/13/2027 (no 11/11 session), ages 18 months to 3 years, branch address from the LAPL event page. The 11/4 session was left out as same-day. Registration requirement not stated on the page, treated as drop-in. Page lists the branch as 'West Los Angeles'. Nov 30, 2026: lapl.org event page lists Wednesdays 10-10:45am Dec 2-30, Jan 6-27, Feb 3-24; ages 18 months-3 years. Registration not mentioned.",
    "addedBy": "claude"
   },
   {
@@ -498,8 +472,8 @@
     "indoor",
     "story-time"
    ],
-   "verified": "2026-11-04",
-   "sourceNote": "Monthly first-Wednesday 10:30am series, Green Bungalow location, 'babies and toddlers up to 36 months' and 'each child needs their own lap' from the LAPL event page, which lists 11/4/2026 and 12/2/2026 only. Only 12/2 included. End time and registration requirement not stated, treated as drop-in.",
+   "verified": "2026-11-30",
+   "sourceNote": "Monthly first-Wednesday 10:30am series, Green Bungalow location, 'babies and toddlers up to 36 months' and 'each child needs their own lap' from the LAPL event page, which lists 11/4/2026 and 12/2/2026 only. Only 12/2 included. End time and registration requirement not stated, treated as drop-in. Nov 30, 2026: lapl.org event page: monthly first Wednesday 10:30am, Green Bungalow, up to 36 months, one child one lap; only 12/2/2026 shown.",
    "addedBy": "claude"
   },
   {
@@ -574,10 +548,6 @@
    "ageLabel": "Babies, toddlers and young children with caregivers",
    "sessions": [
     {
-     "start": "2026-11-25T15:15:00-08:00",
-     "end": null
-    },
-    {
      "start": "2026-12-02T15:15:00-08:00",
      "end": null
     },
@@ -614,59 +584,6 @@
    "verified": "2026-11-16",
    "sourceNote": "Weekly 'Wednesdays, 3:15 pm', 'Caregivers, babies, and young children', included with Noah's Ark admission, 'Reservations recommended' and 90-minute time slots from the Skirball program page. The page gives no specific dates, so sessions are the next six Wednesdays derived from the weekly schedule. Holiday closures, program length and admission price not stated. ageMaxMonths 47 is an approximation. Site banner says the main phone line is out of service. Rechecked 2026-11-16 on skirball.org program page: Wednesdays 3:15pm, included with Noah's Ark admission, reservations recommended. Specific dates not listed on the page.",
    "addedBy": "claude"
-  },
-  {
-   "recurring": false,
-   "addedBy": "claude",
-   "verified": "2026-11-16",
-   "id": "la-hollywood-christmas-parade-2026",
-   "city": "la",
-   "title": "Hollywood Christmas Parade",
-   "organizer": "Hollywood Christmas Parade",
-   "type": "Sights",
-   "venue": "Hollywood Boulevard and Sunset Boulevard parade route",
-   "address": "Hollywood Blvd at Vine St, Los Angeles, CA 90028",
-   "neighborhood": "Hollywood",
-   "borough": "Los Angeles",
-   "lat": 34.1016,
-   "lng": -118.3267,
-   "ageMinMonths": 0,
-   "ageMaxMonths": 216,
-   "ageLabel": "All ages",
-   "sessions": [
-    {
-     "start": "2026-11-29T18:00:00-08:00",
-     "end": "2026-11-29T20:00:00-08:00"
-    }
-   ],
-   "schedule": "Sun Nov 29, evening",
-   "priceMin": 0,
-   "priceMax": 120,
-   "priceLabel": "Free along the curb. Grandstand seats $120 adults, $60 kids under 16",
-   "registration": {
-    "required": false,
-    "method": "Walk-in",
-    "opensAt": null,
-    "closesAt": null,
-    "status": "none",
-    "note": "Curbside viewing is free, no ticket needed. Reserved grandstand seats are sold through Ticketmaster with no refunds. Little ones can sit on a lap in the grandstand without their own seat."
-   },
-   "url": "https://thehollywoodchristmasparade.org/",
-   "description": "Marching bands, giant balloons, floats and Santa roll along Hollywood Boulevard and Sunset. Kids love spotting the balloons from the curb.",
-   "tips": [
-    "Take the Metro B Line to Hollywood/Vine or Hollywood/Highland, which open right onto the route.",
-    "Arrive early to claim a curb spot, as streets and ramps close ahead of time.",
-    "A carrier is easier than a stroller in the thick crowds."
-   ],
-   "tags": [
-    "holiday",
-    "parade",
-    "outdoor",
-    "evening",
-    "free",
-    "all-ages"
-   ],
-   "sourceNote": "Date Sun Nov 29, 2026 from thehollywoodchristmasparade.org home page. Grandstand $120/$60 regular price, lap policy, no refunds, free curbside viewing from its Tickets page. Metro stations and arrive-early tip from Getting There page. 2026 start time not posted; 6pm start taken from the 2025 parade-details page and 8pm end is approximate. Route (Hollywood Blvd Orange to Vine, Vine, Sunset) from 2025 page. Road-closures-2026 page could not be fetched."
   },
   {
    "recurring": false,
@@ -782,7 +699,7 @@
   {
    "recurring": false,
    "addedBy": "claude",
-   "verified": "2026-11-16",
+   "verified": "2026-11-30",
    "id": "la-laphil-holiday-sing-along-2026",
    "city": "la",
    "title": "Holiday Sing-Along at Disney Hall",
@@ -827,7 +744,7 @@
     "indoor",
     "concert"
    ],
-   "sourceNote": "Sat Dec 19, 2026 at 11:30am and 2:30pm, about 1.5-2 hours, from $39, children ages 2 and up permitted, all sales final, from laphil.com Holiday Sing-Along 2026 pages. Ticket availability not stated; end times approximate."
+   "sourceNote": "Sat Dec 19, 2026 at 11:30am and 2:30pm, about 1.5-2 hours, from $39, children ages 2 and up permitted, all sales final, from laphil.com Holiday Sing-Along 2026 pages. Ticket availability not stated; end times approximate. Nov 30, 2026: laphil.com page: Sat Dec 19 11:30am and 2:30pm, from $39, ages 2+, about 1.5-2 hours. No sold-out notice."
   },
   {
    "recurring": false,
@@ -978,6 +895,109 @@
     "all-ages"
    ],
    "sourceNote": "Snowfall Nov 13-Dec 31 at 7 and 8pm and Santa House Nov 13-Dec 24 from caruso.com 2026 holiday press release (Caruso owns and runs the Americana). Parking tip is general."
+  },
+  {
+   "recurring": false,
+   "addedBy": "claude",
+   "verified": "2026-11-30",
+   "city": "la",
+   "id": "la-skirball-hanukkah-festival-2026",
+   "title": "Hanukkah Festival at the Skirball",
+   "organizer": "Skirball Cultural Center",
+   "type": "Holiday",
+   "venue": "Skirball Cultural Center",
+   "address": "2701 N. Sepulveda Boulevard, Los Angeles, CA 90049",
+   "neighborhood": "Brentwood",
+   "borough": "Los Angeles",
+   "lat": 34.1186,
+   "lng": -118.4757,
+   "ageMinMonths": 0,
+   "ageMaxMonths": 216,
+   "ageLabel": "All ages. Kids under 2 free",
+   "sessions": [
+    {
+     "start": "2026-12-06T12:00:00-08:00",
+     "end": "2026-12-06T17:00:00-08:00"
+    }
+   ],
+   "schedule": "Sun Dec 6, noon to 5pm",
+   "priceMin": 0,
+   "priceMax": 23,
+   "priceLabel": "Adults $23, kids 2 to 17 $16, under 2 and members free",
+   "registration": {
+    "required": true,
+    "method": "Tickets",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "open",
+    "note": "Buy or reserve tickets online ahead. If advance tickets sell out, a few walk-up tickets are sold at the door. Parking is free."
+   },
+   "url": "https://www.skirball.org/programs/hanukkah-festival",
+   "description": "A family Hanukkah afternoon with art-making, storytellers, a shadow story corner, dreidel games and live klezmer music. It ends with a candle lighting at sunset.",
+   "tags": [
+    "holiday",
+    "indoor",
+    "music",
+    "all-ages",
+    "under-2-free"
+   ],
+   "sourceNote": "Nov 30, 2026: skirball.org Hanukkah Festival page: Sun Dec 6 2026, 12-5pm (museum 11-5), activities, prices $23 general, $18 seniors/students, $16 kids 2-17, free members and under 2, buy/reserve online, limited walk-up tickets if advance sells out, free parking. Adult must accompany children."
+  },
+  {
+   "recurring": true,
+   "addedBy": "claude",
+   "verified": "2026-11-30",
+   "city": "la",
+   "id": "la-lapl-cypress-park-baby-toddler-storytime-play",
+   "title": "Baby and Toddler Storytime and Play",
+   "organizer": "Los Angeles Public Library",
+   "type": "Story time",
+   "venue": "Cypress Park Branch Library, Community Room",
+   "address": "1150 Cypress Avenue, Los Angeles, CA 90065",
+   "neighborhood": "Cypress Park",
+   "borough": "Los Angeles",
+   "lat": 34.0886,
+   "lng": -118.2252,
+   "ageMinMonths": 0,
+   "ageMaxMonths": 36,
+   "ageLabel": "Ages 0 to 3 with a grown-up",
+   "sessions": [
+    {
+     "start": "2026-11-30T10:30:00-08:00",
+     "end": "2026-11-30T11:20:00-08:00"
+    },
+    {
+     "start": "2026-12-07T10:30:00-08:00",
+     "end": "2026-12-07T11:20:00-08:00"
+    },
+    {
+     "start": "2026-12-14T10:30:00-08:00",
+     "end": "2026-12-14T11:20:00-08:00"
+    }
+   ],
+   "schedule": "Mondays 10:30 to 11:20am, break Dec 21 to Jan 4",
+   "priceMin": 0,
+   "priceMax": 0,
+   "priceLabel": "Free",
+   "registration": {
+    "required": false,
+    "method": "Walk-in",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "none",
+    "note": "Free. Come to the branch Community Room a little before 10:30."
+   },
+   "url": "https://www.lapl.org/events/babytoddler-storytime-and-play",
+   "description": "A short story time followed by free play with toys, tunnels and ramps. A good way for babies and toddlers to meet other little ones.",
+   "tags": [
+    "free",
+    "babies",
+    "toddlers",
+    "indoor",
+    "story-time",
+    "play"
+   ],
+   "sourceNote": "Nov 30, 2026: lapl.org event page: Cypress Park Community Room, ages 0-3, Mondays 10:30-11:20am (play 10:50-11:20), dates 11/30, 12/7, 12/14/2026, no storytime Dec 21-Jan 4. Registration not mentioned, treated as drop-in. Lat/lng approximate."
   }
  ]
 }
