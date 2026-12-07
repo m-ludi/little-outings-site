@@ -1,54 +1,8 @@
 {
  "version": 1,
  "city": "atlanta",
- "updatedAt": "2026-11-30T01:56:30+00:00",
+ "updatedAt": "2026-12-07T02:04:07+00:00",
  "events": [
-  {
-   "id": "atlanta-decatur-library-toddler-storytime",
-   "title": "Toddler Storytime",
-   "organizer": "DeKalb County Public Library",
-   "type": "Story time",
-   "venue": "Decatur Library, Children's Department",
-   "address": "215 Sycamore St, Decatur, GA 30030",
-   "neighborhood": "Downtown Decatur",
-   "borough": "Decatur",
-   "lat": 33.7739,
-   "lng": -84.2946,
-   "ageMinMonths": 12,
-   "ageMaxMonths": 24,
-   "ageLabel": "Ages 1 to 2 with a grown-up",
-   "sessions": [
-    {
-     "start": "2026-11-30T10:00:00-05:00",
-     "end": "2026-11-30T10:30:00-05:00"
-    }
-   ],
-   "schedule": "Mondays, 10-10:30am",
-   "recurring": true,
-   "priceMin": 0,
-   "priceMax": 0,
-   "priceLabel": "Free",
-   "registration": {
-    "required": true,
-    "method": "Walk-in",
-    "opensAt": null,
-    "closesAt": null,
-    "status": "none",
-    "note": "Sign up in person in the Children's Department on the morning of each story time. It is open to the first 25 children and their grown-ups. Groups of 5 or more should call ahead."
-   },
-   "url": "https://events.dekalblibrary.org/event/17093825",
-   "description": "Rhymes, stories and songs for one-year-olds and their grown-ups. Supported by the Friends of the Decatur Library.",
-   "tags": [
-    "free",
-    "toddlers",
-    "indoor",
-    "library"
-   ],
-   "verified": "2026-11-30",
-   "sourceNote": "DeKalb event pages 16324720, 16324725 and 16324726: Toddler Storytime, Decatur Library, ages 1 to 2, morning-of registration in the Children's Department, first 25 participants, groups of 5+ call ahead. Sidebar lists Mon Nov 9 (event 17093825), Nov 16, Nov 23 and Nov 30, 10-10:30am. No December dates were listed yet. 2026-11-23 refresh: past sessions removed; library pages could not be loaded to check for December dates. Nov 30, 2026: DeKalb library event pages were stale or cached; one (event 12204830) showed a Decatur sidebar for Dec 1-15, 2026 with no Monday, Tuesday or Wednesday 10am entries, so December baby/toddler story times may be paused. Kept only the remaining Nov 30 session; no December dates added.",
-   "addedBy": "claude",
-   "city": "atlanta"
-  },
   {
    "id": "atlanta-history-center-toddler-storytime",
    "title": "Toddler Storytime",
@@ -118,14 +72,6 @@
    "ageLabel": "15 months to 3 years with a caregiver",
    "sessions": [
     {
-     "start": "2026-12-03T10:00:00-05:00",
-     "end": "2026-12-03T12:00:00-05:00"
-    },
-    {
-     "start": "2026-12-03T13:00:00-05:00",
-     "end": "2026-12-03T15:00:00-05:00"
-    },
-    {
      "start": "2026-12-10T10:00:00-05:00",
      "end": "2026-12-10T12:00:00-05:00"
     },
@@ -163,8 +109,8 @@
     "indoor",
     "museum"
    ],
-   "verified": "2026-11-16",
-   "sourceNote": "high.org Toddler Thursdays page: every Thursday 10am-3pm in the Greene Family Education Center with slots 10am-12pm and 1-3pm, ages 15 months through 3 years, register online and buy tickets, $23.50 non-member ticket, members free, children 5 and under free with a head count, ticket includes galleries, no groups. Page says 'every Thursday' with no holiday closures listed. Sessions skip Thanksgiving, Dec 24 and Dec 31 to be safe. Address is the Woodruff Arts Center address from the ASO page footer. Rechecked 2026-11-16: high.org/event/toddler-thursdays/ still says every Thursday, 10am-12 and 1-3pm slots, ages 15 mo-3 yrs, register and buy tickets online, members free, non-members $23.50, kids 5 and under free but counted. No holiday closures listed (Nov 26, Dec 24, Dec 31 not confirmed either way).",
+   "verified": "2026-12-06",
+   "sourceNote": "high.org Toddler Thursdays page: every Thursday 10am-3pm in the Greene Family Education Center with slots 10am-12pm and 1-3pm, ages 15 months through 3 years, register online and buy tickets, $23.50 non-member ticket, members free, children 5 and under free with a head count, ticket includes galleries, no groups. Page says 'every Thursday' with no holiday closures listed. Sessions skip Thanksgiving, Dec 24 and Dec 31 to be safe. Address is the Woodruff Arts Center address from the ASO page footer. Rechecked 2026-11-16: high.org/event/toddler-thursdays/ still says every Thursday, 10am-12 and 1-3pm slots, ages 15 mo-3 yrs, register and buy tickets online, members free, non-members $23.50, kids 5 and under free but counted. No holiday closures listed (Nov 26, Dec 24, Dec 31 not confirmed either way). Dec 6, 2026: high.org/event/toddler-thursdays: ages 15 months-3 years, Thursdays with 10am-12pm and 1-3pm slots, $23.50 non-members, members free, kids 5 and under free but need a ticket; upcoming Dec 10, 17, 24, 31, Jan 7-28 listed; no holiday skips stated. Past sessions pruned.",
    "addedBy": "claude",
    "city": "atlanta"
   },
@@ -235,15 +181,11 @@
    "ageLabel": "Ages 2 to 4 with a caregiver",
    "sessions": [
     {
-     "start": "2026-12-04T09:30:00-05:00",
-     "end": "2026-12-04T11:00:00-05:00"
-    },
-    {
      "start": "2026-12-11T09:30:00-05:00",
      "end": "2026-12-11T11:00:00-05:00"
     }
    ],
-   "schedule": "Fridays Nov 13 to Dec 11 (no class Nov 27), 9:30-11am",
+   "schedule": "Fri Dec 11, 9:30-11am (last class of the fall series)",
    "recurring": false,
    "priceMin": 80,
    "priceMax": 100,
@@ -264,56 +206,8 @@
     "outdoor",
     "class"
    ],
-   "verified": "2026-11-30",
-   "sourceNote": "atlantabg.org Young Sprouts series page and session pages (?p=10012026, ?p=10012027): Fridays Nov 13-Dec 11, 2026, skips Nov 27, 9:30-11am, ages 2-4, $100/child or $80 members, capacity 10, caregiver must attend, registration deadline Nov 2, all sessions marked SOLD OUT with a waitlist form. No winter 2027 session or registration date found. Rechecked 2026-11-16: atlantabg.org/series/young-sprouts/ shows remaining sessions Nov 20, Dec 4, Dec 11, all SOLD OUT. The page no longer mentions a waitlist, so the note was reworded. No winter 2027 sessions listed. Rechecked 2026-11-23: atlantabg.org Young Sprouts page marks Dec 4 and Dec 11 sold out. A new series (Jan 22, Jan 29, Feb 5, Feb 12, 2027, 9:30-11am, Ms. Ally) is listed without ages, prices or status, so not added yet. Nov 30, 2026: atlantabg.org kids-programming calendar: Dec 4 and Dec 11 still SOLD OUT. Next series Jan 22 and Jan 29 listed without ages/price/status; not added.",
-   "addedBy": "claude",
-   "city": "atlanta"
-  },
-  {
-   "id": "atlanta-aso-family-concert-winter-wonderland",
-   "title": "Family Concert: Winter Wonderland",
-   "organizer": "Atlanta Symphony Orchestra",
-   "type": "Music",
-   "venue": "Atlanta Symphony Hall",
-   "address": "1280 Peachtree St NE, Atlanta, GA 30309",
-   "neighborhood": "Midtown",
-   "borough": "Atlanta",
-   "lat": 33.7897,
-   "lng": -84.3853,
-   "ageMinMonths": 0,
-   "ageMaxMonths": 144,
-   "ageLabel": "Made for families with kids 12 and under",
-   "sessions": [
-    {
-     "start": "2026-12-06T13:30:00-05:00"
-    },
-    {
-     "start": "2026-12-06T15:00:00-05:00"
-    }
-   ],
-   "schedule": "Sun Dec 6, 1:30pm and 3pm",
-   "recurring": false,
-   "priceMin": null,
-   "priceMax": null,
-   "priceLabel": "See the official page for prices",
-   "registration": {
-    "required": true,
-    "method": "Tickets",
-    "opensAt": null,
-    "closesAt": null,
-    "status": "open",
-    "note": "Tickets are on sale now through the ASO event page and Ticketmaster. Come early for the pre-concert activities."
-   },
-   "url": "https://www.aso.org/events/detail/family-concert-winter-wonderland",
-   "description": "A holiday concert by the full orchestra for families. Before the show, kids can try instruments, make art and pose in a photo booth.",
-   "tags": [
-    "holiday",
-    "music",
-    "indoor",
-    "concert"
-   ],
-   "verified": "2026-11-30",
-   "sourceNote": "aso.org event page: Sun Dec 6, 2026 at 1:30pm and 3pm, 'On Sale Now', Ticketmaster links, 'Families with children under 12 will especially love this', pre-concert Instrument Exploration Station, art-making and photo booth (no times). ASO 2026-27 family concerts release: Atlanta Symphony Hall, aimed at children 12 and under, single tickets went on sale Aug 5 at noon. Prices, run time and lap policy not shown. ageMinMonths 0 because no minimum age is given. Rechecked 2026-11-16: aso.org event page confirms Sun Dec 6 2026, 1:30 and 3pm, Atlanta Symphony Hall, 'On Sale Now' via Ticketmaster, pre-concert Instrument Exploration Station, art-making and photo booth. Nov 30, 2026: aso.org event page rechecked: Sun Dec 6, 2026, 1:30pm and 3pm, Atlanta Symphony Hall, On Sale Now, pre-concert instrument exploration, art-making and photo booth; prices not listed; no sold-out note.",
+   "verified": "2026-12-06",
+   "sourceNote": "atlantabg.org Young Sprouts series page and session pages (?p=10012026, ?p=10012027): Fridays Nov 13-Dec 11, 2026, skips Nov 27, 9:30-11am, ages 2-4, $100/child or $80 members, capacity 10, caregiver must attend, registration deadline Nov 2, all sessions marked SOLD OUT with a waitlist form. No winter 2027 session or registration date found. Rechecked 2026-11-16: atlantabg.org/series/young-sprouts/ shows remaining sessions Nov 20, Dec 4, Dec 11, all SOLD OUT. The page no longer mentions a waitlist, so the note was reworded. No winter 2027 sessions listed. Rechecked 2026-11-23: atlantabg.org Young Sprouts page marks Dec 4 and Dec 11 sold out. A new series (Jan 22, Jan 29, Feb 5, Feb 12, 2027, 9:30-11am, Ms. Ally) is listed without ages, prices or status, so not added yet. Nov 30, 2026: atlantabg.org kids-programming calendar: Dec 4 and Dec 11 still SOLD OUT. Next series Jan 22 and Jan 29 listed without ages/price/status; not added. Dec 6, 2026: atlantabg.org/series/young-sprouts: Dec 11 still SOLD OUT. Winter series Jan 22-Feb 12 added as a separate event.",
    "addedBy": "claude",
    "city": "atlanta"
   },
@@ -423,7 +317,7 @@
     "closesAt": null,
     "status": "open",
     "timeKnown": false,
-    "note": "Buy a ticket for one of the three sessions on the museum's Bubble Bash page or by phone. It is a separate ticket from regular admission. Buy early, since prices rise the week of the party."
+    "note": "Buy a separate party ticket online for one of the three time slots. Prices go up $5 on Sat Dec 26, so book before then."
    },
    "url": "https://childrensmuseumatlanta.org/events/bubble-bash/",
    "description": "A kid-friendly New Year's party with bubbles, dancing and a live DJ. Each session ends with a bubble-wrap countdown, so little ones can ring in the new year well before bedtime.",
@@ -434,8 +328,8 @@
     "party",
     "toddlers"
    ],
-   "verified": "2026-11-23",
-   "sourceNote": "childrensmuseumatlanta.org/events/bubble-bash/ (fetched 2026-11-16): Dec 31 2026, Session A 9:30-11:30 (countdown 11am), B 12:30-2:30 (countdown 2pm), C 3:30-5:30 (countdown 5pm); members $10, non-members $25, prices increase the week of the event; member tickets on sale now, 'Non-member tickets will be available November 17' (no time given, so timeKnown false). Ages and infant pricing not listed; age range is an estimate. Rechecked 2026-11-23 on childrensmuseumatlanta.org/events/bubble-bash: Dec 31, sessions 9:30-11:30, 12:30-2:30, 3:30-5:30 with bubble wrap countdowns at 11, 2 and 5; $10 members, $25 non-members, prices rise event week; Buy Tickets buttons live, no sold-out notice. Status set to open (public sale began Nov 17).",
+   "verified": "2026-12-06",
+   "sourceNote": "childrensmuseumatlanta.org/events/bubble-bash/ (fetched 2026-11-16): Dec 31 2026, Session A 9:30-11:30 (countdown 11am), B 12:30-2:30 (countdown 2pm), C 3:30-5:30 (countdown 5pm); members $10, non-members $25, prices increase the week of the event; member tickets on sale now, 'Non-member tickets will be available November 17' (no time given, so timeKnown false). Ages and infant pricing not listed; age range is an estimate. Rechecked 2026-11-23 on childrensmuseumatlanta.org/events/bubble-bash: Dec 31, sessions 9:30-11:30, 12:30-2:30, 3:30-5:30 with bubble wrap countdowns at 11, 2 and 5; $10 members, $25 non-members, prices rise event week; Buy Tickets buttons live, no sold-out notice. Status set to open (public sale began Nov 17). Dec 6, 2026: childrensmuseumatlanta.org/events/bubble-bash: Dec 31 sessions 9:30-11:30, 12:30-2:30, 3:30-5:30 with countdowns at 11, 2, 5; $10 members/$25 non-members; \"Prices will increase $5 more Saturday, December 26.\" Activities: bubble show, Baby Rave dance party with DJ, hat making, noisemakers, bubble wrap countdown. No sold-out notes.",
    "addedBy": "claude",
    "city": "atlanta"
   },
@@ -723,52 +617,6 @@
    "sourceNote": "puppet.org/shows-events/shadow-quest (2026-11-23): Jan 6-17, 2027, Wed-Sun (Jan 6-10, 13-17), 10:00 and 11:30am, ages 4+, 60 min, from $25 nonmembers / $20 members, museum included, presented by Mr. Damon's Shadow Puppets. Each session spans both showtimes (10am-12:30pm)."
   },
   {
-   "id": "atlanta-childrens-museum-sensory-friendly-playtime",
-   "title": "Sensory Friendly Playtime",
-   "organizer": "Children's Museum of Atlanta",
-   "type": "Play",
-   "venue": "Children's Museum of Atlanta",
-   "address": "275 Centennial Olympic Park Dr NW, Atlanta, GA 30313",
-   "neighborhood": "Downtown",
-   "borough": "Atlanta",
-   "lat": 33.7625,
-   "lng": -84.3924,
-   "ageMinMonths": 0,
-   "ageMaxMonths": 96,
-   "ageLabel": "Kids and families who prefer a calmer visit",
-   "sessions": [
-    {
-     "start": "2026-12-06T09:00:00-05:00",
-     "end": "2026-12-06T11:00:00-05:00"
-    }
-   ],
-   "schedule": "Sun Dec 6, 9-11am",
-   "recurring": false,
-   "priceMin": null,
-   "priceMax": null,
-   "priceLabel": "See the museum for prices",
-   "registration": {
-    "required": true,
-    "method": "Tickets",
-    "opensAt": null,
-    "closesAt": null,
-    "status": "open",
-    "note": "Get a ticket from the museum ahead of time. Entry is capped to keep it calm."
-   },
-   "url": "https://childrensmuseumatlanta.org/events/",
-   "description": "A quieter morning at the museum with dimmer lights, softer sounds and fewer people. Good for little ones who get overwhelmed by a busy play space.",
-   "tags": [
-    "sensory-friendly",
-    "indoor",
-    "play",
-    "toddlers"
-   ],
-   "verified": "2026-11-30",
-   "sourceNote": "Nov 30, 2026: childrensmuseumatlanta.org events calendar lists Sensory Friendly Playtime Dec 6, 2026, 9-11am, lowered lighting, limited admission, sound adjustments. Homepage also lists it as a Sunday morning session. Ticket price and exact ticketing method not shown; status open assumed from limited-admission listing. Age range is an estimate (museum serves young kids).",
-   "addedBy": "claude",
-   "city": "atlanta"
-  },
-  {
    "id": "atlanta-childrens-museum-holiday-celebrations",
    "title": "Holiday Celebrations on the Museum Stage",
    "organizer": "Children's Museum of Atlanta",
@@ -783,10 +631,6 @@
    "ageMaxMonths": 96,
    "ageLabel": "All ages, best for kids 1 to 8",
    "sessions": [
-    {
-     "start": "2026-12-06T12:00:00-05:00",
-     "end": "2026-12-06T12:45:00-05:00"
-    },
     {
      "start": "2026-12-12T12:00:00-05:00",
      "end": "2026-12-12T12:45:00-05:00"
@@ -889,14 +733,6 @@
    "ageLabel": "All ages. Every rider needs a ticket",
    "sessions": [
     {
-     "start": "2026-12-05T10:00:00-05:00",
-     "end": "2026-12-05T14:00:00-05:00"
-    },
-    {
-     "start": "2026-12-06T10:00:00-05:00",
-     "end": "2026-12-06T14:00:00-05:00"
-    },
-    {
      "start": "2026-12-12T10:00:00-05:00",
      "end": "2026-12-12T14:00:00-05:00"
     },
@@ -951,10 +787,169 @@
     "weekend",
     "toddlers"
    ],
-   "verified": "2026-11-30",
-   "sourceNote": "Nov 30, 2026: atlantabg.org series page lists Holiday Ride-on Train dates Nov 29; Dec 5, 6, 12, 13, 19, 20, 26, 27; Jan 2, 3, 2027, 10am-2pm around the Great Lawn. Kids-programming calendar also lists Botanical Santa Dec 5, 12, 19, 10am-2pm. Fee $6 per passenger ($4 members) and inclement-weather note come from the 2025 season page (?p=10011017); 2026 fee not shown, so price left null. Max age is a guess.",
+   "verified": "2026-12-06",
+   "sourceNote": "Nov 30, 2026: atlantabg.org series page lists Holiday Ride-on Train dates Nov 29; Dec 5, 6, 12, 13, 19, 20, 26, 27; Jan 2, 3, 2027, 10am-2pm around the Great Lawn. Kids-programming calendar also lists Botanical Santa Dec 5, 12, 19, 10am-2pm. Fee $6 per passenger ($4 members) and inclement-weather note come from the 2025 season page (?p=10011017); 2026 fee not shown, so price left null. Max age is a guess. Dec 6, 2026: atlantabg.org kids calendar: train Sat/Sun Dec 12, 13, 19, 20, 26, 27, Jan 2, 3, 10am-2pm; Botanical Santa Dec 12 and 19. Past sessions pruned.",
    "addedBy": "claude",
    "city": "atlanta"
+  },
+  {
+   "recurring": false,
+   "anytime": false,
+   "addedBy": "claude",
+   "verified": "2026-12-06",
+   "city": "atlanta",
+   "id": "atlanta-botanical-garden-young-sprouts-winter-2027",
+   "title": "Young Sprouts Winter Series",
+   "organizer": "Atlanta Botanical Garden",
+   "type": "Class",
+   "venue": "Atlanta Botanical Garden",
+   "address": "1345 Piedmont Ave NE, Atlanta, GA 30309",
+   "neighborhood": "Midtown",
+   "borough": "Atlanta",
+   "lat": 33.7899,
+   "lng": -84.3727,
+   "ageMinMonths": 24,
+   "ageMaxMonths": 48,
+   "ageLabel": "Ages 2 to 4 with a caregiver",
+   "sessions": [
+    {
+     "start": "2027-01-22T09:30:00-05:00",
+     "end": "2027-01-22T11:00:00-05:00"
+    },
+    {
+     "start": "2027-01-29T09:30:00-05:00",
+     "end": "2027-01-29T11:00:00-05:00"
+    },
+    {
+     "start": "2027-02-05T09:30:00-05:00",
+     "end": "2027-02-05T11:00:00-05:00"
+    },
+    {
+     "start": "2027-02-12T09:30:00-05:00",
+     "end": "2027-02-12T11:00:00-05:00"
+    }
+   ],
+   "schedule": "Fridays Jan 22, Jan 29, Feb 5 and Feb 12, 9:30-11am",
+   "priceMin": null,
+   "priceMax": null,
+   "priceLabel": "See the official page for prices",
+   "registration": {
+    "required": true,
+    "method": "Enrollment",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "open",
+    "note": "Sign up for the four-week series on the Garden's event page. Classes are small and the fall series sold out, so book early."
+   },
+   "url": "https://atlantabg.org/series/young-sprouts/",
+   "description": "Four Friday mornings of nature crafts, story time and Garden walks for toddlers and preschoolers. A grown-up stays with each child.",
+   "tags": [
+    "toddlers",
+    "nature",
+    "outdoor",
+    "class"
+   ],
+   "sourceNote": "Dec 6, 2026: atlantabg.org/series/young-sprouts and kids calendar list a new series Jan 22, Jan 29, Feb 5, Feb 12, 2027, 9:30-11am, with Ms. Ally, no sold-out notice. Ages, price and registration status not shown on the series page; ages 2-4 carried over from the fall series page (?p=10012027: ages 2-4, $100/$80 members, capacity 10). Session detail pages were blocked this run. Status open is assumed; verify price and status."
+  },
+  {
+   "recurring": false,
+   "anytime": false,
+   "addedBy": "claude",
+   "verified": "2026-12-06",
+   "city": "atlanta",
+   "id": "atlanta-stone-mountain-christmas",
+   "title": "Stone Mountain Christmas",
+   "organizer": "Stone Mountain Park",
+   "type": "Sights",
+   "venue": "Stone Mountain Park",
+   "address": "1000 Robert E. Lee Blvd., Stone Mountain, GA 30083",
+   "neighborhood": "Stone Mountain",
+   "borough": "Atlanta",
+   "lat": 33.8053,
+   "lng": -84.1455,
+   "ageMinMonths": 0,
+   "ageMaxMonths": 216,
+   "ageLabel": "All ages",
+   "sessions": [
+    {
+     "start": "2026-11-07T10:30:00-05:00",
+     "end": "2027-01-03T21:00:00-05:00"
+    }
+   ],
+   "schedule": "Select days Nov 7 to Jan 3. Parade at 6pm, tree lighting at 6:30pm, drone and light show at 8:20pm",
+   "priceMin": null,
+   "priceMax": null,
+   "priceLabel": "Attractions ticket required. See the official page for prices",
+   "registration": {
+    "required": true,
+    "method": "Tickets",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "open",
+    "note": "Buy an attractions ticket online for your date. The Flight to the North Pole ride needs its own or a combo ticket and can sell out. Check the park's daily schedule, since some days are closed."
+   },
+   "url": "https://www.stonemountainpark.com/Activities/Events/Stone-Mountain-Christmas",
+   "description": "The park fills with millions of lights, a nightly holiday parade and a drone show over the mountain. Little ones can visit Santa through Dec 24 and walk through a musical light forest.",
+   "tips": [
+    "Come for the 6pm parade and tree lighting if your toddler can't stay up for the late drone show.",
+    "Wind or rain can delay or cancel the drones, so check the park's alerts before you leave.",
+    "Bring a stroller for the long walks between shows, and dress warmly for the evening."
+   ],
+   "tags": [
+    "holiday",
+    "lights",
+    "outdoor",
+    "evening"
+   ],
+   "sourceNote": "Dec 6, 2026: stonemountainpark.com Stone Mountain Christmas page: Nov 7, 2026-Jan 3, 2027 on select dates (weekends and holidays; FAQ says early Nov to late Dec), parade 6pm, Santa's Big Flight/tree lighting 6:30pm, drone and light show 8:20pm (7:20 Dec 24, 8pm Dec 31), Visit with Santa through 12/24, Musical Frosted Forest, A Christmas Carol stage show, Jurassic Christmas. Drone show requires an Attractions Ticket or membership; Flight to the North Pole separate and may sell out. Weather closure posted for Dec 6; Scenic Railroad closed for maintenance. Prices not on the page. Session start/end times approximate (attractions open 10:30am on some days per park header). Coordinates approximate."
+  },
+  {
+   "recurring": false,
+   "anytime": false,
+   "addedBy": "claude",
+   "verified": "2026-12-06",
+   "city": "atlanta",
+   "id": "atlanta-stone-mountain-kids-early-new-years-eve",
+   "title": "Kids' Early New Year's Eve at Stone Mountain",
+   "organizer": "Stone Mountain Park",
+   "type": "Holiday",
+   "venue": "Stone Mountain Park",
+   "address": "1000 Robert E. Lee Blvd., Stone Mountain, GA 30083",
+   "neighborhood": "Stone Mountain",
+   "borough": "Atlanta",
+   "lat": 33.8053,
+   "lng": -84.1455,
+   "ageMinMonths": 0,
+   "ageMaxMonths": 144,
+   "ageLabel": "All ages, made for young kids",
+   "sessions": [
+    {
+     "start": "2026-12-31T12:00:00-05:00",
+     "end": "2026-12-31T21:00:00-05:00"
+    }
+   ],
+   "schedule": "Thu Dec 31, noon to 9pm. Drone show at 8pm, countdown with fireworks at 9pm",
+   "priceMin": null,
+   "priceMax": null,
+   "priceLabel": "Included with a Christmas attractions ticket. Free for members",
+   "registration": {
+    "required": true,
+    "method": "Tickets",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "open",
+    "note": "No extra ticket beyond a daily Christmas attractions ticket. Members get in free. There is no midnight countdown."
+   },
+   "url": "https://www.stonemountainpark.com/Events/Kids-Early-New-Years-Eve-Celebration",
+   "description": "An early New Year's countdown for kids who need to be in bed long before midnight. The night ends at 9pm with music, dancing, fake snow and fireworks after the drone show.",
+   "tags": [
+    "holiday",
+    "new-years",
+    "evening",
+    "fireworks",
+    "outdoor"
+   ],
+   "sourceNote": "Dec 6, 2026: stonemountainpark.com Kids' Early New Year's Eve Celebration page: 12/31/2026, park 12-9pm, 8pm Christmas Drone & Light Show with fire drones, 9pm countdown with music, dancing, snowfall, fireworks; no midnight countdown; included with daily Christmas Attractions Ticket, free for Mountain Members. No price listed. Coordinates approximate."
   }
  ]
 }

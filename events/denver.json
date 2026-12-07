@@ -1,7 +1,7 @@
 {
  "version": 1,
  "city": "denver",
- "updatedAt": "2026-11-30T01:56:30+00:00",
+ "updatedAt": "2026-12-07T02:04:07+00:00",
  "events": [
   {
    "id": "denver-zoo-lights-sensory-friendly-night",
@@ -45,8 +45,8 @@
     "evening",
     "all-ages"
    ],
-   "verified": "2026-11-16",
-   "sourceNote": "denverzoo.org sensory-friendly night page: 'December 31', 4:30-9:00pm, adults and seniors $25.95, youth $18.95, kids two and under free, members 10% off ($23.35 and $17.05), on sale Nov 5 with member priority Nov 2 and a banner saying public release Nov 5 at 9:00am. No strobing, increased light, low-volume music including the Conservation Carousel and Denver Zoo Railroad, reduced crowds, aimed at guests with sensory processing disorders. The page shows no year, so 2026 is taken from the current Zoo Lights 35 on-sale dates. Rechecked 2026-11-16: page shows a Get Tickets button (my.denverzoo.org 2026-zoolights), same date, time and prices, plus quiet rooms and sensory kits on request. Public sale began Nov 5, so status open.",
+   "verified": "2026-12-06",
+   "sourceNote": "denverzoo.org sensory-friendly night page: 'December 31', 4:30-9:00pm, adults and seniors $25.95, youth $18.95, kids two and under free, members 10% off ($23.35 and $17.05), on sale Nov 5 with member priority Nov 2 and a banner saying public release Nov 5 at 9:00am. No strobing, increased light, low-volume music including the Conservation Carousel and Denver Zoo Railroad, reduced crowds, aimed at guests with sensory processing disorders. The page shows no year, so 2026 is taken from the current Zoo Lights 35 on-sale dates. Rechecked 2026-11-16: page shows a Get Tickets button (my.denverzoo.org 2026-zoolights), same date, time and prices, plus quiet rooms and sensory kits on request. Public sale began Nov 5, so status open. Dec 6, 2026: denverzoo.org sensory-friendly night page unchanged: Dec 31, 4:30-9pm, adults/seniors $25.95, youth $18.95, 2 and under free, members 10% off, sensory kits and quiet rooms; Get Tickets button, no sold-out notice.",
    "addedBy": "claude",
    "city": "denver"
   },
@@ -144,53 +144,6 @@
    ],
    "verified": "2026-11-30",
    "sourceNote": "botanicgardens.org Blossoms of Light page and Winter/Holiday Events page: Nov 20-Jan 10, 4:30-9pm (grounds cleared 9:45pm), closed Nov 26 and Dec 25. Adult $19-$45, member $16-$38, free for children 2 and younger, plan-ahead pricing by date and time, membership does not guarantee a ticket. Presales at 10am: Wed Nov 4 (President's Circle through Gardens Plus), Thu Nov 5 (Friends & Family), Fri Nov 6 (Dual Plus, Individual Plus). Public Mon Nov 9 at 10am, queue opens 9:30am. Years not printed, but the weekdays match 2026 and the footer is 2026. Strollers can be checked out first come, first served. Sessions list the first 10 open nights. Rechecked 2026-11-16 on botanicgardens.org Blossoms of Light page: same dates, prices $19-$45 (members $16-$38), walk takes about 60-75 minutes. Public sale opened Nov 9, so status open; no sold-out dates shown. Nov 30, 2026: botanicgardens.org (node/276) rechecked: Nov 20-Jan 10, 4:30-9pm, closed Nov 26 and Dec 25, $19-$45, members $16-$38, 2 and under free. Sessions replaced with one spanning session from today to Jan 10.",
-   "addedBy": "claude",
-   "city": "denver"
-  },
-  {
-   "id": "denver-botanic-gardens-blossoms-sensory-friendly-night",
-   "title": "Blossoms of Light Sensory-Friendly Night",
-   "organizer": "Denver Botanic Gardens",
-   "type": "Holiday",
-   "venue": "Denver Botanic Gardens, York Street",
-   "address": "1007 York St., Denver, CO 80206",
-   "neighborhood": "Cheesman Park",
-   "borough": "Denver",
-   "lat": 39.732,
-   "lng": -104.96,
-   "ageMinMonths": 0,
-   "ageMaxMonths": 216,
-   "ageLabel": "All ages. Kids 2 and under are free",
-   "sessions": [
-    {
-     "start": "2026-12-01T17:00:00-07:00",
-     "end": "2026-12-01T21:00:00-07:00"
-    }
-   ],
-   "schedule": "Tue Dec 1. Entry 5–8pm, open until 9pm",
-   "recurring": false,
-   "priceMin": 22,
-   "priceMax": 27,
-   "priceLabel": "$22–$27, members $18–$23. Free for kids 2 and under",
-   "registration": {
-    "required": true,
-    "method": "Tickets",
-    "opensAt": "2026-11-09T10:00:00-07:00",
-    "closesAt": null,
-    "status": "open",
-    "note": "Buy timed tickets on the Gardens' website. Everyone over age 2 needs a ticket. Members pay less but are not guaranteed a spot, and fewer tickets are sold this night."
-   },
-   "url": "https://www.botanicgardens.org/events/special-events/blossoms-light-sensory-friendly-night",
-   "description": "A relaxed evening at Blossoms of Light. The brightest light and sound effects are toned down and fewer tickets are sold.",
-   "tags": [
-    "sensory-friendly",
-    "holiday",
-    "outdoor",
-    "evening",
-    "all-ages"
-   ],
-   "verified": "2026-11-30",
-   "sourceNote": "botanicgardens.org sensory-friendly night page: Tuesday, Dec. 1, 5-8pm (grounds cleared 9pm per the Winter/Holiday Events page), 'Ticket prices TBA', tickets required for everyone over age 2, advance purchase recommended, light and sound adjusted to subdue the highest sensory features, reduced capacity, membership gives discounted prices but does not guarantee a ticket. On-sale date for this night not stated, so opensAt is null. Year not printed. Dec 1 is a Tuesday in 2026. Rechecked 2026-11-16: sensory night page and main Blossoms page now list $22-$27, members $18-$23, kids 2 and under free. The Winter/Holiday Events page lists this night among the holiday events whose public sale opened Mon Nov 9 at 10am, so opensAt set to that and status open. Nov 30, 2026: botanicgardens.org (node/252306) rechecked: Tue Dec 1, 5-8pm, last entry 8pm, event ends 9pm; $22-$27, members $18-$23; 2 and under free; tickets subject to availability, no sold-out note. End time set to 9pm.",
    "addedBy": "claude",
    "city": "denver"
   },
@@ -314,8 +267,8 @@
     "sensory",
     "indoor"
    ],
-   "verified": "2026-11-04",
-   "sourceNote": "mychildsmuseum.org 'Tuesdays at the Museum' event page: 9-10am Baby Artists in The Art Studio, sensory materials like clay, polyfill, string and paint, designed for ages 6 months-3 years. Weekly Tuesday listing runs Feb 17, 2026 through Feb 6, 2029. Daily programming is subject to change. Admission: under 1 free, age 1 $17.75, ages 2-59 $19.75, 60+ $17.75, members free, tickets not sold online. No adults without a child and no children without an adult. Museum open 9am-4pm daily per the What's Happening page. Address from the same page.",
+   "verified": "2026-12-06",
+   "sourceNote": "mychildsmuseum.org 'Tuesdays at the Museum' event page: 9-10am Baby Artists in The Art Studio, sensory materials like clay, polyfill, string and paint, designed for ages 6 months-3 years. Weekly Tuesday listing runs Feb 17, 2026 through Feb 6, 2029. Daily programming is subject to change. Admission: under 1 free, age 1 $17.75, ages 2-59 $19.75, 60+ $17.75, members free, tickets not sold online. No adults without a child and no children without an adult. Museum open 9am-4pm daily per the What's Happening page. Address from the same page. Dec 6, 2026: mychildsmuseum.org Tuesdays page unchanged: Baby Artists 9-10am in The Art Studio, 6 months-3 years; weekly listing runs to Feb 2029; no holiday changes listed; admission unchanged (under 1 free, age 1 $17.75, 2-59 $19.75), not sold online.",
    "addedBy": "claude",
    "city": "denver"
   },
@@ -392,8 +345,8 @@
     "cooking",
     "indoor"
    ],
-   "verified": "2026-11-04",
-   "sourceNote": "mychildsmuseum.org 'Mondays at the Museum' event page: 9:15-11:15am Baby Chefs in The Teaching Kitchen, mixing, pouring, sorting and tastings, designed for ages 6 months-3 years. Weekly Monday listing runs Mar 9, 2026 through Feb 26, 2029. Schedule is typical and subject to change, and Teaching Kitchen programs may be swapped for tastings or food StoryTimes. No registration is mentioned for Baby Chefs, so Walk-in is inferred. Admission details from the What's Happening page.",
+   "verified": "2026-12-06",
+   "sourceNote": "mychildsmuseum.org 'Mondays at the Museum' event page: 9:15-11:15am Baby Chefs in The Teaching Kitchen, mixing, pouring, sorting and tastings, designed for ages 6 months-3 years. Weekly Monday listing runs Mar 9, 2026 through Feb 26, 2029. Schedule is typical and subject to change, and Teaching Kitchen programs may be swapped for tastings or food StoryTimes. No registration is mentioned for Baby Chefs, so Walk-in is inferred. Admission details from the What's Happening page. Dec 6, 2026: mychildsmuseum.org Mondays page unchanged: Baby Chefs 9:15-11:15am in The Teaching Kitchen, 6 months-3 years; Dec 14-Jan 25 Mondays listed with no holiday changes; admission unchanged, not sold online.",
    "addedBy": "claude",
    "city": "denver"
   },
@@ -452,63 +405,10 @@
     "drop-in",
     "indoor"
    ],
-   "verified": "2026-11-04",
-   "sourceNote": "Both the 'Mondays at the Museum' and 'Tuesdays at the Museum' event pages on mychildsmuseum.org list Early Learners' Programming in Bloom at 10:15am, drop-in daily activities for children newborn-36 months and their caregivers, each day different. Session length not stated. Other weekdays were not checked, so only Monday and Tuesday sessions are listed. Schedule subject to change.",
+   "verified": "2026-12-06",
+   "sourceNote": "Both the 'Mondays at the Museum' and 'Tuesdays at the Museum' event pages on mychildsmuseum.org list Early Learners' Programming in Bloom at 10:15am, drop-in daily activities for children newborn-36 months and their caregivers, each day different. Session length not stated. Other weekdays were not checked, so only Monday and Tuesday sessions are listed. Schedule subject to change. Dec 6, 2026: mychildsmuseum.org Monday and Tuesday pages both list Early Learners' Programming 10:15am in Bloom, newborn-36 months with caregivers; no holiday changes listed.",
    "addedBy": "claude",
    "city": "denver"
-  },
-  {
-   "recurring": false,
-   "anytime": false,
-   "addedBy": "claude",
-   "verified": "2026-11-30",
-   "city": "denver",
-   "id": "denver-parade-of-lights",
-   "title": "9NEWS Parade of Lights",
-   "organizer": "Downtown Denver Partnership",
-   "type": "Sights",
-   "venue": "Downtown Denver parade route",
-   "address": "Civic Center Park, 101 W. 14th Ave. Pkwy, Denver, CO 80204",
-   "neighborhood": "Downtown",
-   "borough": "Denver",
-   "lat": 39.7393,
-   "lng": -104.9873,
-   "ageMinMonths": 0,
-   "ageMaxMonths": 216,
-   "ageLabel": "All ages",
-   "sessions": [
-    {
-     "start": "2026-12-05T18:00:00-07:00",
-     "end": "2026-12-05T19:00:00-07:00"
-    }
-   ],
-   "schedule": "Sat Dec 5, early evening. The TV broadcast runs 6 to 7pm",
-   "priceMin": 0,
-   "priceMax": null,
-   "priceLabel": "Free along the route. Grandstand seats cost extra",
-   "registration": {
-    "required": false,
-    "method": "Walk-in",
-    "opensAt": null,
-    "closesAt": null,
-    "status": "none",
-    "note": "Free to watch from the sidewalk. Grandstand and VIP seats are sold online if you want a guaranteed view."
-   },
-   "url": "https://www.downtowndenver.com/parade-of-lights",
-   "description": "Glowing floats, giant balloons and marching bands roll through downtown on a December evening. Kids love the lit-up characters and the music.",
-   "tips": [
-    "The route changed this year and now turns onto Curtis Street, so check the route map first.",
-    "A carrier or warm stroller cover helps, since it gets cold fast after dark.",
-    "Take light rail or park well away from the route to skip street closures."
-   ],
-   "tags": [
-    "holiday",
-    "free",
-    "parade",
-    "outdoor",
-    "evening"
-   ],
-   "sourceNote": "downtowndenver.com/parade-of-lights (fetched 2026-11-16): 2026 parade Saturday, December 5, 2026; free; grandstand/VIP tickets via Eventbrite, prices not listed; route changed to turn left from 17th St onto Curtis St; KUSA broadcast 6-7pm on 12/5/26. No start time printed, so the 6-7pm session follows the live broadcast window and is approximate. Only one night is listed (no Friday parade shown). Address/lat-lng is Civic Center Park as a central route reference. Nov 30, 2026: downtowndenver.com/parade-of-lights rechecked: Sat Dec 5, 2026, KUSA broadcast 6-7pm, free; grandstand/VIP tickets via Eventbrite; 2026 route now turns left from 17th St onto Curtis St (not Arapahoe). No start time listed."
   },
   {
    "recurring": false,
@@ -567,7 +467,7 @@
    "recurring": false,
    "anytime": false,
    "addedBy": "claude",
-   "verified": "2026-11-16",
+   "verified": "2026-12-06",
    "city": "denver",
    "id": "denver-childrens-museum-noon-years-eve",
    "title": "Noon Year's Eve at the Children's Museum",
@@ -609,7 +509,7 @@
     "toddlers",
     "preschool"
    ],
-   "sourceNote": "mychildsmuseum.org Noon Year's Eve event page (fetched 2026-11-16): Thursday, December 31, 2026, museum 9am-4pm, ball drops at the top of every hour 10am-3pm on the outdoor plaza in the SNOW DAYS seasonal experience, music, sock skating, sledding; included with admission (under 1 free, age 1 and 60+ $17.75, ages 2-59 $19.75, members free); tickets bought at the museum the day of, first come first served; no adults without a child. Age max 96 months is an editorial choice for a children's museum."
+   "sourceNote": "mychildsmuseum.org Noon Year's Eve event page (fetched 2026-11-16): Thursday, December 31, 2026, museum 9am-4pm, ball drops at the top of every hour 10am-3pm on the outdoor plaza in the SNOW DAYS seasonal experience, music, sock skating, sledding; included with admission (under 1 free, age 1 and 60+ $17.75, ages 2-59 $19.75, members free); tickets bought at the museum the day of, first come first served; no adults without a child. Age max 96 months is an editorial choice for a children's museum. Dec 6, 2026: mychildsmuseum.org Noon Year's Eve 2026 page unchanged: Thu Dec 31, open 9am-4pm, ball drops hourly 10am-3pm on the SNOW DAYS plaza, sock skating and sledding, admission at the door only, first come first served; no sold-out notice."
   },
   {
    "id": "denver-childrens-museum-nature-babies",
@@ -846,7 +746,7 @@
   {
    "recurring": false,
    "addedBy": "claude",
-   "verified": "2026-11-30",
+   "verified": "2026-12-06",
    "city": "denver",
    "id": "denver-wings-santa-in-the-hangar",
    "title": "Santa in the Hangar",
@@ -887,12 +787,217 @@
     "indoor",
     "airplanes"
    ],
-   "sourceNote": "Nov 30, 2026: wingsmuseum.org events list shows Santa in the Hangar at the Air & Space Museum Sat Dec 19, 2026, 10am-2pm, helicopter arrival 10am weather permitting, members early patio seating 9:30am; Cockpit Demo Day same day 10am-2pm. Detail page still describes the 2025 event (Dec 13, 2025; meet Santa and Mrs. Claus, open cockpits, pre-purchase tickets; arrive 9:30am). Prices and age range not listed. Food tip from the Exploration of Flight 2025 page.",
+   "sourceNote": "Nov 30, 2026: wingsmuseum.org events list shows Santa in the Hangar at the Air & Space Museum Sat Dec 19, 2026, 10am-2pm, helicopter arrival 10am weather permitting, members early patio seating 9:30am; Cockpit Demo Day same day 10am-2pm. Detail page still describes the 2025 event (Dec 13, 2025; meet Santa and Mrs. Claus, open cockpits, pre-purchase tickets; arrive 9:30am). Prices and age range not listed. Food tip from the Exploration of Flight 2025 page. Dec 6, 2026: wingsmuseum.org Air & Space Museum detail page still shows the 2025 event (Sat Dec 13, 2025, 10am-2pm, helicopter 10-10:15am, park from 9:30am). The Dec 19, 2026 date rests on the Nov 30 events-list check; events list not re-read this run.",
    "tips": [
     "Get there by 9:30am to park and see the helicopter land.",
     "The hangar is indoors, so dress light under coats.",
     "Food is not included."
    ]
+  },
+  {
+   "id": "denver-art-museum-create-and-play",
+   "title": "Create & Play at the Art Museum",
+   "organizer": "Denver Art Museum",
+   "type": "Museum",
+   "venue": "Denver Art Museum, Hamilton Building Level 1",
+   "address": "100 W. 14th Ave. Pkwy., Denver, CO 80204",
+   "neighborhood": "Golden Triangle",
+   "borough": "Denver",
+   "lat": 39.7372,
+   "lng": -104.9893,
+   "ageMinMonths": 0,
+   "ageMaxMonths": 71,
+   "ageLabel": "Birth to 5, with family",
+   "sessions": [
+    {
+     "start": "2026-12-17T10:00:00-07:00",
+     "end": "2026-12-17T12:00:00-07:00"
+    },
+    {
+     "start": "2027-01-21T10:00:00-07:00",
+     "end": "2027-01-21T12:00:00-07:00"
+    }
+   ],
+   "schedule": "Third Thursday of the month, 10am to noon. Next: Dec 17 and Jan 21",
+   "recurring": true,
+   "priceMin": 0,
+   "priceMax": null,
+   "priceLabel": "Included with admission. Kids 18 and under get in free",
+   "registration": {
+    "required": true,
+    "method": "Free RSVP",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "open",
+    "note": "Register ahead on the museum's ticket site for the date you want. It comes with general admission, which is free for kids."
+   },
+   "url": "https://www.denverartmuseum.org/en/calendar/create-play",
+   "description": "A morning for little ones with a live show, hands-on art making and playful activities in the galleries. In December the theme is music in art, with live musicians and costumed characters.",
+   "tags": [
+    "art",
+    "music",
+    "babies",
+    "toddlers",
+    "preschool",
+    "indoor",
+    "registration-required"
+   ],
+   "verified": "2026-12-06",
+   "sourceNote": "Dec 6, 2026: denverartmuseum.org/en/calendar/create-play: early-childhood program for ages 0-5 with families, performance, artmaking and in-gallery activities; 10am-12pm third Thursday, 2026-27 dates Oct 15, Nov 19, Dec 17, Jan 21, Feb 18, Mar 18, Apr 15, May 20; Hamilton Building Level 1; included in general admission; \"please register to attend\" via the ticketing site. December theme: music in art with Inside the Orchestra and Imagination Factory characters. Fall 2026 family guide blog confirms Dec 17 and free admission for 18 and under. Adult admission price not listed on the page. Address and coordinates from general knowledge.",
+   "addedBy": "claude",
+   "city": "denver"
+  },
+  {
+   "organizer": "Denver Botanic Gardens",
+   "address": "1007 York St., Denver, CO 80206",
+   "neighborhood": "Cheesman Park",
+   "borough": "Denver",
+   "lat": 39.732,
+   "lng": -104.96,
+   "id": "denver-botanic-gardens-seedlings-toddlers",
+   "title": "Seedlings Toddler Garden Classes",
+   "type": "Class",
+   "venue": "Denver Botanic Gardens, York Street",
+   "ageMinMonths": 18,
+   "ageMaxMonths": 36,
+   "ageLabel": "18 to 24 months on Fridays, 2 to 3 years on Thursdays",
+   "sessions": [
+    {
+     "start": "2027-01-07T09:15:00-07:00",
+     "end": null
+    },
+    {
+     "start": "2027-01-08T09:15:00-07:00",
+     "end": null
+    },
+    {
+     "start": "2027-01-14T09:15:00-07:00",
+     "end": null
+    },
+    {
+     "start": "2027-01-15T09:15:00-07:00",
+     "end": null
+    },
+    {
+     "start": "2027-01-21T09:15:00-07:00",
+     "end": null
+    },
+    {
+     "start": "2027-01-22T09:15:00-07:00",
+     "end": null
+    },
+    {
+     "start": "2027-01-28T09:15:00-07:00",
+     "end": null
+    },
+    {
+     "start": "2027-01-29T09:15:00-07:00",
+     "end": null
+    }
+   ],
+   "schedule": "Thursdays (ages 2-3) and Fridays (18-24 months), 9:15 or 10:30am, Jan 7 to Feb 26",
+   "recurring": true,
+   "priceMin": 12,
+   "priceMax": 14,
+   "priceLabel": "$14 per child, members $12. One adult free",
+   "registration": {
+    "required": true,
+    "method": "Enrollment",
+    "opensAt": "2026-11-02T09:00:00-07:00",
+    "closesAt": null,
+    "status": "open",
+    "note": "Sign up for each class on the Gardens' ticket site. Pick the day that matches your child's age. One adult comes free with each child. Canceling less than a week ahead gets no refund."
+   },
+   "url": "https://www.botanicgardens.org/node/251872",
+   "description": "Weekly garden classes where toddlers explore plants through stories, play and short walks with their grown-up. January themes include nature art, winter terrariums and an alphabet garden.",
+   "tags": [
+    "toddlers",
+    "class",
+    "nature",
+    "indoor",
+    "outdoor",
+    "registration-required"
+   ],
+   "verified": "2026-12-06",
+   "sourceNote": "Dec 6, 2026: botanicgardens.org Winter & Spring Seedlings Program Schedule (node/251872): sessions 9:15am or 10:30am; Wed ages 3-6, Thu ages 24-36 months, Fri ages 18-24 months; themes Nature's Art (Jan 6-8), Winter Terrariums (Jan 13-15), The Alphabet Garden (Jan 20-22), Winter Wonderland (Jan 27-29), continuing weekly to Feb 26; $14 non-member, $12 member per child, one adult free; sales opened Mon Nov 2 at 9am; cancellations over a week ahead cost 15%, under a week non-refundable. Year inferred from weekdays (Jan 6 = Wednesday in 2027). Seedlings at York Street page: ages 18 months-6, caregiver joins, indoor and outdoor, messy clothes, some tasting. Class length and room not stated, so end times null. Sold-out status not shown. Only January sessions listed (9:15am) to stay in the window.",
+   "addedBy": "claude",
+   "city": "denver"
+  },
+  {
+   "organizer": "Denver Botanic Gardens",
+   "address": "1007 York St., Denver, CO 80206",
+   "neighborhood": "Cheesman Park",
+   "borough": "Denver",
+   "lat": 39.732,
+   "lng": -104.96,
+   "id": "denver-botanic-gardens-seedlings-preschool",
+   "title": "Seedlings Preschool Garden Classes",
+   "type": "Class",
+   "venue": "Denver Botanic Gardens, York Street",
+   "ageMinMonths": 36,
+   "ageMaxMonths": 72,
+   "ageLabel": "Ages 3 to 6, with a grown-up",
+   "sessions": [
+    {
+     "start": "2027-01-06T09:15:00-07:00",
+     "end": null
+    },
+    {
+     "start": "2027-01-06T10:30:00-07:00",
+     "end": null
+    },
+    {
+     "start": "2027-01-13T09:15:00-07:00",
+     "end": null
+    },
+    {
+     "start": "2027-01-13T10:30:00-07:00",
+     "end": null
+    },
+    {
+     "start": "2027-01-20T09:15:00-07:00",
+     "end": null
+    },
+    {
+     "start": "2027-01-20T10:30:00-07:00",
+     "end": null
+    },
+    {
+     "start": "2027-01-27T09:15:00-07:00",
+     "end": null
+    },
+    {
+     "start": "2027-01-27T10:30:00-07:00",
+     "end": null
+    }
+   ],
+   "schedule": "Wednesdays at 9:15 or 10:30am, Jan 6 to Feb 24",
+   "recurring": true,
+   "priceMin": 12,
+   "priceMax": 14,
+   "priceLabel": "$14 per child, members $12. One adult free",
+   "registration": {
+    "required": true,
+    "method": "Enrollment",
+    "opensAt": "2026-11-02T09:00:00-07:00",
+    "closesAt": null,
+    "status": "open",
+    "note": "Sign up for each class on the Gardens' ticket site. One adult comes free with each child. Canceling less than a week ahead gets no refund."
+   },
+   "url": "https://www.botanicgardens.org/node/251872",
+   "description": "Hands-on plant classes for preschoolers, with a story, a project and time outside. Dress for mess, since some weeks get dirty.",
+   "tags": [
+    "preschool",
+    "class",
+    "nature",
+    "indoor",
+    "outdoor",
+    "registration-required"
+   ],
+   "verified": "2026-12-06",
+   "sourceNote": "Dec 6, 2026: botanicgardens.org Winter & Spring Seedlings Program Schedule (node/251872): sessions 9:15am or 10:30am; Wed ages 3-6, Thu ages 24-36 months, Fri ages 18-24 months; themes Nature's Art (Jan 6-8), Winter Terrariums (Jan 13-15), The Alphabet Garden (Jan 20-22), Winter Wonderland (Jan 27-29), continuing weekly to Feb 26; $14 non-member, $12 member per child, one adult free; sales opened Mon Nov 2 at 9am; cancellations over a week ahead cost 15%, under a week non-refundable. Year inferred from weekdays (Jan 6 = Wednesday in 2027). Seedlings at York Street page: ages 18 months-6, caregiver joins, indoor and outdoor, messy clothes, some tasting. Class length and room not stated, so end times null. Sold-out status not shown. Only January sessions listed (9:15am) to stay in the window.",
+   "addedBy": "claude",
+   "city": "denver"
   }
  ]
 }

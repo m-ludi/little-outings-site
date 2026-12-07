@@ -1,7 +1,7 @@
 {
  "version": 1,
  "city": "seattle",
- "updatedAt": "2026-11-30T01:56:30+00:00",
+ "updatedAt": "2026-12-07T02:04:07+00:00",
  "events": [
   {
    "id": "seattle-woodland-park-zoo-wildlanterns",
@@ -19,32 +19,8 @@
    "ageLabel": "All ages, except 21+ Night Owls evenings",
    "sessions": [
     {
-     "start": "2026-12-01T16:00:00-08:00",
-     "end": "2026-12-01T21:00:00-08:00"
-    },
-    {
-     "start": "2026-12-02T16:00:00-08:00",
-     "end": "2026-12-02T21:00:00-08:00"
-    },
-    {
-     "start": "2026-12-03T16:00:00-08:00",
-     "end": "2026-12-03T21:00:00-08:00"
-    },
-    {
-     "start": "2026-12-04T16:00:00-08:00",
-     "end": "2026-12-04T21:00:00-08:00"
-    },
-    {
-     "start": "2026-12-05T16:00:00-08:00",
-     "end": "2026-12-05T21:00:00-08:00"
-    },
-    {
-     "start": "2026-12-06T16:00:00-08:00",
-     "end": "2026-12-06T21:00:00-08:00"
-    },
-    {
-     "start": "2026-12-08T16:00:00-08:00",
-     "end": "2026-12-08T21:00:00-08:00"
+     "start": "2026-11-13T16:00:00-08:00",
+     "end": "2027-01-17T21:00:00-08:00"
     }
    ],
    "schedule": "Nov 13 to Jan 17, 4 to 9pm (last entry 8:30pm), closed some nights",
@@ -69,8 +45,8 @@
     "animals",
     "sensory-friendly-option"
    ],
-   "verified": "2026-11-23",
-   "sourceNote": "Nov 13 2026 to Jan 17 2027 run, 4-9pm hours with last entry 8:30pm, closed evenings (Nov 16-18, 23, 26, 30; Dec 7, 14, 24-25; Jan 4-6, 11-13), low-sensory nights, Night Owls 21+ dates (Nov 20, Dec 18, Jan 2), 20% member discount, flex and season passes and Zoomazium Nightlights (4:30-8:30pm) confirmed on zoo.org/wildlanterns/. On sale since Aug 24 2026, online-only ticketing, rain-or-shine/no refunds and entrance addresses (West 5500 Phinney Ave N, South 750 N 50th St) from the zoo's Aug 24 2026 press release at zoo.org/?p=42753. Ticket prices and infant policy live on the WildLanterns FAQ, which could not be fetched. Sessions list 12 all-ages nights and skip the Nov 20 21+ night. ZIP code and coordinates added from general knowledge. Rechecked 2026-11-16: zoo.org/wildlanterns/faq confirms Nov 13 2026-Jan 17 2027, 4-9pm, last entry 8:30pm, 20% member discount, strollers allowed (double stroller $10 / wagon $11 rental), parking $10-$15 after 3:30pm; zoo.org/wildlanterns/events confirms low-sensory nights Nov 15, Dec 1, Jan 10 and 21+ Night Owls Nov 20, Dec 18, Jan 2. FAQ still lists no prices or free-age policy. zoo.org/wildlanterns/ itself could not be fetched this run. Rechecked 2026-11-23: zoo.org/wildlanterns confirms Nov 13 2026-Jan 17 2027, 4-9pm (last entry 8:30), closed Nov 16-18, 23, 26, 30, Dec 7, 14, 24-25, Jan 4-6, 11-13; Low Sensory Nights Nov 15, Dec 1, Jan 10. Prices not shown on the page. Sessions moved to the next 12 open nights.",
+   "verified": "2026-12-06",
+   "sourceNote": "Nov 13 2026 to Jan 17 2027 run, 4-9pm hours with last entry 8:30pm, closed evenings (Nov 16-18, 23, 26, 30; Dec 7, 14, 24-25; Jan 4-6, 11-13), low-sensory nights, Night Owls 21+ dates (Nov 20, Dec 18, Jan 2), 20% member discount, flex and season passes and Zoomazium Nightlights (4:30-8:30pm) confirmed on zoo.org/wildlanterns/. On sale since Aug 24 2026, online-only ticketing, rain-or-shine/no refunds and entrance addresses (West 5500 Phinney Ave N, South 750 N 50th St) from the zoo's Aug 24 2026 press release at zoo.org/?p=42753. Ticket prices and infant policy live on the WildLanterns FAQ, which could not be fetched. Sessions list 12 all-ages nights and skip the Nov 20 21+ night. ZIP code and coordinates added from general knowledge. Rechecked 2026-11-16: zoo.org/wildlanterns/faq confirms Nov 13 2026-Jan 17 2027, 4-9pm, last entry 8:30pm, 20% member discount, strollers allowed (double stroller $10 / wagon $11 rental), parking $10-$15 after 3:30pm; zoo.org/wildlanterns/events confirms low-sensory nights Nov 15, Dec 1, Jan 10 and 21+ Night Owls Nov 20, Dec 18, Jan 2. FAQ still lists no prices or free-age policy. zoo.org/wildlanterns/ itself could not be fetched this run. Rechecked 2026-11-23: zoo.org/wildlanterns confirms Nov 13 2026-Jan 17 2027, 4-9pm (last entry 8:30), closed Nov 16-18, 23, 26, 30, Dec 7, 14, 24-25, Jan 4-6, 11-13; Low Sensory Nights Nov 15, Dec 1, Jan 10. Prices not shown on the page. Sessions moved to the next 12 open nights. Dec 6, 2026: zoo.org/wildlanterns confirms Nov 13 2026-Jan 17 2027, 4-9pm, last entry 8:30pm; closed Nov 16-18, 23, 26, 30, Dec 7, 14, 24-25, Jan 4-6, 11-13; low-sensory nights Nov 15, Dec 1, Jan 10; Night Owls 21+ Nov 20, Dec 18, Jan 2; 20% member discount. Prices and sold-out dates not shown. Sessions collapsed to one session spanning the run.",
    "addedBy": "claude",
    "city": "seattle"
   },
@@ -90,44 +66,8 @@
    "ageLabel": "All ages. Kids 10 and under free",
    "sessions": [
     {
-     "start": "2026-11-30T16:30:00-08:00",
-     "end": "2026-11-30T20:30:00-08:00"
-    },
-    {
-     "start": "2026-12-01T16:30:00-08:00",
-     "end": "2026-12-01T20:30:00-08:00"
-    },
-    {
-     "start": "2026-12-02T16:30:00-08:00",
-     "end": "2026-12-02T20:30:00-08:00"
-    },
-    {
-     "start": "2026-12-03T16:30:00-08:00",
-     "end": "2026-12-03T20:30:00-08:00"
-    },
-    {
-     "start": "2026-12-04T16:30:00-08:00",
-     "end": "2026-12-04T21:30:00-08:00"
-    },
-    {
-     "start": "2026-12-05T16:30:00-08:00",
-     "end": "2026-12-05T21:30:00-08:00"
-    },
-    {
-     "start": "2026-12-06T16:30:00-08:00",
-     "end": "2026-12-06T21:30:00-08:00"
-    },
-    {
-     "start": "2026-12-07T16:30:00-08:00",
-     "end": "2026-12-07T20:30:00-08:00"
-    },
-    {
-     "start": "2026-12-08T16:30:00-08:00",
-     "end": "2026-12-08T20:30:00-08:00"
-    },
-    {
-     "start": "2026-12-09T16:30:00-08:00",
-     "end": "2026-12-09T20:30:00-08:00"
+     "start": "2026-11-28T16:30:00-08:00",
+     "end": "2027-01-03T21:30:00-08:00"
     }
    ],
    "schedule": "Nov 28 to Jan 3, from 4:30pm nightly, closed Dec 25",
@@ -152,8 +92,8 @@
     "timed-entry",
     "sensory-friendly-option"
    ],
-   "verified": "2026-11-23",
-   "sourceNote": "Nov 28 2026 to Jan 3 2027 dates, Dec 25 closure, general nights (first entry 4:30pm, last entry 9pm, lights out 9:30pm), $5 nights Mon-Thu Nov 30-Dec 3 and Dec 7-10 (last entry 8pm, lights out 8:30pm), $10 for ages 11+, 'Kids 10 and under are always free', date- and time-specific online tickets with 30-minute entry windows, and Tuesday Dec 8 sensory-friendly night (all lights, no live music, 200 guests per half-hour, tickets required) confirmed on bellevuebotanical.org/garden-dlights/. No on-sale date is printed. Status open is inferred from the page's 'BUY TICKETS NOW' button. Sensory night start time is not given, so Dec 8 uses the $5-night hours. The page does not say whether free kids need a ticket. Rechecked 2026-11-16: bellevuebotanical.org/garden-dlights/ confirms Nov 28 2026-Jan 3 2027, closed Dec 25, first entry 4:30pm, last entry 9pm (8pm value nights), $10 ages 11+ ($5 value nights Nov 30-Dec 3, Dec 7-10), 10 and under free, 30-min timed entry, Dec 8 sensory-friendly night (ticketed, half capacity). No sold-out dates shown. Rechecked 2026-11-23: bellevuebotanical.org/garden-dlights confirms Nov 28 2026-Jan 3 2027, closed Dec 25 only; $10 ages 11+ on general nights (entry 4:30-9pm), $5 on Mon-Thu Nov 30-Dec 3 and Dec 7-10 (entry to 8pm); 10 and under free; sensory-friendly night Tue Dec 8 (no live music, 200 per half hour); 30-minute timed tickets online only, non-refundable.",
+   "verified": "2026-12-06",
+   "sourceNote": "Nov 28 2026 to Jan 3 2027 dates, Dec 25 closure, general nights (first entry 4:30pm, last entry 9pm, lights out 9:30pm), $5 nights Mon-Thu Nov 30-Dec 3 and Dec 7-10 (last entry 8pm, lights out 8:30pm), $10 for ages 11+, 'Kids 10 and under are always free', date- and time-specific online tickets with 30-minute entry windows, and Tuesday Dec 8 sensory-friendly night (all lights, no live music, 200 guests per half-hour, tickets required) confirmed on bellevuebotanical.org/garden-dlights/. No on-sale date is printed. Status open is inferred from the page's 'BUY TICKETS NOW' button. Sensory night start time is not given, so Dec 8 uses the $5-night hours. The page does not say whether free kids need a ticket. Rechecked 2026-11-16: bellevuebotanical.org/garden-dlights/ confirms Nov 28 2026-Jan 3 2027, closed Dec 25, first entry 4:30pm, last entry 9pm (8pm value nights), $10 ages 11+ ($5 value nights Nov 30-Dec 3, Dec 7-10), 10 and under free, 30-min timed entry, Dec 8 sensory-friendly night (ticketed, half capacity). No sold-out dates shown. Rechecked 2026-11-23: bellevuebotanical.org/garden-dlights confirms Nov 28 2026-Jan 3 2027, closed Dec 25 only; $10 ages 11+ on general nights (entry 4:30-9pm), $5 on Mon-Thu Nov 30-Dec 3 and Dec 7-10 (entry to 8pm); 10 and under free; sensory-friendly night Tue Dec 8 (no live music, 200 per half hour); 30-minute timed tickets online only, non-refundable. Dec 6, 2026: bellevuebotanical.org/garden-dlights unchanged: Nov 28-Jan 3, closed Dec 25; general nights entry 4:30-9pm, $10 ages 11+; $5 nights Mon-Thu Nov 30-Dec 3 and Dec 7-10 (entry to 8pm); 10 and under free; sensory night Tue Dec 8; timed online tickets, max 10 adult tickets per order. No sold-out dates. Sessions collapsed to one session spanning the run.",
    "addedBy": "claude",
    "city": "seattle"
   },
@@ -252,15 +192,11 @@
    "ageLabel": "All ages welcome. Best for ages 3 and up",
    "sessions": [
     {
-     "start": "2026-12-05T10:00:00-08:00",
+     "start": "2026-12-06T11:00:00-08:00",
      "end": null
     },
     {
-     "start": "2026-12-05T14:00:00-08:00",
-     "end": null
-    },
-    {
-     "start": "2026-12-05T18:00:00-08:00",
+     "start": "2026-12-12T10:00:00-08:00",
      "end": null
     },
     {
@@ -268,11 +204,43 @@
      "end": null
     },
     {
+     "start": "2026-12-13T11:00:00-08:00",
+     "end": null
+    },
+    {
+     "start": "2026-12-19T10:00:00-08:00",
+     "end": null
+    },
+    {
+     "start": "2026-12-20T11:00:00-08:00",
+     "end": null
+    },
+    {
+     "start": "2026-12-22T10:00:00-08:00",
+     "end": null
+    },
+    {
+     "start": "2026-12-26T10:00:00-08:00",
+     "end": null
+    },
+    {
      "start": "2026-12-27T11:00:00-08:00",
+     "end": null
+    },
+    {
+     "start": "2026-12-29T10:00:00-08:00",
+     "end": null
+    },
+    {
+     "start": "2026-12-31T11:00:00-08:00",
+     "end": null
+    },
+    {
+     "start": "2027-01-02T10:00:00-08:00",
      "end": null
     }
    ],
-   "schedule": "Nov 19 to Jan 3, weekends plus some weekdays (about 65 min)",
+   "schedule": "Through Jan 2, weekends plus many holiday-week days (about 65 min)",
    "recurring": false,
    "priceMin": null,
    "priceMax": null,
@@ -294,8 +262,8 @@
     "preschool",
     "sensory-friendly-option"
    ],
-   "verified": "2026-11-30",
-   "sourceNote": "Nov 19 2026 to Jan 3 2027 run, Charlotte Martin Theatre at 201 Thomas St, 'All ages welcome. Content aimed at children ages 3+', approx. 65 min with 10-min intermission, performance calendar through Dec 5 (Nov 19 preview, Nov 20 opening, then the listed times), ASL Dec 5 2pm, sensory-friendly Dec 12 2pm and the Dec 27 11am access performance (sensory accommodations, ASL, audio description) confirmed on the sct.org production page, which shows Buy Tickets links per performance. The calendar after Dec 5 was not shown, so later sessions are only the stated access performances. Prices and lap-seat policy are not listed. End times left null. ageMinMonths 36 reflects the 3+ content guidance even though all ages are welcome. Rechecked 2026-11-16: sct.org show page confirms Nov 19 2026-Jan 3 2027 run, ~65 min incl. 10-min intermission, aimed at 3+, ASL Dec 5 2pm, sensory-friendly Dec 12 2pm, access show Dec 27 11am, box office 206-441-3322. Calendar only shows dates through Dec 5; prices and availability not shown on the page. Rechecked 2026-11-23: sct.org production page calendar shows Nov 25 5pm, Nov 27 2pm/5pm, Nov 28 10am/2pm/6pm, Nov 29 11am/3pm, Dec 5 10am/2pm (ASL)/6pm; sensory-friendly Dec 12 2pm; access show Dec 27 11am; none marked sold out. Dec 5 6pm left out to stay within 12 sessions. Prices still not listed. Nov 30, 2026: sct.org production page calendar shows Nov 29 11am/3pm and Dec 5 10am, 2pm (ASL), 6pm; sensory-friendly Dec 12 2pm; access show Dec 27 11am. Calendar for Dec 6-Jan 3 not shown; prices, lap policy and sold-out status not shown.",
+   "verified": "2026-12-06",
+   "sourceNote": "Nov 19 2026 to Jan 3 2027 run, Charlotte Martin Theatre at 201 Thomas St, 'All ages welcome. Content aimed at children ages 3+', approx. 65 min with 10-min intermission, performance calendar through Dec 5 (Nov 19 preview, Nov 20 opening, then the listed times), ASL Dec 5 2pm, sensory-friendly Dec 12 2pm and the Dec 27 11am access performance (sensory accommodations, ASL, audio description) confirmed on the sct.org production page, which shows Buy Tickets links per performance. The calendar after Dec 5 was not shown, so later sessions are only the stated access performances. Prices and lap-seat policy are not listed. End times left null. ageMinMonths 36 reflects the 3+ content guidance even though all ages are welcome. Rechecked 2026-11-16: sct.org show page confirms Nov 19 2026-Jan 3 2027 run, ~65 min incl. 10-min intermission, aimed at 3+, ASL Dec 5 2pm, sensory-friendly Dec 12 2pm, access show Dec 27 11am, box office 206-441-3322. Calendar only shows dates through Dec 5; prices and availability not shown on the page. Rechecked 2026-11-23: sct.org production page calendar shows Nov 25 5pm, Nov 27 2pm/5pm, Nov 28 10am/2pm/6pm, Nov 29 11am/3pm, Dec 5 10am/2pm (ASL)/6pm; sensory-friendly Dec 12 2pm; access show Dec 27 11am; none marked sold out. Dec 5 6pm left out to stay within 12 sessions. Prices still not listed. Nov 30, 2026: sct.org production page calendar shows Nov 29 11am/3pm and Dec 5 10am, 2pm (ASL), 6pm; sensory-friendly Dec 12 2pm; access show Dec 27 11am. Calendar for Dec 6-Jan 3 not shown; prices, lap policy and sold-out status not shown. Dec 6, 2026: sct.org production page calendar now shows Dec 6 11am/3pm; Dec 12 10am/2pm (sensory-friendly); Dec 13 11am/3pm; Dec 19 10am/2pm; Dec 20 11am/3pm; Dec 22 10am/2pm; Dec 23 11am/3pm; Dec 24 11am; Dec 26 10am/2pm; Dec 27 11am (access: sensory, ASL, audio description)/3pm; Dec 29 10am/2pm; Dec 30 11am/3pm; Dec 31 11am; Jan 2 10am/2pm. None marked sold out. Sessions = 12 picks favoring morning shows plus the sensory and access shows. Last listed date is Jan 2. Prices and lap policy still not shown.",
    "addedBy": "claude",
    "city": "seattle"
   },
@@ -314,10 +282,6 @@
    "ageMaxMonths": 36,
    "ageLabel": "Toddlers with a grown-up",
    "sessions": [
-    {
-     "start": "2026-11-30T09:30:00-08:00",
-     "end": "2026-11-30T12:00:00-08:00"
-    },
     {
      "start": "2026-12-06T09:30:00-08:00",
      "end": "2026-12-06T12:00:00-08:00"
@@ -357,8 +321,8 @@
     "animals",
     "under-3-free"
    ],
-   "verified": "2026-11-30",
-   "sourceNote": "Select Sundays and Mondays 9:30am-12pm, themed dates Nov 8-9 (Diwali), Nov 15-16 (Salmon Tales), Nov 22-23 (Shells), Nov 29-30 (Whales of the Salish Sea), Dec 6-7 (Winter Critters), Dec 13-14 (Winter Solstice, last of 2026), 'free with Aquarium admission', 'No reservations needed', adult must accompany children, confirmed on the Toddler Time program page ('Dates are subject to change'). 'Kids 3 and under are always free' from the Plan Your Visit page. The aquarium gives no age range, so 12-36 months approximates 'toddlers'. Rechecked 2026-11-16: seattleaquarium.org Toddler Time page confirms 9:30am-noon on Nov 15-16, 22-23, 29-30, Dec 6-7, 13-14, drop-in, free with admission. No January dates posted yet. Rechecked 2026-11-23: seattleaquarium.org Toddler Time page unchanged: Nov 22-23, 29-30, Dec 6-7, 13-14 (last of 2026), 9:30am-noon, drop-in, free with admission; January 2027 dates not posted yet. Nov 30, 2026: seattleaquarium.org Toddler Time page: Dec 6-7 (Winter Critters) and Dec 13-14 (Winter Solstice, last of 2026), 9:30am-noon, drop-in, free with admission. No 2027 dates yet.",
+   "verified": "2026-12-06",
+   "sourceNote": "Select Sundays and Mondays 9:30am-12pm, themed dates Nov 8-9 (Diwali), Nov 15-16 (Salmon Tales), Nov 22-23 (Shells), Nov 29-30 (Whales of the Salish Sea), Dec 6-7 (Winter Critters), Dec 13-14 (Winter Solstice, last of 2026), 'free with Aquarium admission', 'No reservations needed', adult must accompany children, confirmed on the Toddler Time program page ('Dates are subject to change'). 'Kids 3 and under are always free' from the Plan Your Visit page. The aquarium gives no age range, so 12-36 months approximates 'toddlers'. Rechecked 2026-11-16: seattleaquarium.org Toddler Time page confirms 9:30am-noon on Nov 15-16, 22-23, 29-30, Dec 6-7, 13-14, drop-in, free with admission. No January dates posted yet. Rechecked 2026-11-23: seattleaquarium.org Toddler Time page unchanged: Nov 22-23, 29-30, Dec 6-7, 13-14 (last of 2026), 9:30am-noon, drop-in, free with admission; January 2027 dates not posted yet. Nov 30, 2026: seattleaquarium.org Toddler Time page: Dec 6-7 (Winter Critters) and Dec 13-14 (Winter Solstice, last of 2026), 9:30am-noon, drop-in, free with admission. No 2027 dates yet. Dec 6, 2026: seattleaquarium.org Toddler Time page: Dec 6-7 Winter Critters, Dec 13-14 Winter Solstice (last of 2026), 9:30am-noon, drop-in, free with admission. No 2027 dates. Past sessions removed.",
    "addedBy": "claude",
    "city": "seattle"
   },
@@ -408,8 +372,8 @@
     "indoor",
     "caregiver-required"
    ],
-   "verified": "2026-11-30",
-   "sourceNote": "Class block for ages 6 mos-2 yrs (named Baby Blossoms in its registration link), Session 3 theme 'Wintry Wiggles', 'Tuesdays, Nov. 10 - Dec. 8', 10-10:45am, 'No class scheduled for Thanksgiving Week', caregiver present (18+), $125 non-members / $100 members, Museums for All 50% off, 100% non-refundable, no make-ups, Register Here button and 305 Harrison Street address confirmed on seattlechildrensmuseum.org/classes/. The four session dates are derived from that range minus Thanksgiving week. Status open is inferred from the Register button. No winter 2027 classes or registration dates are posted yet. Two other fall classes run for ages 2-4 (Wed and Sat). Rechecked 2026-11-16: seattlechildrensmuseum.org/classes/ unchanged: Tue Nov 10-Dec 8, 10-10:45am, 6 mo-2 yrs, $125/$100. No winter 2027 session posted. Rechecked 2026-11-23: seattlechildrensmuseum.org/classes still lists Fall Session 3 (Baby Blossoms Tue Nov 10-Dec 8, Beakers and Brushes Wed Nov 11-Dec 9, Tinker Studio Sat Nov 14-Dec 12, 10-10:45am, $125/$100 members, no class Thanksgiving week) with Register links; no sold-out flag; no winter 2027 classes posted. Nov 30, 2026: seattlechildrensmuseum.org/classes still lists Fall Session 3 (Tue Nov 10-Dec 8, Wed Nov 11-Dec 9, Sat Nov 14-Dec 12, 10-10:45am, $125/$100). No sold-out flag; no winter 2027 classes posted.",
+   "verified": "2026-12-06",
+   "sourceNote": "Class block for ages 6 mos-2 yrs (named Baby Blossoms in its registration link), Session 3 theme 'Wintry Wiggles', 'Tuesdays, Nov. 10 - Dec. 8', 10-10:45am, 'No class scheduled for Thanksgiving Week', caregiver present (18+), $125 non-members / $100 members, Museums for All 50% off, 100% non-refundable, no make-ups, Register Here button and 305 Harrison Street address confirmed on seattlechildrensmuseum.org/classes/. The four session dates are derived from that range minus Thanksgiving week. Status open is inferred from the Register button. No winter 2027 classes or registration dates are posted yet. Two other fall classes run for ages 2-4 (Wed and Sat). Rechecked 2026-11-16: seattlechildrensmuseum.org/classes/ unchanged: Tue Nov 10-Dec 8, 10-10:45am, 6 mo-2 yrs, $125/$100. No winter 2027 session posted. Rechecked 2026-11-23: seattlechildrensmuseum.org/classes still lists Fall Session 3 (Baby Blossoms Tue Nov 10-Dec 8, Beakers and Brushes Wed Nov 11-Dec 9, Tinker Studio Sat Nov 14-Dec 12, 10-10:45am, $125/$100 members, no class Thanksgiving week) with Register links; no sold-out flag; no winter 2027 classes posted. Nov 30, 2026: seattlechildrensmuseum.org/classes still lists Fall Session 3 (Tue Nov 10-Dec 8, Wed Nov 11-Dec 9, Sat Nov 14-Dec 12, 10-10:45am, $125/$100). No sold-out flag; no winter 2027 classes posted. Dec 6, 2026: seattlechildrensmuseum.org/classes still lists Fall Session 3 (Baby Blossoms Tue Nov 10-Dec 8, Beakers and Brushes Wed Nov 11-Dec 9, Tinker Studio Sat Nov 14-Dec 12, 10-10:45am, $125/$100 members) with Register links. No winter 2027 classes posted yet.",
    "addedBy": "claude",
    "city": "seattle"
   },
@@ -579,7 +543,7 @@
     "registration-required"
    ],
    "verified": "2026-11-04",
-   "sourceNote": "Title, Tuesday Dec 29 2026 10:15-11:15am, Bothell location, audience tags Toddlers (Age 2) and Preschool (Ages 3 to 5), description, and 'Registration opens in 52 days (December 27 at 11:00am)' quoted from the KCLS BiblioCommons Bothell events list. The relative '52 days' is one off from the Nov 4 to Dec 27 gap, so the absolute date and time were used. The individual event page could not be fetched. Address from kcls.org/locations/bothell/. Nov 30, 2026: BiblioCommons event page could not be fetched and kcls.org/locations/bothell does not list the event yet; Dec 27 11am opening kept from the Nov 4 listing.",
+   "sourceNote": "Title, Tuesday Dec 29 2026 10:15-11:15am, Bothell location, audience tags Toddlers (Age 2) and Preschool (Ages 3 to 5), description, and 'Registration opens in 52 days (December 27 at 11:00am)' quoted from the KCLS BiblioCommons Bothell events list. The relative '52 days' is one off from the Nov 4 to Dec 27 gap, so the absolute date and time were used. The individual event page could not be fetched. Address from kcls.org/locations/bothell/. Nov 30, 2026: BiblioCommons event page could not be fetched and kcls.org/locations/bothell does not list the event yet; Dec 27 11am opening kept from the Nov 4 listing. Dec 6, 2026: KCLS BiblioCommons event page blocked (fetch not permitted this run); kcls.org/locations/bothell lists only events through Dec 9 and no Little Builders yet. Dec 27 11am opening kept from the Nov 4 listing; status still upcoming.",
    "addedBy": "claude",
    "city": "seattle"
   },
@@ -631,8 +595,8 @@
     "science",
     "caregiver-required"
    ],
-   "verified": "2026-11-30",
-   "sourceNote": "seattlechildrensmuseum.org/classes/ (fetched 2026-11-16): Fall Session 3, Beakers and Brushes, theme Wintry Worlds, Wednesdays Nov 11-Dec 9, 10-10:45am, ages 2-4 with caregiver, $125 non-members / $100 members, Museums for All 50% off, non-refundable, no make-ups, Register Here link, no class Thanksgiving week. Session dates derived from that range minus Nov 25. Status open inferred from the Register link; the page does not say whether seats remain. Description of class content is general (page gives theme only). Rechecked 2026-11-23: seattlechildrensmuseum.org/classes still lists Fall Session 3 (Baby Blossoms Tue Nov 10-Dec 8, Beakers and Brushes Wed Nov 11-Dec 9, Tinker Studio Sat Nov 14-Dec 12, 10-10:45am, $125/$100 members, no class Thanksgiving week) with Register links; no sold-out flag; no winter 2027 classes posted. Nov 30, 2026: seattlechildrensmuseum.org/classes still lists Fall Session 3 (Tue Nov 10-Dec 8, Wed Nov 11-Dec 9, Sat Nov 14-Dec 12, 10-10:45am, $125/$100). No sold-out flag; no winter 2027 classes posted.",
+   "verified": "2026-12-06",
+   "sourceNote": "seattlechildrensmuseum.org/classes/ (fetched 2026-11-16): Fall Session 3, Beakers and Brushes, theme Wintry Worlds, Wednesdays Nov 11-Dec 9, 10-10:45am, ages 2-4 with caregiver, $125 non-members / $100 members, Museums for All 50% off, non-refundable, no make-ups, Register Here link, no class Thanksgiving week. Session dates derived from that range minus Nov 25. Status open inferred from the Register link; the page does not say whether seats remain. Description of class content is general (page gives theme only). Rechecked 2026-11-23: seattlechildrensmuseum.org/classes still lists Fall Session 3 (Baby Blossoms Tue Nov 10-Dec 8, Beakers and Brushes Wed Nov 11-Dec 9, Tinker Studio Sat Nov 14-Dec 12, 10-10:45am, $125/$100 members, no class Thanksgiving week) with Register links; no sold-out flag; no winter 2027 classes posted. Nov 30, 2026: seattlechildrensmuseum.org/classes still lists Fall Session 3 (Tue Nov 10-Dec 8, Wed Nov 11-Dec 9, Sat Nov 14-Dec 12, 10-10:45am, $125/$100). No sold-out flag; no winter 2027 classes posted. Dec 6, 2026: seattlechildrensmuseum.org/classes still lists Fall Session 3 (Baby Blossoms Tue Nov 10-Dec 8, Beakers and Brushes Wed Nov 11-Dec 9, Tinker Studio Sat Nov 14-Dec 12, 10-10:45am, $125/$100 members) with Register links. No winter 2027 classes posted yet.",
    "addedBy": "claude",
    "city": "seattle"
   },
@@ -684,8 +648,8 @@
     "building",
     "caregiver-required"
    ],
-   "verified": "2026-11-30",
-   "sourceNote": "seattlechildrensmuseum.org/classes/ (fetched 2026-11-16): Fall Session 3, Tinker Studio, theme 'Not a Box', Saturdays Nov 14-Dec 12, 10-10:45am, ages 2-4 with caregiver, $125 / $100 members, Museums for All 50% off, non-refundable, no make-ups, Register Here link, no class Thanksgiving week. Session dates derived from that range minus Nov 28. Status open inferred from the Register link. Description is based on the theme name only. Rechecked 2026-11-23: seattlechildrensmuseum.org/classes still lists Fall Session 3 (Baby Blossoms Tue Nov 10-Dec 8, Beakers and Brushes Wed Nov 11-Dec 9, Tinker Studio Sat Nov 14-Dec 12, 10-10:45am, $125/$100 members, no class Thanksgiving week) with Register links; no sold-out flag; no winter 2027 classes posted. Nov 30, 2026: seattlechildrensmuseum.org/classes still lists Fall Session 3 (Tue Nov 10-Dec 8, Wed Nov 11-Dec 9, Sat Nov 14-Dec 12, 10-10:45am, $125/$100). No sold-out flag; no winter 2027 classes posted.",
+   "verified": "2026-12-06",
+   "sourceNote": "seattlechildrensmuseum.org/classes/ (fetched 2026-11-16): Fall Session 3, Tinker Studio, theme 'Not a Box', Saturdays Nov 14-Dec 12, 10-10:45am, ages 2-4 with caregiver, $125 / $100 members, Museums for All 50% off, non-refundable, no make-ups, Register Here link, no class Thanksgiving week. Session dates derived from that range minus Nov 28. Status open inferred from the Register link. Description is based on the theme name only. Rechecked 2026-11-23: seattlechildrensmuseum.org/classes still lists Fall Session 3 (Baby Blossoms Tue Nov 10-Dec 8, Beakers and Brushes Wed Nov 11-Dec 9, Tinker Studio Sat Nov 14-Dec 12, 10-10:45am, $125/$100 members, no class Thanksgiving week) with Register links; no sold-out flag; no winter 2027 classes posted. Nov 30, 2026: seattlechildrensmuseum.org/classes still lists Fall Session 3 (Tue Nov 10-Dec 8, Wed Nov 11-Dec 9, Sat Nov 14-Dec 12, 10-10:45am, $125/$100). No sold-out flag; no winter 2027 classes posted. Dec 6, 2026: seattlechildrensmuseum.org/classes still lists Fall Session 3 (Baby Blossoms Tue Nov 10-Dec 8, Beakers and Brushes Wed Nov 11-Dec 9, Tinker Studio Sat Nov 14-Dec 12, 10-10:45am, $125/$100 members) with Register links. No winter 2027 classes posted yet.",
    "addedBy": "claude",
    "city": "seattle"
   },
@@ -1054,7 +1018,7 @@
   {
    "recurring": true,
    "addedBy": "claude",
-   "verified": "2026-11-30",
+   "verified": "2026-12-06",
    "city": "seattle",
    "id": "seattle-wpz-shake-rattle-roar-singalong",
    "title": "Shake, Rattle and Roar Singalong",
@@ -1070,14 +1034,6 @@
    "ageMaxMonths": 48,
    "ageLabel": "Toddlers with a grown-up",
    "sessions": [
-    {
-     "start": "2026-12-01T10:30:00-08:00",
-     "end": null
-    },
-    {
-     "start": "2026-12-03T10:30:00-08:00",
-     "end": null
-    },
     {
      "start": "2026-12-08T10:30:00-08:00",
      "end": null
@@ -1097,6 +1053,34 @@
     {
      "start": "2026-12-22T10:30:00-08:00",
      "end": null
+    },
+    {
+     "start": "2026-12-29T10:30:00-08:00",
+     "end": null
+    },
+    {
+     "start": "2027-01-05T10:30:00-08:00",
+     "end": null
+    },
+    {
+     "start": "2027-01-07T10:30:00-08:00",
+     "end": null
+    },
+    {
+     "start": "2027-01-12T10:30:00-08:00",
+     "end": null
+    },
+    {
+     "start": "2027-01-14T10:30:00-08:00",
+     "end": null
+    },
+    {
+     "start": "2027-01-19T10:30:00-08:00",
+     "end": null
+    },
+    {
+     "start": "2027-01-21T10:30:00-08:00",
+     "end": null
     }
    ],
    "schedule": "Tuesdays and Thursdays at 10:30am",
@@ -1111,7 +1095,7 @@
     "status": "open",
     "note": "Comes with zoo admission or membership. Buy zoo tickets online, then head to Zoomazium a few minutes early."
    },
-   "url": "https://zoo.org/press/tis-fall-and-winter-at-woodland-park-zoo/",
+   "url": "https://www.zoo.org/today/youthprograms",
    "description": "Toddlers and grown-ups sing nature songs and play instruments together in the zoo's indoor play space. Zoomazium is open daily for kids 8 and under.",
    "tags": [
     "music",
@@ -1119,12 +1103,12 @@
     "indoor",
     "animals"
    ],
-   "sourceNote": "Nov 30, 2026: zoo.org press release dated Oct 17, 2026 (fall and winter at the zoo): Shake, Rattle and Roar Singalong for toddlers and caregivers in Zoomazium, 10:30am Tue and Thu; programs free with admission unless noted. zoo.org/zoomazium: open daily 9:30am-3pm, kids 8 and under, included with zoo tickets and memberships. Sessions derived from the weekly schedule through Dec 22; holiday closures and end time not stated. Age range approximate."
+   "sourceNote": "Nov 30, 2026: zoo.org press release dated Oct 17, 2026 (fall and winter at the zoo): Shake, Rattle and Roar Singalong for toddlers and caregivers in Zoomazium, 10:30am Tue and Thu; programs free with admission unless noted. zoo.org/zoomazium: open daily 9:30am-3pm, kids 8 and under, included with zoo tickets and memberships. Sessions derived from the weekly schedule through Dec 22; holiday closures and end time not stated. Age range approximate. Dec 6, 2026: zoo.org/today/youthprograms lists Shake, Rattle and Roar Singalong Tue and Thu 10:30am in Zoomazium, included with admission, daily activities offered through Apr 30, 2027. Sessions extended into January; Dec 24 and Dec 31 skipped since holiday hours are not stated."
   },
   {
    "recurring": true,
    "addedBy": "claude",
-   "verified": "2026-11-30",
+   "verified": "2026-12-06",
    "city": "seattle",
    "id": "seattle-wpz-look-listen-feel-storytime",
    "title": "Look, Listen and Feel Storytime",
@@ -1141,15 +1125,27 @@
    "ageLabel": "Young kids with a grown-up",
    "sessions": [
     {
-     "start": "2026-12-04T10:30:00-08:00",
-     "end": null
-    },
-    {
      "start": "2026-12-11T10:30:00-08:00",
      "end": null
     },
     {
      "start": "2026-12-18T10:30:00-08:00",
+     "end": null
+    },
+    {
+     "start": "2027-01-08T10:30:00-08:00",
+     "end": null
+    },
+    {
+     "start": "2027-01-15T10:30:00-08:00",
+     "end": null
+    },
+    {
+     "start": "2027-01-22T10:30:00-08:00",
+     "end": null
+    },
+    {
+     "start": "2027-01-29T10:30:00-08:00",
      "end": null
     }
    ],
@@ -1165,7 +1161,7 @@
     "status": "open",
     "note": "Comes with zoo admission or membership. Buy zoo tickets online ahead."
    },
-   "url": "https://zoo.org/press/tis-fall-and-winter-at-woodland-park-zoo/",
+   "url": "https://www.zoo.org/today/youthprograms",
    "description": "A multisensory story time with seasonal themes. Fridays are also low-sensory days in Zoomazium, with dimmer lights and less noise.",
    "tags": [
     "story-time",
@@ -1175,7 +1171,7 @@
     "animals",
     "sensory-friendly"
    ],
-   "sourceNote": "Nov 30, 2026: zoo.org Oct 17, 2026 press release: Look, Listen and Feel Storytime, multisensory, Fridays 10:30am in Cathy Herzig Basecamp Northwest, themes change by season; programs free with admission. zoo.org/zoomazium: low-sensory Fridays. Sessions derived from the weekly schedule; age range approximate."
+   "sourceNote": "Nov 30, 2026: zoo.org Oct 17, 2026 press release: Look, Listen and Feel Storytime, multisensory, Fridays 10:30am in Cathy Herzig Basecamp Northwest, themes change by season; programs free with admission. zoo.org/zoomazium: low-sensory Fridays. Sessions derived from the weekly schedule; age range approximate. Dec 6, 2026: zoo.org/today/youthprograms lists Look, Listen and Feel Storytime Fridays 10:30am at Cathy Herzig Basecamp Northwest (Living Northwest Trail near the African Savanna overlook), included with admission, through Apr 30, 2027. Sessions extended into January; Dec 25 and Jan 1 skipped."
   },
   {
    "recurring": false,
@@ -1222,6 +1218,96 @@
     "library"
    ],
    "sourceNote": "Nov 30, 2026: blog.spl.org Nov 19, 2026 post: New Year's Eve celebrations with crafts, music, noisemakers and snacks at Greenwood (Dec 31, 11am-12:30pm), Lake City (11am-1pm) and Southwest (3-4:30pm); registration not required unless noted. No age range stated. Address and lat/lng from general knowledge."
+  },
+  {
+   "recurring": true,
+   "addedBy": "claude",
+   "verified": "2026-12-06",
+   "city": "seattle",
+   "id": "seattle-wpz-weekend-toddler-program",
+   "title": "Weekend Toddler Time at the Zoo",
+   "type": "Play",
+   "venue": "Zoomazium, Woodland Park Zoo",
+   "organizer": "Woodland Park Zoo",
+   "address": "5500 Phinney Ave N, Seattle, WA 98103",
+   "neighborhood": "Phinney Ridge",
+   "borough": "Seattle",
+   "lat": 47.6685,
+   "lng": -122.353,
+   "ageMinMonths": 12,
+   "ageMaxMonths": 48,
+   "ageLabel": "Toddlers with a grown-up",
+   "sessions": [
+    {
+     "start": "2026-12-12T10:30:00-08:00",
+     "end": null
+    },
+    {
+     "start": "2026-12-13T10:30:00-08:00",
+     "end": null
+    },
+    {
+     "start": "2026-12-19T10:30:00-08:00",
+     "end": null
+    },
+    {
+     "start": "2026-12-20T10:30:00-08:00",
+     "end": null
+    },
+    {
+     "start": "2026-12-26T10:30:00-08:00",
+     "end": null
+    },
+    {
+     "start": "2026-12-27T10:30:00-08:00",
+     "end": null
+    },
+    {
+     "start": "2027-01-02T10:30:00-08:00",
+     "end": null
+    },
+    {
+     "start": "2027-01-03T10:30:00-08:00",
+     "end": null
+    },
+    {
+     "start": "2027-01-09T10:30:00-08:00",
+     "end": null
+    },
+    {
+     "start": "2027-01-10T10:30:00-08:00",
+     "end": null
+    },
+    {
+     "start": "2027-01-16T10:30:00-08:00",
+     "end": null
+    },
+    {
+     "start": "2027-01-17T10:30:00-08:00",
+     "end": null
+    }
+   ],
+   "schedule": "Saturdays and Sundays at 10:30am",
+   "priceMin": null,
+   "priceMax": null,
+   "priceLabel": "Included with zoo admission",
+   "registration": {
+    "required": true,
+    "method": "Tickets",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "open",
+    "note": "Comes with zoo admission or membership. Buy zoo tickets online, then head to Zoomazium a few minutes before 10:30."
+   },
+   "url": "https://www.zoo.org/today/youthprograms",
+   "description": "A short weekend program for toddlers and their grown-ups inside Zoomazium, the zoo's indoor play space. Stay after to climb and play.",
+   "tags": [
+    "toddlers",
+    "indoor",
+    "animals",
+    "weekend"
+   ],
+   "sourceNote": "Dec 6, 2026: zoo.org/today/youthprograms lists a Toddler Program on Saturdays and Sundays at 10:30am in Zoomazium for toddlers and caregivers, included with zoo admission; daily activities offered through Apr 30, 2027. Zoomazium open daily 9:30am-3pm for birth to 8. Activity content, length and holiday closures not stated; age range approximate."
   }
  ]
 }

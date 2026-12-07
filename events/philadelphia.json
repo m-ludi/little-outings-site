@@ -1,7 +1,7 @@
 {
  "version": 1,
  "city": "philadelphia",
- "updatedAt": "2026-11-30T01:56:30+00:00",
+ "updatedAt": "2026-12-07T02:04:07+00:00",
  "events": [
   {
    "id": "philadelphia-orchestra-sound-all-around-horn",
@@ -45,8 +45,8 @@
     "music",
     "indoor"
    ],
-   "verified": "2026-11-30",
-   "sourceNote": "Dates Dec 12-14, 2026, Commonwealth Plaza venue, host Carol Jantsch, horn player Victoria Knudtson and phone line confirmed on the philorch.ensembleartsphilly.org Horn page and the Sound All Around series page (package of 3+ saves). The page shows no per-show times. Its event metadata gives a 10:00 AM start on Dec 12 and an 11:15 AM end on Dec 14, so only the Dec 12 10 AM start is listed. Ages 2-6 from the Orchestra's 2026-27 season press release ('curated for ages two to six'). Prices not shown. Rechecked 2026-11-16: Dec 12-14 at Commonwealth Plaza still listed with Buy Tickets; showtimes and prices still placeholders. Nov 30, 2026: Horn page still shows Dec 12-14 at Commonwealth Plaza with Buy Tickets, no sold-out notice; showtimes and prices still placeholders.",
+   "verified": "2026-12-06",
+   "sourceNote": "Dates Dec 12-14, 2026, Commonwealth Plaza venue, host Carol Jantsch, horn player Victoria Knudtson and phone line confirmed on the philorch.ensembleartsphilly.org Horn page and the Sound All Around series page (package of 3+ saves). The page shows no per-show times. Its event metadata gives a 10:00 AM start on Dec 12 and an 11:15 AM end on Dec 14, so only the Dec 12 10 AM start is listed. Ages 2-6 from the Orchestra's 2026-27 season press release ('curated for ages two to six'). Prices not shown. Rechecked 2026-11-16: Dec 12-14 at Commonwealth Plaza still listed with Buy Tickets; showtimes and prices still placeholders. Nov 30, 2026: Horn page still shows Dec 12-14 at Commonwealth Plaza with Buy Tickets, no sold-out notice; showtimes and prices still placeholders. Dec 6, 2026: philorch.ensembleartsphilly.org Horn page: Dec 12-14, 2026, Commonwealth Plaza, Kimmel Center, first show 10am. Prices and per-show availability not rendered; no sold-out notice.",
    "addedBy": "claude"
   },
   {
@@ -699,8 +699,8 @@
     "sensory-friendly",
     "indoor"
    ],
-   "verified": "2026-11-16",
-   "sourceNote": "Sat Dec 26, 2026 at 12pm, adjusted lighting and sound, house lights low, movement and talking OK, quiet area on the lower level of the Academy of Music, loaner headphones, pre-visit materials, from philadelphiaballet.org sensory-friendly page. Venue inferred from the quiet-area note. No price or age policy shown, so 0-216 is a placeholder.",
+   "verified": "2026-12-06",
+   "sourceNote": "Sat Dec 26, 2026 at 12pm, adjusted lighting and sound, house lights low, movement and talking OK, quiet area on the lower level of the Academy of Music, loaner headphones, pre-visit materials, from philadelphiaballet.org sensory-friendly page. Venue inferred from the quiet-area note. No price or age policy shown, so 0-216 is a placeholder. Dec 6, 2026: philadelphiaballet.org sensory-friendly page still says Sat Dec 26, 2026 at 12pm. No prices or sold-out notice.",
    "addedBy": "claude"
   },
   {
@@ -853,53 +853,6 @@
    "sourceNote": "Nov 30, 2026: sesameplace.com/philadelphia A Very Furry Christmas page and park-hours page: Nov 14, 2026-Jan 3, 2027 on select dates; Hanukkah Dec 4-12, Kwanzaa Dec 26-Jan 1, NYE fireworks Dec 31; parade, 1-2-3 Christmas Tree show, Santa, Dine with Elmo. Daily calendar did not render; session hours are placeholders from a one-day banner (11am-6pm). Prices and under-2 policy not shown."
   },
   {
-   "id": "philadelphia-orchestra-childrens-holiday-spectacular-2026",
-   "city": "philadelphia",
-   "title": "Children's Holiday Spectacular",
-   "organizer": "The Philadelphia Orchestra (Ensemble Arts Philly)",
-   "type": "Music",
-   "venue": "Marian Anderson Hall, Kimmel Center",
-   "address": "300 South Broad Street, Philadelphia, PA 19102",
-   "neighborhood": "Avenue of the Arts",
-   "borough": "Philadelphia",
-   "lat": 39.9466,
-   "lng": -75.1652,
-   "ageMinMonths": 0,
-   "ageMaxMonths": 216,
-   "ageLabel": "All ages",
-   "sessions": [
-    {
-     "start": "2026-12-05T11:30:00-05:00",
-     "end": null
-    }
-   ],
-   "schedule": "Sat Dec 5, 11:30am",
-   "recurring": false,
-   "anytime": false,
-   "priceMin": null,
-   "priceMax": null,
-   "priceLabel": "See the official page for prices. Family series packages from $24 a show",
-   "registration": {
-    "required": true,
-    "method": "Tickets",
-    "opensAt": null,
-    "closesAt": null,
-    "status": "open",
-    "note": "Buy online or call 215-893-1999. You can also buy at the Academy of Music box office on Broad Street."
-   },
-   "url": "https://www.ensembleartsphilly.org/blogs-and-press/press-releases/2026-2027-family-discovery-series",
-   "description": "A morning holiday concert by the full orchestra with sing-alongs and seasonal favorites. Expect a few surprise guests on stage.",
-   "tags": [
-    "holiday",
-    "music",
-    "indoor",
-    "kids"
-   ],
-   "verified": "2026-11-30",
-   "addedBy": "claude",
-   "sourceNote": "Nov 30, 2026: ensembleartsphilly.org 2026-27 Family Discovery Series press release: Sat Dec 5, 2026, 11:30am, Marian Anderson Hall, sing-alongs and guests, 'designed for all ages', packages from $24/show, 215-893-1999. Also listed in BroadwayWorld 2026 holiday programming article. The event page still showed the 2024 edition, so single prices, run time and sold-out status are unknown. On-sale status assumed open."
-  },
-  {
    "id": "philadelphia-tuba-christmas-2026",
    "city": "philadelphia",
    "title": "Tuba Christmas",
@@ -946,9 +899,215 @@
     "music",
     "indoor"
    ],
-   "verified": "2026-11-30",
+   "verified": "2026-12-06",
    "addedBy": "claude",
-   "sourceNote": "Nov 30, 2026: ensembleartsphilly.org Tuba Christmas page: Sun Dec 20, 2026, free performances at 12pm and 6pm, Commonwealth Plaza, RSVP to Attend link, 100+ brass players. Run time not stated."
+   "sourceNote": "Nov 30, 2026: ensembleartsphilly.org Tuba Christmas page: Sun Dec 20, 2026, free performances at 12pm and 6pm, Commonwealth Plaza, RSVP to Attend link, 100+ brass players. Run time not stated. Dec 6, 2026: ensembleartsphilly.org Tuba Christmas page: Dec 20, 2026 at noon and 6pm, Commonwealth Plaza, free, RSVP link. No changes."
+  },
+  {
+   "id": "philadelphia-please-touch-countdown-to-2027",
+   "city": "philadelphia",
+   "title": "Countdown to 2027",
+   "organizer": "Please Touch Museum",
+   "type": "Holiday",
+   "venue": "Please Touch Museum, Memorial Hall",
+   "address": "4231 Avenue of the Republic, Philadelphia, PA 19131",
+   "neighborhood": "Fairmount Park",
+   "borough": "Philadelphia",
+   "lat": 39.9796,
+   "lng": -75.2091,
+   "ageMinMonths": 0,
+   "ageMaxMonths": 96,
+   "ageLabel": "Babies to early grade school",
+   "sessions": [
+    {
+     "start": "2026-12-31T09:00:00-05:00",
+     "end": "2026-12-31T11:30:00-05:00"
+    },
+    {
+     "start": "2026-12-31T13:00:00-05:00",
+     "end": "2026-12-31T15:30:00-05:00"
+    }
+   ],
+   "schedule": "Thu Dec 31, 9am to 11:30am or 1pm to 3:30pm. Ball drop at 11am or 3pm",
+   "recurring": false,
+   "anytime": false,
+   "priceMin": null,
+   "priceMax": null,
+   "priceLabel": "See the museum's ticket page. Members free, with an optional paid VIP add-on",
+   "registration": {
+    "required": true,
+    "method": "Tickets",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "open",
+    "note": "Buy a ticket for the morning or afternoon session ahead of time. No walk-ins. ACCESS and EBT tickets are sold separately, up to four per card."
+   },
+   "url": "https://www.pleasetouchmuseum.org/visit/signature-events/countdown2noon/",
+   "description": "A kid-sized New Year's party with a DJ dance party, live music, jugglers and crafts. Each session ends with a countdown, a ball drop and confetti.",
+   "tags": [
+    "holiday",
+    "new-years",
+    "indoor",
+    "toddlers",
+    "winter-break"
+   ],
+   "tips": [
+    "Leave the stroller in the car. Space is tight.",
+    "The gated lot is $20 and can fill up. Free street parking is out front."
+   ],
+   "verified": "2026-12-06",
+   "sourceNote": "pleasetouchmuseum.org countdown2noon page and ptm.ticketapp.org products 163 (GA) and 164 (ACCESS) (read 2026-12-06): Thu Dec 31, 2026, sessions 9-11:30am and 1-3:30pm, ball drop 11am / 3pm, DJ Neeek Nyce, Johnny Shortcake, Give and Take Jugglers, Philly Elmo Band; registration only, no walk-ins; ACCESS/EBT up to 4 tickets per card; Member VIP add-on; strollers discouraged; gated lot $20 (free for members). Prices not shown on any page; no sold-out notice. Ages not stated.",
+   "addedBy": "claude"
+  },
+  {
+   "id": "philadelphia-please-touch-winter-wonder",
+   "city": "philadelphia",
+   "title": "Winter Wonder",
+   "organizer": "Please Touch Museum",
+   "type": "Museum",
+   "venue": "Please Touch Museum, Memorial Hall",
+   "address": "4231 Avenue of the Republic, Philadelphia, PA 19131",
+   "neighborhood": "Fairmount Park",
+   "borough": "Philadelphia",
+   "lat": 39.9796,
+   "lng": -75.2091,
+   "ageMinMonths": 0,
+   "ageMaxMonths": 96,
+   "ageLabel": "Babies to early grade school",
+   "sessions": [
+    {
+     "start": "2026-12-12T09:00:00-05:00",
+     "end": "2026-12-12T16:30:00-05:00"
+    }
+   ],
+   "schedule": "Sat Dec 12, during museum hours (9am to 4:30pm)",
+   "recurring": false,
+   "anytime": false,
+   "priceMin": 0,
+   "priceMax": 24,
+   "priceLabel": "Included with admission, $24 a person",
+   "registration": {
+    "required": true,
+    "method": "Tickets",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "open",
+    "note": "Buy museum tickets online. The activities are included."
+   },
+   "url": "https://www.pleasetouchmuseum.org/visit/signature-events/",
+   "description": "A wintry day at the play museum with snow globe crafts, a show by the Chocolate Ballerinas and a snowy photo spot.",
+   "tags": [
+    "museum",
+    "indoor",
+    "holiday",
+    "toddlers",
+    "weekend"
+   ],
+   "verified": "2026-12-06",
+   "sourceNote": "pleasetouchmuseum.org Upcoming Events page (read 2026-12-06): Winter Wonder Sat Dec 12, 2026, snow globe crafts, Chocolate Ballerinas performance, winter photo spot, buy-tickets link; times not listed, so museum hours used. Visit page: Wed-Sat 9am-4:30pm, general admission adult/child $24, members $0. Under-1 policy not stated.",
+   "addedBy": "claude"
+  },
+  {
+   "id": "philadelphia-please-touch-rubber-ducky-day",
+   "city": "philadelphia",
+   "title": "Rubber Ducky Day",
+   "organizer": "Please Touch Museum",
+   "type": "Museum",
+   "venue": "Please Touch Museum, Memorial Hall",
+   "address": "4231 Avenue of the Republic, Philadelphia, PA 19131",
+   "neighborhood": "Fairmount Park",
+   "borough": "Philadelphia",
+   "lat": 39.9796,
+   "lng": -75.2091,
+   "ageMinMonths": 0,
+   "ageMaxMonths": 96,
+   "ageLabel": "Babies to early grade school",
+   "sessions": [
+    {
+     "start": "2027-01-09T09:00:00-05:00",
+     "end": "2027-01-09T16:30:00-05:00"
+    }
+   ],
+   "schedule": "Sat Jan 9, during museum hours (9am to 4:30pm)",
+   "recurring": false,
+   "anytime": false,
+   "priceMin": 0,
+   "priceMax": 24,
+   "priceLabel": "Included with admission, $24 a person",
+   "registration": {
+    "required": true,
+    "method": "Tickets",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "open",
+    "note": "Buy museum tickets online. The duck activities are included."
+   },
+   "url": "https://www.pleasetouchmuseum.org/visit/signature-events/",
+   "description": "A day of duck-themed play: rescue rubber duckies, build little boats and make duck art. A Quack Quack Philly show adds some silliness.",
+   "tags": [
+    "museum",
+    "indoor",
+    "water-play",
+    "toddlers",
+    "weekend"
+   ],
+   "verified": "2026-12-06",
+   "sourceNote": "pleasetouchmuseum.org Upcoming Events page (read 2026-12-06): Rubber Ducky Day Sat Jan 9, 2027, rubber ducky rescues, boat-building, duck art, Quack Quack Philly performance; no ticket link or times listed, so museum hours and general admission ($24, visit page) assumed.",
+   "addedBy": "claude"
+  },
+  {
+   "id": "philadelphia-sight-riverrink-winterfest",
+   "city": "philadelphia",
+   "title": "Blue Cross RiverRink Winterfest",
+   "organizer": "Delaware River Waterfront Corporation",
+   "type": "Sights",
+   "venue": "Blue Cross RiverRink Winterfest, Penn's Landing",
+   "address": "101 S Columbus Blvd, Philadelphia, PA 19106",
+   "neighborhood": "Penn's Landing",
+   "borough": "Philadelphia",
+   "lat": 39.9476,
+   "lng": -75.1412,
+   "ageMinMonths": 0,
+   "ageMaxMonths": 216,
+   "ageLabel": "All ages",
+   "sessions": [
+    {
+     "start": "2026-11-27T12:00:00-05:00",
+     "end": "2027-02-28T22:00:00-05:00"
+    }
+   ],
+   "schedule": "Daily through Feb 28. Hours change by day",
+   "recurring": true,
+   "anytime": false,
+   "priceMin": 0,
+   "priceMax": 17,
+   "priceLabel": "Free to walk around. Skating $5, skate rental $12. Rides and food extra",
+   "registration": {
+    "required": false,
+    "method": "Walk-in",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "none",
+    "note": "No ticket needed to visit. To skate, book a timed session online ahead, since they are limited."
+   },
+   "url": "https://www.delawareriverwaterfront.com/where-to-go/blue-cross-riverrink-winterfest",
+   "description": "A winter village on the riverfront with an outdoor rink, thousands of twinkling lights, a Ferris wheel and boardwalk rides. Little ones can watch the skaters and ride the small rides without stepping on the ice.",
+   "tags": [
+    "holiday",
+    "lights",
+    "outdoor",
+    "skating",
+    "free"
+   ],
+   "tips": [
+    "Check the daily hours before you go. They change through the season.",
+    "Book skating online ahead. Sessions are limited.",
+    "Go at dusk to see the lights come on.",
+    "Walk over the Market Street ramp from Old City."
+   ],
+   "verified": "2026-12-06",
+   "sourceNote": "delawareriverwaterfront.com Winterfest page (read 2026-12-06): open Nov 27, 2026-Feb 28, 2027, 7 days a week including holidays unless noted; skating $5, rental $12, limited tickets via LEAP Events; boardwalk rides and games; thousands of lights. Daily hours on a separate page not read; session times 12pm-10pm are placeholders. Ferris wheel from phillyvoice.com 2026-27 article (lead). Coordinates approximate.",
+   "addedBy": "claude"
   }
  ]
 }

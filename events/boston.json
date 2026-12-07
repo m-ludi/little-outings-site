@@ -1,7 +1,7 @@
 {
  "version": 1,
  "city": "boston",
- "updatedAt": "2026-11-30T01:56:30+00:00",
+ "updatedAt": "2026-12-07T02:04:07+00:00",
  "events": [
   {
    "id": "boston-pops-holiday-pops-kids-matinee",
@@ -69,8 +69,8 @@
     "toddlers",
     "indoor"
    ],
-   "verified": "2026-11-30",
-   "sourceNote": "Seven 11:00 AM dates (Dec 6, 12, 13, 19, 20, 23, 24), Symphony Hall, approx. one-hour run time with no intermission, free under-2 tickets by calling 617-266-1200, phone hours and meet-Santa note confirmed on bso.org/events/kids-matinee-2026. Prices and a formal age range are not stated. Dec 6 shows a Buy Tickets link. Other dates show a 'Tickets will be available on' line with the date left blank, so their on-sale date is unknown. Rechecked 2026-11-16: same seven 11am dates, about one hour, under-2 free by phone, meet Santa after. Dec 24 is flagged best availability. Prices still not shown. Nov 30, 2026: bso.org kids-matinee-2026 page: same seven 11am dates; Dec 12, 13, 19, 20 marked Limited Availability, Dec 23 Best Availability, none sold out. Under-2 free by phone unchanged. Prices still not shown.",
+   "verified": "2026-12-06",
+   "sourceNote": "Seven 11:00 AM dates (Dec 6, 12, 13, 19, 20, 23, 24), Symphony Hall, approx. one-hour run time with no intermission, free under-2 tickets by calling 617-266-1200, phone hours and meet-Santa note confirmed on bso.org/events/kids-matinee-2026. Prices and a formal age range are not stated. Dec 6 shows a Buy Tickets link. Other dates show a 'Tickets will be available on' line with the date left blank, so their on-sale date is unknown. Rechecked 2026-11-16: same seven 11am dates, about one hour, under-2 free by phone, meet Santa after. Dec 24 is flagged best availability. Prices still not shown. Nov 30, 2026: bso.org kids-matinee-2026 page: same seven 11am dates; Dec 12, 13, 19, 20 marked Limited Availability, Dec 23 Best Availability, none sold out. Under-2 free by phone unchanged. Prices still not shown. Dec 6, 2026: bso.org kids-matinee-2026 page: same seven 11am dates. Dec 13, 19, 20 marked Limited Availability, Dec 23 Best Availability, none sold out. Under-2 free by phone unchanged. Prices still not shown.",
    "addedBy": "claude"
   },
   {
@@ -181,54 +181,8 @@
     "weekend",
     "indoor"
    ],
-   "verified": "2026-11-16",
-   "sourceNote": "Rechecked 2026-11-16 on the mfa.org Story Hour event page: Sun Dec 13, 2026 11am-12pm (and 1-2pm on the Kids and Family listing), drop-by, included with general admission, Mabel Louise Riley Seminar Room (Meeting Room 156). Jan 10, 2027 dates come from the earlier listing check (not visible on the Nov 15-Dec 21 listing page). No age range is given, so 0-216 is a placeholder.",
-   "addedBy": "claude"
-  },
-  {
-   "id": "boston-mfa-hanukkah-2026",
-   "city": "boston",
-   "title": "Hanukkah",
-   "organizer": "Museum of Fine Arts, Boston",
-   "type": "Holiday",
-   "venue": "Museum of Fine Arts, Boston",
-   "address": "465 Huntington Avenue, Boston, MA 02115",
-   "neighborhood": "Fenway",
-   "borough": "Boston",
-   "lat": 42.3394,
-   "lng": -71.094,
-   "ageMinMonths": 0,
-   "ageMaxMonths": 216,
-   "ageLabel": "All ages, free for 18 and under",
-   "sessions": [
-    {
-     "start": "2026-12-06T10:00:00-05:00",
-     "end": "2026-12-06T17:00:00-05:00"
-    }
-   ],
-   "schedule": "Sun Dec 6, 10am to 5pm",
-   "recurring": false,
-   "priceMin": 0,
-   "priceMax": null,
-   "priceLabel": "Free for ages 18 and under, adults pay museum admission",
-   "registration": {
-    "required": false,
-    "method": "Walk-in",
-    "opensAt": null,
-    "closesAt": null,
-    "status": "none",
-    "note": "No sign-up needed for the drop-in activities. Kids and teens 18 and under get in free. Adults pay regular admission."
-   },
-   "url": "https://mfa.org/programs/kids-and-family-programs",
-   "description": "A daylong Hanukkah party at the museum with drop-in crafts like drums and dreidels, face painting and live music. Little ones can catch musical story readings at 11am and 12:30pm and a musical petting zoo.",
-   "tags": [
-    "holiday",
-    "museum",
-    "indoor",
-    "free-for-kids"
-   ],
-   "verified": "2026-11-16",
-   "sourceNote": "Rechecked 2026-11-16 on mfa.org special event page (event=6043): Sun Dec 6, 2026 10am-5pm, included with general admission, free 18 and under, drop-in art (drum making, dreidels, face painting), musical readings at 11am and 12:30pm, musical petting zoo, circus show, candle lighting 3:35pm.",
+   "verified": "2026-12-06",
+   "sourceNote": "Rechecked 2026-11-16 on the mfa.org Story Hour event page: Sun Dec 13, 2026 11am-12pm (and 1-2pm on the Kids and Family listing), drop-by, included with general admission, Mabel Louise Riley Seminar Room (Meeting Room 156). Jan 10, 2027 dates come from the earlier listing check (not visible on the Nov 15-Dec 21 listing page). No age range is given, so 0-216 is a placeholder. Dec 6, 2026: mfa.org Kids and Family Programs listing shows Story Hour Sun Dec 13 and Sun Jan 10, 2027, 11am-12pm and 1-2pm.",
    "addedBy": "claude"
   },
   {
@@ -323,118 +277,8 @@
     "captioned",
     "indoor"
    ],
-   "verified": "2026-11-30",
-   "sourceNote": "Rechecked 2026-11-16 on wheelockfamilytheatre.org: run Nov 14-Dec 13, 2026, about 60 minutes with no intermission (earlier note said 75 min with intermission, now corrected), ages 4 and up, 2pm Sat/Sun shows mentioned, access performances Dec 6 2pm and Dec 11 7:30pm, open captions at every show. Full show list and prices are on OvationTix, not checked. Nov 30, 2026: wheelockfamilytheatre.org Finding Nemo page: run Nov 14-Dec 13, about 60 min, ages 4+; access performances listed Dec 6 2pm, Dec 9 10:30am (student matinee), Dec 11 7:30pm. No sold-out notice; prices not on page.",
-   "addedBy": "claude"
-  },
-  {
-   "id": "boston-childrens-museum-play",
-   "city": "boston",
-   "title": "Play at Boston Children's Museum",
-   "organizer": "Boston Children's Museum",
-   "type": "Play",
-   "venue": "Boston Children's Museum",
-   "address": "308 Congress Street, Boston, MA 02210",
-   "neighborhood": "Fort Point",
-   "borough": "Boston",
-   "lat": 42.3519,
-   "lng": -71.0498,
-   "ageMinMonths": 0,
-   "ageMaxMonths": 216,
-   "ageLabel": "Babies to big kids, under 12 months free",
-   "sessions": [
-    {
-     "start": "2026-11-30T09:00:00-05:00",
-     "end": "2026-11-30T16:00:00-05:00"
-    },
-    {
-     "start": "2026-12-02T09:00:00-05:00",
-     "end": "2026-12-02T16:00:00-05:00"
-    }
-   ],
-   "schedule": "Wed to Mon 9am to 4pm, closed Tue, opens 10am first Saturdays",
-   "recurring": true,
-   "priceMin": 0,
-   "priceMax": 24,
-   "priceLabel": "$24 adults and kids 1 to 15, under 12 months free",
-   "registration": {
-    "required": false,
-    "method": "Tickets",
-    "opensAt": null,
-    "closesAt": null,
-    "status": "open",
-    "note": "Advance online tickets are highly recommended. Members get in free. Library passes offer half-price entry."
-   },
-   "url": "https://bostonchildrensmuseum.org/calendar/",
-   "description": "A hands-on children's museum on the Fort Point Channel. Babies under 12 months get in free.",
-   "tags": [
-    "babies",
-    "toddlers",
-    "museum",
-    "indoor"
-   ],
-   "verified": "2026-11-16",
-   "sourceNote": "Rechecked 2026-11-16 on bostonchildrensmuseum.org/visit: Wed-Mon 9am-4pm, closed Tue, 10am opening first Saturday of the month, $24 adults and children 1-15, under 12 months and members free, advance tickets highly recommended. Sessions are the next open days; Thanksgiving (Nov 26) is skipped because no holiday hours for 2026 are posted (the holiday list on the page uses 2024-25 weekdays).",
-   "addedBy": "claude"
-  },
-  {
-   "id": "boston-puppet-showplace-gingerbread-man",
-   "city": "boston",
-   "title": "The Gingerbread Man",
-   "organizer": "Puppet Showplace Theater (WonderSpark Puppets)",
-   "type": "Theater",
-   "venue": "Puppet Showplace Theater",
-   "address": "32 Station Street, Brookline, MA 02445",
-   "neighborhood": "Brookline Village",
-   "borough": "Brookline",
-   "lat": 42.3319,
-   "lng": -71.1163,
-   "ageMinMonths": 36,
-   "ageMaxMonths": 72,
-   "ageLabel": "Best for ages 3 to 6, all ages welcome",
-   "sessions": [
-    {
-     "start": "2026-12-05T10:30:00-05:00",
-     "end": "2026-12-05T11:10:00-05:00"
-    },
-    {
-     "start": "2026-12-05T13:00:00-05:00",
-     "end": "2026-12-05T13:40:00-05:00"
-    },
-    {
-     "start": "2026-12-06T10:30:00-05:00",
-     "end": "2026-12-06T11:10:00-05:00"
-    },
-    {
-     "start": "2026-12-06T13:00:00-05:00",
-     "end": "2026-12-06T13:40:00-05:00"
-    }
-   ],
-   "schedule": "Sat Dec 5 and Sun Dec 6, 10:30am and 1pm (40 min)",
-   "recurring": false,
-   "anytime": false,
-   "priceMin": 18.5,
-   "priceMax": 18.5,
-   "priceLabel": "$18.50 plus $3 fee, members $14.50, $3 with Card to Culture",
-   "registration": {
-    "required": true,
-    "method": "Tickets",
-    "opensAt": null,
-    "closesAt": null,
-    "status": "open",
-    "note": "Buy tickets on the event page. Every age pays the same price. Card to Culture holders (WIC, EBT, MassHealth, ConnectorCare) pay $3."
-   },
-   "url": "https://www.puppetshowplace.org/calendar/2026/12/05/the-gingerbread-man-by-wonderspark-puppets",
-   "description": "The runaway cookie story told with hand puppets and a holiday twist. Kids help steer the chase and join in the songs.",
-   "tags": [
-    "toddlers",
-    "preschool",
-    "puppets",
-    "holiday",
-    "indoor"
-   ],
-   "verified": "2026-11-23",
-   "sourceNote": "Dates Dec 5-6, 2026 at 10:30am and 1pm, about 40 min, best for ages 3-6, $18.50 GA / $14.50 members plus $3 fee, $3 Card to Culture, from the puppetshowplace.org event page and Mainstage Shows list. Sold-out status not shown. Rechecked 2026-11-23 on the puppetshowplace.org Mainstage Shows list: dates, times and ages unchanged, not marked sold out.",
+   "verified": "2026-12-06",
+   "sourceNote": "Rechecked 2026-11-16 on wheelockfamilytheatre.org: run Nov 14-Dec 13, 2026, about 60 minutes with no intermission (earlier note said 75 min with intermission, now corrected), ages 4 and up, 2pm Sat/Sun shows mentioned, access performances Dec 6 2pm and Dec 11 7:30pm, open captions at every show. Full show list and prices are on OvationTix, not checked. Nov 30, 2026: wheelockfamilytheatre.org Finding Nemo page: run Nov 14-Dec 13, about 60 min, ages 4+; access performances listed Dec 6 2pm, Dec 9 10:30am (student matinee), Dec 11 7:30pm. No sold-out notice; prices not on page. Dec 6, 2026: wheelockfamilytheatre.org current season page still lists Finding Nemo through Dec 13, 2026.",
    "addedBy": "claude"
   },
   {
@@ -501,8 +345,8 @@
     "holiday",
     "indoor"
    ],
-   "verified": "2026-11-23",
-   "sourceNote": "Showtimes Dec 11-13, 2026, 40 min, ages 3-8 recommended, prices ($18.50 GA, $14.50 members, $3 fee, $3 Card to Culture) and 30-min meet-the-puppets from the puppetshowplace.org event page. Rechecked 2026-11-23 on the puppetshowplace.org Mainstage Shows list: dates, times and ages unchanged, not marked sold out.",
+   "verified": "2026-12-06",
+   "sourceNote": "Showtimes Dec 11-13, 2026, 40 min, ages 3-8 recommended, prices ($18.50 GA, $14.50 members, $3 fee, $3 Card to Culture) and 30-min meet-the-puppets from the puppetshowplace.org event page. Rechecked 2026-11-23 on the puppetshowplace.org Mainstage Shows list: dates, times and ages unchanged, not marked sold out. Dec 6, 2026: puppetshowplace.org Mainstage Shows list shows the same dates and times. No prices or sold-out marks on the list.",
    "addedBy": "claude"
   },
   {
@@ -594,161 +438,8 @@
     "music",
     "indoor"
    ],
-   "verified": "2026-11-23",
-   "sourceNote": "Dates/times Dec 18-24, 2026 (Dec 24 also has a 1pm show not listed because of the 12-session cap), 45 min, ages 2-9, $18.50 GA / $14.50 members plus $3 fee, Dec 18 4pm PWYC, from the puppetshowplace.org event page. Rechecked 2026-11-23 on the puppetshowplace.org Mainstage Shows list: dates, times and ages unchanged, not marked sold out.",
-   "addedBy": "claude"
-  },
-  {
-   "id": "boston-sight-boston-common-tree-lighting",
-   "city": "boston",
-   "title": "Boston Common Tree Lighting",
-   "organizer": "City of Boston Parks and Recreation",
-   "type": "Sights",
-   "venue": "Boston Common",
-   "address": "139 Tremont Street, Boston, MA 02111",
-   "neighborhood": "Boston Common",
-   "borough": "Boston",
-   "lat": 42.3554,
-   "lng": -71.0637,
-   "ageMinMonths": 0,
-   "ageMaxMonths": 216,
-   "ageLabel": "All ages",
-   "sessions": [
-    {
-     "start": "2026-12-03T18:00:00-05:00",
-     "end": "2026-12-03T20:00:00-05:00"
-    }
-   ],
-   "schedule": "Thu Dec 3, 6pm to 8pm",
-   "recurring": false,
-   "anytime": false,
-   "priceMin": 0,
-   "priceMax": 0,
-   "priceLabel": "Free",
-   "registration": {
-    "required": false,
-    "method": "Walk-in",
-    "opensAt": null,
-    "closesAt": null,
-    "status": "none",
-    "note": null
-   },
-   "url": "https://www.boston.gov/calendar/boston-common-tree-lighting",
-   "description": "Boston lights the big tree that Nova Scotia sends each year as a thank-you. It is an outdoor evening party on the Common with music and a big crowd at the switch-on.",
-   "tags": [
-    "holiday",
-    "free",
-    "outdoor",
-    "tree-lighting"
-   ],
-   "verified": "2026-11-16",
-   "sourceNote": "85th annual lighting, Thu Dec 3, 2026, 6-8pm, next to the Visitor's Information Center at 139 Tremont St, free, family friendly, from boston.gov calendar. Program lineup not posted.",
-   "addedBy": "claude",
-   "tips": [
-    "Arrive by 6pm to find a spot near the Visitor Information Center.",
-    "A carrier is easier than a stroller in the crowd.",
-    "Take the Red or Green Line to Park Street, right by the tree.",
-    "Dress warmly. It is outdoors after dark."
-   ]
-  },
-  {
-   "id": "boston-sight-copley-square-tree-lighting",
-   "city": "boston",
-   "title": "Copley Square Tree Lighting",
-   "organizer": "City of Boston",
-   "type": "Sights",
-   "venue": "Copley Square",
-   "address": "560 Boylston Street, Boston, MA 02116",
-   "neighborhood": "Back Bay",
-   "borough": "Boston",
-   "lat": 42.35,
-   "lng": -71.077,
-   "ageMinMonths": 0,
-   "ageMaxMonths": 216,
-   "ageLabel": "All ages",
-   "sessions": [
-    {
-     "start": "2026-11-30T17:00:00-05:00",
-     "end": "2026-11-30T18:00:00-05:00"
-    }
-   ],
-   "schedule": "Mon Nov 30, 5pm to 6pm",
-   "recurring": false,
-   "anytime": false,
-   "priceMin": 0,
-   "priceMax": 0,
-   "priceLabel": "Free",
-   "registration": {
-    "required": false,
-    "method": "Walk-in",
-    "opensAt": null,
-    "closesAt": null,
-    "status": "none",
-    "note": null
-   },
-   "url": "https://www.boston.gov/calendar/2026-copley-square-tree-lighting",
-   "description": "An early, hour-long tree lighting that also celebrates the reopened Copley Square park. Expect crafts, Santa and Rudolph, and songs from the Boston Children's Chorus.",
-   "tags": [
-    "holiday",
-    "free",
-    "outdoor",
-    "tree-lighting",
-    "santa"
-   ],
-   "verified": "2026-11-16",
-   "sourceNote": "Mon Nov 30, 2026, 5-6pm, Copley Square park grand reopening plus annual tree lighting, arts and crafts, Santa and Rudolph, Boston Children's Chorus, Santa cookies and photos at Fairmont Copley Plaza at 6pm, free, from boston.gov calendar.",
-   "addedBy": "claude",
-   "tips": [
-    "The 5pm start works well before toddler bedtime.",
-    "Santa photos and cookies follow at the Fairmont Copley Plaza at 6pm.",
-    "Take the Green Line to Copley or the Orange Line to Back Bay."
-   ]
-  },
-  {
-   "id": "boston-ballet-sensory-friendly-nutcracker",
-   "city": "boston",
-   "title": "Sensory-Friendly Nutcracker",
-   "organizer": "Boston Ballet",
-   "type": "Theater",
-   "venue": "Citizens Opera House",
-   "address": "539 Washington Street, Boston, MA 02111",
-   "neighborhood": "Downtown Crossing",
-   "borough": "Boston",
-   "lat": 42.354,
-   "lng": -71.0627,
-   "ageMinMonths": 0,
-   "ageMaxMonths": 216,
-   "ageLabel": "Families, relaxed rules for all ages",
-   "sessions": [
-    {
-     "start": "2026-12-04T13:30:00-05:00",
-     "end": "2026-12-04T14:50:00-05:00"
-    }
-   ],
-   "schedule": "Fri Dec 4, 1:30pm (about 1 hr 20 min with intermission)",
-   "recurring": false,
-   "anytime": false,
-   "priceMin": null,
-   "priceMax": null,
-   "priceLabel": "See the official page for prices",
-   "registration": {
-    "required": true,
-    "method": "Tickets",
-    "opensAt": null,
-    "closesAt": null,
-    "status": "open",
-    "note": "Buy through the event page, by email at tickets@bostonballet.org or by phone at 617-695-6955. Ask ahead by email for audio description headsets."
-   },
-   "url": "https://www.bostonballet.org/performances/sensory-friendly-nutcracker/",
-   "description": "A shorter, relaxed Nutcracker where lights stay partly on, loud sounds are softened and kids can talk, move or step out. Lobby activities for kids start at noon, and there are quiet rooms.",
-   "tags": [
-    "ballet",
-    "holiday",
-    "sensory-friendly",
-    "indoor"
-   ],
-   "verified": "2026-11-30",
-   "sourceNote": "Fri Dec 4, 2026 at 1:30pm, about 1h20 with a 20-min intermission, accommodations (partial house lights, no strobes, noise and movement OK, quiet spaces, lobby kids' activities at 12pm, ASL ushers, audio description) and contact lines from bostonballet.org sensory-friendly page. Venue inferred from the page's lobby info (Citizens Opera House). No price or age policy shown, so ages 0-216 are a placeholder. Site noted online sales were briefly down for maintenance. Nov 30, 2026: bostonballet.org sensory-friendly page: Fri Dec 4, 2026 1:30pm, 1h20 with 20-min intermission, lobby activities from noon. Not marked sold out. Site notice said online sales system under maintenance; tickets@bostonballet.org / 617-695-6955.",
+   "verified": "2026-12-06",
+   "sourceNote": "Dates/times Dec 18-24, 2026 (Dec 24 also has a 1pm show not listed because of the 12-session cap), 45 min, ages 2-9, $18.50 GA / $14.50 members plus $3 fee, Dec 18 4pm PWYC, from the puppetshowplace.org event page. Rechecked 2026-11-23 on the puppetshowplace.org Mainstage Shows list: dates, times and ages unchanged, not marked sold out. Dec 6, 2026: puppetshowplace.org Mainstage Shows list shows the same dates and times. No prices or sold-out marks on the list.",
    "addedBy": "claude"
   },
   {
@@ -765,7 +456,7 @@
    "priceMin": null,
    "priceMax": null,
    "priceLabel": "Ticket prices are on the theater's site",
-   "verified": "2026-11-23",
+   "verified": "2026-12-06",
    "addedBy": "claude",
    "id": "boston-puppet-showplace-hansel-gretel",
    "title": "Hansel and Gretel",
@@ -823,7 +514,7 @@
     "winter-break",
     "indoor"
    ],
-   "sourceNote": "puppetshowplace.org Mainstage Shows list (read 2026-11-23): Vacation Week Palooza, Hansel and Gretel by Tanglewood Marionettes, ages 4-9, Dec 27-30 at 10:30am and 1pm, tickets required for everyone over 12 months. Event page could not be fetched, so run time and price are not confirmed (other shows here are about 40-45 min)."
+   "sourceNote": "puppetshowplace.org Mainstage Shows list (read 2026-11-23): Vacation Week Palooza, Hansel and Gretel by Tanglewood Marionettes, ages 4-9, Dec 27-30 at 10:30am and 1pm, tickets required for everyone over 12 months. Event page could not be fetched, so run time and price are not confirmed (other shows here are about 40-45 min). Dec 6, 2026: puppetshowplace.org Mainstage Shows list shows the same dates and times. No prices or sold-out marks on the list."
   },
   {
    "city": "boston",
@@ -839,7 +530,7 @@
    "priceMin": null,
    "priceMax": null,
    "priceLabel": "Ticket prices are on the theater's site",
-   "verified": "2026-11-23",
+   "verified": "2026-12-06",
    "addedBy": "claude",
    "id": "boston-puppet-showplace-rapunzel",
    "title": "Rapunzel",
@@ -901,7 +592,7 @@
     "winter-break",
     "indoor"
    ],
-   "sourceNote": "puppetshowplace.org Mainstage Shows list (read 2026-11-23): Vacation Week Palooza, Rapunzel by Elizabeth Dapo, glove puppets, ages 4-8, Jan 1-3, 2027 at 10:30am, 1pm and 3pm. Event page could not be fetched, so run time and price are not confirmed."
+   "sourceNote": "puppetshowplace.org Mainstage Shows list (read 2026-11-23): Vacation Week Palooza, Rapunzel by Elizabeth Dapo, glove puppets, ages 4-8, Jan 1-3, 2027 at 10:30am, 1pm and 3pm. Event page could not be fetched, so run time and price are not confirmed. Dec 6, 2026: puppetshowplace.org Mainstage Shows list shows the same dates and times. No prices or sold-out marks on the list."
   },
   {
    "city": "boston",
@@ -917,7 +608,7 @@
    "priceMin": null,
    "priceMax": null,
    "priceLabel": "Ticket prices are on the theater's site",
-   "verified": "2026-11-23",
+   "verified": "2026-12-06",
    "addedBy": "claude",
    "id": "boston-puppet-showplace-good-news-gus",
    "title": "The Good News Gus Show",
@@ -960,7 +651,7 @@
     "music",
     "indoor"
    ],
-   "sourceNote": "puppetshowplace.org Mainstage Shows list (read 2026-11-23): The Good News Gus Show by Harry LaCoste, hand puppets and live music, ages 2-7, Jan 23-24, 2027 at 10:30am and 1pm. Event page could not be fetched, so run time and price are not confirmed."
+   "sourceNote": "puppetshowplace.org Mainstage Shows list (read 2026-11-23): The Good News Gus Show by Harry LaCoste, hand puppets and live music, ages 2-7, Jan 23-24, 2027 at 10:30am and 1pm. Event page could not be fetched, so run time and price are not confirmed. Dec 6, 2026: puppetshowplace.org Mainstage Shows list shows the same dates and times. No prices or sold-out marks on the list."
   },
   {
    "id": "boston-cambridge-library-baby-lapsit-main",
@@ -1076,6 +767,372 @@
    "verified": "2026-11-30",
    "addedBy": "claude",
    "sourceNote": "Nov 30, 2026: zoonewengland.org/engage/zoolights page: Nov 20-Jan 3, closed Thanksgiving and Christmas, 4-9:30pm, last entry 8:30pm, zoo closes 3pm and reopens for event, plan-ahead daily pricing (no fixed prices shown), under 2 free, EBT/WIC $10 up to 4 tickets, timed non-refundable tickets, Santa on select dates, model train, Yukon Creek candy area, may sell out. Street address and coordinates from general knowledge (not on page)."
+  },
+  {
+   "id": "boston-childrens-museum-pigeon-exhibit",
+   "city": "boston",
+   "title": "The Pigeon Comes to Boston! A Mo Willems Exhibit",
+   "organizer": "Boston Children's Museum",
+   "type": "Museum",
+   "venue": "Boston Children's Museum",
+   "address": "308 Congress Street, Boston, MA 02210",
+   "neighborhood": "Fort Point",
+   "borough": "Boston",
+   "lat": 42.3518,
+   "lng": -71.0498,
+   "ageMinMonths": 12,
+   "ageMaxMonths": 120,
+   "ageLabel": "Toddlers to early grade school. Babies under 1 free",
+   "sessions": [
+    {
+     "start": "2026-12-06T09:00:00-05:00",
+     "end": "2027-01-03T16:00:00-05:00"
+    }
+   ],
+   "schedule": "Through Jan 3. Wed to Mon 9am to 4pm, closed Tuesdays",
+   "recurring": true,
+   "anytime": false,
+   "priceMin": 0,
+   "priceMax": 24,
+   "priceLabel": "Included with admission. $24 for adults and kids 1 and up, under 1 free",
+   "registration": {
+    "required": true,
+    "method": "Tickets",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "open",
+    "note": "Buy museum tickets online ahead of time, especially on weekends and school vacation week. The exhibit is included with admission."
+   },
+   "url": "https://bostonchildrensmuseum.org/pigeon/",
+   "description": "A hands-on gallery built around Mo Willems' books. Kids can drive a wearable bus, chat on Elephant and Piggie's phone booth, spin a washing machine to find Knuffle Bunny and stack giant blocks.",
+   "tags": [
+    "museum",
+    "indoor",
+    "toddlers",
+    "preschool",
+    "books"
+   ],
+   "tips": [
+    "Go at 9am on a weekday for the calmest visit.",
+    "Elephant and Piggie costumed meet-and-greets happen on select December days.",
+    "The museum is closed on Tuesdays."
+   ],
+   "verified": "2026-12-06",
+   "sourceNote": "bostonchildrensmuseum.org/pigeon page (read 2026-12-06): exhibit open through Jan 3, 2027; activities listed (phone booth, wearable bus, laundromat, Naked Mole Rat runway, monster blocks, hot dog launcher, art techniques); admission adults $24, children 1-15 $24, under 12 months free, members free; advance tickets highly recommended; hours Wed-Mon 9am-4pm, closed Tue, opens 10am first Saturday of month. Museum 0-3 calendar shows Elephant & Piggie meet-and-greets Dec 12, 20, 28, 30. No age range stated; 12-120 months is an estimate. Session start set to today. Coordinates from general knowledge.",
+   "addedBy": "claude"
+  },
+  {
+   "id": "boston-childrens-museum-happy-noon-year-2026",
+   "city": "boston",
+   "title": "Happy NOON Year!",
+   "organizer": "Boston Children's Museum",
+   "type": "Holiday",
+   "venue": "Boston Children's Museum",
+   "address": "308 Congress Street, Boston, MA 02210",
+   "neighborhood": "Fort Point",
+   "borough": "Boston",
+   "lat": 42.3518,
+   "lng": -71.0498,
+   "ageMinMonths": 0,
+   "ageMaxMonths": 96,
+   "ageLabel": "All ages, made with little kids in mind. Babies under 1 free",
+   "sessions": [
+    {
+     "start": "2026-12-31T09:30:00-05:00",
+     "end": "2026-12-31T15:30:00-05:00"
+    }
+   ],
+   "schedule": "Thu Dec 31, 9:30am to 3:30pm",
+   "recurring": false,
+   "anytime": false,
+   "priceMin": 0,
+   "priceMax": 24,
+   "priceLabel": "Included with admission. $24 for adults and kids 1 and up, under 1 free",
+   "registration": {
+    "required": true,
+    "method": "Tickets",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "open",
+    "note": "Buy museum tickets online for Dec 31. School vacation week is busy, so book early."
+   },
+   "url": "https://bostonchildrensmuseum.org/event-type-2/0-to-3",
+   "description": "A New Year's party timed for toddler schedules, with a countdown at noon instead of midnight. When the weather is nice, a big ball drops outside the museum.",
+   "tags": [
+    "holiday",
+    "new-years",
+    "indoor",
+    "toddlers",
+    "winter-break"
+   ],
+   "verified": "2026-12-06",
+   "sourceNote": "bostonchildrensmuseum.org ages 0-3 event listing (read 2026-12-06) shows Happy NOON Year! special event Thu Dec 31, 9:30am-3:30pm. The event detail page found is from an older year (Dec 31, 2022) and describes a noon ball drop outside in good weather, so that detail is assumed to carry over. No separate price listed; general admission applies.",
+   "addedBy": "claude"
+  },
+  {
+   "id": "boston-childrens-museum-steam-sprouts-ice",
+   "city": "boston",
+   "title": "STEAM Sprouts: Exploring Ice",
+   "organizer": "Boston Children's Museum",
+   "type": "Museum",
+   "venue": "Boston Children's Museum",
+   "address": "308 Congress Street, Boston, MA 02210",
+   "neighborhood": "Fort Point",
+   "borough": "Boston",
+   "lat": 42.3518,
+   "lng": -71.0498,
+   "ageMinMonths": 0,
+   "ageMaxMonths": 36,
+   "ageLabel": "Babies and toddlers up to 3",
+   "sessions": [
+    {
+     "start": "2026-12-09T10:30:00-05:00",
+     "end": "2026-12-09T12:30:00-05:00"
+    },
+    {
+     "start": "2026-12-16T10:30:00-05:00",
+     "end": "2026-12-16T12:30:00-05:00"
+    },
+    {
+     "start": "2026-12-23T10:30:00-05:00",
+     "end": "2026-12-23T12:30:00-05:00"
+    }
+   ],
+   "schedule": "Wednesdays Dec 9, 16 and 23, 10:30am to 12:30pm",
+   "recurring": true,
+   "anytime": false,
+   "priceMin": 0,
+   "priceMax": 24,
+   "priceLabel": "Included with admission. $24 for adults and kids 1 and up, under 1 free",
+   "registration": {
+    "required": true,
+    "method": "Tickets",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "open",
+    "note": "Buy museum tickets online. The activity is a drop-in on the second-floor bridge."
+   },
+   "url": "https://bostonchildrensmuseum.org/event-type-2/0-to-3",
+   "description": "A drop-in sensory table where the youngest visitors touch, slide and watch ice melt. Come and go as you like during the two hours.",
+   "tags": [
+    "museum",
+    "indoor",
+    "babies",
+    "toddlers",
+    "sensory"
+   ],
+   "verified": "2026-12-06",
+   "sourceNote": "bostonchildrensmuseum.org ages 0-3 event listing (read 2026-12-06): STEAM Sprouts: Exploring Ice, Wed Dec 9, 16, 23, 2026, 10:30am-12:30pm, 2nd floor bridge. No separate fee listed; general admission applies. Activity description is a summary of the title; no detail page read.",
+   "addedBy": "claude"
+  },
+  {
+   "id": "boston-nebg-night-lights-2026",
+   "city": "boston",
+   "title": "Night Lights: Fantastical Forest",
+   "organizer": "New England Botanic Garden at Tower Hill",
+   "type": "Sights",
+   "venue": "New England Botanic Garden at Tower Hill",
+   "address": "11 French Drive, Boylston, MA 01505",
+   "neighborhood": "Boylston",
+   "borough": "Boylston",
+   "lat": 42.3726,
+   "lng": -71.733,
+   "ageMinMonths": 0,
+   "ageMaxMonths": 216,
+   "ageLabel": "All ages. 3 and under free with a ticket",
+   "sessions": [
+    {
+     "start": "2026-11-21T16:00:00-05:00",
+     "end": "2027-01-03T22:00:00-05:00"
+    }
+   ],
+   "schedule": "Nightly through Jan 3, 4pm to 10pm",
+   "recurring": true,
+   "anytime": false,
+   "priceMin": 0,
+   "priceMax": 29,
+   "priceLabel": "Adults $26 to $29, kids 4 to 12 $16 to $19, 3 and under free. Members 25% off",
+   "registration": {
+    "required": true,
+    "method": "Tickets",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "open",
+    "note": "Reserve tickets online or by phone before you go. Kids 3 and under are free but still need a ticket. Peak nights cost more."
+   },
+   "url": "https://nebg.org/?p=49837",
+   "description": "About half a million lights along winding garden paths, with whimsical forest scenes to find along the way. It is a long walk in the cold, so it works best for kids in a carrier or a sturdy stroller.",
+   "tags": [
+    "holiday",
+    "lights",
+    "outdoor",
+    "evening"
+   ],
+   "tips": [
+    "Go right at 4pm to see the lights come on and keep bedtime close to normal.",
+    "Weeknights before mid-December are usually standard price.",
+    "It is about an hour's drive west of Boston.",
+    "Dress in warm layers and bring a carrier for the darker paths."
+   ],
+   "verified": "2026-12-06",
+   "sourceNote": "nebg.org Night Lights page (read 2026-12-06): Nov 21, 2026-Jan 3, 2027, daily 4-10pm; adults $26 standard/$29 peak, seniors $23/$26, children 4-12 $16/$19, 3 and under free but ticket required; members 25% off; reserve online or 508-869-6745; sensory-friendly hours Dec 3 and 8 (past). Peak-night calendar is an image, so peak dates not listed. Timed entry not stated. Coordinates approximate.",
+   "addedBy": "claude"
+  },
+  {
+   "id": "boston-drumlin-farm-to-table-toddlers-dec17",
+   "city": "boston",
+   "title": "Farm-to-Table for Toddlers",
+   "organizer": "Mass Audubon Drumlin Farm",
+   "type": "Class",
+   "venue": "Drumlin Farm Wildlife Sanctuary",
+   "address": "208 South Great Road, Lincoln, MA 01773",
+   "neighborhood": "Lincoln",
+   "borough": "Lincoln",
+   "lat": 42.4103,
+   "lng": -71.3294,
+   "ageMinMonths": 12,
+   "ageMaxMonths": 36,
+   "ageLabel": "Ages 1 to 3 with a grown-up",
+   "sessions": [
+    {
+     "start": "2026-12-17T10:00:00-05:00",
+     "end": "2026-12-17T11:30:00-05:00"
+    }
+   ],
+   "schedule": "Thu Dec 17, 10am to 11:30am",
+   "recurring": false,
+   "anytime": false,
+   "priceMin": 17,
+   "priceMax": 20,
+   "priceLabel": "$20 per person, $17 for members. Adults and kids both pay",
+   "registration": {
+    "required": true,
+    "method": "Enrollment",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "open",
+    "note": "Register online with Mass Audubon. Each child and each grown-up needs a spot."
+   },
+   "url": "https://www.massaudubon.org/programs/drumlin-farm/103917-farm-to-table-for-toddlers",
+   "description": "Toddlers and their grown-ups make a simple snack with farm ingredients, visit a farm animal while it bakes, then share a story and eat what they made. The pace is relaxed and sensory friendly.",
+   "tags": [
+    "class",
+    "farm",
+    "toddlers",
+    "cooking",
+    "animals"
+   ],
+   "verified": "2026-12-06",
+   "sourceNote": "massaudubon.org program 103917 page (read 2026-12-06): Thu Dec 17, 2026, 10-11:30am, families with children 1-3, adult and child members $17, nonmembers $20, Drumlin Farm Wildlife Sanctuary, Lincoln. Registration status widget showed 'Checking registration status' so open/full could not be seen; status set to open. Street address is Mass Audubon's listed address in Lincoln (same site as Drumlin Farm). Coordinates approximate.",
+   "addedBy": "claude"
+  },
+  {
+   "id": "boston-blue-hills-nature-time-stories-hibernating",
+   "city": "boston",
+   "title": "Nature Time Stories: Hibernating",
+   "organizer": "Mass Audubon Blue Hills Trailside Museum",
+   "type": "Story time",
+   "venue": "Blue Hills Trailside Museum",
+   "address": "1904 Canton Avenue, Milton, MA 02186",
+   "neighborhood": "Milton",
+   "borough": "Milton",
+   "lat": 42.2181,
+   "lng": -71.1167,
+   "ageMinMonths": 24,
+   "ageMaxMonths": 60,
+   "ageLabel": "Ages 2 to 5 with a grown-up",
+   "sessions": [
+    {
+     "start": "2026-12-12T11:00:00-05:00",
+     "end": "2026-12-12T11:45:00-05:00"
+    }
+   ],
+   "schedule": "Sat Dec 12, 11am to 11:45am",
+   "recurring": false,
+   "anytime": false,
+   "priceMin": 10,
+   "priceMax": 15,
+   "priceLabel": "Kids $15, $10 for members. Grown-ups free",
+   "registration": {
+    "required": true,
+    "method": "Enrollment",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "open",
+    "note": "Register your child online with Mass Audubon. A grown-up must stay for the whole program. Meet in the museum lobby."
+   },
+   "url": "https://www.massaudubon.org/programs/blue-hills/104064-nature-time-stories-hibernating",
+   "description": "A picture book about animals that sleep through the winter, followed by a craft, a game or a short time outdoors.",
+   "tags": [
+    "nature",
+    "stories",
+    "preschool",
+    "toddlers",
+    "weekend"
+   ],
+   "verified": "2026-12-06",
+   "sourceNote": "massaudubon.org program 104064 page (read 2026-12-06, stored copy dated Nov 30): Sat Dec 12, 2026, 11-11:45am, ages 2-5 with adult for whole program, child members $10, nonmembers $15, adults free, Blue Hills Trailside Museum, Milton, meet in lobby. Registration status not visible ('Checking registration status'); set to open. Street address and coordinates from general knowledge.",
+   "addedBy": "claude"
+  },
+  {
+   "id": "boston-puppet-showplace-grand-reopening-variety-show",
+   "city": "boston",
+   "title": "Grand Reopening Variety Show",
+   "organizer": "Puppet Showplace Theater",
+   "type": "Theater",
+   "venue": "Puppet Showplace Theater",
+   "address": "32 Station Street, Brookline, MA 02445",
+   "neighborhood": "Brookline Village",
+   "borough": "Brookline",
+   "lat": 42.3319,
+   "lng": -71.1163,
+   "ageMinMonths": 12,
+   "ageMaxMonths": 216,
+   "ageLabel": "All ages",
+   "sessions": [
+    {
+     "start": "2027-01-30T10:30:00-05:00",
+     "end": null
+    },
+    {
+     "start": "2027-01-30T13:00:00-05:00",
+     "end": null
+    },
+    {
+     "start": "2027-01-31T10:30:00-05:00",
+     "end": null
+    },
+    {
+     "start": "2027-01-31T13:00:00-05:00",
+     "end": null
+    }
+   ],
+   "schedule": "Sat Jan 30 and Sun Jan 31, 10:30am and 1pm",
+   "recurring": false,
+   "anytime": false,
+   "priceMin": null,
+   "priceMax": null,
+   "priceLabel": "Ticket prices are on the theater's site. The Sat 10:30am show is pay-what-you-can",
+   "registration": {
+    "required": true,
+    "method": "Tickets",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "open",
+    "note": "Buy tickets on the theater's calendar page. Every adult and every child over 12 months needs a ticket."
+   },
+   "url": "https://www.puppetshowplace.org/mainstage-shows",
+   "description": "A puppet variety show to celebrate the theater's reopening. A good pick for a child's first puppet show.",
+   "tags": [
+    "puppets",
+    "theater",
+    "indoor",
+    "toddlers",
+    "preschool"
+   ],
+   "verified": "2026-12-06",
+   "sourceNote": "puppetshowplace.org Mainstage Shows list (read 2026-12-06): Grand Reopening Variety Show!, Jan 30 (Sat) 10:30am pay-what-you-can and 1pm; Jan 31 (Sun) 10:30am and 1pm; all ages; tickets required for everyone over 12 months. Performers, run time and prices not listed. Ticket on-sale not confirmed; status set to open to match the theater's other listings.",
+   "addedBy": "claude"
   }
  ]
 }
