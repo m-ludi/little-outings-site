@@ -1,7 +1,7 @@
 {
  "version": 1,
  "city": "sf-bay",
- "updatedAt": "2026-12-07T02:04:07+00:00",
+ "updatedAt": "2026-12-14T02:03:37+00:00",
  "events": [
   {
    "id": "sf-bay-oakland-zoo-glowfari-2026",
@@ -20,55 +20,11 @@
    "ageLabel": "All ages",
    "sessions": [
     {
-     "start": "2026-11-30T16:30:00-08:00",
-     "end": "2026-11-30T21:00:00-08:00"
-    },
-    {
-     "start": "2026-12-01T16:30:00-08:00",
-     "end": "2026-12-01T21:00:00-08:00"
-    },
-    {
-     "start": "2026-12-02T16:30:00-08:00",
-     "end": "2026-12-02T21:00:00-08:00"
-    },
-    {
-     "start": "2026-12-03T16:30:00-08:00",
-     "end": "2026-12-03T21:00:00-08:00"
-    },
-    {
-     "start": "2026-12-04T16:30:00-08:00",
-     "end": "2026-12-04T21:00:00-08:00"
-    },
-    {
-     "start": "2026-12-05T16:30:00-08:00",
-     "end": "2026-12-05T21:00:00-08:00"
-    },
-    {
-     "start": "2026-12-06T16:30:00-08:00",
-     "end": "2026-12-06T21:00:00-08:00"
-    },
-    {
-     "start": "2026-12-07T16:30:00-08:00",
-     "end": "2026-12-07T21:00:00-08:00"
-    },
-    {
-     "start": "2026-12-08T16:30:00-08:00",
-     "end": "2026-12-08T21:00:00-08:00"
-    },
-    {
-     "start": "2026-12-09T16:30:00-08:00",
-     "end": "2026-12-09T21:00:00-08:00"
-    },
-    {
-     "start": "2026-12-10T16:30:00-08:00",
-     "end": "2026-12-10T21:00:00-08:00"
-    },
-    {
-     "start": "2026-12-11T16:30:00-08:00",
-     "end": "2026-12-11T21:00:00-08:00"
+     "start": "2026-12-13T16:30:00-08:00",
+     "end": "2027-01-31T21:00:00-08:00"
     }
    ],
-   "schedule": "Most nights Nov 6 to Jan 31, entry 4:30 to 6:30pm",
+   "schedule": "Nightly through Jan 31, entry 4:30 to 6:30pm (closed Dec 24 and 25). Monday and Tuesday nights added in January",
    "recurring": false,
    "priceMin": null,
    "priceMax": null,
@@ -89,8 +45,8 @@
     "evening",
     "all-ages"
    ],
-   "verified": "2026-12-06",
-   "sourceNote": "Run Nov 6 to Jan 31, closed Nov 9, 10, 16, 17, 26, Dec 24, 25 and Jan 4, 5, 11, 12, 18, 19, 25, 26, entry 4:30-6:30pm, exit by 9pm, Rides Area 5-9pm, timed tickets for all guests, 10% member discount, non-refundable, photosensitivity note, and 'Tickets go on each day exactly 28 days before each visit date at 9:00AM' from oaklandzoo.org/glowfari. The page's own example (Nov 28 tickets on sale Nov 1) is off by a day from that rule. Season year inferred from the closure calendar (Nov 26 = Thanksgiving 2026, Jan 4 2027 = Monday). Prices not on the page. General zoo admission is free under 2 per the Hours and Pricing page, but this is not stated for Glowfari. Sessions are the first 12 open nights. Rechecked 2026-11-16 on oaklandzoo.org/glowfari: Nov 6-Jan 31, closed Nov 9,10,16,17,26, Dec 24,25, Jan 4,5,11,12,18,19,25,26; entry 4:30-6:30pm, exit by 9pm; tickets on sale 28 days ahead at 9am. Prices still not on the page. Sessions moved forward to the next 12 open nights. Rechecked 2026-11-23: oaklandzoo.org/glowfari unchanged: Nov 6-Jan 31, same closed nights, first ticket 4:30pm, last 6:30pm, tickets on sale 28 days ahead at 9am. The page now also says last entry 7pm while the FAQ says entrances close 7:30pm. Prices still not listed. Sessions moved to the next 12 open nights. Nov 30, 2026: oaklandzoo.org Glowfari 2026-27 page: Nov 6-Jan 31, closed Nov 9, 10, 16, 17, 26, Dec 24, 25, Jan 4, 5, 11, 12, 18, 19, 25, 26; entry 4:30-6:30pm, exit by 9pm; tickets on sale 9am 28 days ahead. Prices still not listed; no sold-out notice. Sessions moved to the next 12 open nights. Dec 6, 2026: oaklandzoo.org Glowfari 2026-27 page: Nov 6-Jan 31; closed Dec 24, 25 and Jan 4, 5, 11, 12, 18, 19, 25, 26 (plus Nov closures); ticket times 4:30-6:30pm; members 10% off; tickets on sale 9am 28 days ahead. Prices still not on page.",
+   "verified": "2026-12-13",
+   "sourceNote": "Run Nov 6 to Jan 31, closed Nov 9, 10, 16, 17, 26, Dec 24, 25 and Jan 4, 5, 11, 12, 18, 19, 25, 26, entry 4:30-6:30pm, exit by 9pm, Rides Area 5-9pm, timed tickets for all guests, 10% member discount, non-refundable, photosensitivity note, and 'Tickets go on each day exactly 28 days before each visit date at 9:00AM' from oaklandzoo.org/glowfari. The page's own example (Nov 28 tickets on sale Nov 1) is off by a day from that rule. Season year inferred from the closure calendar (Nov 26 = Thanksgiving 2026, Jan 4 2027 = Monday). Prices not on the page. General zoo admission is free under 2 per the Hours and Pricing page, but this is not stated for Glowfari. Sessions are the first 12 open nights. Rechecked 2026-11-16 on oaklandzoo.org/glowfari: Nov 6-Jan 31, closed Nov 9,10,16,17,26, Dec 24,25, Jan 4,5,11,12,18,19,25,26; entry 4:30-6:30pm, exit by 9pm; tickets on sale 28 days ahead at 9am. Prices still not on the page. Sessions moved forward to the next 12 open nights. Rechecked 2026-11-23: oaklandzoo.org/glowfari unchanged: Nov 6-Jan 31, same closed nights, first ticket 4:30pm, last 6:30pm, tickets on sale 28 days ahead at 9am. The page now also says last entry 7pm while the FAQ says entrances close 7:30pm. Prices still not listed. Sessions moved to the next 12 open nights. Nov 30, 2026: oaklandzoo.org Glowfari 2026-27 page: Nov 6-Jan 31, closed Nov 9, 10, 16, 17, 26, Dec 24, 25, Jan 4, 5, 11, 12, 18, 19, 25, 26; entry 4:30-6:30pm, exit by 9pm; tickets on sale 9am 28 days ahead. Prices still not listed; no sold-out notice. Sessions moved to the next 12 open nights. Dec 6, 2026: oaklandzoo.org Glowfari 2026-27 page: Nov 6-Jan 31; closed Dec 24, 25 and Jan 4, 5, 11, 12, 18, 19, 25, 26 (plus Nov closures); ticket times 4:30-6:30pm; members 10% off; tickets on sale 9am 28 days ahead. Prices still not on page. Dec 13, 2026: oaklandzoo.org/glowfari: runs through Jan 31, 2027; 'adding Monday and Tuesday nights in January'; first ticket 4:30pm, last 6:30pm, last entry 7pm, exit by 9pm; tickets on sale 9am 28 days ahead; Santa nightly Nov 20-Dec 23. Updated Ticket Sales Schedule PDF (Dec 2026) lists every night Dec 13-Jan 31 except Dec 24-25 (closed) and Jan 18 (missing, not marked closed - unclear). Prices still not listed. Restored as one spanning session.",
    "addedBy": "claude"
   },
   {
@@ -110,55 +66,11 @@
    "ageLabel": "All ages. Child tickets cover ages 2 to 11",
    "sessions": [
     {
-     "start": "2026-12-02T17:30:00-08:00",
-     "end": "2026-12-02T21:00:00-08:00"
-    },
-    {
-     "start": "2026-12-03T17:30:00-08:00",
-     "end": "2026-12-03T21:00:00-08:00"
-    },
-    {
-     "start": "2026-12-04T17:30:00-08:00",
-     "end": "2026-12-04T22:00:00-08:00"
-    },
-    {
-     "start": "2026-12-05T17:30:00-08:00",
-     "end": "2026-12-05T22:00:00-08:00"
-    },
-    {
-     "start": "2026-12-06T17:30:00-08:00",
-     "end": "2026-12-06T21:00:00-08:00"
-    },
-    {
-     "start": "2026-12-09T17:30:00-08:00",
-     "end": "2026-12-09T21:00:00-08:00"
-    },
-    {
-     "start": "2026-12-10T17:30:00-08:00",
-     "end": "2026-12-10T21:00:00-08:00"
-    },
-    {
-     "start": "2026-12-11T17:30:00-08:00",
-     "end": "2026-12-11T22:00:00-08:00"
-    },
-    {
-     "start": "2026-12-12T17:30:00-08:00",
-     "end": "2026-12-12T22:00:00-08:00"
-    },
-    {
      "start": "2026-12-13T17:30:00-08:00",
-     "end": "2026-12-13T21:00:00-08:00"
-    },
-    {
-     "start": "2026-12-16T17:30:00-08:00",
-     "end": "2026-12-16T21:00:00-08:00"
-    },
-    {
-     "start": "2026-12-17T17:30:00-08:00",
-     "end": "2026-12-17T21:00:00-08:00"
+     "end": "2027-01-03T21:00:00-08:00"
     }
    ],
-   "schedule": "Wed to Sun from Nov 6, nightly Dec 16 to Jan 3, 5:30 to 9pm (to 10pm Fri and Sat)",
+   "schedule": "Nightly through Jan 3 except Tue Dec 15, 5:30 to 9pm (to 10pm Fri and Sat)",
    "recurring": false,
    "priceMin": 21,
    "priceMax": 30,
@@ -172,15 +84,15 @@
     "note": "Buy tickets online, in the zoo app or in person. ZooLights needs its own ticket, separate from daytime zoo entry. If a night is canceled for weather, tickets can be used on another ZooLights night."
    },
    "url": "https://www.sfzoo.org/sf-zoo-announces-spectacular-all-new-zoolights-winter-holiday-program/",
-   "description": "An all-new winter light program fills the zoo after dark. It runs every night from Dec 16 through Jan 3.",
+   "description": "An all-new winter light program fills the zoo after dark, with glowing animals and light-up play areas. Santa and carolers visit Dec 18 and 19, 6 to 8pm.",
    "tags": [
     "holiday",
     "outdoor",
     "evening",
     "all-ages"
    ],
-   "verified": "2026-12-06",
-   "sourceNote": "Nov 6 to Jan 3, 2027, closed Mondays and Tuesdays until Dec 16 then daily, 5:30-9pm, adults (12+) $30, children 2-11 $21, members $3 off, separate ticket from daytime admission, sold online, in person and in the app, all from the SF Zoo announcement dated Oct 2, 2026. Under-2 policy not stated. Thanksgiving and Christmas closures not stated. Sessions are the first 12 open nights. Rechecked 2026-11-16 on sfzoo.org/zoolights: Nov 6-Jan 3, Wed-Sun (Mon/Tue closed through Dec 15), 5:30-9pm Wed/Thu/Sun and 5:30-10pm Fri/Sat, $30/$21, members $3 off; Nov 15 canceled for weather with tickets valid other nights. Thanksgiving not listed as closed. Sessions moved forward. Nov 30, 2026: sfzoo.org/zoolights: Nov 6-Jan 3, Wed-Sun (Mon/Tue private rentals Nov 9-Dec 15), 5:30-9pm Wed/Thu/Sun, to 10pm Fri/Sat; $30/$21, members $3 off. Closed Thanksgiving Day and Sun Nov 29 for weather. Under-2 policy still not stated. Sessions moved to the next 12 open nights. Dec 6, 2026: sfzoo.org ZooLights page: Nov 6-Jan 3, Wed-Sun, 5:30-9pm (10pm Fri/Sat), Mon/Tue private rentals Nov 9-Dec 15; adult $30, child 2-11 $21, members $3 off. Unchanged.",
+   "verified": "2026-12-13",
+   "sourceNote": "Nov 6 to Jan 3, 2027, closed Mondays and Tuesdays until Dec 16 then daily, 5:30-9pm, adults (12+) $30, children 2-11 $21, members $3 off, separate ticket from daytime admission, sold online, in person and in the app, all from the SF Zoo announcement dated Oct 2, 2026. Under-2 policy not stated. Thanksgiving and Christmas closures not stated. Sessions are the first 12 open nights. Rechecked 2026-11-16 on sfzoo.org/zoolights: Nov 6-Jan 3, Wed-Sun (Mon/Tue closed through Dec 15), 5:30-9pm Wed/Thu/Sun and 5:30-10pm Fri/Sat, $30/$21, members $3 off; Nov 15 canceled for weather with tickets valid other nights. Thanksgiving not listed as closed. Sessions moved forward. Nov 30, 2026: sfzoo.org/zoolights: Nov 6-Jan 3, Wed-Sun (Mon/Tue private rentals Nov 9-Dec 15), 5:30-9pm Wed/Thu/Sun, to 10pm Fri/Sat; $30/$21, members $3 off. Closed Thanksgiving Day and Sun Nov 29 for weather. Under-2 policy still not stated. Sessions moved to the next 12 open nights. Dec 6, 2026: sfzoo.org ZooLights page: Nov 6-Jan 3, Wed-Sun, 5:30-9pm (10pm Fri/Sat), Mon/Tue private rentals Nov 9-Dec 15; adult $30, child 2-11 $21, members $3 off. Unchanged. Dec 13, 2026: sfzoo.org home page: ZooLights Nov 6-Jan 3; zoo open Mon Dec 14 for ZooLights, closed Tue Dec 15 for a private event; Santa and carolers Dec 18-19, 6-8pm. Funcheap listing: nightly 5:30-9pm, daily from Dec 16, $30 / $21 kids 2-11, members $3 off. ZooLights page itself not fetchable. Switched to one spanning session.",
    "addedBy": "claude"
   },
   {
@@ -312,8 +224,8 @@
     "toddlers",
     "preschool"
    ],
-   "verified": "2026-12-06",
-   "sourceNote": "Weekends Dec 12-13, 19-20, 26-27, 2026, 12-7pm, $23 adult / $21 child, members $11.50 / $10.50, Fairyland for All $5 per person, member free day Sat Dec 19, activities, and 'Tickets go on sale November 1, 2026' (no time given) from the Fairyland Winter Events page. opensAt uses -07:00 because midnight Nov 1 falls before the 2am switch to standard time. No age range stated. Rechecked 2026-11-16 on fairyland.org/winter-fun: Dec 12-13, 19-20, 26-27, noon-7pm, $23/$21, members half, FFA $5, on sale Nov 1, members free Dec 19. Rechecked 2026-11-23: fairyland.org event-calendar page for Dec 20 confirms Dec 12-13, 19-20, 26-27, noon-7pm, $23/$21, members $11.50/$10.50, FL4A $5, puppet shows 2, 4 and 6pm, Black Santa daily. No sold-out notice. Dec 6, 2026: fairyland.org winter-fun and event calendar: weekends Dec 12-13, 19-20, 26-27, noon-7pm; adults $23, kids $21, members half, FL4A $5; member free day Sat Dec 19. No sold-out notice.",
+   "verified": "2026-12-13",
+   "sourceNote": "Weekends Dec 12-13, 19-20, 26-27, 2026, 12-7pm, $23 adult / $21 child, members $11.50 / $10.50, Fairyland for All $5 per person, member free day Sat Dec 19, activities, and 'Tickets go on sale November 1, 2026' (no time given) from the Fairyland Winter Events page. opensAt uses -07:00 because midnight Nov 1 falls before the 2am switch to standard time. No age range stated. Rechecked 2026-11-16 on fairyland.org/winter-fun: Dec 12-13, 19-20, 26-27, noon-7pm, $23/$21, members half, FFA $5, on sale Nov 1, members free Dec 19. Rechecked 2026-11-23: fairyland.org event-calendar page for Dec 20 confirms Dec 12-13, 19-20, 26-27, noon-7pm, $23/$21, members $11.50/$10.50, FL4A $5, puppet shows 2, 4 and 6pm, Black Santa daily. No sold-out notice. Dec 6, 2026: fairyland.org winter-fun and event calendar: weekends Dec 12-13, 19-20, 26-27, noon-7pm; adults $23, kids $21, members half, FL4A $5; member free day Sat Dec 19. No sold-out notice. Dec 13, 2026: fairyland.org Fairy Winterland event page: Dec 12-13, 19-20, 26-27, noon-7pm; adults $23, kids $21, seniors $20, FL4A $5, members $11.50/$10.50. No sold-out notice.",
    "addedBy": "claude"
   },
   {
@@ -646,7 +558,7 @@
   {
    "recurring": true,
    "addedBy": "claude",
-   "verified": "2026-12-06",
+   "verified": "2026-12-13",
    "id": "sf-bay-alameda-winter-tots-2027",
    "city": "sf-bay",
    "title": "Winter Tots Preschool Program",
@@ -692,8 +604,8 @@
     "method": "Enrollment",
     "opensAt": "2026-12-07T09:00:00-08:00",
     "closesAt": null,
-    "status": "upcoming",
-    "note": "Sign-up opens Monday, Dec 7 in the City of Alameda online recreation catalog. The start time is not posted, so check that morning. Fall students get first pick. Full payment is due online; email the department for a payment plan. No refunds for missed days.",
+    "status": "open",
+    "note": "Sign up now in the City of Alameda online recreation catalog. Pick a park and a Mon/Wed/Fri or Tue/Thu class. Full payment is due online; email the department for a payment plan. No refunds for missed days.",
     "timeKnown": false
    },
    "url": "https://www.alamedaca.gov/Departments/Recreation-Parks/Winter-Tots-Ages-3-to-Pre-K",
@@ -703,7 +615,7 @@
     "class",
     "outdoor"
    ],
-   "sourceNote": "Winter 2027: Jan 4-Apr 9 (no class Jan 18, Feb 15-19), 9am-12pm, MWF or TTh at Godfrey (281 Beach Rd), McKinley (2165 Buena Vista Ave) or Woodstock (355 Cypress St) parks, ages 3-5, $1,112/$741 full pay, registration opens Dec 7, 2026 with fall priority, via Active Communities, from alamedaca.gov Winter Tots page. Opening time not posted. Activity description (circle time, crafts) is generic; McKinley lat/lng approximate. Rechecked 2026-11-23: alamedaca.gov Winter Tots page unchanged: registration opens Dec 7, 2026, no time posted, Fall 2026 students get priority; Jan 4-Apr 9, 2027, no class Jan 18 and Feb 15-19; fees unchanged. Status kept upcoming, timeKnown false. Nov 30, 2026: alamedaca.gov Winter Tots page unchanged: registration opens Dec 7, 2026, no time posted; Fall 2026 students get priority; Jan 4-Apr 9, no class Jan 18, Feb 15-19; fees $1,112 MWF / $741 TTh. Status kept upcoming, timeKnown false. Dec 6, 2026: alamedaca.gov Winter Tots page still says registration opens Dec 7, 2026, no time posted; Fall 2026 priority; Jan 4-Apr 9, no class Jan 18, Feb 15-19; $1,112 MWF / $741 TTh (2- and 3-payment plans listed). Per brief, opensAt set to 09:00 local with timeKnown false. Status kept upcoming."
+   "sourceNote": "Winter 2027: Jan 4-Apr 9 (no class Jan 18, Feb 15-19), 9am-12pm, MWF or TTh at Godfrey (281 Beach Rd), McKinley (2165 Buena Vista Ave) or Woodstock (355 Cypress St) parks, ages 3-5, $1,112/$741 full pay, registration opens Dec 7, 2026 with fall priority, via Active Communities, from alamedaca.gov Winter Tots page. Opening time not posted. Activity description (circle time, crafts) is generic; McKinley lat/lng approximate. Rechecked 2026-11-23: alamedaca.gov Winter Tots page unchanged: registration opens Dec 7, 2026, no time posted, Fall 2026 students get priority; Jan 4-Apr 9, 2027, no class Jan 18 and Feb 15-19; fees unchanged. Status kept upcoming, timeKnown false. Nov 30, 2026: alamedaca.gov Winter Tots page unchanged: registration opens Dec 7, 2026, no time posted; Fall 2026 students get priority; Jan 4-Apr 9, no class Jan 18, Feb 15-19; fees $1,112 MWF / $741 TTh. Status kept upcoming, timeKnown false. Dec 6, 2026: alamedaca.gov Winter Tots page still says registration opens Dec 7, 2026, no time posted; Fall 2026 priority; Jan 4-Apr 9, no class Jan 18, Feb 15-19; $1,112 MWF / $741 TTh (2- and 3-payment plans listed). Per brief, opensAt set to 09:00 local with timeKnown false. Status kept upcoming. Dec 13, 2026: alamedaca.gov Winter Tots page: registration opened Dec 7, 2026 (no time posted), Fall 2026 priority; no full/waitlist notice. Jan 4-Apr 9, no class Jan 18, Feb 15-19; 9am-12pm; Godfrey (#34006/34007), McKinley (#34008/34009), Woodstock (#34010/34011); $1,112 MWF / $741 TTh, 2- and 3-payment plans. Status set to open; spots per class not checked in Active Communities."
   },
   {
    "id": "sf-bay-dickens-christmas-fair-2026",
@@ -768,8 +680,8 @@
     "all-ages",
     "under-5-free"
    ],
-   "verified": "2026-12-06",
-   "sourceNote": "2026 run (five weekends Nov 21-Dec 20 plus the Friday after Thanksgiving), 10am-6pm, twilight entry 3-6pm, prices (adult 13+ $50, youth 5-12 $30, under 5 free, adult twilight $35, child twilight $20), online-only non-refundable transferable tickets, $20 parking from dickensfair.com home and Tickets pages. \"Children's Tour of London\" and \"Family Fun\" named on the homepage without detail. Prices before fees. Sessions are the remaining fair days from Nov 27. Dec 6, 2026: dickensfair.com tickets page: weekends Nov 21-Dec 20 plus Nov 27, 10am-6pm; adult $50, youth 5-12 $30, under 5 free; twilight 3-6pm $35/$20; parking $20. No sold-out dates.",
+   "verified": "2026-12-13",
+   "sourceNote": "2026 run (five weekends Nov 21-Dec 20 plus the Friday after Thanksgiving), 10am-6pm, twilight entry 3-6pm, prices (adult 13+ $50, youth 5-12 $30, under 5 free, adult twilight $35, child twilight $20), online-only non-refundable transferable tickets, $20 parking from dickensfair.com home and Tickets pages. \"Children's Tour of London\" and \"Family Fun\" named on the homepage without detail. Prices before fees. Sessions are the remaining fair days from Nov 27. Dec 6, 2026: dickensfair.com tickets page: weekends Nov 21-Dec 20 plus Nov 27, 10am-6pm; adult $50, youth 5-12 $30, under 5 free; twilight 3-6pm $35/$20; parking $20. No sold-out dates. Dec 13, 2026: dickensfair.com tickets page: weekends 10am-6pm through Dec 20; adult $50, youth 5-12 $30, under 5 free; twilight (3-6pm) $35/$20; parking $20; online only, non-refundable. No sold-out notice.",
    "addedBy": "claude"
   },
   {
@@ -815,8 +727,8 @@
     "evening",
     "all-ages"
    ],
-   "verified": "2026-12-06",
-   "sourceNote": "Holidays at Filoli Nov 13 2026-Jan 10 2027; Holiday Daytime Nov 14-Jan 10, 10am-3:30pm; Holiday Lights 4-10pm, Nov 14-Dec 11 and Dec 13-Jan 10 (no Dec 12); Thistlewyck at the Family Farm included with daytime admission; member daytime admission, from filoli.org Thistlewyck and Holiday Lights pages. Prices, under-age free policy and timed-entry rules were not on those pages (tickets page not reachable), so prices are null. Lat/lng approximate. Dec 6, 2026: filoli.org holidays page: Nov 14-Jan 10, daytime 10am-3:30pm (from $40), Holiday Lights 4-10pm, last entry 8pm (from $45); Thistlewyck Village closes Jan 3; members free daytime with reservation. Unchanged.",
+   "verified": "2026-12-13",
+   "sourceNote": "Holidays at Filoli Nov 13 2026-Jan 10 2027; Holiday Daytime Nov 14-Jan 10, 10am-3:30pm; Holiday Lights 4-10pm, Nov 14-Dec 11 and Dec 13-Jan 10 (no Dec 12); Thistlewyck at the Family Farm included with daytime admission; member daytime admission, from filoli.org Thistlewyck and Holiday Lights pages. Prices, under-age free policy and timed-entry rules were not on those pages (tickets page not reachable), so prices are null. Lat/lng approximate. Dec 6, 2026: filoli.org holidays page: Nov 14-Jan 10, daytime 10am-3:30pm (from $40), Holiday Lights 4-10pm, last entry 8pm (from $45); Thistlewyck Village closes Jan 3; members free daytime with reservation. Unchanged. Dec 13, 2026: filoli.org Holiday Lights page: Holiday Lights 4-10pm through Jan 10; Holiday Daytime Nov 14-Jan 10, 10am-3:30pm. Prices not on the page. Unchanged.",
    "addedBy": "claude",
    "tips": [
     "Go in the daytime with toddlers to see Thistlewyck at the Family Farm, which is included with daytime entry.",
@@ -827,7 +739,7 @@
   {
    "recurring": true,
    "addedBy": "claude",
-   "verified": "2026-12-06",
+   "verified": "2026-12-13",
    "id": "sf-bay-fairyland-toddler-storytime",
    "city": "sf-bay",
    "title": "Toddler Storytime at Fairyland",
@@ -900,12 +812,12 @@
     "preschool",
     "outdoor"
    ],
-   "sourceNote": "Fridays 10:30am and 3pm, included in park admission, from fairyland.org/toddler-storytime. Nov 20 and 27 dates seen on the Fairyland park calendar; no December storytimes visible in the calendar through Dec 5. Ages approximate. Nov 30, 2026: fairyland.org Toddler Storytime page: Fridays 10:30am and 3pm, included in park admission, no age range. fairyland.org/visit: park open Fri-Sun 10am-4pm weather permitting; admission under 1 free, kids 1-17 $18, adults $20. Restored with Fridays Dec 4-Jan 22, skipping Dec 25 and Jan 1 as likely holiday closures (not confirmed). Specific winter dates are derived from the weekly schedule. Dec 6, 2026: fairyland.org calendar (Dec 6-12) lists Toddler Storytime Fri Dec 11 10:30am only; park closes 3pm that day for a 21+ event, so removed Dec 11 3pm session and past Dec 4 sessions."
+   "sourceNote": "Fridays 10:30am and 3pm, included in park admission, from fairyland.org/toddler-storytime. Nov 20 and 27 dates seen on the Fairyland park calendar; no December storytimes visible in the calendar through Dec 5. Ages approximate. Nov 30, 2026: fairyland.org Toddler Storytime page: Fridays 10:30am and 3pm, included in park admission, no age range. fairyland.org/visit: park open Fri-Sun 10am-4pm weather permitting; admission under 1 free, kids 1-17 $18, adults $20. Restored with Fridays Dec 4-Jan 22, skipping Dec 25 and Jan 1 as likely holiday closures (not confirmed). Specific winter dates are derived from the weekly schedule. Dec 6, 2026: fairyland.org calendar (Dec 6-12) lists Toddler Storytime Fri Dec 11 10:30am only; park closes 3pm that day for a 21+ event, so removed Dec 11 3pm session and past Dec 4 sessions. Dec 13, 2026: fairyland.org Toddler Storytime page: every Friday 10:30am and 3pm, included with admission; no winter break listed. Sessions unchanged."
   },
   {
    "recurring": false,
    "addedBy": "claude",
-   "verified": "2026-12-06",
+   "verified": "2026-12-13",
    "city": "sf-bay",
    "id": "sf-bay-badm-noon-years-eve-2026",
    "title": "Noon Year's Eve at the Discovery Museum",
@@ -947,12 +859,12 @@
     "toddlers",
     "preschool"
    ],
-   "sourceNote": "Nov 30, 2026: bayareadiscoverymuseum.org Noon Years Eve page: Thu Dec 31 2026, 9am-2pm, no Member Hour, $35 general, $10 members, Discovery Circle free, EBT/WIC $10 at event (limit 4), under 1 free, tickets required for members, limited capacity, non-refundable, free parking. Age range not stated; ageMaxMonths approximate. Dec 6, 2026: BADM Noon Years Eve page unchanged: Dec 31, 9am-2pm, $35 / members $10 / under 1 free, limited capacity, tickets still on sale."
+   "sourceNote": "Nov 30, 2026: bayareadiscoverymuseum.org Noon Years Eve page: Thu Dec 31 2026, 9am-2pm, no Member Hour, $35 general, $10 members, Discovery Circle free, EBT/WIC $10 at event (limit 4), under 1 free, tickets required for members, limited capacity, non-refundable, free parking. Age range not stated; ageMaxMonths approximate. Dec 6, 2026: BADM Noon Years Eve page unchanged: Dec 31, 9am-2pm, $35 / members $10 / under 1 free, limited capacity, tickets still on sale. Dec 13, 2026: bayareadiscoverymuseum.org Noon Year's Eve: Thu Dec 31, 9am-2pm, no member hour; $35 GA, members $10, Discovery Circle free, EBT/WIC $10 at the door (limit 4), under 1 free; capacity limited; all sales final. No sold-out notice."
   },
   {
    "recurring": true,
    "addedBy": "claude",
-   "verified": "2026-12-06",
+   "verified": "2026-12-13",
    "city": "sf-bay",
    "id": "sf-bay-badm-snow-days-2026",
    "title": "Snow Days at the Discovery Museum",
@@ -969,38 +881,6 @@
    "ageLabel": "Young kids with a grown-up",
    "sessions": [
     {
-     "start": "2026-12-05T11:00:00-08:00",
-     "end": "2026-12-05T12:00:00-08:00"
-    },
-    {
-     "start": "2026-12-05T14:00:00-08:00",
-     "end": "2026-12-05T15:00:00-08:00"
-    },
-    {
-     "start": "2026-12-06T11:00:00-08:00",
-     "end": "2026-12-06T12:00:00-08:00"
-    },
-    {
-     "start": "2026-12-06T14:00:00-08:00",
-     "end": "2026-12-06T15:00:00-08:00"
-    },
-    {
-     "start": "2026-12-12T11:00:00-08:00",
-     "end": "2026-12-12T12:00:00-08:00"
-    },
-    {
-     "start": "2026-12-12T14:00:00-08:00",
-     "end": "2026-12-12T15:00:00-08:00"
-    },
-    {
-     "start": "2026-12-13T11:00:00-08:00",
-     "end": "2026-12-13T12:00:00-08:00"
-    },
-    {
-     "start": "2026-12-13T14:00:00-08:00",
-     "end": "2026-12-13T15:00:00-08:00"
-    },
-    {
      "start": "2026-12-19T11:00:00-08:00",
      "end": "2026-12-19T12:00:00-08:00"
     },
@@ -1015,6 +895,38 @@
     {
      "start": "2026-12-20T14:00:00-08:00",
      "end": "2026-12-20T15:00:00-08:00"
+    },
+    {
+     "start": "2026-12-26T11:00:00-08:00",
+     "end": "2026-12-26T12:00:00-08:00"
+    },
+    {
+     "start": "2026-12-26T14:00:00-08:00",
+     "end": "2026-12-26T15:00:00-08:00"
+    },
+    {
+     "start": "2026-12-27T11:00:00-08:00",
+     "end": "2026-12-27T12:00:00-08:00"
+    },
+    {
+     "start": "2026-12-27T14:00:00-08:00",
+     "end": "2026-12-27T15:00:00-08:00"
+    },
+    {
+     "start": "2027-01-02T11:00:00-08:00",
+     "end": "2027-01-02T12:00:00-08:00"
+    },
+    {
+     "start": "2027-01-02T14:00:00-08:00",
+     "end": "2027-01-02T15:00:00-08:00"
+    },
+    {
+     "start": "2027-01-03T11:00:00-08:00",
+     "end": "2027-01-03T12:00:00-08:00"
+    },
+    {
+     "start": "2027-01-03T14:00:00-08:00",
+     "end": "2027-01-03T15:00:00-08:00"
     }
    ],
    "schedule": "Saturdays and Sundays, December to February, 11am to noon and 2 to 3pm",
@@ -1039,12 +951,12 @@
     "weekend",
     "holiday"
    ],
-   "sourceNote": "Nov 30, 2026: bayareadiscoverymuseum.org Winter page: Snow Days December-February, Sat and Sun 11am-12pm and 2-3pm; iceless skating, Tot Spot (42 inches and under), All Aboard; open Wed-Sun 10am-4pm. Admission price not listed on that page. Sessions are the first six December weekend days. Christmas-week weekend hours not checked. Dec 6, 2026: BADM winter events page: Snow Days Sat/Sun Dec-Feb, 11am-12pm and 2-3pm. Unchanged."
+   "sourceNote": "Nov 30, 2026: bayareadiscoverymuseum.org Winter page: Snow Days December-February, Sat and Sun 11am-12pm and 2-3pm; iceless skating, Tot Spot (42 inches and under), All Aboard; open Wed-Sun 10am-4pm. Admission price not listed on that page. Sessions are the first six December weekend days. Christmas-week weekend hours not checked. Dec 6, 2026: BADM winter events page: Snow Days Sat/Sun Dec-Feb, 11am-12pm and 2-3pm. Unchanged. Dec 13, 2026: bayareadiscoverymuseum.org Winter page: Snow Days Saturdays and Sundays, December to February, 11am-12pm and 2-3pm; no specific dates listed. Sessions moved to the next 12 weekend slots."
   },
   {
    "recurring": false,
    "addedBy": "claude",
-   "verified": "2026-11-30",
+   "verified": "2026-12-13",
    "city": "sf-bay",
    "id": "sf-bay-lightscape-2026",
    "title": "Lightscape at the Botanical Garden",
@@ -1092,11 +1004,11 @@
     "all-ages",
     "under-5-free"
    ],
-   "sourceNote": "Nov 30, 2026: gggp.org Lightscape 2026 page: season through Jan 3; 15-min entry windows (e.g. 5:00-5:15pm); adult $32, youth 5-17 $20, 4 and under free but ticket needed; strollers allowed on paved route; most nights sell out; same-day +$5. sf.gov holidays page gives Nov 20-Jan 3. Closed nights and nightly end time not on the 2026 page; 8:15pm end taken from the 2025 SF Rec & Park notice. Lat/lng approximate."
+   "sourceNote": "Nov 30, 2026: gggp.org Lightscape 2026 page: season through Jan 3; 15-min entry windows (e.g. 5:00-5:15pm); adult $32, youth 5-17 $20, 4 and under free but ticket needed; strollers allowed on paved route; most nights sell out; same-day +$5. sf.gov holidays page gives Nov 20-Jan 3. Closed nights and nightly end time not on the 2026 page; 8:15pm end taken from the 2025 SF Rec & Park notice. Lat/lng approximate. Dec 13, 2026: gggp.org Lightscape page: now through Jan 3; 15-min entry windows, last entry 8:30pm; adult $32, youth 5-17 $20, 4 and under free with ticket; most nights sell out; same-day $5 more."
   },
   {
    "addedBy": "claude",
-   "verified": "2026-12-06",
+   "verified": "2026-12-13",
    "city": "sf-bay",
    "recurring": false,
    "id": "sf-bay-hiller-noon-years-eve-2026",
@@ -1143,7 +1055,7 @@
     "preschool",
     "new-year"
    ],
-   "sourceNote": "Dec 6, 2026: hiller.org Noon Year's page: Thu Dec 31, 2026, 10am-1pm (public 1-5pm), three balloon drops at noon with countdown 11:45; adults $26, seniors/youth 4-17 $17, members $13/$8.50, 3 and under free with ticket; online only, on sale Dec 1, may sell out; free parking up to half-mile walk. ageMaxMonths approximate."
+   "sourceNote": "Dec 6, 2026: hiller.org Noon Year's page: Thu Dec 31, 2026, 10am-1pm (public 1-5pm), three balloon drops at noon with countdown 11:45; adults $26, seniors/youth 4-17 $17, members $13/$8.50, 3 and under free with ticket; online only, on sale Dec 1, may sell out; free parking up to half-mile walk. ageMaxMonths approximate. Dec 13, 2026: hiller.org Noon Years page: Thu Dec 31, 10am-1pm; adult $26, youth 4-17 $17, 3 and under free with ticket; members lower; online only, on sale since Dec 1; 'will sell out'. Not sold out yet."
   },
   {
    "addedBy": "claude",
@@ -1195,6 +1107,74 @@
     "all-ages"
    ],
    "sourceNote": "Dec 6, 2026: christmasinthepark.com: Nov 27, 2026-Jan 3, 2027, open every day incl. Dec 24, 25, 31, Jan 1; Fri-Sun noon-10pm, Mon-Thu noon-9pm; free; Plaza de San Jose on Market St between San Fernando and San Carlos; Santa visit area and food court mentioned; weekend nights very busy. Carrier tip is general advice. Lat/lng approximate."
+  },
+  {
+   "recurring": false,
+   "addedBy": "claude",
+   "verified": "2026-12-13",
+   "id": "sf-bay-sfco-very-first-concerts-pluck-and-play-2027",
+   "city": "sf-bay",
+   "title": "Very First Concerts: The Pluck & Play Show",
+   "organizer": "San Francisco Chamber Orchestra",
+   "type": "Music",
+   "venue": "San Francisco Main Library (also Palo Alto Art Center and Berkeley Central Library)",
+   "address": "100 Larkin Street, San Francisco, CA 94102",
+   "neighborhood": "Civic Center",
+   "borough": "San Francisco",
+   "lat": 37.779,
+   "lng": -122.4159,
+   "ageMinMonths": 0,
+   "ageMaxMonths": 71,
+   "ageLabel": "Babies to age 5 with grown-ups",
+   "sessions": [
+    {
+     "start": "2027-01-30T11:00:00-08:00",
+     "end": "2027-01-30T11:30:00-08:00"
+    },
+    {
+     "start": "2027-01-30T11:45:00-08:00",
+     "end": "2027-01-30T12:15:00-08:00"
+    },
+    {
+     "start": "2027-01-30T14:00:00-08:00",
+     "end": "2027-01-30T14:30:00-08:00"
+    },
+    {
+     "start": "2027-01-30T14:45:00-08:00",
+     "end": "2027-01-30T15:15:00-08:00"
+    },
+    {
+     "start": "2027-02-06T11:00:00-08:00",
+     "end": "2027-02-06T11:30:00-08:00"
+    },
+    {
+     "start": "2027-02-06T11:45:00-08:00",
+     "end": "2027-02-06T12:15:00-08:00"
+    }
+   ],
+   "schedule": "Sat Jan 30 at 11am and 11:45am (SF Main Library) and 2pm and 2:45pm (Palo Alto Art Center). Sat Feb 6 at 11am and 11:45am (Berkeley Central Library)",
+   "priceMin": 0,
+   "priceMax": 0,
+   "priceLabel": "Free",
+   "registration": {
+    "required": false,
+    "method": "Free RSVP",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "open",
+    "note": "Free. An RSVP is not required, but the orchestra asks families to RSVP on its website so it knows how many to expect."
+   },
+   "url": "https://www.thesfco.org/veryfirstconcerts-2025-26-1",
+   "description": "A short, hands-on concert made for the youngest listeners. Musicians play up close, and kids can move and clap along. Each show lasts about 30 minutes.",
+   "tags": [
+    "music",
+    "babies",
+    "toddlers",
+    "preschool",
+    "free",
+    "indoor"
+   ],
+   "sourceNote": "Dec 13, 2026: thesfco.org Very First Concerts 2026-27 page: The Pluck & Play Show Jan 30, 2027 11:00 and 11:45am at SFPL 100 Larkin St; Jan 30 2:00 and 2:45pm at Palo Alto Arts Center, 1313 Newell Rd; Feb 6 11:00 and 11:45am at Berkeley Public Library Central, 2090 Kittredge St. About 30 min, interactive, for families with young children, free; RSVP encouraged, not required. Age range not stated (series aimed at young children; ageMax set to 5). End times are start + 30 min."
   }
  ]
 }

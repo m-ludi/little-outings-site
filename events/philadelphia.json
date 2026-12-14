@@ -1,54 +1,8 @@
 {
  "version": 1,
  "city": "philadelphia",
- "updatedAt": "2026-12-07T02:04:07+00:00",
+ "updatedAt": "2026-12-14T02:03:37+00:00",
  "events": [
-  {
-   "id": "philadelphia-orchestra-sound-all-around-horn",
-   "city": "philadelphia",
-   "title": "Sound All Around: Horn",
-   "organizer": "The Philadelphia Orchestra (Ensemble Arts Philly)",
-   "type": "Music",
-   "venue": "Commonwealth Plaza, Kimmel Center",
-   "address": "300 South Broad Street, Philadelphia, PA 19102",
-   "neighborhood": "Avenue of the Arts",
-   "borough": "Philadelphia",
-   "lat": 39.9466,
-   "lng": -75.1652,
-   "ageMinMonths": 24,
-   "ageMaxMonths": 72,
-   "ageLabel": "Ages 2 to 6",
-   "sessions": [
-    {
-     "start": "2026-12-12T10:00:00-05:00",
-     "end": null
-    }
-   ],
-   "schedule": "Sat Dec 12 to Mon Dec 14, first show 10am",
-   "recurring": false,
-   "priceMin": null,
-   "priceMax": null,
-   "priceLabel": "See the official page for prices",
-   "registration": {
-    "required": true,
-    "method": "Tickets",
-    "opensAt": null,
-    "closesAt": null,
-    "status": "open",
-    "note": "Buy online or call Ticket Sales at 215-893-1999. Pick three or more Sound All Around shows in one package to save."
-   },
-   "url": "https://philorch.ensembleartsphilly.org/philadelphia-orchestra-series-and-subscriptions/sound-all-around/horn",
-   "description": "Host Carol Jantsch and horn player Victoria Knudtson use story and music to introduce the French horn. Kids hear its heroic and magical sounds up close.",
-   "tags": [
-    "toddlers",
-    "preschool",
-    "music",
-    "indoor"
-   ],
-   "verified": "2026-12-06",
-   "sourceNote": "Dates Dec 12-14, 2026, Commonwealth Plaza venue, host Carol Jantsch, horn player Victoria Knudtson and phone line confirmed on the philorch.ensembleartsphilly.org Horn page and the Sound All Around series page (package of 3+ saves). The page shows no per-show times. Its event metadata gives a 10:00 AM start on Dec 12 and an 11:15 AM end on Dec 14, so only the Dec 12 10 AM start is listed. Ages 2-6 from the Orchestra's 2026-27 season press release ('curated for ages two to six'). Prices not shown. Rechecked 2026-11-16: Dec 12-14 at Commonwealth Plaza still listed with Buy Tickets; showtimes and prices still placeholders. Nov 30, 2026: Horn page still shows Dec 12-14 at Commonwealth Plaza with Buy Tickets, no sold-out notice; showtimes and prices still placeholders. Dec 6, 2026: philorch.ensembleartsphilly.org Horn page: Dec 12-14, 2026, Commonwealth Plaza, Kimmel Center, first show 10am. Prices and per-show availability not rendered; no sold-out notice.",
-   "addedBy": "claude"
-  },
   {
    "id": "philadelphia-orchestra-sound-all-around-percussion",
    "city": "philadelphia",
@@ -112,47 +66,11 @@
    "ageLabel": "All ages, free for kids 2 and under",
    "sessions": [
     {
-     "start": "2026-12-05T16:30:00-05:00",
-     "end": "2026-12-05T20:00:00-05:00"
-    },
-    {
-     "start": "2026-12-06T16:30:00-05:00",
-     "end": "2026-12-06T20:00:00-05:00"
-    },
-    {
-     "start": "2026-12-10T16:30:00-05:00",
-     "end": "2026-12-10T20:00:00-05:00"
-    },
-    {
-     "start": "2026-12-11T16:30:00-05:00",
-     "end": "2026-12-11T20:00:00-05:00"
-    },
-    {
-     "start": "2026-12-12T16:30:00-05:00",
-     "end": "2026-12-12T20:00:00-05:00"
-    },
-    {
-     "start": "2026-12-13T16:30:00-05:00",
-     "end": "2026-12-13T20:00:00-05:00"
-    },
-    {
      "start": "2026-12-17T16:30:00-05:00",
-     "end": "2026-12-17T20:00:00-05:00"
-    },
-    {
-     "start": "2026-12-18T16:30:00-05:00",
-     "end": "2026-12-18T20:00:00-05:00"
-    },
-    {
-     "start": "2026-12-19T16:30:00-05:00",
-     "end": "2026-12-19T20:00:00-05:00"
-    },
-    {
-     "start": "2026-12-20T16:30:00-05:00",
      "end": "2026-12-20T20:00:00-05:00"
     }
    ],
-   "schedule": "Select Thu to Sun nights, Nov 28 to Dec 20, 4:30pm to 8pm",
+   "schedule": "Thu Dec 17 to Sun Dec 20, 4:30pm to 8pm",
    "recurring": false,
    "priceMin": 0,
    "priceMax": 22,
@@ -162,8 +80,8 @@
     "method": "Tickets",
     "opensAt": "2026-11-09T00:00:00-05:00",
     "closesAt": null,
-    "status": "open",
-    "note": "Tickets are on sale online and must be bought ahead. Tickets are timed, so pick an arrival time and get there within 15 minutes of it to avoid a parking wait.",
+    "status": "sold_out",
+    "note": "Online timed tickets are sold out. A few tickets may be sold at the door if space remains.",
     "timeKnown": false
    },
    "url": "https://www.morrisarboretum.org/see-do/events/hgr-nighttime-express",
@@ -175,99 +93,8 @@
     "lights",
     "evening"
    ],
-   "verified": "2026-11-16",
-   "sourceNote": "Rechecked 2026-11-16 on morrisarboretum.org HGR Nighttime Express page: 'Tickets are now on sale', advance tickets required, same nights (Nov 28-29, Dec 5-6, 10-13, 17-20), 4:30-8pm, prices unchanged (adult $22/member $17, youth 3-17 $12/member $10, 0-2 free). General sale was posted earlier as Nov 9, no time given. No sold-out nights shown.",
-   "addedBy": "claude"
-  },
-  {
-   "id": "philadelphia-morris-arboretum-holiday-garden-railway",
-   "city": "philadelphia",
-   "title": "Holiday Garden Railway",
-   "organizer": "Morris Arboretum & Gardens of the University of Pennsylvania",
-   "type": "Holiday",
-   "venue": "Morris Arboretum & Gardens",
-   "address": "100 E Northwestern Avenue, Philadelphia, PA 19118",
-   "neighborhood": "Chestnut Hill",
-   "borough": "Philadelphia",
-   "lat": 40.0875,
-   "lng": -75.2232,
-   "ageMinMonths": 0,
-   "ageMaxMonths": 216,
-   "ageLabel": "All ages, free for kids 2 and under",
-   "sessions": [
-    {
-     "start": "2026-11-30T10:00:00-05:00",
-     "end": "2026-11-30T16:00:00-05:00"
-    },
-    {
-     "start": "2026-12-01T10:00:00-05:00",
-     "end": "2026-12-01T16:00:00-05:00"
-    },
-    {
-     "start": "2026-12-02T10:00:00-05:00",
-     "end": "2026-12-02T16:00:00-05:00"
-    },
-    {
-     "start": "2026-12-03T10:00:00-05:00",
-     "end": "2026-12-03T16:00:00-05:00"
-    },
-    {
-     "start": "2026-12-04T10:00:00-05:00",
-     "end": "2026-12-04T16:00:00-05:00"
-    },
-    {
-     "start": "2026-12-05T10:00:00-05:00",
-     "end": "2026-12-05T16:00:00-05:00"
-    },
-    {
-     "start": "2026-12-06T10:00:00-05:00",
-     "end": "2026-12-06T16:00:00-05:00"
-    },
-    {
-     "start": "2026-12-07T10:00:00-05:00",
-     "end": "2026-12-07T16:00:00-05:00"
-    },
-    {
-     "start": "2026-12-08T10:00:00-05:00",
-     "end": "2026-12-08T16:00:00-05:00"
-    },
-    {
-     "start": "2026-12-09T10:00:00-05:00",
-     "end": "2026-12-09T16:00:00-05:00"
-    },
-    {
-     "start": "2026-12-10T10:00:00-05:00",
-     "end": "2026-12-10T16:00:00-05:00"
-    },
-    {
-     "start": "2026-12-11T10:00:00-05:00",
-     "end": "2026-12-11T16:00:00-05:00"
-    }
-   ],
-   "schedule": "Daily Nov 21 to Dec 30, 10am to 4pm (closed Nov 26, Dec 24 and 25)",
-   "recurring": true,
-   "priceMin": 0,
-   "priceMax": 22,
-   "priceLabel": "$22 adults, $12 ages 3 to 17, free 2 and under",
-   "registration": {
-    "required": false,
-    "method": "Walk-in",
-    "opensAt": null,
-    "closesAt": null,
-    "status": "none",
-    "note": "Daytime viewing is included with garden admission and needs no separate ticket. Buying admission online saves $2 per ticket."
-   },
-   "url": "https://morrisarboretum.org/see-do/holiday-garden-railway",
-   "description": "A third of a mile of model train track with loops and tunnels, set among plants and twinkling lights. The path is stroller accessible but narrow, with a downhill slope.",
-   "tags": [
-    "holiday",
-    "outdoor",
-    "trains",
-    "babies",
-    "toddlers"
-   ],
-   "verified": "2026-11-30",
-   "sourceNote": "Rechecked 2026-11-16 on morrisarboretum.org Holiday Garden Railway page: daily 10am-4pm, included with admission ($22 adults, $20 seniors, $12 youth 3-17, 2 and under free), no advance ticket needed, closed Dec 24, 25, 31, Jan 1 and Nov 26 (Thanksgiving, newly noted; Nov 26 session removed). Opening date still conflicts on the page: header Nov 21, FAQ Nov 22. Trains stop in heavy rain, snow or ice. Nov 30, 2026: Past sessions rolled forward to the next 12 open days (Nov 30-Dec 11) using the daily 10am-4pm pattern from the Nov 16 check; not re-fetched this run.",
+   "verified": "2026-12-13",
+   "sourceNote": "Rechecked 2026-11-16 on morrisarboretum.org HGR Nighttime Express page: 'Tickets are now on sale', advance tickets required, same nights (Nov 28-29, Dec 5-6, 10-13, 17-20), 4:30-8pm, prices unchanged (adult $22/member $17, youth 3-17 $12/member $10, 0-2 free). General sale was posted earlier as Nov 9, no time given. No sold-out nights shown. Dec 13, 2026: morrisarboretum.org Holiday Garden Railway page: Nighttime Express 4:30-8pm, timed tickets, remaining nights Dec 17-20; event labeled SOLD OUT (dates not specified); FAQ says door sales while space remains. Per-night sessions replaced with one span over the last four nights.",
    "addedBy": "claude"
   },
   {
@@ -333,19 +160,11 @@
    "ageLabel": "Best for 6 months to 4 years, siblings welcome",
    "sessions": [
     {
-     "start": "2026-12-05T11:00:00-05:00",
-     "end": null
-    },
-    {
-     "start": "2026-12-12T11:00:00-05:00",
-     "end": null
-    },
-    {
      "start": "2026-12-19T11:00:00-05:00",
      "end": null
     }
    ],
-   "schedule": "Saturdays at 11am through Dec 19 (none Nov 28)",
+   "schedule": "Saturdays at 11am. Last listed date Dec 19",
    "recurring": true,
    "priceMin": 0,
    "priceMax": 0,
@@ -367,8 +186,8 @@
     "library",
     "weekend"
    ],
-   "verified": "2026-11-04",
-   "sourceNote": "Saturday 11 AM program running Sept 12 to Dec 19 with no storytime Nov 28, ages 6 months to 4 years, description and phone confirmed on freelibrary.org event page 177480. The Nov 21, Dec 5, 12 and 19 dates also appear in the Free Library calendar search for 'read, baby, read'. Nov 7 and Nov 14 follow the stated Saturday schedule. No end time and no registration rule are given.",
+   "verified": "2026-12-13",
+   "sourceNote": "Saturday 11 AM program running Sept 12 to Dec 19 with no storytime Nov 28, ages 6 months to 4 years, description and phone confirmed on freelibrary.org event page 177480. The Nov 21, Dec 5, 12 and 19 dates also appear in the Free Library calendar search for 'read, baby, read'. Nov 7 and Nov 14 follow the stated Saturday schedule. No end time and no registration rule are given. Dec 13, 2026: Free Library calendar search for Read, Baby, Read: Northeast Regional Sat Dec 19, 2026, 11am (event 177491) still listed. No later dates seen on page 1 of the listing (page 2 could not be fetched).",
    "addedBy": "claude"
   },
   {
@@ -388,19 +207,11 @@
    "ageLabel": "Babies with their grown-ups",
    "sessions": [
     {
-     "start": "2026-12-02T10:30:00-05:00",
-     "end": null
-    },
-    {
-     "start": "2026-12-09T10:30:00-05:00",
-     "end": null
-    },
-    {
      "start": "2026-12-16T10:30:00-05:00",
      "end": null
     }
    ],
-   "schedule": "Wednesdays at 10:30am",
+   "schedule": "Wednesdays at 10:30am. Last listed date Dec 16",
    "recurring": true,
    "priceMin": 0,
    "priceMax": 0,
@@ -421,78 +232,8 @@
     "library",
     "indoor"
    ],
-   "verified": "2026-11-04",
-   "sourceNote": "Dec 2, 9 and 16, 2026 sessions at 10:30 AM at Philadelphia City Institute come from the Free Library calendar search listing for 'read, baby, read' (event IDs 183958-183960). Those event pages returned errors when fetched. Description and phone come from the same program's summer 2026 page (calendar id 169702), which says it is 'specifically geared towards building early literacy in babies' and leaves the Ages field blank. ageMaxMonths 24 is an approximation for 'babies'. November dates were on a listing page that could not be loaded.",
-   "addedBy": "claude"
-  },
-  {
-   "id": "philadelphia-smith-memorial-playground",
-   "city": "philadelphia",
-   "title": "Smith Memorial Playground & Playhouse",
-   "organizer": "Smith Memorial Playground & Playhouse",
-   "type": "Play",
-   "venue": "Smith Memorial Playground & Playhouse",
-   "address": "3500 Reservoir Drive, Philadelphia, PA 19121",
-   "neighborhood": "East Fairmount Park",
-   "borough": "Philadelphia",
-   "lat": 39.9858,
-   "lng": -75.1888,
-   "ageMinMonths": 0,
-   "ageMaxMonths": 216,
-   "ageLabel": "Kids with their grown-ups",
-   "sessions": [
-    {
-     "start": "2026-12-01T10:00:00-05:00",
-     "end": "2026-12-01T17:00:00-05:00"
-    },
-    {
-     "start": "2026-12-02T10:00:00-05:00",
-     "end": "2026-12-02T17:00:00-05:00"
-    },
-    {
-     "start": "2026-12-03T10:00:00-05:00",
-     "end": "2026-12-03T17:00:00-05:00"
-    },
-    {
-     "start": "2026-12-04T10:00:00-05:00",
-     "end": "2026-12-04T17:00:00-05:00"
-    },
-    {
-     "start": "2026-12-05T10:00:00-05:00",
-     "end": "2026-12-05T17:00:00-05:00"
-    },
-    {
-     "start": "2026-12-06T10:00:00-05:00",
-     "end": "2026-12-06T17:00:00-05:00"
-    },
-    {
-     "start": "2026-12-08T10:00:00-05:00",
-     "end": "2026-12-08T17:00:00-05:00"
-    }
-   ],
-   "schedule": "Tue to Sun 10am to 5pm, closed Mondays (Oct to Mar)",
-   "recurring": true,
-   "priceMin": 0,
-   "priceMax": 0,
-   "priceLabel": "Free",
-   "registration": {
-    "required": false,
-    "method": "Walk-in",
-    "opensAt": null,
-    "closesAt": null,
-    "status": "none",
-    "note": "Always free to visit. The site sometimes closes for private events or upkeep, so check before heading out."
-   },
-   "url": "https://smithplayground.org/",
-   "description": "A three-floor indoor Playhouse plus 6 1/2 acres of outdoor play zones for climbing, swinging and spinning in East Fairmount Park.",
-   "tags": [
-    "free",
-    "indoor",
-    "outdoor",
-    "playground"
-   ],
-   "verified": "2026-11-04",
-   "sourceNote": "October-March hours (Tue-Sun 10 AM-5 PM, always closed Mondays), free admission, occasional closures, address, three-floor Playhouse and 6.5-acre playground confirmed on the smithplayground.org homepage. The homepage states no age limits, so 0-216 is a placeholder. Sessions are the next open days by those hours. A Noon Year's Eve page exists but its details could not be loaded. 2026-11-23: sessions rolled forward to the next open days by the same posted hours (Thanksgiving Nov 26 left out as a likely closure, not confirmed); hours not rechecked this run.",
+   "verified": "2026-12-13",
+   "sourceNote": "Dec 2, 9 and 16, 2026 sessions at 10:30 AM at Philadelphia City Institute come from the Free Library calendar search listing for 'read, baby, read' (event IDs 183958-183960). Those event pages returned errors when fetched. Description and phone come from the same program's summer 2026 page (calendar id 169702), which says it is 'specifically geared towards building early literacy in babies' and leaves the Ages field blank. ageMaxMonths 24 is an approximation for 'babies'. November dates were on a listing page that could not be loaded. Dec 13, 2026: Free Library calendar search for Read, Baby, Read: PCI Wed Dec 16, 2026, 10:30am (event 183960). No PCI dates listed Dec 23 or Dec 30, so likely a holiday pause; January dates not seen.",
    "addedBy": "claude"
   },
   {
@@ -528,7 +269,7 @@
     "opensAt": null,
     "closesAt": null,
     "status": "none",
-    "note": null
+    "note": "No tickets needed to walk around. Rides and food cost extra."
    },
    "url": "https://philachristmas.com/",
    "description": "A German-style holiday market of wooden huts by City Hall, with twinkly lights and treats. A two-level vintage carousel in the City Hall courtyard is a hit with little ones.",
@@ -635,7 +376,7 @@
     "opensAt": null,
     "closesAt": null,
     "status": "none",
-    "note": null
+    "note": "No tickets needed to walk around. Rides and food cost extra."
    },
    "url": "https://historicphiladelphia.org/?p=1461",
    "description": "A free light show dances to music over the park's fountain every half hour after dark. The park also has a carousel and a playground, so it is easy to fill an evening with little ones.",
@@ -699,8 +440,8 @@
     "sensory-friendly",
     "indoor"
    ],
-   "verified": "2026-12-06",
-   "sourceNote": "Sat Dec 26, 2026 at 12pm, adjusted lighting and sound, house lights low, movement and talking OK, quiet area on the lower level of the Academy of Music, loaner headphones, pre-visit materials, from philadelphiaballet.org sensory-friendly page. Venue inferred from the quiet-area note. No price or age policy shown, so 0-216 is a placeholder. Dec 6, 2026: philadelphiaballet.org sensory-friendly page still says Sat Dec 26, 2026 at 12pm. No prices or sold-out notice.",
+   "verified": "2026-12-13",
+   "sourceNote": "Sat Dec 26, 2026 at 12pm, adjusted lighting and sound, house lights low, movement and talking OK, quiet area on the lower level of the Academy of Music, loaner headphones, pre-visit materials, from philadelphiaballet.org sensory-friendly page. Venue inferred from the quiet-area note. No price or age policy shown, so 0-216 is a placeholder. Dec 6, 2026: philadelphiaballet.org sensory-friendly page still says Sat Dec 26, 2026 at 12pm. No prices or sold-out notice. Dec 13, 2026: philadelphiaballet.org sensory-friendly page (stored copy 2026-12-10): still Sat Dec 26, 2026 at 12pm, quiet area in the Academy of Music Canteen, tickets via performance 59919. No prices or sold-out notice.",
    "addedBy": "claude"
   },
   {
@@ -889,7 +630,7 @@
     "opensAt": null,
     "closesAt": null,
     "status": "open",
-    "note": "Free. RSVP online on the event page."
+    "note": "Free. RSVP online on the event page. Shows are outdoors on Commonwealth Plaza."
    },
    "url": "https://www.ensembleartsphilly.org/tickets-and-events/free-events/tuba-christmas",
    "description": "More than a hundred tuba and brass players fill the plaza with holiday songs. The big warm sound is fun for babies and toddlers to feel up close.",
@@ -899,9 +640,9 @@
     "music",
     "indoor"
    ],
-   "verified": "2026-12-06",
+   "verified": "2026-12-13",
    "addedBy": "claude",
-   "sourceNote": "Nov 30, 2026: ensembleartsphilly.org Tuba Christmas page: Sun Dec 20, 2026, free performances at 12pm and 6pm, Commonwealth Plaza, RSVP to Attend link, 100+ brass players. Run time not stated. Dec 6, 2026: ensembleartsphilly.org Tuba Christmas page: Dec 20, 2026 at noon and 6pm, Commonwealth Plaza, free, RSVP link. No changes."
+   "sourceNote": "Nov 30, 2026: ensembleartsphilly.org Tuba Christmas page: Sun Dec 20, 2026, free performances at 12pm and 6pm, Commonwealth Plaza, RSVP to Attend link, 100+ brass players. Run time not stated. Dec 6, 2026: ensembleartsphilly.org Tuba Christmas page: Dec 20, 2026 at noon and 6pm, Commonwealth Plaza, free, RSVP link. No changes. Dec 13, 2026: ensembleartsphilly.org Tuba Christmas page: Dec 20, 2026, free shows at noon and 6pm, Commonwealth Plaza, Kimmel Center, RSVP to Attend link. No full notice."
   },
   {
    "id": "philadelphia-please-touch-countdown-to-2027",
@@ -957,54 +698,6 @@
    ],
    "verified": "2026-12-06",
    "sourceNote": "pleasetouchmuseum.org countdown2noon page and ptm.ticketapp.org products 163 (GA) and 164 (ACCESS) (read 2026-12-06): Thu Dec 31, 2026, sessions 9-11:30am and 1-3:30pm, ball drop 11am / 3pm, DJ Neeek Nyce, Johnny Shortcake, Give and Take Jugglers, Philly Elmo Band; registration only, no walk-ins; ACCESS/EBT up to 4 tickets per card; Member VIP add-on; strollers discouraged; gated lot $20 (free for members). Prices not shown on any page; no sold-out notice. Ages not stated.",
-   "addedBy": "claude"
-  },
-  {
-   "id": "philadelphia-please-touch-winter-wonder",
-   "city": "philadelphia",
-   "title": "Winter Wonder",
-   "organizer": "Please Touch Museum",
-   "type": "Museum",
-   "venue": "Please Touch Museum, Memorial Hall",
-   "address": "4231 Avenue of the Republic, Philadelphia, PA 19131",
-   "neighborhood": "Fairmount Park",
-   "borough": "Philadelphia",
-   "lat": 39.9796,
-   "lng": -75.2091,
-   "ageMinMonths": 0,
-   "ageMaxMonths": 96,
-   "ageLabel": "Babies to early grade school",
-   "sessions": [
-    {
-     "start": "2026-12-12T09:00:00-05:00",
-     "end": "2026-12-12T16:30:00-05:00"
-    }
-   ],
-   "schedule": "Sat Dec 12, during museum hours (9am to 4:30pm)",
-   "recurring": false,
-   "anytime": false,
-   "priceMin": 0,
-   "priceMax": 24,
-   "priceLabel": "Included with admission, $24 a person",
-   "registration": {
-    "required": true,
-    "method": "Tickets",
-    "opensAt": null,
-    "closesAt": null,
-    "status": "open",
-    "note": "Buy museum tickets online. The activities are included."
-   },
-   "url": "https://www.pleasetouchmuseum.org/visit/signature-events/",
-   "description": "A wintry day at the play museum with snow globe crafts, a show by the Chocolate Ballerinas and a snowy photo spot.",
-   "tags": [
-    "museum",
-    "indoor",
-    "holiday",
-    "toddlers",
-    "weekend"
-   ],
-   "verified": "2026-12-06",
-   "sourceNote": "pleasetouchmuseum.org Upcoming Events page (read 2026-12-06): Winter Wonder Sat Dec 12, 2026, snow globe crafts, Chocolate Ballerinas performance, winter photo spot, buy-tickets link; times not listed, so museum hours used. Visit page: Wed-Sat 9am-4:30pm, general admission adult/child $24, members $0. Under-1 policy not stated.",
    "addedBy": "claude"
   },
   {
@@ -1107,6 +800,309 @@
    ],
    "verified": "2026-12-06",
    "sourceNote": "delawareriverwaterfront.com Winterfest page (read 2026-12-06): open Nov 27, 2026-Feb 28, 2027, 7 days a week including holidays unless noted; skating $5, rental $12, limited tickets via LEAP Events; boardwalk rides and games; thousands of lights. Daily hours on a separate page not read; session times 12pm-10pm are placeholders. Ferris wheel from phillyvoice.com 2026-27 article (lead). Coordinates approximate.",
+   "addedBy": "claude"
+  },
+  {
+   "id": "philadelphia-morris-arboretum-holiday-garden-railway",
+   "city": "philadelphia",
+   "title": "Holiday Garden Railway",
+   "organizer": "Morris Arboretum & Gardens of the University of Pennsylvania",
+   "type": "Holiday",
+   "venue": "Morris Arboretum & Gardens",
+   "address": "100 E Northwestern Avenue, Philadelphia, PA 19118",
+   "neighborhood": "Chestnut Hill",
+   "borough": "Philadelphia",
+   "lat": 40.0875,
+   "lng": -75.2232,
+   "ageMinMonths": 0,
+   "ageMaxMonths": 216,
+   "ageLabel": "All ages, free for kids 2 and under",
+   "sessions": [
+    {
+     "start": "2026-12-13T10:00:00-05:00",
+     "end": "2026-12-30T16:00:00-05:00"
+    }
+   ],
+   "schedule": "Daily through Dec 30, 10am to 4pm. Closed Dec 24 and 25",
+   "recurring": false,
+   "priceMin": 0,
+   "priceMax": 22,
+   "priceLabel": "$22 adults, $12 ages 3 to 17, free 2 and under",
+   "registration": {
+    "required": false,
+    "method": "Walk-in",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "none",
+    "note": "Daytime viewing is included with garden admission and needs no separate ticket. Buying admission online saves $2 per ticket."
+   },
+   "url": "https://morrisarboretum.org/see-do/holiday-garden-railway",
+   "description": "A third of a mile of model train track with loops and tunnels, set among plants and twinkling lights. The path is stroller accessible but narrow, with a downhill slope.",
+   "tags": [
+    "holiday",
+    "outdoor",
+    "trains",
+    "babies",
+    "toddlers"
+   ],
+   "verified": "2026-12-13",
+   "sourceNote": "Rechecked 2026-11-16 on morrisarboretum.org Holiday Garden Railway page: daily 10am-4pm, included with admission ($22 adults, $20 seniors, $12 youth 3-17, 2 and under free), no advance ticket needed, closed Dec 24, 25, 31, Jan 1 and Nov 26 (Thanksgiving, newly noted; Nov 26 session removed). Opening date still conflicts on the page: header Nov 21, FAQ Nov 22. Trains stop in heavy rain, snow or ice. Nov 30, 2026: Past sessions rolled forward to the next 12 open days (Nov 30-Dec 11) using the daily 10am-4pm pattern from the Nov 16 check; not re-fetched this run. Dec 13, 2026: morrisarboretum.org Holiday Garden Railway page: daytime viewing Nov 21-Dec 30, 10am-4pm, closed Nov 26, Dec 24, 25, 31 and Jan 1; adults $22, seniors $20, youth 3-17 $12, 2 and under free; included with admission, no advance ticket needed; stroller accessible but narrow downhill path. Restored with one session from today to Dec 30.",
+   "addedBy": "claude"
+  },
+  {
+   "id": "philadelphia-smith-memorial-playground",
+   "city": "philadelphia",
+   "title": "Smith Memorial Playground & Playhouse",
+   "organizer": "Smith Memorial Playground & Playhouse",
+   "type": "Play",
+   "venue": "Smith Memorial Playground & Playhouse",
+   "address": "3500 Reservoir Drive, Philadelphia, PA 19121",
+   "neighborhood": "East Fairmount Park",
+   "borough": "Philadelphia",
+   "lat": 39.9858,
+   "lng": -75.1888,
+   "ageMinMonths": 0,
+   "ageMaxMonths": 120,
+   "ageLabel": "Kids 10 and under with a grown-up",
+   "sessions": [],
+   "schedule": "Tue to Sun 10am to 5pm, closed Mondays. The outdoor playground closes at dusk in winter",
+   "recurring": false,
+   "priceMin": 0,
+   "priceMax": 0,
+   "priceLabel": "Free",
+   "registration": {
+    "required": false,
+    "method": "Walk-in",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "none",
+    "note": "Always free to visit. The site sometimes closes for private events or upkeep, so check before heading out."
+   },
+   "url": "https://smithplayground.org/",
+   "description": "A three-floor indoor Playhouse plus 6 1/2 acres of outdoor play zones for climbing, swinging and spinning in East Fairmount Park.",
+   "tags": [
+    "free",
+    "indoor",
+    "outdoor",
+    "playground"
+   ],
+   "verified": "2026-12-13",
+   "sourceNote": "October-March hours (Tue-Sun 10 AM-5 PM, always closed Mondays), free admission, occasional closures, address, three-floor Playhouse and 6.5-acre playground confirmed on the smithplayground.org homepage. The homepage states no age limits, so 0-216 is a placeholder. Sessions are the next open days by those hours. A Noon Year's Eve page exists but its details could not be loaded. 2026-11-23: sessions rolled forward to the next open days by the same posted hours (Thanksgiving Nov 26 left out as a likely closure, not confirmed); hours not rechecked this run. Dec 13, 2026: smithplayground.org plan-your-visit page: Oct-Mar Tue-Sun 10am-5pm, closed Mondays, playground closes at dusk in fall/winter, weather permitting, free, ideal for 10 and under, adult must accompany. Holiday closures not listed. Restored as anytime.",
+   "addedBy": "claude",
+   "anytime": true
+  },
+  {
+   "id": "philadelphia-orchestra-sound-all-around-horn",
+   "city": "philadelphia",
+   "title": "Sound All Around: Horn",
+   "organizer": "The Philadelphia Orchestra (Ensemble Arts Philly)",
+   "type": "Music",
+   "venue": "Commonwealth Plaza, Kimmel Center",
+   "address": "300 South Broad Street, Philadelphia, PA 19102",
+   "neighborhood": "Avenue of the Arts",
+   "borough": "Philadelphia",
+   "lat": 39.9466,
+   "lng": -75.1652,
+   "ageMinMonths": 24,
+   "ageMaxMonths": 72,
+   "ageLabel": "Ages 2 to 6",
+   "sessions": [
+    {
+     "start": "2026-12-13T10:00:00-05:00",
+     "end": null
+    },
+    {
+     "start": "2026-12-14T10:00:00-05:00",
+     "end": null
+    }
+   ],
+   "schedule": "Sun Dec 13 and Mon Dec 14, first show 10am",
+   "recurring": false,
+   "priceMin": null,
+   "priceMax": null,
+   "priceLabel": "See the official page for prices",
+   "registration": {
+    "required": true,
+    "method": "Tickets",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "open",
+    "note": "Buy online or call Ticket Sales at 215-893-1999. Pick three or more Sound All Around shows in one package to save."
+   },
+   "url": "https://philorch.ensembleartsphilly.org/philadelphia-orchestra-series-and-subscriptions/sound-all-around/horn",
+   "description": "Host Carol Jantsch and horn player Victoria Knudtson use story and music to introduce the French horn. Kids hear its heroic and magical sounds up close.",
+   "tags": [
+    "toddlers",
+    "preschool",
+    "music",
+    "indoor"
+   ],
+   "verified": "2026-12-13",
+   "sourceNote": "Dates Dec 12-14, 2026, Commonwealth Plaza venue, host Carol Jantsch, horn player Victoria Knudtson and phone line confirmed on the philorch.ensembleartsphilly.org Horn page and the Sound All Around series page (package of 3+ saves). The page shows no per-show times. Its event metadata gives a 10:00 AM start on Dec 12 and an 11:15 AM end on Dec 14, so only the Dec 12 10 AM start is listed. Ages 2-6 from the Orchestra's 2026-27 season press release ('curated for ages two to six'). Prices not shown. Rechecked 2026-11-16: Dec 12-14 at Commonwealth Plaza still listed with Buy Tickets; showtimes and prices still placeholders. Nov 30, 2026: Horn page still shows Dec 12-14 at Commonwealth Plaza with Buy Tickets, no sold-out notice; showtimes and prices still placeholders. Dec 6, 2026: philorch.ensembleartsphilly.org Horn page: Dec 12-14, 2026, Commonwealth Plaza, Kimmel Center, first show 10am. Prices and per-show availability not rendered; no sold-out notice. Dec 13, 2026: Sound All Around series page still lists Horn Dec 12-14, 2026 at Commonwealth Plaza. Per-show times still not shown; restored with Dec 13 and 14 sessions at the 10am first-show time.",
+   "addedBy": "claude"
+  },
+  {
+   "id": "philadelphia-flp-fishtown-read-baby-read",
+   "city": "philadelphia",
+   "title": "Read, Baby, Read Storytime",
+   "organizer": "Free Library of Philadelphia",
+   "type": "Story time",
+   "venue": "Fishtown Community Library",
+   "address": "1217 East Montgomery Avenue, Philadelphia, PA 19125",
+   "neighborhood": "Fishtown",
+   "borough": "Philadelphia",
+   "lat": 39.9717,
+   "lng": -75.1297,
+   "ageMinMonths": 0,
+   "ageMaxMonths": 24,
+   "ageLabel": "Babies and toddlers up to 2, all welcome",
+   "sessions": [
+    {
+     "start": "2026-12-14T11:30:00-05:00",
+     "end": null
+    },
+    {
+     "start": "2026-12-21T11:30:00-05:00",
+     "end": null
+    },
+    {
+     "start": "2026-12-28T11:30:00-05:00",
+     "end": null
+    }
+   ],
+   "schedule": "Mondays at 11:30am",
+   "recurring": true,
+   "anytime": false,
+   "priceMin": 0,
+   "priceMax": 0,
+   "priceLabel": "Free",
+   "registration": {
+    "required": false,
+    "method": "Walk-in",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "none",
+    "note": "Free, just come. In cold weather it meets on the third floor, reached by stairs or elevator. Questions go to 215-685-9990."
+   },
+   "url": "https://libwww.freelibrary.org/calendar/event/184788",
+   "description": "Stories and songs with a librarian, then free playtime with other babies and toddlers.",
+   "tags": [
+    "free",
+    "babies",
+    "toddlers",
+    "library",
+    "indoor"
+   ],
+   "verified": "2026-12-13",
+   "sourceNote": "Dec 13, 2026: freelibrary.org event 184788: Read, Baby, Read Storytime, Fishtown Community Library, Mon Dec 14, 2026, 11:30am, ages 0-2 but all welcome, playtime after, indoors on 3rd floor in cold weather (outdoors at Fishtown Rec Center in warm weather), phone 215-685-9990. Dec 21 (184789) and Dec 28 (184790) from the Free Library calendar search. End time not given. Coordinates approximate.",
+   "addedBy": "claude"
+  },
+  {
+   "id": "philadelphia-flp-oak-lane-read-baby-read",
+   "city": "philadelphia",
+   "title": "Read, Baby, Read Storytime and Playgroup",
+   "organizer": "Free Library of Philadelphia",
+   "type": "Story time",
+   "venue": "Oak Lane Library",
+   "address": "6614 North 12th Street, Philadelphia, PA 19126",
+   "neighborhood": "Oak Lane",
+   "borough": "Philadelphia",
+   "lat": 40.0547,
+   "lng": -75.1386,
+   "ageMinMonths": 0,
+   "ageMaxMonths": 36,
+   "ageLabel": "Babies and toddlers. Siblings welcome",
+   "sessions": [
+    {
+     "start": "2026-12-17T10:30:00-05:00",
+     "end": "2026-12-17T11:30:00-05:00"
+    },
+    {
+     "start": "2026-12-24T10:30:00-05:00",
+     "end": "2026-12-24T11:30:00-05:00"
+    },
+    {
+     "start": "2026-12-31T10:30:00-05:00",
+     "end": "2026-12-31T11:30:00-05:00"
+    },
+    {
+     "start": "2027-01-07T10:30:00-05:00",
+     "end": "2027-01-07T11:30:00-05:00"
+    }
+   ],
+   "schedule": "Thursdays 10:30am to 11:30am",
+   "recurring": true,
+   "anytime": false,
+   "priceMin": 0,
+   "priceMax": 0,
+   "priceLabel": "Free",
+   "registration": {
+    "required": false,
+    "method": "Walk-in",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "none",
+    "note": "Free, just come. Questions go to the library at 215-685-2848."
+   },
+   "url": "https://libwww.freelibrary.org/calendar/event/186221",
+   "description": "Stories, songs, rhymes and movement, finished off with bubbles. A playgroup follows so little ones can play together.",
+   "tags": [
+    "free",
+    "babies",
+    "toddlers",
+    "library",
+    "indoor"
+   ],
+   "verified": "2026-12-13",
+   "sourceNote": "Dec 13, 2026: freelibrary.org event 186221: Read, Baby, Read Storytime and Playgroup, Oak Lane Library, Thursdays 10:30-11:30am, babies and toddlers, siblings and caregivers welcome, ends with bubbles then playgroup, phone 215-685-2848, no registration mentioned. Dates Dec 17 (186221), Dec 24 (186222), Dec 31 (186223), Jan 7, 2027 (186224) from the Free Library calendar search. ageMaxMonths 36 approximates \"toddlers\". Coordinates approximate.",
+   "addedBy": "claude"
+  },
+  {
+   "id": "philadelphia-please-touch-beary-winter-day",
+   "city": "philadelphia",
+   "title": "Beary Winter Day",
+   "organizer": "Please Touch Museum",
+   "type": "Museum",
+   "venue": "Please Touch Museum, Memorial Hall",
+   "address": "4231 Avenue of the Republic, Philadelphia, PA 19131",
+   "neighborhood": "Fairmount Park",
+   "borough": "Philadelphia",
+   "lat": 39.9796,
+   "lng": -75.2091,
+   "ageMinMonths": 0,
+   "ageMaxMonths": 96,
+   "ageLabel": "Babies to early grade school",
+   "sessions": [
+    {
+     "start": "2027-01-30T09:00:00-05:00",
+     "end": "2027-01-30T16:30:00-05:00"
+    }
+   ],
+   "schedule": "Sat Jan 30, during museum hours (9am to 4:30pm)",
+   "recurring": false,
+   "anytime": false,
+   "priceMin": 0,
+   "priceMax": 24,
+   "priceLabel": "Included with admission, $24 a person",
+   "registration": {
+    "required": true,
+    "method": "Tickets",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "open",
+    "note": "Buy museum tickets online. The bear and snow activities are included."
+   },
+   "url": "https://www.pleasetouchmuseum.org/visit/signature-events/",
+   "description": "A wintry day at the museum with a bear-themed storytime, snowman bowling and snowy art projects.",
+   "tags": [
+    "museum",
+    "indoor",
+    "story time",
+    "toddlers",
+    "weekend"
+   ],
+   "verified": "2026-12-13",
+   "sourceNote": "Dec 13, 2026: pleasetouchmuseum.org Upcoming Events page (stored copy 2026-12-13): Beary Winter Day Sat Jan 30, 2027, bear-themed storytime, snowman bowling, snowy art. No times or separate ticket listed, so museum hours and general admission ($24, from the Dec 6 visit-page check) assumed.",
    "addedBy": "claude"
   }
  ]

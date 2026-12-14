@@ -1,7 +1,7 @@
 {
  "version": 1,
  "city": "denver",
- "updatedAt": "2026-12-07T02:04:07+00:00",
+ "updatedAt": "2026-12-14T02:03:37+00:00",
  "events": [
   {
    "id": "denver-zoo-lights-sensory-friendly-night",
@@ -45,8 +45,8 @@
     "evening",
     "all-ages"
    ],
-   "verified": "2026-12-06",
-   "sourceNote": "denverzoo.org sensory-friendly night page: 'December 31', 4:30-9:00pm, adults and seniors $25.95, youth $18.95, kids two and under free, members 10% off ($23.35 and $17.05), on sale Nov 5 with member priority Nov 2 and a banner saying public release Nov 5 at 9:00am. No strobing, increased light, low-volume music including the Conservation Carousel and Denver Zoo Railroad, reduced crowds, aimed at guests with sensory processing disorders. The page shows no year, so 2026 is taken from the current Zoo Lights 35 on-sale dates. Rechecked 2026-11-16: page shows a Get Tickets button (my.denverzoo.org 2026-zoolights), same date, time and prices, plus quiet rooms and sensory kits on request. Public sale began Nov 5, so status open. Dec 6, 2026: denverzoo.org sensory-friendly night page unchanged: Dec 31, 4:30-9pm, adults/seniors $25.95, youth $18.95, 2 and under free, members 10% off, sensory kits and quiet rooms; Get Tickets button, no sold-out notice.",
+   "verified": "2026-12-13",
+   "sourceNote": "denverzoo.org sensory-friendly night page: 'December 31', 4:30-9:00pm, adults and seniors $25.95, youth $18.95, kids two and under free, members 10% off ($23.35 and $17.05), on sale Nov 5 with member priority Nov 2 and a banner saying public release Nov 5 at 9:00am. No strobing, increased light, low-volume music including the Conservation Carousel and Denver Zoo Railroad, reduced crowds, aimed at guests with sensory processing disorders. The page shows no year, so 2026 is taken from the current Zoo Lights 35 on-sale dates. Rechecked 2026-11-16: page shows a Get Tickets button (my.denverzoo.org 2026-zoolights), same date, time and prices, plus quiet rooms and sensory kits on request. Public sale began Nov 5, so status open. Dec 6, 2026: denverzoo.org sensory-friendly night page unchanged: Dec 31, 4:30-9pm, adults/seniors $25.95, youth $18.95, 2 and under free, members 10% off, sensory kits and quiet rooms; Get Tickets button, no sold-out notice. Dec 13, 2026: denverzoo.org sensory-friendly night page: Dec 31, 4:30-9pm, adults $25.95, youth $18.95, 2 and under free, members 10% off. No sold-out note. Unchanged.",
    "addedBy": "claude",
    "city": "denver"
   },
@@ -73,8 +73,8 @@
    "schedule": "Select nights through Jan 3. Sun–Thu 4:30–9pm, Fri–Sat 4:30–10pm. Closed Christmas. Dec 7 and Jan 1 are adults-only nights",
    "recurring": false,
    "priceMin": 18.95,
-   "priceMax": 29.95,
-   "priceLabel": "Adults $29.95, youth $22.95. Value nights $25.95 and $18.95. Free 2 and under",
+   "priceMax": 32.95,
+   "priceLabel": "Adults $29.95, youth $22.95. Dec 19 to 27 adults $32.95. Value nights $25.95 and $18.95. Free 2 and under",
    "registration": {
     "required": true,
     "method": "Tickets",
@@ -91,8 +91,8 @@
     "evening",
     "all-ages"
    ],
-   "verified": "2026-11-30",
-   "sourceNote": "denverzoo.org Zoo Lights 35 page: 'November 23-January 3' select nights, Sun-Thu 4:30-9pm, Fri-Sat 4:30-10pm, closed Thanksgiving and Christmas. Adults and seniors $29.95, youth $22.95, youth 2 and under free. Value nights $25.95 adult and $18.95 youth. Members $26.95 adult and $20.65 youth (10% off). Member priority from Nov 2, tickets 'released to the public on Nov 5 at 9:00 a.m.' No year printed on the dates, but the page is the 35th season, copyright 2026, and Nov 2 (Mon) and Nov 5 (Thu) match 2026. Only the first date of the range is listed as a session because the specific select nights are on the ticket calendar. Rechecked 2026-11-16 on denverzoo.org/events/zoo-lights: banner 'Zoo Lights Tickets on Sale Now', same dates, hours and prices; value nights Nov 29-Dec 2, Dec 6, 8-9, 13-16, Jan 2-3. Public on-sale was Nov 5 so status set to open. Nov 30, 2026: Restored after pruner drop. denverzoo.org/events/zoo-lights rechecked: select nights Nov 23-Jan 3, Sun-Thu 4:30-9pm, Fri-Sat 4:30-10pm, closed Thanksgiving and Christmas; standard Nov 23-25, 27-28, Dec 3-5, 10-12, 17-24, 26-30 ($29.95/$22.95); value Nov 29-Dec 2, Dec 6, 8-9, 13-16, Jan 2-3 ($25.95/$18.95); 2 and under free; Dec 7 and Jan 1 listed as Adult Nights, Dec 31 is the sensory night; tickets on sale now. One spanning session from today to Jan 3.",
+   "verified": "2026-12-13",
+   "sourceNote": "denverzoo.org Zoo Lights 35 page: 'November 23-January 3' select nights, Sun-Thu 4:30-9pm, Fri-Sat 4:30-10pm, closed Thanksgiving and Christmas. Adults and seniors $29.95, youth $22.95, youth 2 and under free. Value nights $25.95 adult and $18.95 youth. Members $26.95 adult and $20.65 youth (10% off). Member priority from Nov 2, tickets 'released to the public on Nov 5 at 9:00 a.m.' No year printed on the dates, but the page is the 35th season, copyright 2026, and Nov 2 (Mon) and Nov 5 (Thu) match 2026. Only the first date of the range is listed as a session because the specific select nights are on the ticket calendar. Rechecked 2026-11-16 on denverzoo.org/events/zoo-lights: banner 'Zoo Lights Tickets on Sale Now', same dates, hours and prices; value nights Nov 29-Dec 2, Dec 6, 8-9, 13-16, Jan 2-3. Public on-sale was Nov 5 so status set to open. Nov 30, 2026: Restored after pruner drop. denverzoo.org/events/zoo-lights rechecked: select nights Nov 23-Jan 3, Sun-Thu 4:30-9pm, Fri-Sat 4:30-10pm, closed Thanksgiving and Christmas; standard Nov 23-25, 27-28, Dec 3-5, 10-12, 17-24, 26-30 ($29.95/$22.95); value Nov 29-Dec 2, Dec 6, 8-9, 13-16, Jan 2-3 ($25.95/$18.95); 2 and under free; Dec 7 and Jan 1 listed as Adult Nights, Dec 31 is the sensory night; tickets on sale now. One spanning session from today to Jan 3. Dec 13, 2026: denverzoo.org/events/zoo-lights: select nights Nov 23-Jan 3, Sun-Thu 4:30-9pm, Fri-Sat 4:30-10pm, closed Thanksgiving and Christmas; standard nights $29.95/$22.95; Dec 19-24 and 26-27 now $32.95 adult/$22.95 youth; value nights incl. Dec 13-16, Jan 2-3 at $25.95/$18.95; 2 and under free; adult nights Dec 7 and Jan 1. Price max updated.",
    "addedBy": "claude",
    "city": "denver",
    "tips": [
@@ -467,7 +467,7 @@
    "recurring": false,
    "anytime": false,
    "addedBy": "claude",
-   "verified": "2026-12-06",
+   "verified": "2026-12-13",
    "city": "denver",
    "id": "denver-childrens-museum-noon-years-eve",
    "title": "Noon Year's Eve at the Children's Museum",
@@ -509,7 +509,7 @@
     "toddlers",
     "preschool"
    ],
-   "sourceNote": "mychildsmuseum.org Noon Year's Eve event page (fetched 2026-11-16): Thursday, December 31, 2026, museum 9am-4pm, ball drops at the top of every hour 10am-3pm on the outdoor plaza in the SNOW DAYS seasonal experience, music, sock skating, sledding; included with admission (under 1 free, age 1 and 60+ $17.75, ages 2-59 $19.75, members free); tickets bought at the museum the day of, first come first served; no adults without a child. Age max 96 months is an editorial choice for a children's museum. Dec 6, 2026: mychildsmuseum.org Noon Year's Eve 2026 page unchanged: Thu Dec 31, open 9am-4pm, ball drops hourly 10am-3pm on the SNOW DAYS plaza, sock skating and sledding, admission at the door only, first come first served; no sold-out notice."
+   "sourceNote": "mychildsmuseum.org Noon Year's Eve event page (fetched 2026-11-16): Thursday, December 31, 2026, museum 9am-4pm, ball drops at the top of every hour 10am-3pm on the outdoor plaza in the SNOW DAYS seasonal experience, music, sock skating, sledding; included with admission (under 1 free, age 1 and 60+ $17.75, ages 2-59 $19.75, members free); tickets bought at the museum the day of, first come first served; no adults without a child. Age max 96 months is an editorial choice for a children's museum. Dec 6, 2026: mychildsmuseum.org Noon Year's Eve 2026 page unchanged: Thu Dec 31, open 9am-4pm, ball drops hourly 10am-3pm on the SNOW DAYS plaza, sock skating and sledding, admission at the door only, first come first served; no sold-out notice. Dec 13, 2026: mychildsmuseum.org Noon Year's Eve 2026: Dec 31, 9am-4pm, ball drops on the hour 10am-3pm on the plaza; with admission; tickets only at the door the same day, first come first served, not sold online. Unchanged."
   },
   {
    "id": "denver-childrens-museum-nature-babies",
@@ -746,7 +746,7 @@
   {
    "recurring": false,
    "addedBy": "claude",
-   "verified": "2026-12-06",
+   "verified": "2026-12-13",
    "city": "denver",
    "id": "denver-wings-santa-in-the-hangar",
    "title": "Santa in the Hangar",
@@ -787,7 +787,7 @@
     "indoor",
     "airplanes"
    ],
-   "sourceNote": "Nov 30, 2026: wingsmuseum.org events list shows Santa in the Hangar at the Air & Space Museum Sat Dec 19, 2026, 10am-2pm, helicopter arrival 10am weather permitting, members early patio seating 9:30am; Cockpit Demo Day same day 10am-2pm. Detail page still describes the 2025 event (Dec 13, 2025; meet Santa and Mrs. Claus, open cockpits, pre-purchase tickets; arrive 9:30am). Prices and age range not listed. Food tip from the Exploration of Flight 2025 page. Dec 6, 2026: wingsmuseum.org Air & Space Museum detail page still shows the 2025 event (Sat Dec 13, 2025, 10am-2pm, helicopter 10-10:15am, park from 9:30am). The Dec 19, 2026 date rests on the Nov 30 events-list check; events list not re-read this run.",
+   "sourceNote": "Nov 30, 2026: wingsmuseum.org events list shows Santa in the Hangar at the Air & Space Museum Sat Dec 19, 2026, 10am-2pm, helicopter arrival 10am weather permitting, members early patio seating 9:30am; Cockpit Demo Day same day 10am-2pm. Detail page still describes the 2025 event (Dec 13, 2025; meet Santa and Mrs. Claus, open cockpits, pre-purchase tickets; arrive 9:30am). Prices and age range not listed. Food tip from the Exploration of Flight 2025 page. Dec 6, 2026: wingsmuseum.org Air & Space Museum detail page still shows the 2025 event (Sat Dec 13, 2025, 10am-2pm, helicopter 10-10:15am, park from 9:30am). The Dec 19, 2026 date rests on the Nov 30 events-list check; events list not re-read this run. Dec 13, 2026: wingsmuseum.org detail page still shows the 2025 event (Dec 13, 2025). Dec 19, 2026 date still rests on the Nov 30 events-list check; a person should confirm.",
    "tips": [
     "Get there by 9:30am to park and see the helicopter land.",
     "The hangar is indoors, so dress light under coats.",
@@ -998,6 +998,58 @@
    "sourceNote": "Dec 6, 2026: botanicgardens.org Winter & Spring Seedlings Program Schedule (node/251872): sessions 9:15am or 10:30am; Wed ages 3-6, Thu ages 24-36 months, Fri ages 18-24 months; themes Nature's Art (Jan 6-8), Winter Terrariums (Jan 13-15), The Alphabet Garden (Jan 20-22), Winter Wonderland (Jan 27-29), continuing weekly to Feb 26; $14 non-member, $12 member per child, one adult free; sales opened Mon Nov 2 at 9am; cancellations over a week ahead cost 15%, under a week non-refundable. Year inferred from weekdays (Jan 6 = Wednesday in 2027). Seedlings at York Street page: ages 18 months-6, caregiver joins, indoor and outdoor, messy clothes, some tasting. Class length and room not stated, so end times null. Sold-out status not shown. Only January sessions listed (9:15am) to stay in the window.",
    "addedBy": "claude",
    "city": "denver"
+  },
+  {
+   "id": "denver-national-western-stock-show",
+   "title": "National Western Stock Show",
+   "organizer": "National Western Stock Show",
+   "type": "Sights",
+   "venue": "National Western Center",
+   "address": "4655 Humboldt St, Denver, CO 80216",
+   "neighborhood": "Elyria-Swansea",
+   "borough": "Denver",
+   "lat": 39.7829,
+   "lng": -104.9714,
+   "ageMinMonths": 0,
+   "ageMaxMonths": 216,
+   "ageLabel": "All ages. Kids 2 and under free",
+   "sessions": [
+    {
+     "start": "2027-01-09T09:00:00-07:00",
+     "end": "2027-01-24T20:00:00-07:00"
+    }
+   ],
+   "schedule": "Daily Jan 9 to 24. Mutton bustin' Jan 13 and 16",
+   "recurring": false,
+   "priceMin": 0,
+   "priceMax": 37,
+   "priceLabel": "Grounds: adults $5 to $37, kids 3 to 11 $2 to $9, by day. 2 and under free",
+   "registration": {
+    "required": true,
+    "method": "Tickets",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "open",
+    "note": "Buy grounds admission for your day. Prices change by day. The petting farm is included, and feed cones cost extra."
+   },
+   "url": "https://nationalwestern.com/",
+   "description": "Denver's big January livestock show, with barns full of cows, sheep and horses. Little ones love the petting farm with more than 60 animals and the nursery of newborn farm animals.",
+   "tags": [
+    "animals",
+    "farm",
+    "indoor",
+    "seasonal",
+    "petting-zoo"
+   ],
+   "verified": "2026-12-13",
+   "sourceNote": "Dec 13, 2026: nationalwestern.com grounds admission page: Jan 9-24, 2027; adults 12+ $5-$37 and kids 3-11 $2-$9 incl. fees, varies by day; 2 and under free; 16-day badge $88; King Soopers Petting Farm 60+ animals free with grounds admission, feed cones $5 or 2/$8; National Western Nursery with newborn animals; pony trails; Mutton Bustin' Jan 13 and 16. Daily grounds hours not on page (session 9am-8pm uses the gallery hours as a guide). Address is the National Western Complex. Carrier and morning tips are general advice. Status open inferred from listed prices.",
+   "addedBy": "claude",
+   "city": "denver",
+   "tips": [
+    "Head to the petting farm first, in the morning before it gets busy.",
+    "Bring cash or a card for feed cones, which are $5 or 2 for $8.",
+    "Barns are crowded, so a carrier is easier than a stroller in the aisles."
+   ]
   }
  ]
 }

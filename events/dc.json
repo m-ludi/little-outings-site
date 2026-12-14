@@ -1,7 +1,7 @@
 {
  "version": 1,
  "city": "dc",
- "updatedAt": "2026-12-07T02:04:07+00:00",
+ "updatedAt": "2026-12-14T02:03:37+00:00",
  "events": [
   {
    "id": "dc-national-zoo-zoolights",
@@ -19,35 +19,11 @@
    "ageLabel": "All ages. Kids 2 and under are free",
    "sessions": [
     {
-     "start": "2026-12-05T17:00:00-05:00",
-     "end": "2026-12-05T21:00:00-05:00"
-    },
-    {
-     "start": "2026-12-06T17:00:00-05:00",
-     "end": "2026-12-06T20:00:00-05:00"
-    },
-    {
-     "start": "2026-12-12T17:00:00-05:00",
-     "end": "2026-12-12T21:00:00-05:00"
-    },
-    {
-     "start": "2026-12-19T17:00:00-05:00",
-     "end": "2026-12-19T21:00:00-05:00"
-    },
-    {
-     "start": "2026-12-22T17:00:00-05:00",
-     "end": "2026-12-22T21:00:00-05:00"
-    },
-    {
-     "start": "2026-12-26T17:00:00-05:00",
-     "end": "2026-12-26T21:00:00-05:00"
-    },
-    {
-     "start": "2027-01-03T17:00:00-05:00",
+     "start": "2026-12-13T17:00:00-05:00",
      "end": "2027-01-03T20:00:00-05:00"
     }
    ],
-   "schedule": "Nov 20 to Jan 3. Mon to Sat 5-9pm, Sun 5-8pm",
+   "schedule": "Nightly through Jan 3. Mon to Sat 5-9pm, Sun 5-8pm, last entry 30 minutes before close. Wed Dec 16 is adults only",
    "recurring": false,
    "priceMin": 10,
    "priceMax": 10,
@@ -58,7 +34,7 @@
     "opensAt": null,
     "closesAt": null,
     "status": "open",
-    "note": "Buy tickets and parking passes online before you go. Nights and parking often sell out. Zoo members can reserve up to six free tickets for Member Nights on Dec 8 and 9."
+    "note": "Buy tickets and parking passes online before you go. Nights and parking often sell out. Wed Dec 16 is an adults-only night."
    },
    "url": "https://www.nationalzoo.si.edu/visit/events/zoolights",
    "description": "The zoo glows after dark with animal lanterns and holiday lights. Saturdays in December bring roaming carolers, and select nights add live music and trivia.",
@@ -68,8 +44,8 @@
     "evening",
     "toddlers"
    ],
-   "verified": "2026-12-06",
-   "sourceNote": "From the nationalzoo.si.edu ZooLights page (2026-27 season, also served at /node/16730): run Nov 20, 2026 to Jan 3, 2027, hours Mon-Sat 5-9pm and Sun 5-8pm with last entry 30 min before close, $10 general admission, ages 3+ need a ticket and 2 and under free, parking $30 advance and $40 day-of, Member Nights Dec 8-9 ($0, up to 6 tickets), Adults-Only Night Dec 16, Saturday carolers in December, trivia nights Dec 6-22, sell-out warning, Book Your Tickets section live. No on-sale date stated and closed nights inside the run are not listed, so sessions are only opening night, closing night and nights the page names (Dec 5/12/19/26 carolers, Dec 6 and Dec 22 trivia). Extras: maze $6, train $6, carousel $6. Rechecked 2026-11-16 on nationalzoo.si.edu ZooLights page: same run, hours, $10, 2 and under free, parking $30/$40, Member Nights Dec 8-9. No sold-out dates listed. Dec 6, 2026: nationalzoo.si.edu ZooLights page: same run Nov 20-Jan 3, hours Mon-Sat 5-9pm and Sun 5-8pm, $10, 2 and under free, parking $30/$40, Member Nights Dec 8-9, Adults-Only Night Dec 16 ($19). No sold-out nights listed. Indoor animal houses closed during ZooLights.",
+   "verified": "2026-12-13",
+   "sourceNote": "From the nationalzoo.si.edu ZooLights page (2026-27 season, also served at /node/16730): run Nov 20, 2026 to Jan 3, 2027, hours Mon-Sat 5-9pm and Sun 5-8pm with last entry 30 min before close, $10 general admission, ages 3+ need a ticket and 2 and under free, parking $30 advance and $40 day-of, Member Nights Dec 8-9 ($0, up to 6 tickets), Adults-Only Night Dec 16, Saturday carolers in December, trivia nights Dec 6-22, sell-out warning, Book Your Tickets section live. No on-sale date stated and closed nights inside the run are not listed, so sessions are only opening night, closing night and nights the page names (Dec 5/12/19/26 carolers, Dec 6 and Dec 22 trivia). Extras: maze $6, train $6, carousel $6. Rechecked 2026-11-16 on nationalzoo.si.edu ZooLights page: same run, hours, $10, 2 and under free, parking $30/$40, Member Nights Dec 8-9. No sold-out dates listed. Dec 6, 2026: nationalzoo.si.edu ZooLights page: same run Nov 20-Jan 3, hours Mon-Sat 5-9pm and Sun 5-8pm, $10, 2 and under free, parking $30/$40, Member Nights Dec 8-9, Adults-Only Night Dec 16 ($19). No sold-out nights listed. Indoor animal houses closed during ZooLights. Dec 13, 2026: nationalzoo.si.edu ZooLights page: run Nov 20, 2026-Jan 3, 2027, Mon-Sat 5-9pm, Sun 5-8pm, last entry 30 min before close, $10, 2 and under free, parking $30/$40, Adults-Only Night Wed Dec 16 (21+), carolers Saturdays in Dec, trivia Sundays and some weeknights 6-7:30pm. No closed nights or sold-out nights listed. Per-night sessions replaced with one spanning session from today to closing night.",
    "addedBy": "claude",
    "city": "dc"
   },
@@ -89,35 +65,11 @@
    "ageLabel": "All ages",
    "sessions": [
     {
-     "start": "2026-12-08T10:00:00-05:00",
-     "end": "2026-12-08T20:00:00-05:00"
-    },
-    {
-     "start": "2026-12-10T10:00:00-05:00",
-     "end": "2026-12-10T20:00:00-05:00"
-    },
-    {
-     "start": "2026-12-15T10:00:00-05:00",
-     "end": "2026-12-15T20:00:00-05:00"
-    },
-    {
-     "start": "2026-12-17T10:00:00-05:00",
-     "end": "2026-12-17T20:00:00-05:00"
-    },
-    {
-     "start": "2026-12-22T10:00:00-05:00",
-     "end": "2026-12-22T20:00:00-05:00"
-    },
-    {
-     "start": "2026-12-29T10:00:00-05:00",
-     "end": "2026-12-29T20:00:00-05:00"
-    },
-    {
-     "start": "2027-01-03T10:00:00-05:00",
+     "start": "2026-12-13T10:00:00-05:00",
      "end": "2027-01-03T17:00:00-05:00"
     }
    ],
-   "schedule": "Nov 26 to Jan 3, daily 10am-5pm. Open to 8pm on select Tue and Thu",
+   "schedule": "Through Jan 3, daily 10am-5pm. Open to 8pm with live music on Dec 15, 17, 22 and 29. Closed Dec 25",
    "recurring": false,
    "priceMin": 0,
    "priceMax": 0,
@@ -140,402 +92,9 @@
     "outdoor"
    ],
    "verified": "2026-11-16",
-   "sourceNote": "From usbg.gov/holiday (2026 show): Nov 26, 2026 to Jan 3, 2027, Conservatory and outdoor train display 10am-5pm daily, closed Dec 25, open to 8pm with live music 5-8pm on Dec 8, 10, 15, 17, 22 and 29, free with no tickets for any area, trains may not run in bad weather, strollers welcome, address 100 Maryland Ave SW. Sessions are opening weekend, all six evening nights and closing day. Rechecked 2026-11-16 on usbg.gov/holiday: details unchanged.",
+   "sourceNote": "From usbg.gov/holiday (2026 show): Nov 26, 2026 to Jan 3, 2027, Conservatory and outdoor train display 10am-5pm daily, closed Dec 25, open to 8pm with live music 5-8pm on Dec 8, 10, 15, 17, 22 and 29, free with no tickets for any area, trains may not run in bad weather, strollers welcome, address 100 Maryland Ave SW. Sessions are opening weekend, all six evening nights and closing day. Rechecked 2026-11-16 on usbg.gov/holiday: details unchanged. Dec 13, 2026: usbg.gov/holiday could not be fetched this run (permission not granted). Per-night sessions replaced with one spanning session from today to Jan 3, using the run, hours and evening dates from the Nov 16 check.",
    "addedBy": "claude",
    "city": "dc"
-  },
-  {
-   "id": "dc-discovery-theater-little-red-gingerbread",
-   "title": "Little Red & Gingerbread",
-   "organizer": "Smithsonian Associates Discovery Theater",
-   "type": "Theater",
-   "venue": "Discovery Theater, S. Dillon Ripley Center (3rd sublevel)",
-   "address": "1100 Jefferson Dr SW, Washington, DC",
-   "neighborhood": "National Mall",
-   "borough": "Washington",
-   "lat": 38.8881,
-   "lng": -77.0262,
-   "ageMinMonths": 36,
-   "ageMaxMonths": 84,
-   "ageLabel": "Ages 3 to 7",
-   "sessions": [
-    {
-     "start": "2026-12-09T10:00:00-05:00",
-     "end": "2026-12-09T10:45:00-05:00"
-    },
-    {
-     "start": "2026-12-09T11:15:00-05:00",
-     "end": "2026-12-09T12:00:00-05:00"
-    },
-    {
-     "start": "2026-12-10T10:00:00-05:00",
-     "end": "2026-12-10T10:45:00-05:00"
-    },
-    {
-     "start": "2026-12-10T11:15:00-05:00",
-     "end": "2026-12-10T12:00:00-05:00"
-    },
-    {
-     "start": "2026-12-11T10:00:00-05:00",
-     "end": "2026-12-11T10:45:00-05:00"
-    },
-    {
-     "start": "2026-12-11T11:15:00-05:00",
-     "end": "2026-12-11T12:00:00-05:00"
-    }
-   ],
-   "schedule": "Wed Dec 9 to Fri Dec 11, 10am and 11:15am",
-   "recurring": false,
-   "priceMin": 3,
-   "priceMax": 9,
-   "priceLabel": "Kids $7 to $8, adults $8 to $9, under 2 $3. Members $6 to $7",
-   "registration": {
-    "required": true,
-    "method": "Tickets",
-    "opensAt": null,
-    "closesAt": null,
-    "status": "open",
-    "note": "Tickets for the 2026-27 season are on sale through Smithsonian Associates. Everyone needs a ticket to enter, including children under 2."
-   },
-   "url": "https://smithsonianassociates.org/ticketing/programs/little-red-gingerbread-DT16091",
-   "description": "Little Red chases a runaway gingerbread cookie through the woods to Grandma's house. A short puppet show from the Smithsonian's theater for young kids.",
-   "tags": [
-    "theater",
-    "holiday",
-    "indoor",
-    "preschool"
-   ],
-   "verified": "2026-12-06",
-   "sourceNote": "Smithsonian Associates Discovery Theater listing (smithsonianassociates.org/ticketing/programs/discovery-theater) shows Little Red & Gingerbread on Wed Dec 9, 2026, 10-10:45am, ages 3 to 7, In-Person Discovery Theater, page 1 of 6 only, so later dates were not seen. discoverytheater.org says the 2026-27 season is on sale. Ripley Center venue and the everyone-needs-a-ticket rule come from other Smithsonian Associates Discovery Theater show pages. No 2026-27 prices seen. Rechecked 2026-11-23 on the smithsonianassociates.org Discovery Theater listing: Wed Dec 9, 10-10:45am, ages 3-7, code DT16091, no sold-out mark. Dec 6, 2026: discoverytheater.org show page (2026/dec/little-red-and-the-gingerbread-man): Barefoot Puppets, Wed-Fri Dec 9-11, 2026, 10am and 11:15am daily, ages 3-7, Ripley Center; individual tickets members $6-7, children $7-8, adults $8-9, under 2 $3. Length not listed; 45 min kept from the earlier listing. No sold-out mark.",
-   "addedBy": "claude",
-   "city": "dc"
-  },
-  {
-   "id": "dc-dcpl-chevy-chase-baby-lap-time",
-   "title": "Baby Lap Time",
-   "organizer": "DC Public Library",
-   "type": "Story time",
-   "venue": "Chevy Chase Neighborhood Library",
-   "address": "5625 Connecticut Ave NW, Washington, DC 20015",
-   "neighborhood": "Chevy Chase",
-   "borough": "Washington",
-   "lat": 38.9653,
-   "lng": -77.0764,
-   "ageMinMonths": 0,
-   "ageMaxMonths": 12,
-   "ageLabel": "Babies with a grown-up",
-   "sessions": [
-    {
-     "start": "2026-11-30T10:00:00-05:00",
-     "end": "2026-11-30T10:30:00-05:00"
-    },
-    {
-     "start": "2026-12-07T10:00:00-05:00",
-     "end": "2026-12-07T10:30:00-05:00"
-    }
-   ],
-   "schedule": "Mondays, 10-10:30am",
-   "recurring": true,
-   "priceMin": 0,
-   "priceMax": 0,
-   "priceLabel": "Free",
-   "registration": {
-    "required": false,
-    "method": "Walk-in",
-    "opensAt": null,
-    "closesAt": null,
-    "status": "none",
-    "note": "Free. Arrive a few minutes early to get settled before songs start."
-   },
-   "url": "https://dclibrary.libnet.info/event/17314949",
-   "description": "A Monday morning lap-time for babies and caregivers near the Maryland line. Expect songs, rhymes and gentle bounces.",
-   "tags": [
-    "free",
-    "babies",
-    "indoor",
-    "library"
-   ],
-   "verified": "2026-11-23",
-   "sourceNote": "DCPL sidebar on event pages 7466471 and 13133889 lists 'Baby Lap Time' at Chevy Chase Neighborhood Library on Mon Nov 9 and Mon Nov 16, 10-10:30am. No subtitle or age shown for this branch, so the 0-12 month range follows DCPL's pre-walker Baby Lap Time description. Walk-in is assumed. Street address and coordinates are from general knowledge. Rechecked 2026-11-16: DCPL sidebar lists Mon Nov 16, 10-10:30am (event 17314949), not cancelled. Later dates not yet visible. Rechecked 2026-11-23 on the DCPL 'Upcoming events' sidebar (Nov 13-Dec 13, 2026) shown on dclibrary.libnet.info/event/17864150. The sidebar text did not render program titles, so the series is matched by branch, room and time slot to the dates found on 2026-11-16. Chevy Chase Meeting Room 1 shows Mon 10-10:30am on Nov 23, Nov 30 and Dec 7.",
-   "addedBy": "claude",
-   "city": "dc"
-  },
-  {
-   "id": "dc-dcpl-georgetown-baby-toddler-story-time",
-   "city": "dc",
-   "title": "Baby & Toddler Story Time (sign-up)",
-   "organizer": "DC Public Library",
-   "type": "Story time",
-   "venue": "Georgetown Neighborhood Library",
-   "address": "3260 R St NW, Washington, DC 20007",
-   "neighborhood": "Georgetown",
-   "borough": "Washington",
-   "lat": 38.9137,
-   "lng": -77.066,
-   "ageMinMonths": 0,
-   "ageMaxMonths": 24,
-   "ageLabel": "Babies and toddlers up to 2",
-   "sessions": [
-    {
-     "start": "2026-12-09T10:00:00-05:00",
-     "end": "2026-12-09T10:30:00-05:00"
-    },
-    {
-     "start": "2026-12-09T11:00:00-05:00",
-     "end": "2026-12-09T11:30:00-05:00"
-    }
-   ],
-   "schedule": "Wednesdays at 10am and 11am (no session Nov 25)",
-   "recurring": true,
-   "anytime": false,
-   "priceMin": 0,
-   "priceMax": 0,
-   "priceLabel": "Free",
-   "registration": {
-    "required": true,
-    "method": "Free RSVP",
-    "opensAt": "2026-12-07T09:00:00-05:00",
-    "closesAt": null,
-    "status": "upcoming",
-    "note": "Register online on the Georgetown branch page. Sign-up opens Monday Dec 7 at 9am for the Dec 9 sessions. One name per family, one session per day, no walk-ins or waitlist."
-   },
-   "url": "https://dclibrary.libnet.info/event/17285993",
-   "description": "Songs, rhymes and short books for babies and young toddlers with their grown-ups. Spots are limited, so it stays small and calm.",
-   "tags": [
-    "free",
-    "babies",
-    "toddlers",
-    "indoor",
-    "library",
-    "registration"
-   ],
-   "verified": "2026-12-06",
-   "sourceNote": "DCPL event-page sidebar (seen on dclibrary.libnet.info/event/15279221, read 2026-11-16) lists Georgetown Baby & Toddler Story Time Wed Nov 18 at 10-10:30am (17285993) and 11-11:30am (17285992), pre-registration only, no walk-ins, registration opens Mon Nov 16 9:00am. Rules (register online at dclibrary.org/georgetown two days ahead, one name per group, no waitlist, one session per day, ages 0-2) from the branch's Jan 2026 event page 15395918. Address from general knowledge. Whether the Nov 18 slots are already full is not known. Rechecked 2026-11-23 on the DCPL 'Upcoming events' sidebar (Nov 13-Dec 13, 2026) shown on dclibrary.libnet.info/event/17864150. The sidebar text did not render program titles, so the series is matched by branch, room and time slot to the dates found on 2026-11-16. Georgetown shows Wed Dec 2 and Dec 9 at 10-10:30am and 11-11:30am, each marked 'Registration opens Monday, November 30 2026 at 9:00am' / 'Monday, December 7 2026 at 9:00am'. No Wed Nov 25 slot listed (Thanksgiving week). opensAt set to the next release, Nov 30 9am. Nov 30, 2026: opensAt (Mon Nov 30 9am) not yet reached at check time (Sun Nov 29 evening ET); status left upcoming. The libnet event page could not be fetched this run, so the date was not re-read. Next release after this is Mon Dec 7 9am for the Dec 9 slots. Dec 6, 2026: Nov 30 release has passed, so opensAt moved to the next release, Mon Dec 7 9am, for the Wed Dec 9 10am and 11am slots (seen on the DCPL sidebar on 2026-11-23). Past Dec 2 sessions dropped. The libnet event page (17285993) and dclibrary.org/georgetown could not be fetched this run, and search results only returned older event pages, so Dec 16 onward and any holiday break are not confirmed.",
-   "addedBy": "claude"
-  },
-  {
-   "id": "dc-dcpl-northeast-baby-toddler-story-time",
-   "city": "dc",
-   "title": "Baby & Toddler Story Time",
-   "organizer": "DC Public Library",
-   "type": "Story time",
-   "venue": "Northeast Neighborhood Library",
-   "address": "330 7th St NE, Washington, DC 20002",
-   "neighborhood": "Capitol Hill",
-   "borough": "Washington",
-   "lat": 38.8946,
-   "lng": -76.9963,
-   "ageMinMonths": 0,
-   "ageMaxMonths": 36,
-   "ageLabel": "Birth to 3 with a grown-up",
-   "sessions": [
-    {
-     "start": "2026-12-01T09:15:00-05:00",
-     "end": "2026-12-01T09:45:00-05:00"
-    },
-    {
-     "start": "2026-12-08T09:15:00-05:00",
-     "end": "2026-12-08T09:45:00-05:00"
-    }
-   ],
-   "schedule": "Tuesdays, 9:15am to 9:45am",
-   "recurring": true,
-   "anytime": false,
-   "priceMin": 0,
-   "priceMax": 0,
-   "priceLabel": "Free",
-   "registration": {
-    "required": true,
-    "method": "Walk-in",
-    "opensAt": null,
-    "closesAt": null,
-    "status": "none",
-    "note": "Free tickets are handed out on the sidewalk by the ramp entrance before it starts. Space is limited, so come early."
-   },
-   "url": "https://dclibrary.libnet.info/event/15279254",
-   "description": "An early-morning story time on Capitol Hill with songs, books and bounces for babies and toddlers.",
-   "tags": [
-    "free",
-    "babies",
-    "toddlers",
-    "indoor",
-    "library"
-   ],
-   "verified": "2026-11-23",
-   "sourceNote": "DCPL event-page sidebar (seen on dclibrary.libnet.info/event/15279221, read 2026-11-16) lists Northeast Baby & Toddler Story Time Tue Nov 17 9:15-9:45am (15279254); Oct 27 and Nov 3 also listed. Ticket rule (handed out on the sidewalk by the accessible ramp, space limited), ages birth-3 and address from the branch's Jan 2026 event page 15279221. Rechecked 2026-11-23 on the DCPL 'Upcoming events' sidebar (Nov 13-Dec 13, 2026) shown on dclibrary.libnet.info/event/17864150. The sidebar text did not render program titles, so the series is matched by branch, room and time slot to the dates found on 2026-11-16. Northeast Meeting Room 1 shows Tue 9:15-9:45am on Nov 24, Dec 1 and Dec 8.",
-   "addedBy": "claude"
-  },
-  {
-   "id": "dc-dcpl-southwest-family-story-time",
-   "city": "dc",
-   "title": "Family Story Time",
-   "organizer": "DC Public Library",
-   "type": "Story time",
-   "venue": "Southwest Neighborhood Library",
-   "address": "900 Wesley Pl SW, Washington, DC 20024",
-   "neighborhood": "Southwest Waterfront",
-   "borough": "Washington",
-   "lat": 38.8792,
-   "lng": -77.0152,
-   "ageMinMonths": 0,
-   "ageMaxMonths": 60,
-   "ageLabel": "Ages 0 to 5 and siblings",
-   "sessions": [
-    {
-     "start": "2026-12-01T10:30:00-05:00",
-     "end": "2026-12-01T11:00:00-05:00"
-    },
-    {
-     "start": "2026-12-08T10:30:00-05:00",
-     "end": "2026-12-08T11:00:00-05:00"
-    }
-   ],
-   "schedule": "Tuesdays, 10:30am to 11am",
-   "recurring": true,
-   "anytime": false,
-   "priceMin": 0,
-   "priceMax": 0,
-   "priceLabel": "Free",
-   "registration": {
-    "required": false,
-    "method": "Walk-in",
-    "opensAt": null,
-    "closesAt": null,
-    "status": "none",
-    "note": "Free. Just come a few minutes early to settle in."
-   },
-   "url": "https://dclibrary.libnet.info/event/17427548",
-   "description": "Stories, songs and movement for the whole family near the Wharf. Babies, toddlers and older siblings are all welcome.",
-   "tags": [
-    "free",
-    "toddlers",
-    "preschool",
-    "indoor",
-    "library"
-   ],
-   "verified": "2026-11-23",
-   "sourceNote": "DCPL event-page sidebar (seen on dclibrary.libnet.info/event/15279221, read 2026-11-16) lists Southwest Family Story Time Tue Nov 17 10:30-11am (17427548); Tue Oct 27 also listed. Ages per DCPL Family Story Time (all ages). Walk-in assumed. Address from general knowledge. Rechecked 2026-11-23 on the DCPL 'Upcoming events' sidebar (Nov 13-Dec 13, 2026) shown on dclibrary.libnet.info/event/17864150. The sidebar text did not render program titles, so the series is matched by branch, room and time slot to the dates found on 2026-11-16. Southwest Large Meeting Room shows Tue 10:30-11am on Nov 24, Dec 1 and Dec 8.",
-   "addedBy": "claude"
-  },
-  {
-   "id": "dc-dcpl-tenley-family-story-time",
-   "city": "dc",
-   "title": "Family Story Time",
-   "organizer": "DC Public Library",
-   "type": "Story time",
-   "venue": "Tenley-Friendship Neighborhood Library",
-   "address": "4450 Wisconsin Ave NW, Washington, DC 20016",
-   "neighborhood": "Tenleytown",
-   "borough": "Washington",
-   "lat": 38.9478,
-   "lng": -77.0807,
-   "ageMinMonths": 0,
-   "ageMaxMonths": 60,
-   "ageLabel": "Ages 0 to 5 and siblings",
-   "sessions": [
-    {
-     "start": "2026-12-02T10:00:00-05:00",
-     "end": "2026-12-02T10:30:00-05:00"
-    },
-    {
-     "start": "2026-12-02T10:45:00-05:00",
-     "end": "2026-12-02T11:15:00-05:00"
-    },
-    {
-     "start": "2026-12-09T10:00:00-05:00",
-     "end": "2026-12-09T10:30:00-05:00"
-    },
-    {
-     "start": "2026-12-09T10:45:00-05:00",
-     "end": "2026-12-09T11:15:00-05:00"
-    }
-   ],
-   "schedule": "Wednesdays at 10am and 10:45am",
-   "recurring": true,
-   "anytime": false,
-   "priceMin": 0,
-   "priceMax": 0,
-   "priceLabel": "Free",
-   "registration": {
-    "required": false,
-    "method": "Walk-in",
-    "opensAt": null,
-    "closesAt": null,
-    "status": "none",
-    "note": "Free. Just come a few minutes early to settle in."
-   },
-   "url": "https://dclibrary.libnet.info/event/17501982",
-   "description": "A lively story time with picture books and songs, offered twice each Wednesday morning so you can pick the slot that fits nap time.",
-   "tags": [
-    "free",
-    "toddlers",
-    "preschool",
-    "indoor",
-    "library"
-   ],
-   "verified": "2026-11-23",
-   "sourceNote": "DCPL event-page sidebar (seen on dclibrary.libnet.info/event/15279221, read 2026-11-16) lists Tenley-Friendship Family Story Time Wed Nov 18 at 10-10:30am (17501982) and 10:45-11:15am (17501974). Walk-in assumed. Address from general knowledge. Rechecked 2026-11-23 on the DCPL 'Upcoming events' sidebar (Nov 13-Dec 13, 2026) shown on dclibrary.libnet.info/event/17864150. The sidebar text did not render program titles, so the series is matched by branch, room and time slot to the dates found on 2026-11-16. Tenley-Friendship shows Wed 10-10:30am and 10:45-11:15am on Nov 25, Dec 2 and Dec 9.",
-   "addedBy": "claude"
-  },
-  {
-   "id": "dc-dcpl-chevy-chase-family-story-time",
-   "city": "dc",
-   "title": "Family Story Time",
-   "organizer": "DC Public Library",
-   "type": "Story time",
-   "venue": "Chevy Chase Neighborhood Library",
-   "address": "5625 Connecticut Ave NW, Washington, DC 20015",
-   "neighborhood": "Chevy Chase",
-   "borough": "Washington",
-   "lat": 38.9653,
-   "lng": -77.0764,
-   "ageMinMonths": 0,
-   "ageMaxMonths": 60,
-   "ageLabel": "Ages 0 to 5 and siblings",
-   "sessions": [
-    {
-     "start": "2026-12-02T10:30:00-05:00",
-     "end": "2026-12-02T11:00:00-05:00"
-    },
-    {
-     "start": "2026-12-02T11:30:00-05:00",
-     "end": "2026-12-02T12:00:00-05:00"
-    },
-    {
-     "start": "2026-12-09T10:30:00-05:00",
-     "end": "2026-12-09T11:00:00-05:00"
-    },
-    {
-     "start": "2026-12-09T11:30:00-05:00",
-     "end": "2026-12-09T12:00:00-05:00"
-    }
-   ],
-   "schedule": "Wednesdays at 10:30am and 11:30am",
-   "recurring": true,
-   "anytime": false,
-   "priceMin": 0,
-   "priceMax": 0,
-   "priceLabel": "Free",
-   "registration": {
-    "required": false,
-    "method": "Walk-in",
-    "opensAt": null,
-    "closesAt": null,
-    "status": "none",
-    "note": "Free. Just come a few minutes early to settle in."
-   },
-   "url": "https://dclibrary.libnet.info/event/16718651",
-   "description": "Books, songs and fingerplays for little kids and their families, with two sessions each Wednesday morning.",
-   "tags": [
-    "free",
-    "toddlers",
-    "preschool",
-    "indoor",
-    "library"
-   ],
-   "verified": "2026-11-23",
-   "sourceNote": "DCPL event-page sidebar (seen on dclibrary.libnet.info/event/15279221, read 2026-11-16) lists Chevy Chase Family Story Time Wed Nov 18 at 10:30-11am (16718651) and 11:30am-12pm (16718660). Walk-in assumed. Address as in the existing Chevy Chase entry. Rechecked 2026-11-23 on the DCPL 'Upcoming events' sidebar (Nov 13-Dec 13, 2026) shown on dclibrary.libnet.info/event/17864150. The sidebar text did not render program titles, so the series is matched by branch, room and time slot to the dates found on 2026-11-16. Chevy Chase Meeting Room 1 shows Wed 10:30-11am and 11:30am-12pm on Nov 25, Dec 2 and Dec 9.",
-   "addedBy": "claude"
   },
   {
    "borough": "Washington",
@@ -739,54 +298,6 @@
    "sourceNote": "Nov 30, 2026: nps.gov/whho National Christmas Tree page: open to public Dec 5, 2026-Jan 1, 2027, 10am-10pm Sun-Thu, 10am-11pm Fri-Sat, free, on the Ellipse, Secret Service may restrict access. Lighting ceremony Dec 3 is lottery-only (nps.gov news release) so not listed. Address and coordinates approximate."
   },
   {
-   "id": "dc-national-childrens-museum-winter-wonderlab",
-   "city": "dc",
-   "title": "Winter Wonderlab",
-   "organizer": "National Children's Museum",
-   "type": "Museum",
-   "venue": "National Children's Museum",
-   "address": "1300 Pennsylvania Ave NW, Washington, DC 20004",
-   "neighborhood": "Federal Triangle",
-   "borough": "Washington",
-   "lat": 38.8945,
-   "lng": -77.0303,
-   "ageMinMonths": 0,
-   "ageMaxMonths": 144,
-   "ageLabel": "All ages. Under 1 free",
-   "sessions": [
-    {
-     "start": "2026-12-12T17:00:00-05:00",
-     "end": "2026-12-12T19:30:00-05:00"
-    }
-   ],
-   "schedule": "Sat Dec 12, 5pm to 7:30pm",
-   "recurring": false,
-   "anytime": false,
-   "priceMin": 0,
-   "priceMax": 23.95,
-   "priceLabel": "Regular admission, $19.95 to $23.95. Members and babies under 1 free",
-   "registration": {
-    "required": true,
-    "method": "Tickets",
-    "opensAt": null,
-    "closesAt": null,
-    "status": "open",
-    "note": "Buy a timed museum ticket online for the evening. Members get in free."
-   },
-   "url": "https://nationalchildrensmuseum.org/explore/events/winter-wonderlab",
-   "description": "An after-hours winter evening at the museum with pop-up card making, paper snowflakes, ramps for rolling snowballs and a hot chocolate stand.",
-   "tags": [
-    "museum",
-    "indoor",
-    "evening",
-    "holiday",
-    "toddlers"
-   ],
-   "verified": "2026-12-06",
-   "sourceNote": "nationalchildrensmuseum.org Winter Wonderlab page (read 2026-12-06): Dec 12, 2026, 5-7:30pm, all exhibits, all ages, pop-ups (paper engineering cards, snowflake symmetry, slopes and snowballs), hot chocolate stand, toy and coat drive through Dec 12; free for members, regular admission for others. Tickets page: under 1 free, $19.95 general / $23.95 peak, timed hourly entry. Which price tier applies that night is not stated.",
-   "addedBy": "claude"
-  },
-  {
    "id": "dc-sight-meadowlark-winter-walk-of-lights",
    "city": "dc",
    "title": "Winter Walk of Lights",
@@ -889,6 +400,460 @@
    ],
    "verified": "2026-12-06",
    "sourceNote": "montgomeryparks.org Garden of Lights page (read 2026-12-06): Nov 20, 2026-Jan 3, 2027, closed Nov 23-26, Dec 24-25, Jan 1; half-mile walk-through; timed tickets per person, on sale since Oct 12, non-refundable, transferable by 4pm on ticket date; ages 4 and under free with no ticket; outdoors rain or shine. Prices and nightly hours not shown (gift shop opens 5pm), so session times 5-10pm are placeholders. Description of displays is general. Coordinates approximate.",
+   "addedBy": "claude"
+  },
+  {
+   "id": "dc-puppet-co-tiny-tots-december-2026",
+   "city": "dc",
+   "title": "Tiny Tots Puppet Shows",
+   "organizer": "The Puppet Co.",
+   "type": "Theater",
+   "venue": "The Puppet Co. Playhouse, Glen Echo Park",
+   "address": "7300 MacArthur Blvd, Glen Echo, MD 20812",
+   "neighborhood": "Glen Echo",
+   "borough": "Montgomery County",
+   "lat": 38.9661,
+   "lng": -77.1383,
+   "ageMinMonths": 18,
+   "ageMaxMonths": 48,
+   "ageLabel": "Ages 18 months to 4",
+   "sessions": [
+    {
+     "start": "2026-12-16T10:00:00-05:00",
+     "end": "2026-12-16T10:30:00-05:00"
+    },
+    {
+     "start": "2026-12-19T10:00:00-05:00",
+     "end": "2026-12-19T10:30:00-05:00"
+    },
+    {
+     "start": "2026-12-20T10:00:00-05:00",
+     "end": "2026-12-20T10:30:00-05:00"
+    },
+    {
+     "start": "2026-12-23T10:00:00-05:00",
+     "end": "2026-12-23T10:30:00-05:00"
+    },
+    {
+     "start": "2026-12-27T10:00:00-05:00",
+     "end": "2026-12-27T10:30:00-05:00"
+    },
+    {
+     "start": "2026-12-30T10:00:00-05:00",
+     "end": "2026-12-30T10:30:00-05:00"
+    }
+   ],
+   "schedule": "10am on Dec 16, 19, 20, 23, 27 and 30. A different visiting puppet troupe each day (30 min)",
+   "recurring": false,
+   "anytime": false,
+   "priceMin": null,
+   "priceMax": null,
+   "priceLabel": "Low family prices. See the ticket page",
+   "registration": {
+    "required": true,
+    "method": "Tickets",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "open",
+    "note": "Buy tickets online through the Puppet Co. ticket page or call the box office at 301-634-5380."
+   },
+   "url": "https://thepuppetco.org/tiny-tots",
+   "description": "Short puppet shows made for the youngest theatergoers. The room stays lit, the doors stay open and there are no sudden loud noises, so toddlers can wiggle or step out.",
+   "tags": [
+    "theater",
+    "puppets",
+    "toddlers",
+    "indoor",
+    "winter-break"
+   ],
+   "verified": "2026-12-13",
+   "sourceNote": "Dec 13, 2026: thepuppetco.org homepage (stored copy 2026-12-13): Tiny Tots for ages 18 months to 4, 30 min, 10am: Fizz the Fox Dec 13, Jennie the Cat Gives a Gift Dec 16 and 30, Happy Theatre Dancing thru the Rain Forest Dec 19, NEST Dec 20, Beech Tree Puppets Dec 23, Penny's Puppets Stone Soup Dec 27; tickets via SimpleTix. thepuppetco.org/tiny-tots: no dark room, no sudden loud noises, open doors; prices not listed (\"family-friendly prices\"). SimpleTix page could not be fetched. Coordinates approximate (Glen Echo Park).",
+   "addedBy": "claude"
+  },
+  {
+   "id": "dc-puppet-co-nutcracker-2026",
+   "city": "dc",
+   "title": "The Nutcracker (puppet show)",
+   "organizer": "The Puppet Co.",
+   "type": "Theater",
+   "venue": "The Puppet Co. Playhouse, Glen Echo Park",
+   "address": "7300 MacArthur Blvd, Glen Echo, MD 20812",
+   "neighborhood": "Glen Echo",
+   "borough": "Montgomery County",
+   "lat": 38.9661,
+   "lng": -77.1383,
+   "ageMinMonths": 48,
+   "ageMaxMonths": 216,
+   "ageLabel": "Best for ages 4 and up",
+   "sessions": [
+    {
+     "start": "2026-12-13T10:00:00-05:00",
+     "end": "2026-12-31T13:00:00-05:00"
+    }
+   ],
+   "schedule": "Through Dec 31 on select days. About 1 hour. Show times are on the ticket page",
+   "recurring": false,
+   "anytime": false,
+   "priceMin": null,
+   "priceMax": null,
+   "priceLabel": "See the ticket page for prices",
+   "registration": {
+    "required": true,
+    "method": "Tickets",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "open",
+    "note": "Buy tickets online through the Puppet Co. ticket page or call the box office at 301-634-5380."
+   },
+   "url": "https://thepuppetco.org/mainstage-2026",
+   "description": "The theater's long-running holiday puppet version of the Nutcracker ballet, with Tchaikovsky's music. A good first holiday show for preschoolers who can sit for an hour.",
+   "tags": [
+    "theater",
+    "puppets",
+    "holiday",
+    "preschool",
+    "indoor"
+   ],
+   "verified": "2026-12-13",
+   "sourceNote": "Dec 13, 2026: thepuppetco.org homepage and /mainstage-2026 (stored copies 2026-12-13): 38th annual Nutcracker Nov 27-Dec 31, 2026, recommended 4+, about 60 min, tickets via SimpleTix; performance page lists Dec 24 11:30am and links Dec 23 and a second Dec 24 show. Full showtime list and prices not shown; session is one span from today to Dec 31 with placeholder times.",
+   "addedBy": "claude"
+  },
+  {
+   "id": "dc-puppet-co-peter-and-the-wolf-2027",
+   "city": "dc",
+   "title": "Peter and the Wolf (puppet show)",
+   "organizer": "The Puppet Co.",
+   "type": "Theater",
+   "venue": "The Puppet Co. Playhouse, Glen Echo Park",
+   "address": "7300 MacArthur Blvd, Glen Echo, MD 20812",
+   "neighborhood": "Glen Echo",
+   "borough": "Montgomery County",
+   "lat": 38.9661,
+   "lng": -77.1383,
+   "ageMinMonths": 48,
+   "ageMaxMonths": 216,
+   "ageLabel": "Best for ages 4 and up",
+   "sessions": [
+    {
+     "start": "2027-01-16T10:00:00-05:00",
+     "end": "2027-02-15T13:00:00-05:00"
+    }
+   ],
+   "schedule": "Jan 16 to Feb 15 on select days. About 40 minutes. Show times are on the ticket page",
+   "recurring": false,
+   "anytime": false,
+   "priceMin": 16,
+   "priceMax": 18,
+   "priceLabel": "$18 by card, $16 cash",
+   "registration": {
+    "required": true,
+    "method": "Tickets",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "open",
+    "note": "Tickets are on sale now online or at the box office, 301-634-5380."
+   },
+   "url": "https://thepuppetco.org/mainstage-2026",
+   "description": "Puppets act out the classic musical story, where each character has its own instrument. At 40 minutes it is a short first concert-and-story for preschoolers.",
+   "tags": [
+    "theater",
+    "puppets",
+    "music",
+    "preschool",
+    "indoor"
+   ],
+   "verified": "2026-12-13",
+   "sourceNote": "Dec 13, 2026: thepuppetco.org homepage (stored copy 2026-12-13): Peter and the Wolf Jan 16-Feb 15, 2027, ages 4+, about 40 min, $18 card incl. fees / $16 cash, tickets via SimpleTix. /mainstage-2026 page shows the run as \"Jan 16-Feb 15, 2026\" (likely a typo) with tickets available now. Showtimes not listed; session is one span with placeholder times.",
+   "addedBy": "claude"
+  },
+  {
+   "id": "dc-imagination-stage-wake-up-brother-bear",
+   "city": "dc",
+   "title": "Wake Up, Brother Bear!",
+   "organizer": "Imagination Stage",
+   "type": "Theater",
+   "venue": "Imagination Stage",
+   "address": "4908 Auburn Avenue, Bethesda, MD 20814",
+   "neighborhood": "Bethesda",
+   "borough": "Montgomery County",
+   "lat": 38.9888,
+   "lng": -77.096,
+   "ageMinMonths": 12,
+   "ageMaxMonths": 48,
+   "ageLabel": "Ages 1 to 4. Babies under 1 sit on a lap",
+   "sessions": [
+    {
+     "start": "2027-01-16T10:00:00-05:00",
+     "end": "2027-01-16T10:45:00-05:00"
+    },
+    {
+     "start": "2027-01-17T10:00:00-05:00",
+     "end": "2027-01-17T10:45:00-05:00"
+    },
+    {
+     "start": "2027-01-23T10:00:00-05:00",
+     "end": "2027-01-23T10:45:00-05:00"
+    },
+    {
+     "start": "2027-01-23T11:30:00-05:00",
+     "end": "2027-01-23T12:15:00-05:00"
+    },
+    {
+     "start": "2027-01-24T10:00:00-05:00",
+     "end": "2027-01-24T10:45:00-05:00"
+    },
+    {
+     "start": "2027-01-24T11:30:00-05:00",
+     "end": "2027-01-24T12:15:00-05:00"
+    },
+    {
+     "start": "2027-01-30T10:00:00-05:00",
+     "end": "2027-01-30T10:45:00-05:00"
+    },
+    {
+     "start": "2027-01-30T11:30:00-05:00",
+     "end": "2027-01-30T12:15:00-05:00"
+    },
+    {
+     "start": "2027-01-31T10:00:00-05:00",
+     "end": "2027-01-31T10:45:00-05:00"
+    },
+    {
+     "start": "2027-01-31T11:30:00-05:00",
+     "end": "2027-01-31T12:15:00-05:00"
+    },
+    {
+     "start": "2027-02-06T10:00:00-05:00",
+     "end": "2027-02-06T10:45:00-05:00"
+    },
+    {
+     "start": "2027-02-06T11:30:00-05:00",
+     "end": "2027-02-06T12:15:00-05:00"
+    }
+   ],
+   "schedule": "Weekends Jan 16 to Feb 21 at 10am, plus 11:30am from Jan 23. ASL show Jan 30 at 11:30am",
+   "recurring": false,
+   "anytime": false,
+   "priceMin": 16,
+   "priceMax": null,
+   "priceLabel": "From $16, popular shows cost more. Lap pass for babies under 1 is $5",
+   "registration": {
+    "required": true,
+    "method": "Tickets",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "open",
+    "note": "Buy tickets online. Every child 1 and up needs a full ticket. For a baby under 1, buy a $5 lap pass by phone at 301-280-1660 or at the box office."
+   },
+   "url": "https://imaginationstage.org/on-our-stages/wake-up-brother-bear/",
+   "description": "A gentle interactive show made for the very youngest theatergoers, following two bear siblings through the seasons. Kids are invited to move and play along.",
+   "tags": [
+    "theater",
+    "toddlers",
+    "babies",
+    "indoor",
+    "weekend"
+   ],
+   "verified": "2026-12-13",
+   "sourceNote": "Dec 13, 2026: imaginationstage.org Wake Up, Brother Bear! page (stored copy 2026-12-13): Jan 16-Feb 21, 2027, best for ages 1-4, Sat/Sun 10am every date and 11:30am on most (Jan 16-17 10am only), ASL Jan 30 11:30am, from $16 with dynamic pricing, under-1 lap pass $5 by phone/box office only, age 1+ full ticket, box office 301-280-1660. Run time not stated; 45-min end times are estimates. Theatre (Reeve vs Lerner) conflicts on the page. Story summary in description is general. Coordinates approximate.",
+   "addedBy": "claude"
+  },
+  {
+   "id": "dc-imagination-stage-grinch-2026",
+   "city": "dc",
+   "title": "Dr. Seuss' How the Grinch Stole Christmas! The Musical",
+   "organizer": "Imagination Stage",
+   "type": "Theater",
+   "venue": "Imagination Stage",
+   "address": "4908 Auburn Avenue, Bethesda, MD 20814",
+   "neighborhood": "Bethesda",
+   "borough": "Montgomery County",
+   "lat": 38.9888,
+   "lng": -77.096,
+   "ageMinMonths": 36,
+   "ageMaxMonths": 216,
+   "ageLabel": "Whole family. Babies under 1 free on a lap, ages 1 to 2 $5 lap pass",
+   "sessions": [
+    {
+     "start": "2026-12-18T10:30:00-05:00",
+     "end": "2026-12-18T12:10:00-05:00"
+    },
+    {
+     "start": "2026-12-19T11:00:00-05:00",
+     "end": "2026-12-19T12:40:00-05:00"
+    },
+    {
+     "start": "2026-12-19T15:00:00-05:00",
+     "end": "2026-12-19T16:40:00-05:00"
+    },
+    {
+     "start": "2026-12-20T11:00:00-05:00",
+     "end": "2026-12-20T12:40:00-05:00"
+    },
+    {
+     "start": "2026-12-20T15:00:00-05:00",
+     "end": "2026-12-20T16:40:00-05:00"
+    },
+    {
+     "start": "2026-12-22T10:30:00-05:00",
+     "end": "2026-12-22T12:10:00-05:00"
+    },
+    {
+     "start": "2026-12-26T11:00:00-05:00",
+     "end": "2026-12-26T12:40:00-05:00"
+    },
+    {
+     "start": "2026-12-26T15:00:00-05:00",
+     "end": "2026-12-26T16:40:00-05:00"
+    },
+    {
+     "start": "2026-12-27T11:00:00-05:00",
+     "end": "2026-12-27T12:40:00-05:00"
+    },
+    {
+     "start": "2026-12-27T15:00:00-05:00",
+     "end": "2026-12-27T16:40:00-05:00"
+    },
+    {
+     "start": "2026-12-28T11:00:00-05:00",
+     "end": "2026-12-28T12:40:00-05:00"
+    },
+    {
+     "start": "2026-12-28T15:00:00-05:00",
+     "end": "2026-12-28T16:40:00-05:00"
+    }
+   ],
+   "schedule": "Through Jan 3, mostly 11am and 3pm. Sensory-friendly show Fri Dec 18 at 10:30am. ASL show Dec 27 at 11am. About 90 minutes with a break",
+   "recurring": false,
+   "anytime": false,
+   "priceMin": 16,
+   "priceMax": null,
+   "priceLabel": "From $16, popular shows cost more. Lap pass free under 1, $5 for ages 1 to 2",
+   "registration": {
+    "required": true,
+    "method": "Tickets",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "open",
+    "note": "Buy tickets online. Many shows have only a few seats left. Lap passes for kids under 3 are sold by phone at 301-280-1660 or at the box office, not online."
+   },
+   "url": "https://imaginationstage.org/on-our-stages/dr-seuss-how-the-grinch-stole-christmas-the-musical/",
+   "description": "The Grinch story as a lively musical with songs and Whoville color. At 90 minutes with an intermission, it suits preschoolers who can sit through a longer show.",
+   "tags": [
+    "theater",
+    "holiday",
+    "musical",
+    "preschool",
+    "indoor",
+    "sensory-friendly"
+   ],
+   "verified": "2026-12-13",
+   "sourceNote": "Dec 13, 2026: imaginationstage.org Grinch page (stored copy 2026-12-13): Nov 18, 2026-Jan 3, 2027, 90 min with 10-min intermission, \"great for the whole family\", showtimes Dec 18 10:30 (sensory friendly), Dec 19/20 11 and 3, Dec 22 10:30, Dec 26-28 11 and 3, Dec 29 11, Dec 30 11 and 3, Dec 31 11, Jan 2/3 11 and 3; most marked Limited Availability, none sold out; from $16 dynamic; Lerner Theatre lap policy under 1 free, 1-2 $5, 3+ full ticket, lap passes by phone/box office only. Sessions are the first 12 from Dec 18. ageMin 36 reflects the full-ticket age, not a stated minimum.",
+   "addedBy": "claude"
+  },
+  {
+   "id": "dc-sight-gaylord-ice-grinch-2026",
+   "city": "dc",
+   "title": "ICE! at Gaylord National",
+   "organizer": "Gaylord National Resort",
+   "type": "Sights",
+   "venue": "Gaylord National Resort & Convention Center",
+   "address": "201 Waterfront Street, National Harbor, MD 20745",
+   "neighborhood": "National Harbor",
+   "borough": "Prince George's County",
+   "lat": 38.7816,
+   "lng": -77.0166,
+   "ageMinMonths": 0,
+   "ageMaxMonths": 216,
+   "ageLabel": "All ages",
+   "sessions": [
+    {
+     "start": "2026-12-13T10:00:00-05:00",
+     "end": "2027-01-03T21:00:00-05:00"
+    }
+   ],
+   "schedule": "Through Jan 3 with timed entry. Hours change by day",
+   "recurring": false,
+   "anytime": false,
+   "priceMin": null,
+   "priceMax": null,
+   "priceLabel": "See the ticket site for prices. Bundles with other activities save money",
+   "registration": {
+    "required": true,
+    "method": "Tickets",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "open",
+    "note": "Buy a timed ticket online for a set date and time. Arrive on time, since late guests may not get in."
+   },
+   "url": "https://www.christmasatgaylordnational.com/ice",
+   "description": "A walk-through world of hand-carved ice scenes from the Grinch story, kept at 9 degrees, with two-story ice slides. The resort also has indoor snow tubing, a Christmas village and Santa photos.",
+   "tags": [
+    "holiday",
+    "indoor",
+    "winter-break",
+    "ice"
+   ],
+   "verified": "2026-12-13",
+   "sourceNote": "Dec 13, 2026: gaylordhotels.com press release (July 23, 2026): ICE! featuring How the Grinch Stole Christmas! Nov 14, 2026-Jan 3, 2027, 9F, two-story ice slides, Snow Flow Mountain tubing, Christmas Village, Santa photos. christmasatgaylordnational.com FAQ and /ice pages: timed entry, late arrivals may lose entry, small strollers OK but no double strollers or wagons, parka sizes infant to 4XL, self-parking $50, valet $75, address 201 Waterfront St. Ticket prices and daily hours not shown (ticket site not read), so session times are placeholders. Coordinates approximate.",
+   "addedBy": "claude",
+   "tips": [
+    "Everyone gets a free hooded parka, in sizes down to infant, but bring hats and gloves too.",
+    "Small strollers are allowed. Double strollers and wagons are not.",
+    "Self-parking is $50 a day, so prepay online to save.",
+    "Babies may get cold quickly at 9 degrees, so a carrier under your parka helps."
+   ]
+  },
+  {
+   "id": "dc-mount-vernon-christmas-illuminations-2026",
+   "city": "dc",
+   "title": "Christmas Illuminations at Mount Vernon",
+   "organizer": "George Washington's Mount Vernon",
+   "type": "Holiday",
+   "venue": "George Washington's Mount Vernon",
+   "address": "3200 Mount Vernon Memorial Highway, Mount Vernon, VA 22121",
+   "neighborhood": "Mount Vernon",
+   "borough": "Fairfax County",
+   "lat": 38.7293,
+   "lng": -77.1074,
+   "ageMinMonths": 0,
+   "ageMaxMonths": 216,
+   "ageLabel": "All ages. Kids 5 and under free",
+   "sessions": [
+    {
+     "start": "2026-12-19T17:30:00-05:00",
+     "end": "2026-12-19T20:30:00-05:00"
+    },
+    {
+     "start": "2026-12-20T17:30:00-05:00",
+     "end": "2026-12-20T20:30:00-05:00"
+    }
+   ],
+   "schedule": "Sat Dec 19 and Sun Dec 20, 5:30pm to 8:30pm. Fireworks around 8pm",
+   "recurring": false,
+   "anytime": false,
+   "priceMin": 0,
+   "priceMax": 58,
+   "priceLabel": "Adults $58, ages 6 to 11 $36, 5 and under free. Members save 20%",
+   "registration": {
+    "required": true,
+    "method": "Tickets",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "open",
+    "note": "Buy tickets online ahead of time. Going inside the Mansion is a $5 add-on."
+   },
+   "url": "https://www.mountvernon.org/illuminations",
+   "description": "An evening on George Washington's estate with carols, a straw bale maze, a camel and costumed Washingtons. The night ends with fireworks over the Potomac.",
+   "tags": [
+    "holiday",
+    "outdoor",
+    "evening",
+    "fireworks",
+    "history"
+   ],
+   "verified": "2026-12-13",
+   "sourceNote": "Dec 13, 2026: mountvernon.org/illuminations (stored copy 2026-12-13): 2026 Christmas Illuminations Dec 19-20, 5:30-8:30pm (structured data lists only Dec 19), fireworks over the Potomac about 8pm, adults 12+ $58/$46.40 members, youth 6-11 $36/$28.80, 5 and under free, Mansion tour add-on $5, carols, greenhouse music, straw bale maze, Aladdin the Camel, artisan market. Coordinates approximate.",
    "addedBy": "claude"
   }
  ]

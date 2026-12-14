@@ -1,7 +1,7 @@
 {
  "version": 1,
  "city": "la",
- "updatedAt": "2026-12-07T02:04:07+00:00",
+ "updatedAt": "2026-12-14T02:03:37+00:00",
  "events": [
   {
    "id": "la-zoo-lights-2026",
@@ -20,55 +20,11 @@
    "ageLabel": "All ages. Children under 2 are free",
    "sessions": [
     {
-     "start": "2026-12-02T18:00:00-08:00",
-     "end": "2026-12-02T22:00:00-08:00"
-    },
-    {
-     "start": "2026-12-03T18:00:00-08:00",
-     "end": "2026-12-03T22:00:00-08:00"
-    },
-    {
-     "start": "2026-12-04T18:00:00-08:00",
-     "end": "2026-12-04T22:00:00-08:00"
-    },
-    {
-     "start": "2026-12-05T18:00:00-08:00",
-     "end": "2026-12-05T22:00:00-08:00"
-    },
-    {
-     "start": "2026-12-06T18:00:00-08:00",
-     "end": "2026-12-06T22:00:00-08:00"
-    },
-    {
-     "start": "2026-12-08T18:00:00-08:00",
-     "end": "2026-12-08T22:00:00-08:00"
-    },
-    {
-     "start": "2026-12-09T18:00:00-08:00",
-     "end": "2026-12-09T22:00:00-08:00"
-    },
-    {
-     "start": "2026-12-10T18:00:00-08:00",
-     "end": "2026-12-10T22:00:00-08:00"
-    },
-    {
-     "start": "2026-12-11T18:00:00-08:00",
-     "end": "2026-12-11T22:00:00-08:00"
-    },
-    {
-     "start": "2026-12-12T18:00:00-08:00",
-     "end": "2026-12-12T22:00:00-08:00"
-    },
-    {
      "start": "2026-12-13T18:00:00-08:00",
-     "end": "2026-12-13T22:00:00-08:00"
-    },
-    {
-     "start": "2026-12-17T18:00:00-08:00",
-     "end": "2026-12-17T22:00:00-08:00"
+     "end": "2027-01-10T22:00:00-08:00"
     }
    ],
-   "schedule": "Select nights Nov 20 to Jan 10, 6 to 10pm",
+   "schedule": "Select nights through Jan 10, 6 to 10pm. Closed Dec 14 to 16, Dec 24, 25 and 31, and Jan 4 to 7",
    "recurring": false,
    "priceMin": 19,
    "priceMax": 35,
@@ -82,16 +38,15 @@
     "note": "Tickets are on sale now on the zoo's website, with two entry times each night. Booking ahead online is recommended. The box office also sells tickets on event nights while they last."
    },
    "url": "https://lazoo.org/plan-your-visit/special-experiences/zoolights/",
-   "description": "Glowing paths and light displays fill the zoo after dark, plus a new outdoor skating rink. A sensory-inclusive night with no flash photography runs Dec 8.",
+   "description": "Glowing paths and light displays fill the zoo after dark, plus an outdoor skating rink.",
    "tags": [
     "holiday",
     "outdoor",
     "evening",
-    "all-ages",
-    "sensory-friendly"
+    "all-ages"
    ],
-   "verified": "2026-12-06",
-   "sourceNote": "Run dates Nov 20 to Jan 10, 6-10pm hours, closed dates (Nov 26, 30, Dec 1, 7, 14-16, 24, 25, 31, Jan 4-7), Dec 8 Sensory-Inclusive night and Dec 17 Pride Night confirmed on lazoo.org Zoo Lights 2026 page and Events page. Tiered prices (Value Weekday $29/$19, Value Weekend $32/$22, Holiday Peak $35/$25 non-member adult/child 2-12, members $5 less), under-2 free, two timed entry times, re-entry only Dec 8, and stroller rules from the Zoo Lights FAQ. Sessions are the first 12 open nights taken from the FAQ's price-tier date lists. Skating rink needs a separate ticket. Original on-sale date not stated. Rechecked 2026-11-16 on lazoo.org Zoo Lights page: run dates, closed nights, Dec 8 sensory night and from-$19 pricing unchanged; no sold-out nights shown. Rechecked 2026-11-23: lazoo.org Zoo Lights page: Nov 20-Jan 10, closed Nov 26, 30, Dec 1, 7, 14-16, 24, 25, 31, Jan 4-7; from $19; sensory-inclusive night Tue Dec 8; Pride Night Dec 17; box office 5:45-8:45pm on event nights; date changes online for $5. No sold-out nights shown. Sessions moved to the next 12 open nights. Nov 30, 2026: lazoo.org Zoo Lights page: Nov 20-Jan 10, closed Nov 26, 30, Dec 1, 7, 14-16, 24, 25, 31, Jan 4-7; from $19; sensory-inclusive night Tue Dec 8; box office 5:45-8:45pm. No sold-out nights shown. Sessions moved to the next 12 open nights. Dec 6, 2026: lazoo.org Zoo Lights page: Nov 20-Jan 10, closed Nov 26, 30, Dec 1, 7, 14, 15, 16, 24, 25, 31, Jan 4-7; tickets from $19; box office 5:45-8:45pm on event nights. No listed session falls on a closed night. Sensory-inclusive night Tue Dec 8 and Pride Night Dec 17 per lazoo.org Community Nights post.",
+   "verified": "2026-12-13",
+   "sourceNote": "Run dates Nov 20 to Jan 10, 6-10pm hours, closed dates (Nov 26, 30, Dec 1, 7, 14-16, 24, 25, 31, Jan 4-7), Dec 8 Sensory-Inclusive night and Dec 17 Pride Night confirmed on lazoo.org Zoo Lights 2026 page and Events page. Tiered prices (Value Weekday $29/$19, Value Weekend $32/$22, Holiday Peak $35/$25 non-member adult/child 2-12, members $5 less), under-2 free, two timed entry times, re-entry only Dec 8, and stroller rules from the Zoo Lights FAQ. Sessions are the first 12 open nights taken from the FAQ's price-tier date lists. Skating rink needs a separate ticket. Original on-sale date not stated. Rechecked 2026-11-16 on lazoo.org Zoo Lights page: run dates, closed nights, Dec 8 sensory night and from-$19 pricing unchanged; no sold-out nights shown. Rechecked 2026-11-23: lazoo.org Zoo Lights page: Nov 20-Jan 10, closed Nov 26, 30, Dec 1, 7, 14-16, 24, 25, 31, Jan 4-7; from $19; sensory-inclusive night Tue Dec 8; Pride Night Dec 17; box office 5:45-8:45pm on event nights; date changes online for $5. No sold-out nights shown. Sessions moved to the next 12 open nights. Nov 30, 2026: lazoo.org Zoo Lights page: Nov 20-Jan 10, closed Nov 26, 30, Dec 1, 7, 14-16, 24, 25, 31, Jan 4-7; from $19; sensory-inclusive night Tue Dec 8; box office 5:45-8:45pm. No sold-out nights shown. Sessions moved to the next 12 open nights. Dec 6, 2026: lazoo.org Zoo Lights page: Nov 20-Jan 10, closed Nov 26, 30, Dec 1, 7, 14, 15, 16, 24, 25, 31, Jan 4-7; tickets from $19; box office 5:45-8:45pm on event nights. No listed session falls on a closed night. Sensory-inclusive night Tue Dec 8 and Pride Night Dec 17 per lazoo.org Community Nights post. Dec 13, 2026: lazoo.org Zoo Lights page: Nov 20-Jan 10, closed Nov 26, 30, Dec 1, 7, 14, 15, 16, 24, 25, 31, Jan 4-7; from $19; box office 5:45-8:45pm. No sold-out nights shown. Switched to one spanning session; dropped past Dec 8 sensory night from description.",
    "addedBy": "claude"
   },
   {
@@ -111,55 +66,11 @@
    "ageLabel": "All ages. Children 2 and under are free",
    "sessions": [
     {
-     "start": "2026-11-30T17:30:00-08:00",
-     "end": "2026-11-30T22:00:00-08:00"
-    },
-    {
-     "start": "2026-12-01T17:30:00-08:00",
-     "end": "2026-12-01T22:00:00-08:00"
-    },
-    {
-     "start": "2026-12-02T17:30:00-08:00",
-     "end": "2026-12-02T22:00:00-08:00"
-    },
-    {
-     "start": "2026-12-03T17:30:00-08:00",
-     "end": "2026-12-03T22:00:00-08:00"
-    },
-    {
-     "start": "2026-12-04T17:30:00-08:00",
-     "end": "2026-12-04T22:00:00-08:00"
-    },
-    {
-     "start": "2026-12-05T17:30:00-08:00",
-     "end": "2026-12-05T22:00:00-08:00"
-    },
-    {
-     "start": "2026-12-06T17:30:00-08:00",
-     "end": "2026-12-06T22:00:00-08:00"
-    },
-    {
-     "start": "2026-12-07T17:30:00-08:00",
-     "end": "2026-12-07T22:00:00-08:00"
-    },
-    {
-     "start": "2026-12-08T17:30:00-08:00",
-     "end": "2026-12-08T22:00:00-08:00"
-    },
-    {
-     "start": "2026-12-09T17:30:00-08:00",
-     "end": "2026-12-09T22:00:00-08:00"
-    },
-    {
-     "start": "2026-12-10T17:30:00-08:00",
-     "end": "2026-12-10T22:00:00-08:00"
-    },
-    {
-     "start": "2026-12-11T17:30:00-08:00",
-     "end": "2026-12-11T22:00:00-08:00"
+     "start": "2026-12-13T17:30:00-08:00",
+     "end": "2027-01-09T22:00:00-08:00"
     }
    ],
-   "schedule": "Nightly Nov 22 to Jan 9, 5:30 to 10pm (closed Nov 26 and Dec 25)",
+   "schedule": "Nightly through Jan 9, 5:30 to 10pm (closed Dec 25)",
    "recurring": false,
    "priceMin": 19,
    "priceMax": 52,
@@ -180,8 +91,8 @@
     "evening",
     "all-ages"
    ],
-   "verified": "2026-12-06",
-   "sourceNote": "Run Nov 22, 2026 to Jan 9, 2027, 5:30-10pm, closed Nov 26 and Dec 25, prices (non-member adult $29-52, child $19-37; member adult $22-45, child $12-30; Anytime Tickets $65/$85), 'Children ages 2 and under are free', sell-out warning and stroller access from the Enchanted FAQ page. Run dates and $12-$52 range also on the Nov 25 event page. Nov 22-28 nightly listings (no Nov 26) seen on the Kids & Families events list. Sessions are the first 12 open nights. Child age band not stated. Member presale was in July; general on-sale date not stated. Rechecked 2026-11-16 on descansogardens.org Enchanted page: Nov 22 to Jan 9, 5:30-10pm, non-member adults $29-52, kids 2-12 $19-37, under 2 free, on sale, no sold-out dates listed. Nov 30, 2026: Descanso Kids & Families events list shows Enchanted nightly Nov 29-Dec 4, 5:30-10pm, $12-$52, run Nov 22-Jan 9. Sessions moved to the next 12 nights. Dec 6, 2026: descansogardens.org series page lists nightly Dec 6-17, 5:30-10pm, $12-$52 (low end likely member/child rate). Adult/child split not shown there; priceLabel kept.",
+   "verified": "2026-12-13",
+   "sourceNote": "Run Nov 22, 2026 to Jan 9, 2027, 5:30-10pm, closed Nov 26 and Dec 25, prices (non-member adult $29-52, child $19-37; member adult $22-45, child $12-30; Anytime Tickets $65/$85), 'Children ages 2 and under are free', sell-out warning and stroller access from the Enchanted FAQ page. Run dates and $12-$52 range also on the Nov 25 event page. Nov 22-28 nightly listings (no Nov 26) seen on the Kids & Families events list. Sessions are the first 12 open nights. Child age band not stated. Member presale was in July; general on-sale date not stated. Rechecked 2026-11-16 on descansogardens.org Enchanted page: Nov 22 to Jan 9, 5:30-10pm, non-member adults $29-52, kids 2-12 $19-37, under 2 free, on sale, no sold-out dates listed. Nov 30, 2026: Descanso Kids & Families events list shows Enchanted nightly Nov 29-Dec 4, 5:30-10pm, $12-$52, run Nov 22-Jan 9. Sessions moved to the next 12 nights. Dec 6, 2026: descansogardens.org series page lists nightly Dec 6-17, 5:30-10pm, $12-$52 (low end likely member/child rate). Adult/child split not shown there; priceLabel kept. Dec 13, 2026: descansogardens.org Enchanted page: Nov 22 to Jan 9, tickets on sale now, non-member adults $29-52, kids 2-12 $19-37, members $22-45/$12-30, under 2 free. Hours and Dec 25 closure kept from the earlier FAQ check (Enchanted page no longer shows them). Restored as one session from today to Jan 9.",
    "addedBy": "claude"
   },
   {
@@ -476,8 +387,8 @@
     "indoor",
     "holiday"
    ],
-   "verified": "2026-12-06",
-   "sourceNote": "Dates Nov 10, 17, Dec 1, 8, 15 at 10am-12pm from the Kidspace toddler calendar and events list. 'Included with Admission' and 'free for members', play spaces adapted for 'littles', no Tuesdays during school breaks, from a Toddler Tuesday event page. Winter Frolic Nov 6, 2026 to Jan 10, 2027 from the events list, activities from the Winter Frolic page (sock skating is a separate $6 ticket). Admission price and age range not stated, so ageMaxMonths 47 is an approximation. Rechecked 2026-11-16 on kidspacemuseum.org calendar: Nov 17, Dec 1, 8, 15 at 10am-12pm. Dec 6, 2026: kidspacemuseum.org toddler calendar lists Toddler Tuesday Dec 8 and Dec 15, 10am-12pm; no January 2027 dates posted yet.",
+   "verified": "2026-12-13",
+   "sourceNote": "Dates Nov 10, 17, Dec 1, 8, 15 at 10am-12pm from the Kidspace toddler calendar and events list. 'Included with Admission' and 'free for members', play spaces adapted for 'littles', no Tuesdays during school breaks, from a Toddler Tuesday event page. Winter Frolic Nov 6, 2026 to Jan 10, 2027 from the events list, activities from the Winter Frolic page (sock skating is a separate $6 ticket). Admission price and age range not stated, so ageMaxMonths 47 is an approximation. Rechecked 2026-11-16 on kidspacemuseum.org calendar: Nov 17, Dec 1, 8, 15 at 10am-12pm. Dec 6, 2026: kidspacemuseum.org toddler calendar lists Toddler Tuesday Dec 8 and Dec 15, 10am-12pm; no January 2027 dates posted yet. Dec 13, 2026: kidspacemuseum.org event listing shows Toddler Tuesday Dec 15, 10am-12pm, included with admission, free for members; museum closed Dec 25. No later dates posted yet.",
    "addedBy": "claude"
   },
   {
@@ -497,15 +408,19 @@
    "ageLabel": "Babies, toddlers and young children with caregivers",
    "sessions": [
     {
-     "start": "2026-12-02T15:15:00-08:00",
-     "end": null
-    },
-    {
-     "start": "2026-12-09T15:15:00-08:00",
-     "end": null
-    },
-    {
      "start": "2026-12-16T15:15:00-08:00",
+     "end": null
+    },
+    {
+     "start": "2026-12-23T15:15:00-08:00",
+     "end": null
+    },
+    {
+     "start": "2026-12-30T15:15:00-08:00",
+     "end": null
+    },
+    {
+     "start": "2027-01-06T15:15:00-08:00",
      "end": null
     }
    ],
@@ -530,8 +445,8 @@
     "toddlers",
     "indoor"
    ],
-   "verified": "2026-12-06",
-   "sourceNote": "Weekly 'Wednesdays, 3:15 pm', 'Caregivers, babies, and young children', included with Noah's Ark admission, 'Reservations recommended' and 90-minute time slots from the Skirball program page. The page gives no specific dates, so sessions are the next six Wednesdays derived from the weekly schedule. Holiday closures, program length and admission price not stated. ageMaxMonths 47 is an approximation. Site banner says the main phone line is out of service. Rechecked 2026-11-16 on skirball.org program page: Wednesdays 3:15pm, included with Noah's Ark admission, reservations recommended. Specific dates not listed on the page. Dec 6, 2026: skirball.org program page: Wednesdays 3:15pm, 90-min slots, included with Noah's Ark admission, reservations recommended. Specific Dec/Jan dates and holiday closures not listed.",
+   "verified": "2026-12-13",
+   "sourceNote": "Weekly 'Wednesdays, 3:15 pm', 'Caregivers, babies, and young children', included with Noah's Ark admission, 'Reservations recommended' and 90-minute time slots from the Skirball program page. The page gives no specific dates, so sessions are the next six Wednesdays derived from the weekly schedule. Holiday closures, program length and admission price not stated. ageMaxMonths 47 is an approximation. Site banner says the main phone line is out of service. Rechecked 2026-11-16 on skirball.org program page: Wednesdays 3:15pm, included with Noah's Ark admission, reservations recommended. Specific dates not listed on the page. Dec 6, 2026: skirball.org program page: Wednesdays 3:15pm, 90-min slots, included with Noah's Ark admission, reservations recommended. Specific Dec/Jan dates and holiday closures not listed. Dec 13, 2026: skirball.org program page: Wednesdays 3:15pm, included with Noah's Ark admission, reservations recommended. skirball.org calendar lists Toddler Sing-Along Wed Dec 23, Dec 30 and Jan 6 at 3:15pm; museum closed Dec 25 and Mondays. Sessions set to Dec 16-Jan 6.",
    "addedBy": "claude"
   },
   {
@@ -590,7 +505,7 @@
   {
    "recurring": false,
    "addedBy": "claude",
-   "verified": "2026-11-16",
+   "verified": "2026-12-13",
    "id": "la-rose-parade-floatfest-2027",
    "city": "la",
    "title": "Floatfest: Rose Parade Floats Up Close",
@@ -620,9 +535,9 @@
     }
    ],
    "schedule": "Jan 1, 1:30 to 5pm; Jan 2, 9am to 5pm; Jan 3, 9am to 4pm",
-   "priceMin": null,
-   "priceMax": null,
-   "priceLabel": "Ticket required, see the Tournament of Roses site for prices",
+   "priceMin": 0,
+   "priceMax": 26.5,
+   "priceLabel": "$26.50. Kids 5 and under free",
    "registration": {
     "required": true,
     "method": "Tickets",
@@ -643,12 +558,12 @@
     "outdoor",
     "all-ages"
    ],
-   "sourceNote": "Dates, hours, last entry, clear-bag and stroller inspection, wagon ban, Park-N-Ride shuttle lots and Sharp Seating ticket link from tournamentofroses.com Floatfest event page. Jan 2 7-9am is reserved for seniors and disabled visitors. Ticket prices not listed on the page."
+   "sourceNote": "Dates, hours, last entry, clear-bag and stroller inspection, wagon ban, Park-N-Ride shuttle lots and Sharp Seating ticket link from tournamentofroses.com Floatfest event page. Jan 2 7-9am is reserved for seniors and disabled visitors. Ticket prices not listed on the page. Dec 13, 2026: Visit Pasadena FloatFest page (Tournament of Roses official ticketing via Sharp Seating): Jan 1 1:30-5pm, Jan 2 9am-5pm (7-9am seniors/mobility access), Jan 3 9am-4pm; $26.50, children 5 and under free; digital tickets only; free shuttle and parking with ticket. Price from the visitor bureau page, not the Tournament site."
   },
   {
    "recurring": false,
    "addedBy": "claude",
-   "verified": "2026-12-06",
+   "verified": "2026-12-13",
    "id": "la-laphil-holiday-sing-along-2026",
    "city": "la",
    "title": "Holiday Sing-Along at Disney Hall",
@@ -693,7 +608,7 @@
     "indoor",
     "concert"
    ],
-   "sourceNote": "Sat Dec 19, 2026 at 11:30am and 2:30pm, about 1.5-2 hours, from $39, children ages 2 and up permitted, all sales final, from laphil.com Holiday Sing-Along 2026 pages. Ticket availability not stated; end times approximate. Nov 30, 2026: laphil.com page: Sat Dec 19 11:30am and 2:30pm, from $39, ages 2+, about 1.5-2 hours. No sold-out notice. Dec 6, 2026: laphil.com event page: Sat Dec 19, 11:30am and 2:30pm, Walt Disney Concert Hall, from $39, ages 2 and up permitted, about 1.5-2 hrs. Availability not stated; kept open."
+   "sourceNote": "Sat Dec 19, 2026 at 11:30am and 2:30pm, about 1.5-2 hours, from $39, children ages 2 and up permitted, all sales final, from laphil.com Holiday Sing-Along 2026 pages. Ticket availability not stated; end times approximate. Nov 30, 2026: laphil.com page: Sat Dec 19 11:30am and 2:30pm, from $39, ages 2+, about 1.5-2 hours. No sold-out notice. Dec 6, 2026: laphil.com event page: Sat Dec 19, 11:30am and 2:30pm, Walt Disney Concert Hall, from $39, ages 2 and up permitted, about 1.5-2 hrs. Availability not stated; kept open. Dec 13, 2026: laphil.com event page: Sat Dec 19, 11:30am and 2:30pm, from $39, ages 2 and up. No sold-out notice."
   },
   {
    "recurring": false,
@@ -915,7 +830,7 @@
   },
   {
    "addedBy": "claude",
-   "verified": "2026-12-06",
+   "verified": "2026-12-13",
    "city": "la",
    "recurring": false,
    "id": "la-discovery-cube-noon-years-eve-2026",
@@ -962,7 +877,7 @@
     "preschool",
     "new-year"
    ],
-   "sourceNote": "Dec 6, 2026: discoverycube.org LA Noon Year's Eve page: Dec 31, 2026, 9am-6pm, balloon drops 12pm and 3pm, cider/ginger ale toast, DJ dance area, separate ticketed event (not general admission), member and non-member tickets on sale. Price and ages not stated; ageMaxMonths approximate. Lat/lng approximate."
+   "sourceNote": "Dec 6, 2026: discoverycube.org LA Noon Year's Eve page: Dec 31, 2026, 9am-6pm, balloon drops 12pm and 3pm, cider/ginger ale toast, DJ dance area, separate ticketed event (not general admission), member and non-member tickets on sale. Price and ages not stated; ageMaxMonths approximate. Lat/lng approximate. Dec 13, 2026: discoverycube.org LA Noon Year's Eve page: Dec 31, 9am-6pm, balloon drops 12pm and 3pm, tickets on sale (member and non-member links). Prices not shown in page text."
   },
   {
    "addedBy": "claude",
@@ -1017,7 +932,7 @@
   },
   {
    "addedBy": "claude",
-   "verified": "2026-12-06",
+   "verified": "2026-12-13",
    "city": "la",
    "recurring": false,
    "id": "la-nhm-nighttales-2026",
@@ -1064,7 +979,55 @@
     "evening",
     "all-ages"
    ],
-   "sourceNote": "Dec 6, 2026: nhm.org NightTales page: Nov 12, 2026-Jan 10, 2027, select nights, closed Dec 25 and Jan 1, 6-9pm, entries 6:00/6:45/7:30, adults $30, children $25, members $20, 2 and under free, Discovery Center activities from Dec 18, Metro E Line tip, 60-90 min. Specific open nights and stroller policy not listed; child age bracket not defined."
+   "sourceNote": "Dec 6, 2026: nhm.org NightTales page: Nov 12, 2026-Jan 10, 2027, select nights, closed Dec 25 and Jan 1, 6-9pm, entries 6:00/6:45/7:30, adults $30, children $25, members $20, 2 and under free, Discovery Center activities from Dec 18, Metro E Line tip, 60-90 min. Specific open nights and stroller policy not listed; child age bracket not defined. Dec 13, 2026: nhm.org/nighttales: Nov 12-Jan 10, select nights, closed Dec 25 and Jan 1, 6-9pm, entries 6, 6:45, 7:30pm, adults $30, child $25, members $20, 2 and under free. No sold-out notice."
+  },
+  {
+   "recurring": false,
+   "addedBy": "claude",
+   "verified": "2026-12-13",
+   "id": "la-bob-baker-holiday-wonderland-special-2026",
+   "city": "la",
+   "title": "A Holiday Wonderland Special (marionette show)",
+   "organizer": "Bob Baker Marionette Theater",
+   "type": "Theater",
+   "venue": "Bob Baker Marionette Theater",
+   "address": "4949 York Boulevard, Los Angeles, CA 90042",
+   "neighborhood": "Highland Park",
+   "borough": "Los Angeles",
+   "lat": 34.1225,
+   "lng": -118.2066,
+   "ageMinMonths": 0,
+   "ageMaxMonths": 216,
+   "ageLabel": "All ages",
+   "sessions": [
+    {
+     "start": "2026-12-13T10:30:00-08:00",
+     "end": "2027-01-17T17:30:00-08:00"
+    }
+   ],
+   "schedule": "Saturdays and Sundays through Jan 17. Pick a show time when you book. Sensory-friendly show Sat Dec 19 at 10:30am",
+   "priceMin": null,
+   "priceMax": null,
+   "priceLabel": "Tickets sold on the theater's website",
+   "registration": {
+    "required": true,
+    "method": "Tickets",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "open",
+    "note": "Buy tickets for a set show time on the theater's website. Kids sit close to the stage, so come a little early. The Dec 19 morning show is sensory-friendly, and Jan 16 shows have ASL interpreters."
+   },
+   "url": "https://www.bobbakermarionettetheater.com/shows1",
+   "description": "Classic marionettes put on a holiday variety show, like an old TV special. Puppets come right up to the kids, who sit on the floor near the stage.",
+   "tags": [
+    "theater",
+    "puppets",
+    "holiday",
+    "indoor",
+    "all-ages",
+    "sensory-friendly"
+   ],
+   "sourceNote": "Dec 13, 2026: bobbakermarionettetheater.com Shows page: A Holiday Wonderland Special, Nov 14, 2026-Jan 17, 2027; performances Saturdays and Sundays, closed Mondays; sensory-friendly show Sat Dec 19 10:30am; ASL shows Sat Jan 16 10:30am, 1:30pm, 4:30pm; ticketing via OvationTix (not fetched). Mommy Poppins lists extra holiday-week dates (Dec 22-24, 29-31, Jan 5-8), $28 and 2 and under free, but not confirmed on the organizer site, so price left null. Sessions are the weekend dates with a 10:30am start as a placeholder (10:30 confirmed only for Dec 19 and Jan 16); run time about an hour per Mommy Poppins. Kids-on-floor detail is general knowledge of the venue. lat/lng approximate. Coordinator: replaced guessed 10:30am weekend sessions with one span Dec 13-Jan 17 (only the run and the Dec 19/Jan 16 times are confirmed)."
   }
  ]
 }

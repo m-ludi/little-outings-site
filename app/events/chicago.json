@@ -1,7 +1,7 @@
 {
  "version": 1,
  "city": "chicago",
- "updatedAt": "2026-12-07T02:04:07+00:00",
+ "updatedAt": "2026-12-14T02:03:37+00:00",
  "events": [
   {
    "id": "chicago-lincoln-park-zoo-zoolights-free-mondays",
@@ -19,15 +19,11 @@
    "ageLabel": "All ages. Every guest, kids included, needs a ticket",
    "sessions": [
     {
-     "start": "2026-12-07T16:30:00-06:00",
-     "end": "2026-12-07T21:00:00-06:00"
-    },
-    {
      "start": "2026-12-14T16:30:00-06:00",
      "end": "2026-12-14T21:00:00-06:00"
     }
    ],
-   "schedule": "Mondays Dec 7 and Dec 14, 4:30–9pm (last entry 8:30pm)",
+   "schedule": "Mon Dec 14, 4:30–9pm (last entry 8:30pm). This is the last free Monday",
    "recurring": true,
    "priceMin": 0,
    "priceMax": 0,
@@ -37,8 +33,8 @@
     "method": "Free RSVP",
     "opensAt": "2026-12-07T11:00:00-06:00",
     "closesAt": null,
-    "status": "upcoming",
-    "note": "Free tickets for each Monday come out one week ahead at 11am CT. Tickets for Dec 14, the last free night, drop Mon Dec 7. Everyone in the group, kids too, needs a ticket. Dec 21 and Dec 28 are regular paid nights.",
+    "status": "open",
+    "note": "Free tickets for Mon Dec 14 came out Dec 7 and go fast. Everyone in the group, kids too, needs a ticket. If none are left, the zoo may sell a few $20 tickets at the gates that night, cash only.",
     "timeKnown": true
    },
    "url": "https://www.lpzoo.org/event/zoolights/",
@@ -50,8 +46,8 @@
     "evening",
     "all-ages"
    ],
-   "verified": "2026-12-06",
-   "sourceNote": "lpzoo.org ZooLights page: season Nov 20, 2026 to Jan 3, 2027, 4:30-9pm with last entry 8pm. Closed Nov 26, Dec 1, 8, 15, 24, 25. Free with required reservation on Mondays except Dec 21 and 28. 'Tickets for Free Admission Mondays will be released one week in advance at 11 a.m. CT.' Every individual including children must have a ticket. Other nights: fixed-date tickets $7-$12 in advance, $20 day-of or flexible. Monday session dates derived from the season dates and listed exceptions. opensAt is the release for the Nov 23 night (Nov 30 releases Nov 23, and so on). Address is the zoo's administrative address from the Hours & Location page. Rechecked 2026-11-16 on lpzoo.org ZooLights page: same season, closures, free Mondays Nov 23, Nov 30, Dec 7, Dec 14 (not Dec 21, 28) and the one-week-ahead 11am CT release. Kept as upcoming because the Nov 23 release is 11am today. 2026-11-23 refresh: lpzoo.org ZooLights page still lists free Mondays Nov 23, Nov 30, Dec 7, Dec 14 (none Dec 21/28), tickets released one week in advance at 11am CT, reservation required; season Nov 20-Jan 3, 4:30-9pm, last entry 8pm. opensAt moved to the next release (Mon Nov 23 11am for the Nov 30 night). Availability of the Nov 23 night not shown. Nov 30, 2026: lpzoo.org/event/zoolights rechecked: free Mondays still Nov 23, Nov 30, Dec 7, Dec 14 (not Dec 21/28); tickets released one week in advance at 11am CT; season Nov 20, 2026-Jan 3, 2027, 4:30-9pm, last entry 8pm; closed Nov 26, Dec 1, 8, 15, 24, 25. Paid nights $7-$12 advance, $20 day-of/flexible. Page notes donation tickets all claimed and limited gate tickets. Past Nov 23 session removed; opensAt is the Nov 30 11am CT release for the Dec 7 night (run time was Sun Nov 29 evening CT, so still upcoming). Next release after that: Mon Dec 7 11am for Dec 14. Dec 6, 2026: lpzoo.org ZooLights page (fetched via ?p=20909): free Mondays Nov 23, Nov 30, Dec 7, Dec 14 (not Dec 21/28); released one week in advance at 11am CT; season Nov 20-Jan 3, 4:30-9pm; last entry now listed as 8:30pm (was 8pm); closed Nov 26, Dec 1, 8, 15, 24, 25. Paid nights $7-$12 advance, $20 day-of/flex/gate. Donation tickets all claimed. opensAt moved to Mon Dec 7 11am CT (release for Dec 14 night, the last free Monday). Past Nov 30 session pruned. Dec 7 night availability not shown.",
+   "verified": "2026-12-13",
+   "sourceNote": "lpzoo.org ZooLights page: season Nov 20, 2026 to Jan 3, 2027, 4:30-9pm with last entry 8pm. Closed Nov 26, Dec 1, 8, 15, 24, 25. Free with required reservation on Mondays except Dec 21 and 28. 'Tickets for Free Admission Mondays will be released one week in advance at 11 a.m. CT.' Every individual including children must have a ticket. Other nights: fixed-date tickets $7-$12 in advance, $20 day-of or flexible. Monday session dates derived from the season dates and listed exceptions. opensAt is the release for the Nov 23 night (Nov 30 releases Nov 23, and so on). Address is the zoo's administrative address from the Hours & Location page. Rechecked 2026-11-16 on lpzoo.org ZooLights page: same season, closures, free Mondays Nov 23, Nov 30, Dec 7, Dec 14 (not Dec 21, 28) and the one-week-ahead 11am CT release. Kept as upcoming because the Nov 23 release is 11am today. 2026-11-23 refresh: lpzoo.org ZooLights page still lists free Mondays Nov 23, Nov 30, Dec 7, Dec 14 (none Dec 21/28), tickets released one week in advance at 11am CT, reservation required; season Nov 20-Jan 3, 4:30-9pm, last entry 8pm. opensAt moved to the next release (Mon Nov 23 11am for the Nov 30 night). Availability of the Nov 23 night not shown. Nov 30, 2026: lpzoo.org/event/zoolights rechecked: free Mondays still Nov 23, Nov 30, Dec 7, Dec 14 (not Dec 21/28); tickets released one week in advance at 11am CT; season Nov 20, 2026-Jan 3, 2027, 4:30-9pm, last entry 8pm; closed Nov 26, Dec 1, 8, 15, 24, 25. Paid nights $7-$12 advance, $20 day-of/flexible. Page notes donation tickets all claimed and limited gate tickets. Past Nov 23 session removed; opensAt is the Nov 30 11am CT release for the Dec 7 night (run time was Sun Nov 29 evening CT, so still upcoming). Next release after that: Mon Dec 7 11am for Dec 14. Dec 6, 2026: lpzoo.org ZooLights page (fetched via ?p=20909): free Mondays Nov 23, Nov 30, Dec 7, Dec 14 (not Dec 21/28); released one week in advance at 11am CT; season Nov 20-Jan 3, 4:30-9pm; last entry now listed as 8:30pm (was 8pm); closed Nov 26, Dec 1, 8, 15, 24, 25. Paid nights $7-$12 advance, $20 day-of/flex/gate. Donation tickets all claimed. opensAt moved to Mon Dec 7 11am CT (release for Dec 14 night, the last free Monday). Past Nov 30 session pruned. Dec 7 night availability not shown. Dec 13, 2026: lpzoo.org ZooLights page (?p=20909): free Mondays Nov 23, Nov 30, Dec 7, Dec 14 (not Dec 21/28), released one week ahead at 11am CT, so Dec 14 release was Mon Dec 7 11am (past). Page does not show whether Dec 14 free tickets remain; status set open (release passed), availability unknown. Season Nov 20-Jan 3, 4:30-9pm, last entry 8:30pm; closed Nov 26, Dec 1, 8, 15, 24, 25. Paid $7-$12 fixed date ahead, $20 day-of/flex; same-day gate tickets $20 cash only if available. Past Dec 7 session pruned.",
    "addedBy": "claude",
    "city": "chicago"
   },
@@ -138,8 +134,8 @@
     "method": "Enrollment",
     "opensAt": "2026-12-07T09:00:00-06:00",
     "closesAt": null,
-    "status": "upcoming",
-    "note": "Programs are viewable online now. Online sign-up opens Mon Dec 7 at 9am for parks west of California Ave and virtual programs, and Tue Dec 8 at 9am for parks east of it. Gymnastics Center opens Tue Dec 8 at noon. In-person sign-up is Dec 12 or Dec 14, depending on the park. Make an account first."
+    "status": "open",
+    "note": "Online sign-up is open now. Make an account, then search the winter catalog by park and age. In-person sign-up days were Dec 12 or Dec 14, depending on the park. Spring sign-up opens Mar 1 or Mar 2."
    },
    "url": "https://www.chicagoparkdistrict.com/programs-101",
    "description": "Winter classes at neighborhood parks all over the city. Browse the catalog and build a wish list before sign-up day.",
@@ -148,8 +144,8 @@
     "enrollment",
     "winter"
    ],
-   "verified": "2026-12-06",
-   "sourceNote": "chicagoparkdistrict.com Programs 101 table: Winter 2027 programs posted online Mon 11/30/26. Online registration Mon 12/7/26 at 9am (parks west of California Ave and all virtual programs), Tue 12/8/26 at 9am (parks east of California Ave), Tue 12/8/26 at noon (Gymnastics Center). In-person registration 12/12/26 or 12/14/26, varies by park. Winter runs 1/4/27-3/14/27. Spring 2027: posted 2/22/27, online registration 3/1/27 (west) and 3/2/27 (east), no time given, programs 3/29/27-6/6/27. Wish lists open two weeks before the first online day. The page names no specific tot programs or ages, so ages 0-216 reflect the whole catalog. Lat/lng is city center. opensAt is the earlier (west zone) opening. Rechecked 2026-11-16 on Programs 101: Winter 2027 dates unchanged (view 11/30, online 12/7 9am west, 12/8 9am east, 12/8 noon gymnastics, in person 12/12 or 12/14, programs 1/4-3/14/27). Rechecked 2026-11-23 on chicagoparkdistrict.com/programs-101: Winter 2027 online registration Mon 12/7/26 9am (west of California Ave and virtual), Tue 12/8/26 9am (east of California), Tue 12/8 noon (gymnastics); in-person 12/12 or 12/14 by park; programs viewable 11/30/26; session 1/4/27-3/14/27. opensAt unchanged. Nov 30, 2026: chicagoparkdistrict.com/programs-101 rechecked: Winter 2027 viewable Mon 11/30/26; online Mon 12/7/26 9am (west of California + virtual), Tue 12/8/26 9am (east), Tue 12/8 noon (Gymnastics Center); in person 12/12 or 12/14/26 by park; programs 1/4/27-3/14/27. opensAt unchanged. Dec 6, 2026: chicagoparkdistrict.com/programs-101 rechecked: Winter 2027 online Mon 12/7/26 9am (west of California + virtual), Tue 12/8/26 9am (east), Tue 12/8 noon (gymnastics centers); in person 12/12 or 12/14 by park; programs 1/4/27-3/14/27. Spring 2027: listings 2/22/27, online 3/1 and 3/2/27 (no times), in person 3/6 or 3/8, programs 3/29-6/6/27. opensAt unchanged, still upcoming at run time (Sun evening).",
+   "verified": "2026-12-13",
+   "sourceNote": "chicagoparkdistrict.com Programs 101 table: Winter 2027 programs posted online Mon 11/30/26. Online registration Mon 12/7/26 at 9am (parks west of California Ave and all virtual programs), Tue 12/8/26 at 9am (parks east of California Ave), Tue 12/8/26 at noon (Gymnastics Center). In-person registration 12/12/26 or 12/14/26, varies by park. Winter runs 1/4/27-3/14/27. Spring 2027: posted 2/22/27, online registration 3/1/27 (west) and 3/2/27 (east), no time given, programs 3/29/27-6/6/27. Wish lists open two weeks before the first online day. The page names no specific tot programs or ages, so ages 0-216 reflect the whole catalog. Lat/lng is city center. opensAt is the earlier (west zone) opening. Rechecked 2026-11-16 on Programs 101: Winter 2027 dates unchanged (view 11/30, online 12/7 9am west, 12/8 9am east, 12/8 noon gymnastics, in person 12/12 or 12/14, programs 1/4-3/14/27). Rechecked 2026-11-23 on chicagoparkdistrict.com/programs-101: Winter 2027 online registration Mon 12/7/26 9am (west of California Ave and virtual), Tue 12/8/26 9am (east of California), Tue 12/8 noon (gymnastics); in-person 12/12 or 12/14 by park; programs viewable 11/30/26; session 1/4/27-3/14/27. opensAt unchanged. Nov 30, 2026: chicagoparkdistrict.com/programs-101 rechecked: Winter 2027 viewable Mon 11/30/26; online Mon 12/7/26 9am (west of California + virtual), Tue 12/8/26 9am (east), Tue 12/8 noon (Gymnastics Center); in person 12/12 or 12/14/26 by park; programs 1/4/27-3/14/27. opensAt unchanged. Dec 6, 2026: chicagoparkdistrict.com/programs-101 rechecked: Winter 2027 online Mon 12/7/26 9am (west of California + virtual), Tue 12/8/26 9am (east), Tue 12/8 noon (gymnastics centers); in person 12/12 or 12/14 by park; programs 1/4/27-3/14/27. Spring 2027: listings 2/22/27, online 3/1 and 3/2/27 (no times), in person 3/6 or 3/8, programs 3/29-6/6/27. opensAt unchanged, still upcoming at run time (Sun evening). Dec 13, 2026: chicagoparkdistrict.com/programs-101: Winter 2027 online registration Mon 12/7/26 9am (west of California + virtual), Tue 12/8/26 9am (east), Tue 12/8 noon (Gymnastics Center); in person 12/12 or 12/14/26; programs 1/4/27-3/14/27. Release dates passed, so status set open (page has no 'sold out'/closed note). Spring 2027: online Mon 3/1/27 and Tue 3/2/27 (no times), in person 3/6 or 3/8, programs 3/29-6/6/27.",
    "addedBy": "claude",
    "city": "chicago"
   },
@@ -166,20 +162,18 @@
    "lng": -87.7896,
    "ageMinMonths": 0,
    "ageMaxMonths": 216,
-   "ageLabel": "All ages. Kids 2 and under are free",
+   "ageLabel": "All ages. Kids under 3 are free",
    "sessions": [
     {
-     "start": "2026-12-09T16:30:00-06:00"
-    },
-    {
-     "start": "2026-12-16T16:30:00-06:00"
+     "start": "2026-12-13T16:30:00-06:00",
+     "end": "2027-01-03T22:30:00-06:00"
     }
    ],
-   "schedule": "Select nights through Jan 3 from 4:30pm. Family Nights Dec 9 and 16",
+   "schedule": "Nightly through Jan 3 from 4:30pm, closed Dec 25. Most nights last entry 8:45pm, some 7:45pm. Jingle Jam family night with Santa Dec 16. Adults-only nights Dec 10 and Jan 1",
    "recurring": false,
    "priceMin": null,
    "priceMax": null,
-   "priceLabel": "Prices vary by date, some nights under $30. Free for kids 2 and under",
+   "priceLabel": "Prices vary by date, many nights under $30. Free for kids under 3",
    "registration": {
     "required": true,
     "method": "Tickets",
@@ -189,7 +183,7 @@
     "note": "Timed tickets are sold in 15-minute entry windows. Buying early locks in the lowest price. Saturdays and nights near the holidays are in high demand."
    },
    "url": "https://www.chicagobotanic.org/lightscape",
-   "description": "A 1.3-mile illuminated trail with music and large light installations. Plan on 45 to 75 minutes. Strollers are welcome except on 21+ nights.",
+   "description": "A 1.3-mile illuminated trail with music and large light installations. Plan on 45 to 75 minutes. Strollers are welcome except on adults-only nights.",
    "tags": [
     "holiday",
     "outdoor",
@@ -197,55 +191,8 @@
     "stroller-friendly",
     "sensory-friendly"
    ],
-   "verified": "2026-12-06",
-   "sourceNote": "Season Nov 13, 2026 to Jan 3, 2027 from the chicagobotanic.org press release. Lightscape FAQ: most evenings 4:30-10:30pm (last entry 8:45pm), select dates 4:30-9:30pm (last entry 7:45pm), 15-minute entry windows, children 2 and younger free, strollers allowed except 21+ nights, about 1.3 miles and 45-75 minutes, Sensory Night Dec 2 (social story and free sensory backpacks), Family Nights Dec 9 and Dec 16, Saturdays and holiday dates in high demand, $3 fee on paid nonmember tickets. The press release describes Jingle Jam Family Nights with Santa. No exact prices or on-sale dates are published. Session ends omitted because closing time varies by date. Sessions list opening night plus the sensory and family nights only. Rechecked 2026-11-23 on chicagobotanic.org/lightscape: Sensory Friendly night Dec 2, Jingle Jam family nights Dec 9 and 16, prices vary with many dates under $30; no sold-out notes. Dec 6, 2026: chicagobotanic.org/lightscape: Jingle Jam Family Nights Dec 9 and 16 (Santa and characters), 21+ nights Dec 10 and Jan 1 (no strollers), sensory night Dec 2 (past), plan-ahead pricing with many dates under $30, exchanges up to 72h before ($10). Start time and kids-free age not shown on this page. Past sessions pruned.",
-   "addedBy": "claude",
-   "city": "chicago"
-  },
-  {
-   "id": "chicago-brookfield-zoo-holiday-magic",
-   "title": "Holiday Magic",
-   "organizer": "Brookfield Zoo Chicago",
-   "type": "Holiday",
-   "venue": "Brookfield Zoo Chicago",
-   "address": "31st St. and Golfview Ave., Brookfield, IL 60513",
-   "neighborhood": "Brookfield",
-   "borough": "Brookfield",
-   "lat": 41.8312,
-   "lng": -87.8338,
-   "ageMinMonths": 0,
-   "ageMaxMonths": 216,
-   "ageLabel": "All ages",
-   "sessions": [
-    {
-     "start": "2026-12-06T15:00:00-06:00",
-     "end": "2026-12-06T21:00:00-06:00"
-    }
-   ],
-   "schedule": "Select nights Nov 21 to Jan 3, 3–9pm. Sensory-friendly night Thu Dec 3",
-   "recurring": false,
-   "priceMin": 29.95,
-   "priceMax": null,
-   "priceLabel": "From $29.95. Free for members",
-   "registration": {
-    "required": true,
-    "method": "Tickets",
-    "opensAt": null,
-    "closesAt": null,
-    "status": "open",
-    "note": "Buy admission and parking online or on arrival at the Main Entrance. The South Gate needs advance tickets and parking reservations. Members get in and park at North Gate free."
-   },
-   "url": "https://www.brookfieldzoo.org/events/holiday-magic",
-   "description": "The zoo lights up for the holidays on select evenings. On the Dec 3 sensory-friendly night, lights are dimmer, music is softer and effects are reduced.",
-   "tags": [
-    "holiday",
-    "outdoor",
-    "evening",
-    "sensory-friendly",
-    "all-ages"
-   ],
-   "verified": "2026-12-06",
-   "sourceNote": "brookfieldzoo.org Holiday Magic page: Nov 21-25 and 27-29, 2026; Dec 3-6, 10-13, 17-23 and 26-31, 2026; Jan 1-3, 2027; 3-9pm. 'Tickets starting at $29.95 / Free with Membership', Holiday Magic and North Gate parking free for members. Main Entrance tickets can be bought online in advance or on arrival, South Gate requires advance tickets and parking reservations. Sensory-friendly night Thursday, December 3, 2026. No child or under-2 pricing for this event and no on-sale date given. Main Entrance address from the brookfieldzoo.org Visit page (general admission lists children 2 and under free). Sessions list the first 12 open nights. Rechecked 2026-11-16 on brookfieldzoo.org/holidaymagic: same nights, 3-9pm, from $29.95, members free, parking $17 North Gate and $20 South Gate, sensory-friendly night Thu Dec 3 with KultureCity. No sold-out dates shown. Dec 6, 2026: brookfieldzoo.org/holidaymagic: select nights Nov 21, 2026-Jan 3, 2027, 3-9pm, closed Thanksgiving and Christmas, from $29.95, members free, parking $17 North/$20 South, sensory night Dec 3. No sell-out notes. Past sessions pruned.",
+   "verified": "2026-12-13",
+   "sourceNote": "Season Nov 13, 2026 to Jan 3, 2027 from the chicagobotanic.org press release. Lightscape FAQ: most evenings 4:30-10:30pm (last entry 8:45pm), select dates 4:30-9:30pm (last entry 7:45pm), 15-minute entry windows, children 2 and younger free, strollers allowed except 21+ nights, about 1.3 miles and 45-75 minutes, Sensory Night Dec 2 (social story and free sensory backpacks), Family Nights Dec 9 and Dec 16, Saturdays and holiday dates in high demand, $3 fee on paid nonmember tickets. The press release describes Jingle Jam Family Nights with Santa. No exact prices or on-sale dates are published. Session ends omitted because closing time varies by date. Sessions list opening night plus the sensory and family nights only. Rechecked 2026-11-23 on chicagobotanic.org/lightscape: Sensory Friendly night Dec 2, Jingle Jam family nights Dec 9 and 16, prices vary with many dates under $30; no sold-out notes. Dec 6, 2026: chicagobotanic.org/lightscape: Jingle Jam Family Nights Dec 9 and 16 (Santa and characters), 21+ nights Dec 10 and Jan 1 (no strollers), sensory night Dec 2 (past), plan-ahead pricing with many dates under $30, exchanges up to 72h before ($10). Start time and kids-free age not shown on this page. Past sessions pruned. Dec 13, 2026: chicagobotanic.org/lightscape/faq: runs Nov 13 to Jan 3, closed Thanksgiving and Christmas Day (Dec 24, 31, Jan 1 open); most evenings 4:30-10:30pm last entry 8:45pm, select dates 4:30-9:30pm last entry 7:45pm; children under 3 free; strollers welcome except 21+ nights; trail ~1.3 miles, 45-75 min. chicagobotanic.org/lightscape: Jingle Jam Dec 9 and 16, 21+ nights Dec 10 and Jan 1, many dates under $30, exchanges to 72h ($10). Collapsed to one session spanning today to Jan 3 (end 10:30pm is the latest close).",
    "addedBy": "claude",
    "city": "chicago"
   },
@@ -341,100 +288,6 @@
    "city": "chicago"
   },
   {
-   "id": "chicago-cpl-west-belmont-story-time",
-   "title": "Story Time at West Belmont Branch",
-   "organizer": "Chicago Public Library",
-   "type": "Story time",
-   "venue": "West Belmont Branch, Chicago Public Library",
-   "address": "3104 N. Narragansett Ave., Chicago, IL 60634",
-   "neighborhood": "Montclare",
-   "borough": "Chicago",
-   "lat": 41.937,
-   "lng": -87.7853,
-   "ageMinMonths": 0,
-   "ageMaxMonths": 60,
-   "ageLabel": "Ages 0 to 5 with a grown-up",
-   "sessions": [
-    {
-     "start": "2026-12-07T10:45:00-06:00",
-     "end": "2026-12-07T11:45:00-06:00"
-    }
-   ],
-   "schedule": "Mon Dec 7, 10:45–11:45am",
-   "recurring": false,
-   "priceMin": 0,
-   "priceMax": 0,
-   "priceLabel": "Free",
-   "registration": {
-    "required": false,
-    "method": "Walk-in",
-    "opensAt": null,
-    "closesAt": null,
-    "status": "none",
-    "note": "No sign-up needed for families. Groups of four or more should call the branch to register."
-   },
-   "url": "https://chipublib.bibliocommons.com/v2/events/6ad8cc5fa66d123e2bd56a1a",
-   "description": "Books, fingerplays, songs and rhymes for young kids and their grown-ups. Free play time follows.",
-   "tags": [
-    "free",
-    "babies",
-    "toddlers",
-    "preschool",
-    "indoor"
-   ],
-   "verified": "2026-11-04",
-   "sourceNote": "CPL BiblioCommons event page: Story Time, West Belmont, 3104 N. Narragansett Avenue, Monday, December 07, 2026, 10:45-11:45am, children 0 to 5 with a participating adult, followed by free play, registration not required except groups of four or more. Only this date is listed on the page. Neighborhood is an approximation. Dec 6, 2026: could not recheck (library event page not reachable this run).",
-   "addedBy": "claude",
-   "city": "chicago"
-  },
-  {
-   "id": "chicago-cpl-altgeld-story-time",
-   "title": "Story Time at Altgeld Branch",
-   "organizer": "Chicago Public Library",
-   "type": "Story time",
-   "venue": "Altgeld Branch, Chicago Public Library",
-   "address": "955 E. 131st St., Chicago, IL 60827",
-   "neighborhood": "Riverdale",
-   "borough": "Chicago",
-   "lat": 41.659,
-   "lng": -87.598,
-   "ageMinMonths": 0,
-   "ageMaxMonths": 60,
-   "ageLabel": "Ages 0 to 5 with an adult. Older siblings welcome",
-   "sessions": [
-    {
-     "start": "2026-12-08T10:30:00-06:00",
-     "end": "2026-12-08T11:00:00-06:00"
-    }
-   ],
-   "schedule": "Tue Dec 8, 10:30–11am",
-   "recurring": false,
-   "priceMin": 0,
-   "priceMax": 0,
-   "priceLabel": "Free",
-   "registration": {
-    "required": false,
-    "method": "Walk-in",
-    "opensAt": null,
-    "closesAt": null,
-    "status": "none",
-    "note": "Free. Check the library's event page for any changes before heading over."
-   },
-   "url": "https://chipublib.bibliocommons.com/v2/events/6aa2d01cf9ed2e00384f8ea2",
-   "description": "A short story time with fun stories, songs and activities for little ones and their grown-ups.",
-   "tags": [
-    "free",
-    "babies",
-    "toddlers",
-    "preschool",
-    "indoor"
-   ],
-   "verified": "2026-11-04",
-   "sourceNote": "CPL BiblioCommons event page: Story Time, Altgeld, 955 E. 131st Street, Tuesday, December 08, 2026, 10:30-11:00am, children 0 to 5 with an adult, older siblings welcome. The page shows no registration requirement (only Interested/Add to calendar buttons), so Walk-in is inferred. Only this date is listed. Dec 6, 2026: could not recheck (library event page not reachable this run).",
-   "addedBy": "claude",
-   "city": "chicago"
-  },
-  {
    "id": "chicago-cpl-austin-irving-play-date",
    "title": "Play Date at Austin-Irving Branch",
    "organizer": "Chicago Public Library",
@@ -477,7 +330,7 @@
     "indoor"
    ],
    "verified": "2026-11-04",
-   "sourceNote": "CPL BiblioCommons event page: Play Date, Austin-Irving, 6100 W. Irving Park Road, Meeting Room 2nd Floor, Thursday, December 17, 2026, 11:00-11:45am, children 6 months to 5 with a participating adult. No registration requirement shown, so Walk-in is inferred. Only this date is listed. Neighborhood is an approximation. Dec 6, 2026: could not recheck (library event page not reachable this run).",
+   "sourceNote": "CPL BiblioCommons event page: Play Date, Austin-Irving, 6100 W. Irving Park Road, Meeting Room 2nd Floor, Thursday, December 17, 2026, 11:00-11:45am, children 6 months to 5 with a participating adult. No registration requirement shown, so Walk-in is inferred. Only this date is listed. Neighborhood is an approximation. Dec 6, 2026: could not recheck (library event page not reachable this run). Dec 13, 2026: could not recheck; CPL BiblioCommons event page not reachable this run. Kept as listed.",
    "addedBy": "claude",
    "city": "chicago"
   },
@@ -485,7 +338,7 @@
    "recurring": false,
    "anytime": false,
    "addedBy": "claude",
-   "verified": "2026-11-16",
+   "verified": "2026-12-13",
    "city": "chicago",
    "id": "chicago-navy-pier-winter-wonderfest",
    "title": "Winter WonderFest at Navy Pier",
@@ -502,21 +355,21 @@
    "ageLabel": "All ages. Kids 2 and under free",
    "sessions": [
     {
-     "start": "2026-11-27T10:00:00-06:00",
+     "start": "2026-12-13T10:00:00-06:00",
      "end": "2027-01-03T20:00:00-06:00"
     }
    ],
-   "schedule": "Daily Nov 27 to Jan 3 from 10am. Closing time varies by day. Closed Dec 25",
+   "schedule": "Daily through Jan 3 from 10am. Closing time varies by day (often 5pm on weekdays, 8pm on Sundays). Shorter hours Dec 24 and 31. Closed Dec 25",
    "priceMin": 27,
    "priceMax": 32,
-   "priceLabel": "$27 online a day ahead, $32 day-of. Free for kids 2 and under",
+   "priceLabel": "$27 online at least two days ahead, $32 later or at the door. Free for kids 2 and under",
    "registration": {
     "required": true,
     "method": "Tickets",
     "opensAt": null,
     "closesAt": null,
     "status": "open",
-    "note": "Buy a dated ticket online at least a day ahead to save $5. Everyone 3 and up needs a ticket. Ice skating is included."
+    "note": "Buy a dated ticket online at least 48 hours ahead to save $5. Everyone 3 and up needs a ticket. Ice skating is included. Entry stops an hour before closing."
    },
    "url": "https://navypier.org/pier-events/wintrust-winter-wonderfest/",
    "description": "A giant indoor holiday playground inside Festival Hall, with an ice rink, rides and big light displays. It is warm and dry, so it works on the coldest days.",
@@ -532,13 +385,13 @@
     "skating",
     "rainy-day"
    ],
-   "sourceNote": "navypier.org Wintrust Winter WonderFest event page (fetched 2026-11-16): Nov 27, 2026 - Jan 3, 2027, Festival Hall, opens 10am daily with closing times varying (e.g. Nov 27-28 and Dec 4 to 10pm, Nov 29 to 8pm, Dec 3 to 5pm); closed Dec 25; holiday hours Dec 24 and 31 not listed. $27 online 24+ hours ahead, $32 within 24 hours or at the door; 2 and under free, 3+ need a ticket; skating included; Centennial Wheel add-on $10; group bookings from Nov 30. Status open based on the live Buy Tickets link (ticket options were still loading when fetched). Session end time approximate."
+   "sourceNote": "navypier.org Wintrust Winter WonderFest event page (fetched 2026-11-16): Nov 27, 2026 - Jan 3, 2027, Festival Hall, opens 10am daily with closing times varying (e.g. Nov 27-28 and Dec 4 to 10pm, Nov 29 to 8pm, Dec 3 to 5pm); closed Dec 25; holiday hours Dec 24 and 31 not listed. $27 online 24+ hours ahead, $32 within 24 hours or at the door; 2 and under free, 3+ need a ticket; skating included; Centennial Wheel add-on $10; group bookings from Nov 30. Status open based on the live Buy Tickets link (ticket options were still loading when fetched). Session end time approximate. Dec 13, 2026: navypier.org/winterwonderfest: Nov 27, 2026-Jan 3, 2027, opens 10am daily, closing varies (Sun Dec 13 to 8pm, Mon-Thu Dec 14-17 to 5pm), entry closes one hour before closing, holiday hours Dec 24 and 31 (not listed), closed Christmas Day. $27 online 48+ hours ahead, $32 within 48 hours or at door; 2 and under free; skating included; Centennial Wheel add-on $10."
   },
   {
    "recurring": false,
    "anytime": false,
    "addedBy": "claude",
-   "verified": "2026-11-16",
+   "verified": "2026-12-13",
    "city": "chicago",
    "id": "chicago-garfield-park-conservatory-winter-flower-show",
    "title": "Winter Flower Show at Garfield Park Conservatory",
@@ -585,7 +438,7 @@
     "flowers",
     "rainy-day"
    ],
-   "sourceNote": "garfieldconservatory.org flower shows page (fetched 2026-11-16): '2026-2027 Winter Flower Show will be on display November 25, 2026 through January 3, 2027', show name and details 'to come', included with general admission. Visit page: Chicago residents free with proof of address; non-residents adults $10, seniors $5, children 7-17 $5 (children under 7 implied free since no price is listed); ticketed timed entry, advance reservations strongly recommended, walk-ins if capacity allows; hours Wed 10am-8pm, Thu-Sun 10am-5pm, closed Mon-Tue, holiday hours may differ; Green Line Conservatory stop; free lot; strollers allowed. Method set to Free RSVP since reservation is free for residents."
+   "sourceNote": "garfieldconservatory.org flower shows page (fetched 2026-11-16): '2026-2027 Winter Flower Show will be on display November 25, 2026 through January 3, 2027', show name and details 'to come', included with general admission. Visit page: Chicago residents free with proof of address; non-residents adults $10, seniors $5, children 7-17 $5 (children under 7 implied free since no price is listed); ticketed timed entry, advance reservations strongly recommended, walk-ins if capacity allows; hours Wed 10am-8pm, Thu-Sun 10am-5pm, closed Mon-Tue, holiday hours may differ; Green Line Conservatory stop; free lot; strollers allowed. Method set to Free RSVP since reservation is free for residents. Dec 13, 2026: garfieldconservatory.org/gardens/flower-shows: 2026-2027 Winter Flower Show Nov 25, 2026-Jan 3, 2027, included in all general admission tickets; details still 'to come'."
   },
   {
    "id": "chicago-morton-arboretum-illumination",
@@ -628,8 +481,8 @@
     "stroller-friendly",
     "lights"
    ],
-   "verified": "2026-11-23",
-   "sourceNote": "Re-added 2026-11-23 as one session (prune dropped it because sessions were single start dates). mortonarb.org Illumination page: Sat Nov 14, 2026 through Sat Jan 2, 2027, trail opens 4:30pm, enter within 30 minutes after ticket time, one-mile paved path rollable for strollers, prices vary by date and time and buying earlier is cheaper, Pine Whistle Railroad add-on $9/$7 members, 3 and younger free. Press release: adults from $17.60 members, $22 nonmembers. No child price or closing time published; session end 9:30pm is approximate (concessions close 9pm, Sensory Night ran to 9:30pm). Weather closures possible.",
+   "verified": "2026-12-13",
+   "sourceNote": "Re-added 2026-11-23 as one session (prune dropped it because sessions were single start dates). mortonarb.org Illumination page: Sat Nov 14, 2026 through Sat Jan 2, 2027, trail opens 4:30pm, enter within 30 minutes after ticket time, one-mile paved path rollable for strollers, prices vary by date and time and buying earlier is cheaper, Pine Whistle Railroad add-on $9/$7 members, 3 and younger free. Press release: adults from $17.60 members, $22 nonmembers. No child price or closing time published; session end 9:30pm is approximate (concessions close 9pm, Sensory Night ran to 9:30pm). Weather closures possible. Dec 13, 2026: mortonarb.org news release: Illumination Sat Nov 14, 2026 through Sat Jan 2, 2027; adults from $17.60 members, $22 nonmembers; train add-on $7/$9. Nightly hours and Christmas closure not stated on that page; schedule unchanged.",
    "addedBy": "claude",
    "city": "chicago",
    "tips": [
@@ -739,7 +592,7 @@
    "recurring": false,
    "anytime": false,
    "addedBy": "claude",
-   "verified": "2026-12-06",
+   "verified": "2026-12-13",
    "city": "chicago",
    "id": "chicago-field-museum-itty-bitty-explorers-trex",
    "title": "Itty Bitty Explorers: T. rex Teeth and Tails",
@@ -761,9 +614,9 @@
     }
    ],
    "schedule": "Sat Dec 19, 9:30 to 11:30am",
-   "priceMin": null,
-   "priceMax": null,
-   "priceLabel": "See the official page for prices",
+   "priceMin": 35,
+   "priceMax": 40,
+   "priceLabel": "$40, members $35",
    "registration": {
     "required": true,
     "method": "Tickets",
@@ -780,7 +633,7 @@
     "preschool",
     "class"
    ],
-   "sourceNote": "Dec 6, 2026: fieldmuseum.org/our-events/itty-bitty-explorers: ages 3-5 with caregiver, Dec 19, 2026 T. rex Teeth & Tails, 9:30-11:30am CST, tickets required via tickets.fieldmuseum.org/playlab-camp-tickets; next dates Feb 20 and 27, 2027 (Fossil Finder, outside window). Price not listed on the page; status open assumed from active ticket link (sold-out state not shown). Coordinates approximate."
+   "sourceNote": "Dec 6, 2026: fieldmuseum.org/our-events/itty-bitty-explorers: ages 3-5 with caregiver, Dec 19, 2026 T. rex Teeth & Tails, 9:30-11:30am CST, tickets required via tickets.fieldmuseum.org/playlab-camp-tickets; next dates Feb 20 and 27, 2027 (Fossil Finder, outside window). Price not listed on the page; status open assumed from active ticket link (sold-out state not shown). Coordinates approximate. Dec 13, 2026: fieldmuseum.org event page itty-bitty-explorers-t-rex-teeth-and-tails-2026-12-19: Dec 19, 9:30-11:30am CST, Member $35 / Non-member $40, ticket required, 1400 S DuSable Lake Shore Dr. Event page says 'All ages' but series page says ages 3-5 with caregiver; kept 3-5. No sold-out note."
   },
   {
    "recurring": true,
@@ -824,6 +677,427 @@
     "toddlers"
    ],
    "sourceNote": "Dec 6, 2026: oldtownschool.org/classes/kids/wiggleworms: \"Open enrollment is currently underway for all classes\"; age groups 0-12 mo, 12-24 mo, 2-4 yrs plus specialty classes; locations Lincoln Square, Lincoln Park, Evanston, Western Springs, Glen Ellyn, Naperville, Park Ridge. One-year class page: classes start week of Jan 4 (8 weeks, 45 min); \"Most classes are open enrollment.\" Prices not shown on these pages. Coordinates approximate."
+  },
+  {
+   "id": "chicago-brookfield-zoo-holiday-magic",
+   "title": "Holiday Magic",
+   "organizer": "Brookfield Zoo Chicago",
+   "type": "Holiday",
+   "venue": "Brookfield Zoo Chicago",
+   "address": "31st St. and Golfview Ave., Brookfield, IL 60513",
+   "neighborhood": "Brookfield",
+   "borough": "Brookfield",
+   "lat": 41.8312,
+   "lng": -87.8338,
+   "ageMinMonths": 0,
+   "ageMaxMonths": 216,
+   "ageLabel": "All ages",
+   "sessions": [
+    {
+     "start": "2026-12-13T15:00:00-06:00",
+     "end": "2027-01-03T21:00:00-06:00"
+    }
+   ],
+   "schedule": "Select nights through Jan 3, 3–9pm: Dec 13, Dec 17–23, Dec 26–31 and Jan 1–3. Closed Christmas",
+   "recurring": false,
+   "priceMin": 29.95,
+   "priceMax": null,
+   "priceLabel": "From $29.95. Free for members",
+   "registration": {
+    "required": true,
+    "method": "Tickets",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "open",
+    "note": "Buy admission and parking online or on arrival at the Main Entrance. The South Gate needs advance tickets and parking reservations. Members get in and park at North Gate free."
+   },
+   "url": "https://www.brookfieldzoo.org/events/holiday-magic",
+   "description": "The zoo lights up for the holidays on select evenings, with glowing displays along the paths. Go early in the evening for an easier walk with little ones.",
+   "tags": [
+    "holiday",
+    "outdoor",
+    "evening",
+    "all-ages",
+    "lights"
+   ],
+   "verified": "2026-12-13",
+   "sourceNote": "brookfieldzoo.org Holiday Magic page: Nov 21-25 and 27-29, 2026; Dec 3-6, 10-13, 17-23 and 26-31, 2026; Jan 1-3, 2027; 3-9pm. 'Tickets starting at $29.95 / Free with Membership', Holiday Magic and North Gate parking free for members. Main Entrance tickets can be bought online in advance or on arrival, South Gate requires advance tickets and parking reservations. Sensory-friendly night Thursday, December 3, 2026. No child or under-2 pricing for this event and no on-sale date given. Main Entrance address from the brookfieldzoo.org Visit page (general admission lists children 2 and under free). Sessions list the first 12 open nights. Rechecked 2026-11-16 on brookfieldzoo.org/holidaymagic: same nights, 3-9pm, from $29.95, members free, parking $17 North Gate and $20 South Gate, sensory-friendly night Thu Dec 3 with KultureCity. No sold-out dates shown. Dec 6, 2026: brookfieldzoo.org/holidaymagic: select nights Nov 21, 2026-Jan 3, 2027, 3-9pm, closed Thanksgiving and Christmas, from $29.95, members free, parking $17 North/$20 South, sensory night Dec 3. No sell-out notes. Past sessions pruned. Dec 13, 2026: brookfieldzoo.org/holidaymagic: open nights Nov 21-25, 27-29; Dec 3-6, 10-13, 17-23, 26-31, 2026; Jan 1-3, 2027; 3-9pm; closed Thanksgiving and Christmas; tickets from $29.95, members free; parking $17 North Gate/$20 South Gate, members park free at North Gate; South Gate needs advance tickets and parking reservations; sensory night Dec 3 (past). No sold-out notes. Restored as one session spanning Dec 13-Jan 3 with open nights in schedule.",
+   "addedBy": "claude",
+   "city": "chicago",
+   "tips": [
+    "Come right at 3pm. It gets dark soon after, and you can be home before bedtime.",
+    "Park at the North Gate (Main Entrance), where you can buy tickets on arrival. The South Gate needs advance tickets and a parking reservation.",
+    "Bring the stroller and dress warm, since the paths are long and outdoors."
+   ]
+  },
+  {
+   "recurring": false,
+   "anytime": false,
+   "addedBy": "claude",
+   "verified": "2026-12-13",
+   "city": "chicago",
+   "id": "chicago-msi-christmas-around-the-world",
+   "title": "Christmas Around the World at the Museum of Science and Industry",
+   "organizer": "Griffin Museum of Science and Industry",
+   "type": "Sights",
+   "venue": "Griffin Museum of Science and Industry",
+   "address": "5700 S. DuSable Lake Shore Dr., Chicago, IL 60637",
+   "neighborhood": "Hyde Park",
+   "borough": "Chicago",
+   "lat": 41.7906,
+   "lng": -87.583,
+   "ageMinMonths": 0,
+   "ageMaxMonths": 216,
+   "ageLabel": "All ages",
+   "sessions": [
+    {
+     "start": "2026-12-13T09:30:00-06:00",
+     "end": "2027-01-03T17:30:00-06:00"
+    }
+   ],
+   "schedule": "Daily through Jan 3, opens 9:30am. Closes 4pm on Dec 24 and Dec 31. Open 11am to 5:30pm on Jan 1. Closed Dec 25",
+   "priceMin": null,
+   "priceMax": null,
+   "priceLabel": "Included with museum admission. Chicago residents get a discount",
+   "registration": {
+    "required": true,
+    "method": "Tickets",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "open",
+    "note": "Included with general admission. Buy timed tickets online ahead of time to skip the line."
+   },
+   "url": "https://www.griffinmsi.org/exhibits/christmas-around-the-world",
+   "description": "A forest of more than 50 decorated trees, each dressed in the holiday traditions of a different culture, around a four-story tree in the museum's rotunda. Little ones love the lights and ornaments up close.",
+   "tips": [
+    "Weekday mornings are calmest. Crowds build on weekends near Christmas.",
+    "Strollers fit fine in the tree hall, and the museum is a warm indoor outing.",
+    "Parking is in the museum's underground garage. The 6 bus and Metra Electric stop nearby."
+   ],
+   "tags": [
+    "holiday",
+    "indoor",
+    "museum",
+    "lights",
+    "rainy-day"
+   ],
+   "sourceNote": "Dec 13, 2026: griffinmsi.org exhibit page: open through Sunday Jan 3, 2027, included in General Admission, advance tickets link. Press release catw-hol-2026: opened Nov 7, more than 50 trees plus four-story Grand Tree. griffinmsi.org/hours: Dec 24 and Dec 31 9:30am-4pm, Dec 25 closed, Jan 1 11am-5:30pm, Jan 2-3 9:30am-5:30pm; regular December closing time not shown, so session end 5:30pm is approximate. Pricing page: adults 12+ and children 3-11 priced (amounts not extracted), Chicago residents $9/$5 off, no Illinois Free Days left in 2026. Under-3 price not stated. Garage and transit tips from general knowledge. Coordinates approximate."
+  },
+  {
+   "recurring": false,
+   "anytime": false,
+   "addedBy": "claude",
+   "verified": "2026-12-13",
+   "city": "chicago",
+   "id": "chicago-msi-naughty-or-nice-all-ages",
+   "title": "Naughty or Nice: All Ages Night at the Museum of Science and Industry",
+   "organizer": "Griffin Museum of Science and Industry",
+   "type": "Holiday",
+   "venue": "Griffin Museum of Science and Industry",
+   "address": "5700 S. DuSable Lake Shore Dr., Chicago, IL 60637",
+   "neighborhood": "Hyde Park",
+   "borough": "Chicago",
+   "lat": 41.7906,
+   "lng": -87.583,
+   "ageMinMonths": 0,
+   "ageMaxMonths": 216,
+   "ageLabel": "All ages. Under 2 free",
+   "sessions": [
+    {
+     "start": "2026-12-19T18:00:00-06:00",
+     "end": "2026-12-19T22:00:00-06:00"
+    }
+   ],
+   "schedule": "Sat Dec 19, 6 to 10pm",
+   "priceMin": 25,
+   "priceMax": 35,
+   "priceLabel": "Adults $35, kids 2 to 12 $28. Members $28 and $25. Under 2 free",
+   "registration": {
+    "required": true,
+    "method": "Tickets",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "open",
+    "note": "Buy tickets online ahead of time. Members use the member ticket link. Parking in the museum garage is free that night."
+   },
+   "url": "https://www.griffinmsi.org/events/all-access/naughty-or-nice-family-edition",
+   "description": "An after-hours holiday party at the museum with smaller crowds in the holiday tree exhibit. Kids can meet Santa and Mrs. Claus, pose with the Grinch, get their faces painted and make an ornament.",
+   "tags": [
+    "holiday",
+    "indoor",
+    "museum",
+    "evening",
+    "santa"
+   ],
+   "sourceNote": "Dec 13, 2026: griffinmsi.org naughty-or-nice-family-edition: Saturday Dec 19, 2026, 6-10pm, all ages; Adult $35, Child (2-12) $28, Under 2 free; Members $28/$25; tickets via tickets.msichicago.org; low-capacity viewing of Christmas Around the World, Santa and Mrs. Claus, Grinch photo ops, face painting, ornament making, free Coal Mine tours, DJ, food for purchase, free underground parking. Sold-out state not shown (the 21+ Dec 10 version was sold out)."
+  },
+  {
+   "recurring": false,
+   "anytime": false,
+   "addedBy": "claude",
+   "verified": "2026-12-13",
+   "city": "chicago",
+   "id": "chicago-christkindlmarket-daley-plaza",
+   "title": "Christkindlmarket at Daley Plaza",
+   "organizer": "Christkindlmarket",
+   "type": "Sights",
+   "venue": "Daley Plaza",
+   "address": "50 W. Washington St., Chicago, IL 60602",
+   "neighborhood": "The Loop",
+   "borough": "Chicago",
+   "lat": 41.884,
+   "lng": -87.6303,
+   "ageMinMonths": 0,
+   "ageMaxMonths": 216,
+   "ageLabel": "All ages",
+   "sessions": [
+    {
+     "start": "2026-12-13T11:00:00-06:00",
+     "end": "2026-12-24T16:00:00-06:00"
+    }
+   ],
+   "schedule": "Daily through Dec 24. Fri and Sat 11am to 9pm, Sun to Thu 11am to 8pm. Closes 4pm on Dec 24",
+   "priceMin": null,
+   "priceMax": null,
+   "priceLabel": "Pay as you go for food, drinks and gifts",
+   "registration": {
+    "required": false,
+    "method": "Walk-in",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "none",
+    "note": "No tickets needed. Just walk in."
+   },
+   "url": "https://www.christkindlmarket.com/daleyplaza/",
+   "description": "A German-style holiday market of wooden huts in the Loop, next to the city's big Christmas tree. Little ones can look at the lights and ornaments while you grab warm treats.",
+   "tips": [
+    "Weekday mornings and early afternoons are much less crowded than weekends.",
+    "Paths between the huts get tight, so a carrier is easier than a big stroller.",
+    "Take the CTA to Washington or Clark/Lake. Parking downtown is pricey."
+   ],
+   "tags": [
+    "holiday",
+    "outdoor",
+    "market",
+    "downtown"
+   ],
+   "sourceNote": "Dec 13, 2026: christkindlmarket.com/daleyplaza: Nov 20-Dec 24, 2026 (meta says Nov 22); Fri-Sat 11am-9pm, Sun-Thu 11am-8pm, Thanksgiving and Christmas Eve 11am-4pm; Daley Plaza, 50 W Washington St. FAQ: weekdays less busy than weekends, especially mornings and early afternoon. Page does not state admission price (entry is customarily free); stroller and transit tips from general knowledge. Coordinates approximate."
+  },
+  {
+   "recurring": true,
+   "anytime": false,
+   "addedBy": "claude",
+   "verified": "2026-12-13",
+   "city": "chicago",
+   "id": "chicago-childrens-theatre-story-jams-winter-2027",
+   "title": "Story Jams and Bubble Jams Winter Classes",
+   "organizer": "Chicago Children's Theatre",
+   "type": "Class",
+   "venue": "Chicago Children's Theatre",
+   "address": "100 S. Racine Ave., Chicago, IL 60607",
+   "neighborhood": "West Loop",
+   "borough": "Chicago",
+   "lat": 41.8797,
+   "lng": -87.6567,
+   "ageMinMonths": 12,
+   "ageMaxMonths": 47,
+   "ageLabel": "Ages 1 to 3 with a grown-up",
+   "sessions": [
+    {
+     "start": "2027-01-16T10:30:00-06:00",
+     "end": "2027-01-16T11:15:00-06:00"
+    },
+    {
+     "start": "2027-01-23T10:30:00-06:00",
+     "end": "2027-01-23T11:15:00-06:00"
+    },
+    {
+     "start": "2027-01-30T10:30:00-06:00",
+     "end": "2027-01-30T11:15:00-06:00"
+    },
+    {
+     "start": "2027-02-06T10:30:00-06:00",
+     "end": "2027-02-06T11:15:00-06:00"
+    },
+    {
+     "start": "2027-02-13T10:30:00-06:00",
+     "end": "2027-02-13T11:15:00-06:00"
+    },
+    {
+     "start": "2027-02-20T10:30:00-06:00",
+     "end": "2027-02-20T11:15:00-06:00"
+    },
+    {
+     "start": "2027-02-27T10:30:00-06:00",
+     "end": "2027-02-27T11:15:00-06:00"
+    },
+    {
+     "start": "2027-03-06T10:30:00-06:00",
+     "end": "2027-03-06T11:15:00-06:00"
+    },
+    {
+     "start": "2027-03-13T10:30:00-06:00",
+     "end": "2027-03-13T11:15:00-06:00"
+    },
+    {
+     "start": "2027-03-20T10:30:00-06:00",
+     "end": "2027-03-20T11:15:00-06:00"
+    }
+   ],
+   "schedule": "10-week winter series, mid-January to mid-March. Story Jams Tue, Thu and Sat 10:30am and Sun 9am. Bubble Jams Tue, Thu and Sat 9:30am. 45 minutes. Dates shown are Saturday Story Jams",
+   "priceMin": 25,
+   "priceMax": 225,
+   "priceLabel": "$202.50 to $225 for the series, or $25 drop-in, plus fees",
+   "registration": {
+    "required": true,
+    "method": "Enrollment",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "open",
+    "note": "Sign up for a series on the theatre's class page. Drop-ins are $25 when there is room. Financial help is available."
+   },
+   "url": "https://chicagochildrenstheatre.org/?p=316",
+   "description": "Toddlers and grown-ups act out picture-book stories with songs, puppets and movement. Bubble Jams adds music and bubbles for the littlest movers.",
+   "tags": [
+    "class",
+    "theater",
+    "toddlers",
+    "enrollment",
+    "indoor"
+   ],
+   "sourceNote": "Dec 13, 2026: chicagochildrenstheatre.org West Loop Classes ages 12-36 months (?p=316), Winter 2027, all at 100 S Racine with REGISTER NOW links: Tue Bubble Jams 9:30-10:15 and Story Jams 10:30-11:15, Jan 12-Mar 16, $202.50 (no class 2/23); Thu Bubble 9:30 and Story 10:30, Jan 14-Mar 18, $225; Sat Bubble 9:30 and Story 10:30, Jan 16-Mar 20, $225; Sun Story Jams 9-9:45, Jan 17-Mar 21, $225; ages 1-3 with caregiver; drop-ins $25 plus fees; financial assistance. Sessions list the Saturday Story Jams series."
+  },
+  {
+   "recurring": false,
+   "anytime": false,
+   "addedBy": "claude",
+   "verified": "2026-12-13",
+   "city": "chicago",
+   "id": "chicago-kohl-childrens-museum-new-years-eve-bash-2026",
+   "title": "New Year's Eve Bash at Kohl Children's Museum",
+   "organizer": "Kohl Children's Museum",
+   "type": "Holiday",
+   "venue": "Kohl Children's Museum",
+   "address": "2100 Patriot Blvd., Glenview, IL 60026",
+   "neighborhood": "Glenview",
+   "borough": "Glenview",
+   "lat": 42.0789,
+   "lng": -87.8186,
+   "ageMinMonths": 0,
+   "ageMaxMonths": 96,
+   "ageLabel": "Young kids. Babies under 12 months free",
+   "sessions": [
+    {
+     "start": "2026-12-31T08:30:00-06:00",
+     "end": "2026-12-31T11:00:00-06:00"
+    },
+    {
+     "start": "2026-12-31T12:30:00-06:00",
+     "end": "2026-12-31T15:00:00-06:00"
+    }
+   ],
+   "schedule": "Thu Dec 31, 8:30 to 11am or 12:30 to 3pm",
+   "priceMin": 26,
+   "priceMax": 36,
+   "priceLabel": "$36 per person, members $26. Under 12 months free",
+   "registration": {
+    "required": true,
+    "method": "Tickets",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "open",
+    "note": "Buy tickets for the morning or afternoon party online. Adults and kids each need a ticket. Tickets are not refundable."
+   },
+   "url": "https://www.kohlchildrensmuseum.org/?p=2041",
+   "description": "A daytime New Year's party with a bubble show, party-hat crafts and a confetti drop to end each session. The morning party has a kids' concert, and the afternoon has a DJ dance party.",
+   "tags": [
+    "holiday",
+    "indoor",
+    "museum",
+    "new-years",
+    "toddlers"
+   ],
+   "sourceNote": "Dec 13, 2026: kohlchildrensmuseum.org/?p=2041: Thursday Dec 31, sessions 8:30-11am and 12:30-3pm; tickets required for adults and children, infants under 12 months free; Members $26, Non-members $36 per person; non-refundable; children's concert (morning), DJ dance party (afternoon), bubble show, crafts, confetti drop at 'midnight' each session; 2100 Patriot Boulevard, Glenview. No age range stated; ageMax 96 is an estimate. Coordinates approximate."
+  },
+  {
+   "recurring": true,
+   "anytime": false,
+   "addedBy": "claude",
+   "verified": "2026-12-13",
+   "city": "chicago",
+   "id": "chicago-lincoln-park-zoo-leap-winter-2027",
+   "title": "LEAP: Learn, Explore and Play at Lincoln Park Zoo",
+   "organizer": "Lincoln Park Zoo",
+   "type": "Class",
+   "venue": "Regenstein Center for African Apes, Lincoln Park Zoo",
+   "address": "2001 N. Clark St., Chicago, IL 60614",
+   "neighborhood": "Lincoln Park",
+   "borough": "Chicago",
+   "lat": 41.9212,
+   "lng": -87.634,
+   "ageMinMonths": 24,
+   "ageMaxMonths": 59,
+   "ageLabel": "Ages 2 to 4 with a grown-up",
+   "sessions": [
+    {
+     "start": "2027-01-06T09:30:00-06:00",
+     "end": "2027-01-06T10:30:00-06:00"
+    },
+    {
+     "start": "2027-01-13T09:30:00-06:00",
+     "end": "2027-01-13T10:30:00-06:00"
+    },
+    {
+     "start": "2027-01-20T09:30:00-06:00",
+     "end": "2027-01-20T10:30:00-06:00"
+    },
+    {
+     "start": "2027-01-27T09:30:00-06:00",
+     "end": "2027-01-27T10:30:00-06:00"
+    },
+    {
+     "start": "2027-02-03T09:30:00-06:00",
+     "end": "2027-02-03T10:30:00-06:00"
+    },
+    {
+     "start": "2027-02-10T09:30:00-06:00",
+     "end": "2027-02-10T10:30:00-06:00"
+    },
+    {
+     "start": "2027-02-17T09:30:00-06:00",
+     "end": "2027-02-17T10:30:00-06:00"
+    },
+    {
+     "start": "2027-02-24T09:30:00-06:00",
+     "end": "2027-02-24T10:30:00-06:00"
+    },
+    {
+     "start": "2027-03-03T09:30:00-06:00",
+     "end": "2027-03-03T10:30:00-06:00"
+    }
+   ],
+   "schedule": "Wednesday or Thursday 9-week series, Jan 6 to Mar 4, 9:30 to 10:30am. Single classes on some Saturdays and Mondays (Jan 9, 18, 23, Feb 6, 15, 20). Dates shown are the Wednesday series",
+   "priceMin": 19,
+   "priceMax": 165,
+   "priceLabel": "$165 per child for the series ($146 members). Single classes $21 ($19 members)",
+   "registration": {
+    "required": true,
+    "method": "Enrollment",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "open",
+    "note": "Sign up on the zoo's LEAP page. Pick the Wednesday or Thursday series, or a single Saturday or Monday class. One adult comes with each child."
+   },
+   "url": "https://www.lpzoo.org/youth-programs/leap-learn-explore-and-play/",
+   "description": "An hour of animal stories, songs and hands-on play for toddlers, with a visit to see the apes and other African animals. Classes meet indoors in the ape and African Journey buildings in winter.",
+   "tags": [
+    "class",
+    "animals",
+    "toddlers",
+    "preschool",
+    "indoor"
+   ],
+   "sourceNote": "Dec 13, 2026: lpzoo.org LEAP page: ages 2-4 with an adult, 9:30-10:30am; $146 members/$165 nonmembers per child for Wed or Thu nine-week series; stand-alone $19/$21 per date per child; Wed Jan 6-Mar 3, Thu Jan 7-Mar 4; stand-alone Sat/Mon Jan 9, 18, 23, Feb 6, 15, 20, Mar 6; 'Registration opens Tuesday, December 8' (past, so status open; sold-out state not shown); winter sessions at Regenstein Center for African Apes and Regenstein African Journey. Year not printed; weekdays match 2027."
   }
  ]
 }

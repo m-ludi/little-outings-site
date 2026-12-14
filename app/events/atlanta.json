@@ -1,7 +1,7 @@
 {
  "version": 1,
  "city": "atlanta",
- "updatedAt": "2026-12-07T02:04:07+00:00",
+ "updatedAt": "2026-12-14T02:03:37+00:00",
  "events": [
   {
    "id": "atlanta-history-center-toddler-storytime",
@@ -72,20 +72,52 @@
    "ageLabel": "15 months to 3 years with a caregiver",
    "sessions": [
     {
-     "start": "2026-12-10T10:00:00-05:00",
-     "end": "2026-12-10T12:00:00-05:00"
-    },
-    {
-     "start": "2026-12-10T13:00:00-05:00",
-     "end": "2026-12-10T15:00:00-05:00"
-    },
-    {
      "start": "2026-12-17T10:00:00-05:00",
      "end": "2026-12-17T12:00:00-05:00"
     },
     {
      "start": "2026-12-17T13:00:00-05:00",
      "end": "2026-12-17T15:00:00-05:00"
+    },
+    {
+     "start": "2027-01-07T10:00:00-05:00",
+     "end": "2027-01-07T12:00:00-05:00"
+    },
+    {
+     "start": "2027-01-07T13:00:00-05:00",
+     "end": "2027-01-07T15:00:00-05:00"
+    },
+    {
+     "start": "2027-01-14T10:00:00-05:00",
+     "end": "2027-01-14T12:00:00-05:00"
+    },
+    {
+     "start": "2027-01-14T13:00:00-05:00",
+     "end": "2027-01-14T15:00:00-05:00"
+    },
+    {
+     "start": "2027-01-21T10:00:00-05:00",
+     "end": "2027-01-21T12:00:00-05:00"
+    },
+    {
+     "start": "2027-01-21T13:00:00-05:00",
+     "end": "2027-01-21T15:00:00-05:00"
+    },
+    {
+     "start": "2027-01-28T10:00:00-05:00",
+     "end": "2027-01-28T12:00:00-05:00"
+    },
+    {
+     "start": "2027-01-28T13:00:00-05:00",
+     "end": "2027-01-28T15:00:00-05:00"
+    },
+    {
+     "start": "2027-02-04T10:00:00-05:00",
+     "end": "2027-02-04T12:00:00-05:00"
+    },
+    {
+     "start": "2027-02-04T13:00:00-05:00",
+     "end": "2027-02-04T15:00:00-05:00"
     }
    ],
    "schedule": "Thursdays, drop-in slots 10am-12pm or 1-3pm",
@@ -109,8 +141,8 @@
     "indoor",
     "museum"
    ],
-   "verified": "2026-12-06",
-   "sourceNote": "high.org Toddler Thursdays page: every Thursday 10am-3pm in the Greene Family Education Center with slots 10am-12pm and 1-3pm, ages 15 months through 3 years, register online and buy tickets, $23.50 non-member ticket, members free, children 5 and under free with a head count, ticket includes galleries, no groups. Page says 'every Thursday' with no holiday closures listed. Sessions skip Thanksgiving, Dec 24 and Dec 31 to be safe. Address is the Woodruff Arts Center address from the ASO page footer. Rechecked 2026-11-16: high.org/event/toddler-thursdays/ still says every Thursday, 10am-12 and 1-3pm slots, ages 15 mo-3 yrs, register and buy tickets online, members free, non-members $23.50, kids 5 and under free but counted. No holiday closures listed (Nov 26, Dec 24, Dec 31 not confirmed either way). Dec 6, 2026: high.org/event/toddler-thursdays: ages 15 months-3 years, Thursdays with 10am-12pm and 1-3pm slots, $23.50 non-members, members free, kids 5 and under free but need a ticket; upcoming Dec 10, 17, 24, 31, Jan 7-28 listed; no holiday skips stated. Past sessions pruned.",
+   "verified": "2026-12-13",
+   "sourceNote": "high.org Toddler Thursdays page: every Thursday 10am-3pm in the Greene Family Education Center with slots 10am-12pm and 1-3pm, ages 15 months through 3 years, register online and buy tickets, $23.50 non-member ticket, members free, children 5 and under free with a head count, ticket includes galleries, no groups. Page says 'every Thursday' with no holiday closures listed. Sessions skip Thanksgiving, Dec 24 and Dec 31 to be safe. Address is the Woodruff Arts Center address from the ASO page footer. Rechecked 2026-11-16: high.org/event/toddler-thursdays/ still says every Thursday, 10am-12 and 1-3pm slots, ages 15 mo-3 yrs, register and buy tickets online, members free, non-members $23.50, kids 5 and under free but counted. No holiday closures listed (Nov 26, Dec 24, Dec 31 not confirmed either way). Dec 6, 2026: high.org/event/toddler-thursdays: ages 15 months-3 years, Thursdays with 10am-12pm and 1-3pm slots, $23.50 non-members, members free, kids 5 and under free but need a ticket; upcoming Dec 10, 17, 24, 31, Jan 7-28 listed; no holiday skips stated. Past sessions pruned. Dec 13, 2026: high.org/event/toddler-thursdays: every Thursday, slots 10am-12 and 1-3pm, ages 15 months-3 years, $23.50 non-members, members free, kids 5 and under free with a ticket, register online. No holiday closures listed. Sessions extended through Feb 4; Dec 24 and 31 still left out to be safe.",
    "addedBy": "claude",
    "city": "atlanta"
   },
@@ -162,52 +194,6 @@
    ],
    "verified": "2026-11-30",
    "sourceNote": "high.org Toddler Saturday (Oct 2026 page) gives first Saturday monthly, 10am-12pm, ages 15 months through 3 years, 'Free with museum admission'. The High young-children listing shows Nov 7 and Dec 5, 2026, 10am-12pm, with no Jan-Mar dates yet. Registration requirement not stated, so Walk-in is an assumption. Rechecked 2026-11-16: high.org Toddler Saturdays category page lists only Sat Dec 5 2026, 10am-12pm (url switched to the December event page). December page itself could not be fetched; price and registration not re-confirmed. Nov 30, 2026: high.org Toddler Saturdays category lists Sat Dec 5, 2026 and Sat Jan 2, 2027, 10am-12pm. Added Jan 2.",
-   "addedBy": "claude",
-   "city": "atlanta"
-  },
-  {
-   "id": "atlanta-botanical-garden-young-sprouts",
-   "title": "Young Sprouts",
-   "organizer": "Atlanta Botanical Garden",
-   "type": "Class",
-   "venue": "Atlanta Botanical Garden",
-   "address": "1345 Piedmont Ave NE, Atlanta, GA 30309",
-   "neighborhood": "Midtown",
-   "borough": "Atlanta",
-   "lat": 33.7899,
-   "lng": -84.3727,
-   "ageMinMonths": 24,
-   "ageMaxMonths": 48,
-   "ageLabel": "Ages 2 to 4 with a caregiver",
-   "sessions": [
-    {
-     "start": "2026-12-11T09:30:00-05:00",
-     "end": "2026-12-11T11:00:00-05:00"
-    }
-   ],
-   "schedule": "Fri Dec 11, 9:30-11am (last class of the fall series)",
-   "recurring": false,
-   "priceMin": 80,
-   "priceMax": 100,
-   "priceLabel": "$100 per child, $80 for members, for four sessions",
-   "registration": {
-    "required": true,
-    "method": "Enrollment",
-    "opensAt": null,
-    "closesAt": null,
-    "status": "sold_out",
-    "note": "This series is full. Check the Garden's event page in case a spot opens. Classes are capped at 10 children."
-   },
-   "url": "https://atlantabg.org/series/young-sprouts/",
-   "description": "Four play-based mornings of seasonal crafts, storybook time and Garden exploration. A caregiver stays with each child.",
-   "tags": [
-    "toddlers",
-    "nature",
-    "outdoor",
-    "class"
-   ],
-   "verified": "2026-12-06",
-   "sourceNote": "atlantabg.org Young Sprouts series page and session pages (?p=10012026, ?p=10012027): Fridays Nov 13-Dec 11, 2026, skips Nov 27, 9:30-11am, ages 2-4, $100/child or $80 members, capacity 10, caregiver must attend, registration deadline Nov 2, all sessions marked SOLD OUT with a waitlist form. No winter 2027 session or registration date found. Rechecked 2026-11-16: atlantabg.org/series/young-sprouts/ shows remaining sessions Nov 20, Dec 4, Dec 11, all SOLD OUT. The page no longer mentions a waitlist, so the note was reworded. No winter 2027 sessions listed. Rechecked 2026-11-23: atlantabg.org Young Sprouts page marks Dec 4 and Dec 11 sold out. A new series (Jan 22, Jan 29, Feb 5, Feb 12, 2027, 9:30-11am, Ms. Ally) is listed without ages, prices or status, so not added yet. Nov 30, 2026: atlantabg.org kids-programming calendar: Dec 4 and Dec 11 still SOLD OUT. Next series Jan 22 and Jan 29 listed without ages/price/status; not added. Dec 6, 2026: atlantabg.org/series/young-sprouts: Dec 11 still SOLD OUT. Winter series Jan 22-Feb 12 added as a separate event.",
    "addedBy": "claude",
    "city": "atlanta"
   },
@@ -328,8 +314,8 @@
     "party",
     "toddlers"
    ],
-   "verified": "2026-12-06",
-   "sourceNote": "childrensmuseumatlanta.org/events/bubble-bash/ (fetched 2026-11-16): Dec 31 2026, Session A 9:30-11:30 (countdown 11am), B 12:30-2:30 (countdown 2pm), C 3:30-5:30 (countdown 5pm); members $10, non-members $25, prices increase the week of the event; member tickets on sale now, 'Non-member tickets will be available November 17' (no time given, so timeKnown false). Ages and infant pricing not listed; age range is an estimate. Rechecked 2026-11-23 on childrensmuseumatlanta.org/events/bubble-bash: Dec 31, sessions 9:30-11:30, 12:30-2:30, 3:30-5:30 with bubble wrap countdowns at 11, 2 and 5; $10 members, $25 non-members, prices rise event week; Buy Tickets buttons live, no sold-out notice. Status set to open (public sale began Nov 17). Dec 6, 2026: childrensmuseumatlanta.org/events/bubble-bash: Dec 31 sessions 9:30-11:30, 12:30-2:30, 3:30-5:30 with countdowns at 11, 2, 5; $10 members/$25 non-members; \"Prices will increase $5 more Saturday, December 26.\" Activities: bubble show, Baby Rave dance party with DJ, hat making, noisemakers, bubble wrap countdown. No sold-out notes.",
+   "verified": "2026-12-13",
+   "sourceNote": "childrensmuseumatlanta.org/events/bubble-bash/ (fetched 2026-11-16): Dec 31 2026, Session A 9:30-11:30 (countdown 11am), B 12:30-2:30 (countdown 2pm), C 3:30-5:30 (countdown 5pm); members $10, non-members $25, prices increase the week of the event; member tickets on sale now, 'Non-member tickets will be available November 17' (no time given, so timeKnown false). Ages and infant pricing not listed; age range is an estimate. Rechecked 2026-11-23 on childrensmuseumatlanta.org/events/bubble-bash: Dec 31, sessions 9:30-11:30, 12:30-2:30, 3:30-5:30 with bubble wrap countdowns at 11, 2 and 5; $10 members, $25 non-members, prices rise event week; Buy Tickets buttons live, no sold-out notice. Status set to open (public sale began Nov 17). Dec 6, 2026: childrensmuseumatlanta.org/events/bubble-bash: Dec 31 sessions 9:30-11:30, 12:30-2:30, 3:30-5:30 with countdowns at 11, 2, 5; $10 members/$25 non-members; \"Prices will increase $5 more Saturday, December 26.\" Activities: bubble show, Baby Rave dance party with DJ, hat making, noisemakers, bubble wrap countdown. No sold-out notes. Dec 13, 2026: childrensmuseumatlanta.org/events/bubble-bash: Dec 31 sessions 9:30-11:30, 12:30-2:30, 3:30-5:30, countdowns 11, 2, 5; $10 members/$25 non-members, up $5 on Sat Dec 26; separate ticket required. No sold-out notes. Unchanged.",
    "addedBy": "claude",
    "city": "atlanta"
   },
@@ -381,8 +367,8 @@
     "evening",
     "stroller-friendly"
    ],
-   "verified": "2026-11-16",
-   "sourceNote": "atlantabg.org Garden Lights plan-your-visit page and calendar page (fetched 2026-11-16): runs nightly Nov 14 2026-Jan 10 2027 (member premiere Nov 12), timed tickets, members save $5, children 2 and under no ticket, $5 online/phone fee, strollers welcome, no wagons, SAGE deck $15 cards only with 6'8\" clearance, sells out often. Hours conflict on the page (show runs to midnight with last entry 11pm vs footer 5-11pm); 5pm start is approximate. Full price chart is an image and could not be read; adult Night Light tickets after 9:30pm start at $19.95. Description of displays is general.",
+   "verified": "2026-12-13",
+   "sourceNote": "atlantabg.org Garden Lights plan-your-visit page and calendar page (fetched 2026-11-16): runs nightly Nov 14 2026-Jan 10 2027 (member premiere Nov 12), timed tickets, members save $5, children 2 and under no ticket, $5 online/phone fee, strollers welcome, no wagons, SAGE deck $15 cards only with 6'8\" clearance, sells out often. Hours conflict on the page (show runs to midnight with last entry 11pm vs footer 5-11pm); 5pm start is approximate. Full price chart is an image and could not be read; adult Night Light tickets after 9:30pm start at $19.95. Description of displays is general. Dec 13, 2026: atlantabg.org Garden Lights page: Nov 14, 2026-Jan 10, 2027, nightly 5-11pm last entry, NYE 5pm-midnight; Night Light tickets after 9:30pm from $19.95; $5 online fee; members save $5; 2 and under free; sells out often; strollers yes, wagons no. No sold-out dates listed.",
    "addedBy": "claude",
    "city": "atlanta"
   },
@@ -440,53 +426,6 @@
    "city": "atlanta"
   },
   {
-   "id": "atlanta-high-museum-ups-second-sunday-december",
-   "title": "UPS Second Sunday at the High",
-   "organizer": "High Museum of Art",
-   "type": "Museum",
-   "venue": "High Museum of Art",
-   "address": "1280 Peachtree St NE, Atlanta, GA 30309",
-   "neighborhood": "Midtown",
-   "borough": "Atlanta",
-   "lat": 33.7901,
-   "lng": -84.3856,
-   "ageMinMonths": 0,
-   "ageMaxMonths": 216,
-   "ageLabel": "All ages",
-   "sessions": [
-    {
-     "start": "2026-12-13T12:00:00-05:00",
-     "end": "2026-12-13T17:00:00-05:00"
-    }
-   ],
-   "schedule": "Sun Dec 13, noon to 5pm",
-   "recurring": false,
-   "priceMin": 0,
-   "priceMax": 0,
-   "priceLabel": "Free museum admission for everyone",
-   "registration": {
-    "required": false,
-    "method": "Walk-in",
-    "opensAt": null,
-    "closesAt": null,
-    "status": "none",
-    "note": "Admission is free. The museum offers free online registration, which can help on a busy day. Parking is $25 and should be booked ahead."
-   },
-   "url": "https://high.org/event-category/ups-second-sundays",
-   "description": "A free family day at the art museum with art-making tables and live performances. Kids can wander the galleries without the cost of a ticket.",
-   "tags": [
-    "free",
-    "indoor",
-    "museum",
-    "art",
-    "weekend"
-   ],
-   "verified": "2026-11-16",
-   "sourceNote": "high.org UPS Second Sundays category page and events archive page 2 (fetched 2026-11-16): Sun Dec 13 2026, 12-5pm, free admission for all visitors, art-making, performances, collection and special exhibitions. The Dec event page could not be fetched. Registration and parking details ($25, reserve ahead; 'Register' option but not stated as required; Greene Family Learning Gallery closed) come from the November 2026 Second Sunday page and may differ in December.",
-   "addedBy": "claude",
-   "city": "atlanta"
-  },
-  {
    "organizer": "Center for Puppetry Arts",
    "venue": "Center for Puppetry Arts",
    "address": "1404 Spring St. NW, Atlanta, GA 30309",
@@ -498,7 +437,7 @@
    "recurring": false,
    "anytime": false,
    "addedBy": "claude",
-   "verified": "2026-11-23",
+   "verified": "2026-12-13",
    "city": "atlanta",
    "id": "atlanta-puppetry-arts-rudolph",
    "title": "Rudolph the Red-Nosed Reindeer",
@@ -531,7 +470,7 @@
     "puppets",
     "indoor"
    ],
-   "sourceNote": "puppet.org/shows-events/rudolph-the-red-nosed-reindeer (2026-11-23): run Nov 11-Dec 27, 28 performance dates Nov 24-Dec 27, 2026; ages 4+; ~60 min; from $32; all-inclusive ticket = show + museum + Create-A-Puppet (Bumble hand puppet); Signature Performance excluded from member discounts; 10am Nov 24 shown sold out. Homepage FAQ: under 1 free on lap, 1+ needs a ticket. Entered as one span session because exact times vary by date."
+   "sourceNote": "puppet.org/shows-events/rudolph-the-red-nosed-reindeer (2026-11-23): run Nov 11-Dec 27, 28 performance dates Nov 24-Dec 27, 2026; ages 4+; ~60 min; from $32; all-inclusive ticket = show + museum + Create-A-Puppet (Bumble hand puppet); Signature Performance excluded from member discounts; 10am Nov 24 shown sold out. Homepage FAQ: under 1 free on lap, 1+ needs a ticket. Entered as one span session because exact times vary by date. Dec 13, 2026: discoveratlanta.com listing shows Rudolph on Dec 26, 2026, 10am-12:45pm block at Center for Puppetry Arts. Official puppet.org page blocked this run; run through Dec 27 not rechecked there."
   },
   {
    "organizer": "Center for Puppetry Arts",
@@ -907,7 +846,7 @@
    "recurring": false,
    "anytime": false,
    "addedBy": "claude",
-   "verified": "2026-12-06",
+   "verified": "2026-12-13",
    "city": "atlanta",
    "id": "atlanta-stone-mountain-kids-early-new-years-eve",
    "title": "Kids' Early New Year's Eve at Stone Mountain",
@@ -949,7 +888,114 @@
     "fireworks",
     "outdoor"
    ],
-   "sourceNote": "Dec 6, 2026: stonemountainpark.com Kids' Early New Year's Eve Celebration page: 12/31/2026, park 12-9pm, 8pm Christmas Drone & Light Show with fire drones, 9pm countdown with music, dancing, snowfall, fireworks; no midnight countdown; included with daily Christmas Attractions Ticket, free for Mountain Members. No price listed. Coordinates approximate."
+   "sourceNote": "Dec 6, 2026: stonemountainpark.com Kids' Early New Year's Eve Celebration page: 12/31/2026, park 12-9pm, 8pm Christmas Drone & Light Show with fire drones, 9pm countdown with music, dancing, snowfall, fireworks; no midnight countdown; included with daily Christmas Attractions Ticket, free for Mountain Members. No price listed. Coordinates approximate. Dec 13, 2026: stonemountainpark.com Kids Early New Year's Eve page: 12/31/2026, park attractions noon-9pm, drone and light show 8pm, countdown with snowfall and fireworks 9pm, Christmas attractions ticket or membership. Unchanged."
+  },
+  {
+   "id": "atlanta-zoo-adventure-cubs",
+   "title": "Adventure Cubs",
+   "organizer": "Zoo Atlanta",
+   "type": "Outdoors",
+   "venue": "Zoo Atlanta",
+   "address": "800 Cherokee Ave SE, Atlanta, GA 30315",
+   "neighborhood": "Grant Park",
+   "borough": "Atlanta",
+   "lat": 33.7341,
+   "lng": -84.3723,
+   "ageMinMonths": 0,
+   "ageMaxMonths": 60,
+   "ageLabel": "Ages 0 to 5, best for 2 to 5",
+   "sessions": [
+    {
+     "start": "2026-12-17T09:30:00-05:00",
+     "end": "2026-12-17T10:30:00-05:00"
+    },
+    {
+     "start": "2027-01-02T09:30:00-05:00",
+     "end": "2027-01-02T10:30:00-05:00"
+    },
+    {
+     "start": "2027-01-21T09:30:00-05:00",
+     "end": "2027-01-21T10:30:00-05:00"
+    },
+    {
+     "start": "2027-02-06T09:30:00-05:00",
+     "end": "2027-02-06T10:30:00-05:00"
+    }
+   ],
+   "schedule": "9:30 to 10:30am on Thu Dec 17 (alpacas), Sat Jan 2 and Thu Jan 21 (pandas), Sat Feb 6 (leopards)",
+   "recurring": true,
+   "priceMin": 21,
+   "priceMax": 26,
+   "priceLabel": "$26 for one adult and child, members $21. Extra child $5",
+   "registration": {
+    "required": true,
+    "method": "Enrollment",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "open",
+    "note": "Register ahead on the zoo website. A paying adult must come with each child. Zoo admission for the day is included. The class can be canceled if too few sign up."
+   },
+   "url": "https://zooatlanta.org/program/adventure-cubs/",
+   "description": "A small zoo class with a game, a craft, a story and a sing-along, all about one animal. It ends with a visit to that animal, and families get a scavenger hunt to keep exploring.",
+   "tags": [
+    "animals",
+    "zoo",
+    "class",
+    "toddlers",
+    "preschool",
+    "registration-required"
+   ],
+   "verified": "2026-12-13",
+   "sourceNote": "Dec 13, 2026: zooatlanta.org/program/adventure-cubs: sessions Dec 17 (Amazing Alpacas), Jan 2 and Jan 21 (Playful Pandas), Feb 6 and Feb 25 (Lucky Leopards), 9:30-10:30am; designed for ages 2-5 with exploration for 0-2; $26 adult+child, members $21, $5 per extra child; advance registration; zoo admission included; winter sessions indoors; rain or shine; may cancel if minimum not met. Weekdays/years cross-checked with exploregeorgia.org listing (Dec 17, 2026; 2027 dates). Sold-out status not shown.",
+   "addedBy": "claude",
+   "city": "atlanta"
+  },
+  {
+   "id": "atlanta-alliance-birthday-of-the-world",
+   "title": "The Birthday of the World",
+   "organizer": "Alliance Theatre",
+   "type": "Theater",
+   "venue": "Selig Family Black Box Theatre, Alliance Theatre",
+   "address": "1280 Peachtree St NE, Atlanta, GA 30309",
+   "neighborhood": "Midtown",
+   "borough": "Atlanta",
+   "lat": 33.7901,
+   "lng": -84.3856,
+   "ageMinMonths": 0,
+   "ageMaxMonths": 60,
+   "ageLabel": "Newborn to 5, with grown-ups",
+   "sessions": [
+    {
+     "start": "2027-01-23T10:00:00-05:00",
+     "end": "2027-02-14T16:00:00-05:00"
+    }
+   ],
+   "schedule": "Jan 23 to Feb 14. About 30 minutes",
+   "recurring": false,
+   "priceMin": null,
+   "priceMax": null,
+   "priceLabel": "See the official page for prices",
+   "registration": {
+    "required": true,
+    "method": "Tickets",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "upcoming",
+    "note": "Buy tickets on the Alliance Theatre website. Pick a performance in the calendar view. The show room is on the third floor of the Memorial Arts Building."
+   },
+   "url": "https://www.alliancetheatre.org/production/2026-27/the-birthday-of-the-world/",
+   "description": "A short, gentle show made for babies and toddlers, with soft storytelling, lights and things to touch. It's inspired by a Jewish folktale about filling the world with light.",
+   "tags": [
+    "theater",
+    "babies",
+    "toddlers",
+    "indoor",
+    "sensory"
+   ],
+   "verified": "2026-12-13",
+   "sourceNote": "Dec 13, 2026: alliancetheatre.org production page (2026-27/the-birthday-of-the-world): Jan 23-Feb 14, 2027, about 30 minutes, newborn to 5, Selig Family Black Box Theatre on the third floor of the Memorial Arts Building, 1280 Peachtree St NE; ticket section read 'There are no tickets available for this production' (maybe not on sale yet or a loading issue), so status upcoming. Performance times and single-ticket prices not on the organizer page; resale sites list weekend shows at 10am, 11am and 3pm (e.g. Jan 24 3pm, Jan 30 10/11am, Feb 6 11am). One spanning session used. A person should check whether single tickets are on sale.",
+   "addedBy": "claude",
+   "city": "atlanta"
   }
  ]
 }

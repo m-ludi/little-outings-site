@@ -1,7 +1,7 @@
 {
  "version": 1,
  "city": "boston",
- "updatedAt": "2026-12-07T02:04:07+00:00",
+ "updatedAt": "2026-12-14T02:03:37+00:00",
  "events": [
   {
    "id": "boston-pops-holiday-pops-kids-matinee",
@@ -19,14 +19,6 @@
    "ageMaxMonths": 216,
    "ageLabel": "Made for young kids, under 2 free by phone",
    "sessions": [
-    {
-     "start": "2026-12-06T11:00:00-05:00",
-     "end": "2026-12-06T12:00:00-05:00"
-    },
-    {
-     "start": "2026-12-12T11:00:00-05:00",
-     "end": "2026-12-12T12:00:00-05:00"
-    },
     {
      "start": "2026-12-13T11:00:00-05:00",
      "end": "2026-12-13T12:00:00-05:00"
@@ -59,7 +51,7 @@
     "opensAt": null,
     "closesAt": null,
     "status": "open",
-    "note": "Buy tickets online for each date. For a free ticket for a child under 2, call 617-266-1200 when buying adult tickets. Phone hours are weekdays 10am to 4pm and Saturdays 12:30pm to 4:30pm."
+    "note": "Buy tickets online for each date. Dec 19 and 20 are nearly full. For a free ticket for a child under 2, call 617-266-1200 when buying adult tickets. Phone hours are weekdays 10am to 4pm and Saturdays 12:30pm to 4:30pm."
    },
    "url": "https://www.bso.org/events/kids-matinee-2026",
    "description": "A shorter Holiday Pops concert with no intermission, made for younger listeners. Families can meet Santa and enjoy treats after the show.",
@@ -69,8 +61,8 @@
     "toddlers",
     "indoor"
    ],
-   "verified": "2026-12-06",
-   "sourceNote": "Seven 11:00 AM dates (Dec 6, 12, 13, 19, 20, 23, 24), Symphony Hall, approx. one-hour run time with no intermission, free under-2 tickets by calling 617-266-1200, phone hours and meet-Santa note confirmed on bso.org/events/kids-matinee-2026. Prices and a formal age range are not stated. Dec 6 shows a Buy Tickets link. Other dates show a 'Tickets will be available on' line with the date left blank, so their on-sale date is unknown. Rechecked 2026-11-16: same seven 11am dates, about one hour, under-2 free by phone, meet Santa after. Dec 24 is flagged best availability. Prices still not shown. Nov 30, 2026: bso.org kids-matinee-2026 page: same seven 11am dates; Dec 12, 13, 19, 20 marked Limited Availability, Dec 23 Best Availability, none sold out. Under-2 free by phone unchanged. Prices still not shown. Dec 6, 2026: bso.org kids-matinee-2026 page: same seven 11am dates. Dec 13, 19, 20 marked Limited Availability, Dec 23 Best Availability, none sold out. Under-2 free by phone unchanged. Prices still not shown.",
+   "verified": "2026-12-13",
+   "sourceNote": "Seven 11:00 AM dates (Dec 6, 12, 13, 19, 20, 23, 24), Symphony Hall, approx. one-hour run time with no intermission, free under-2 tickets by calling 617-266-1200, phone hours and meet-Santa note confirmed on bso.org/events/kids-matinee-2026. Prices and a formal age range are not stated. Dec 6 shows a Buy Tickets link. Other dates show a 'Tickets will be available on' line with the date left blank, so their on-sale date is unknown. Rechecked 2026-11-16: same seven 11am dates, about one hour, under-2 free by phone, meet Santa after. Dec 24 is flagged best availability. Prices still not shown. Nov 30, 2026: bso.org kids-matinee-2026 page: same seven 11am dates; Dec 12, 13, 19, 20 marked Limited Availability, Dec 23 Best Availability, none sold out. Under-2 free by phone unchanged. Prices still not shown. Dec 6, 2026: bso.org kids-matinee-2026 page: same seven 11am dates. Dec 13, 19, 20 marked Limited Availability, Dec 23 Best Availability, none sold out. Under-2 free by phone unchanged. Prices still not shown. Dec 13, 2026: bso.org kids-matinee-2026 page: remaining 11am dates Dec 19 and 20 Limited Availability, Dec 23 Best Availability, Dec 24 no label; none sold out. About one hour, no intermission, everyone needs a ticket, under-2 free tickets by phone. Prices still not shown.",
    "addedBy": "claude"
   },
   {
@@ -90,19 +82,11 @@
    "ageLabel": "Babies who are not walking yet",
    "sessions": [
     {
-     "start": "2026-11-30T10:30:00-05:00",
-     "end": "2026-11-30T11:15:00-05:00"
-    },
-    {
-     "start": "2026-12-07T10:30:00-05:00",
-     "end": "2026-12-07T11:15:00-05:00"
-    },
-    {
      "start": "2026-12-14T10:30:00-05:00",
      "end": "2026-12-14T11:15:00-05:00"
     }
    ],
-   "schedule": "Mondays 10:30am to 11:15am (no session Nov 23)",
+   "schedule": "Mondays 10:30am to 11:15am. Next listed date Dec 14",
    "recurring": true,
    "priceMin": 0,
    "priceMax": 0,
@@ -123,8 +107,8 @@
     "library",
     "indoor"
    ],
-   "verified": "2026-11-04",
-   "sourceNote": "Monday 10:30-11:15 AM sessions (Nov 9, 16, 30, Dec 7, 14), location, 'no registration required', format and the not-yet-walking rule confirmed on the Brookline Library LibCal Babytime page (Nov 2 session) and its listed series dates. No Nov 23 date is listed. The library gives no age in months, so ageMaxMonths 12 approximates babies not yet walking.",
+   "verified": "2026-12-13",
+   "sourceNote": "Monday 10:30-11:15 AM sessions (Nov 9, 16, 30, Dec 7, 14), location, 'no registration required', format and the not-yet-walking rule confirmed on the Brookline Library LibCal Babytime page (Nov 2 session) and its listed series dates. No Nov 23 date is listed. The library gives no age in months, so ageMaxMonths 12 approximates babies not yet walking. Dec 13, 2026: brooklinelibrary.libcal.com sidebar shows Babytime Mon Dec 14, 10:30-11:15am, Hunneman Hall, Brookline Village as the only upcoming date. Dec 21 onward not listed, so not added.",
    "addedBy": "claude"
   },
   {
@@ -229,124 +213,6 @@
    ],
    "verified": "2026-11-04",
    "sourceNote": "Special event 'Lunar New Year', Sun Feb 7, 2027, 10 AM-5 PM, 'Free admission for youths 18 and under', from the mfa.org Kids and Family Programs listing (special events). Program details, adult pricing and registration rules are not on the listing, and the event page could not be fetched.",
-   "addedBy": "claude"
-  },
-  {
-   "id": "boston-wheelock-finding-nemo",
-   "city": "boston",
-   "title": "Finding Nemo",
-   "organizer": "Wheelock Family Theatre at Boston University",
-   "type": "Theater",
-   "venue": "Wheelock Family Theatre, BU Fenway Campus",
-   "address": "200 The Riverway, Boston, MA 02215",
-   "neighborhood": "Fenway",
-   "borough": "Boston",
-   "lat": 42.342,
-   "lng": -71.106,
-   "ageMinMonths": 48,
-   "ageMaxMonths": 216,
-   "ageLabel": "Ages 4 and up",
-   "sessions": [
-    {
-     "start": "2026-12-06T14:00:00-05:00",
-     "end": "2026-12-06T15:00:00-05:00"
-    },
-    {
-     "start": "2026-12-11T19:30:00-05:00",
-     "end": "2026-12-11T20:30:00-05:00"
-    }
-   ],
-   "schedule": "Runs through Dec 13, weekend shows at 2pm (about 1 hour)",
-   "recurring": false,
-   "priceMin": null,
-   "priceMax": null,
-   "priceLabel": "See the official page for prices",
-   "registration": {
-    "required": true,
-    "method": "Tickets",
-    "opensAt": null,
-    "closesAt": null,
-    "status": "open",
-    "note": "Buy through the Tickets & Show Times link or BosTix. The Dec 6 2pm and Dec 11 7:30pm shows are access performances. Every show has open captions."
-   },
-   "url": "https://www.wheelockfamilytheatre.org/performances/current-season/finding-nemo-2026/",
-   "description": "A bright stage version of the Pixar film. Marlin, a cautious clownfish dad, leaves the reef to find his son Nemo.",
-   "tags": [
-    "preschool",
-    "theater",
-    "captioned",
-    "indoor"
-   ],
-   "verified": "2026-12-06",
-   "sourceNote": "Rechecked 2026-11-16 on wheelockfamilytheatre.org: run Nov 14-Dec 13, 2026, about 60 minutes with no intermission (earlier note said 75 min with intermission, now corrected), ages 4 and up, 2pm Sat/Sun shows mentioned, access performances Dec 6 2pm and Dec 11 7:30pm, open captions at every show. Full show list and prices are on OvationTix, not checked. Nov 30, 2026: wheelockfamilytheatre.org Finding Nemo page: run Nov 14-Dec 13, about 60 min, ages 4+; access performances listed Dec 6 2pm, Dec 9 10:30am (student matinee), Dec 11 7:30pm. No sold-out notice; prices not on page. Dec 6, 2026: wheelockfamilytheatre.org current season page still lists Finding Nemo through Dec 13, 2026.",
-   "addedBy": "claude"
-  },
-  {
-   "id": "boston-puppet-showplace-troll-hanukkah",
-   "city": "boston",
-   "title": "The Troll that Stole Hanukkah",
-   "organizer": "Puppet Showplace Theater (WonderSpark Puppets)",
-   "type": "Theater",
-   "venue": "Puppet Showplace Theater",
-   "address": "32 Station Street, Brookline, MA 02445",
-   "neighborhood": "Brookline Village",
-   "borough": "Brookline",
-   "lat": 42.3319,
-   "lng": -71.1163,
-   "ageMinMonths": 36,
-   "ageMaxMonths": 96,
-   "ageLabel": "Best for ages 3 to 8, all ages welcome",
-   "sessions": [
-    {
-     "start": "2026-12-11T16:00:00-05:00",
-     "end": "2026-12-11T16:40:00-05:00"
-    },
-    {
-     "start": "2026-12-12T10:30:00-05:00",
-     "end": "2026-12-12T11:10:00-05:00"
-    },
-    {
-     "start": "2026-12-12T13:00:00-05:00",
-     "end": "2026-12-12T13:40:00-05:00"
-    },
-    {
-     "start": "2026-12-13T10:30:00-05:00",
-     "end": "2026-12-13T11:10:00-05:00"
-    },
-    {
-     "start": "2026-12-13T13:00:00-05:00",
-     "end": "2026-12-13T13:40:00-05:00"
-    },
-    {
-     "start": "2026-12-13T15:00:00-05:00",
-     "end": "2026-12-13T15:40:00-05:00"
-    }
-   ],
-   "schedule": "Fri Dec 11 at 4pm, Sat Dec 12 at 10:30am and 1pm, Sun Dec 13 at 10:30am, 1pm and 3pm (40 min)",
-   "recurring": false,
-   "anytime": false,
-   "priceMin": 18.5,
-   "priceMax": 18.5,
-   "priceLabel": "$18.50 plus $3 fee, members $14.50, $3 with Card to Culture",
-   "registration": {
-    "required": true,
-    "method": "Tickets",
-    "opensAt": null,
-    "closesAt": null,
-    "status": "open",
-    "note": "Buy tickets on the event page. Every age pays the same price. Card to Culture holders (WIC, EBT, MassHealth, ConnectorCare) pay $3."
-   },
-   "url": "https://www.puppetshowplace.org/calendar/2026/12/12/the-troll-that-stole-hanukkah-by-wonderspark-puppets",
-   "description": "A fuzzy troll swipes the menorah and an unlikely hero has to get it back. A gentle hand-puppet show about friendship, with time to meet the puppets after.",
-   "tags": [
-    "preschool",
-    "puppets",
-    "hanukkah",
-    "holiday",
-    "indoor"
-   ],
-   "verified": "2026-12-06",
-   "sourceNote": "Showtimes Dec 11-13, 2026, 40 min, ages 3-8 recommended, prices ($18.50 GA, $14.50 members, $3 fee, $3 Card to Culture) and 30-min meet-the-puppets from the puppetshowplace.org event page. Rechecked 2026-11-23 on the puppetshowplace.org Mainstage Shows list: dates, times and ages unchanged, not marked sold out. Dec 6, 2026: puppetshowplace.org Mainstage Shows list shows the same dates and times. No prices or sold-out marks on the list.",
    "addedBy": "claude"
   },
   {
@@ -670,14 +536,6 @@
    "ageLabel": "Babies 0 to 18 months with a caregiver",
    "sessions": [
     {
-     "start": "2026-12-02T10:00:00-05:00",
-     "end": "2026-12-02T10:30:00-05:00"
-    },
-    {
-     "start": "2026-12-09T10:00:00-05:00",
-     "end": "2026-12-09T10:30:00-05:00"
-    },
-    {
      "start": "2026-12-16T10:00:00-05:00",
      "end": "2026-12-16T10:30:00-05:00"
     },
@@ -886,10 +744,6 @@
    "ageLabel": "Babies and toddlers up to 3",
    "sessions": [
     {
-     "start": "2026-12-09T10:30:00-05:00",
-     "end": "2026-12-09T12:30:00-05:00"
-    },
-    {
      "start": "2026-12-16T10:30:00-05:00",
      "end": "2026-12-16T12:30:00-05:00"
     },
@@ -1027,54 +881,6 @@
    "addedBy": "claude"
   },
   {
-   "id": "boston-blue-hills-nature-time-stories-hibernating",
-   "city": "boston",
-   "title": "Nature Time Stories: Hibernating",
-   "organizer": "Mass Audubon Blue Hills Trailside Museum",
-   "type": "Story time",
-   "venue": "Blue Hills Trailside Museum",
-   "address": "1904 Canton Avenue, Milton, MA 02186",
-   "neighborhood": "Milton",
-   "borough": "Milton",
-   "lat": 42.2181,
-   "lng": -71.1167,
-   "ageMinMonths": 24,
-   "ageMaxMonths": 60,
-   "ageLabel": "Ages 2 to 5 with a grown-up",
-   "sessions": [
-    {
-     "start": "2026-12-12T11:00:00-05:00",
-     "end": "2026-12-12T11:45:00-05:00"
-    }
-   ],
-   "schedule": "Sat Dec 12, 11am to 11:45am",
-   "recurring": false,
-   "anytime": false,
-   "priceMin": 10,
-   "priceMax": 15,
-   "priceLabel": "Kids $15, $10 for members. Grown-ups free",
-   "registration": {
-    "required": true,
-    "method": "Enrollment",
-    "opensAt": null,
-    "closesAt": null,
-    "status": "open",
-    "note": "Register your child online with Mass Audubon. A grown-up must stay for the whole program. Meet in the museum lobby."
-   },
-   "url": "https://www.massaudubon.org/programs/blue-hills/104064-nature-time-stories-hibernating",
-   "description": "A picture book about animals that sleep through the winter, followed by a craft, a game or a short time outdoors.",
-   "tags": [
-    "nature",
-    "stories",
-    "preschool",
-    "toddlers",
-    "weekend"
-   ],
-   "verified": "2026-12-06",
-   "sourceNote": "massaudubon.org program 104064 page (read 2026-12-06, stored copy dated Nov 30): Sat Dec 12, 2026, 11-11:45am, ages 2-5 with adult for whole program, child members $10, nonmembers $15, adults free, Blue Hills Trailside Museum, Milton, meet in lobby. Registration status not visible ('Checking registration status'); set to open. Street address and coordinates from general knowledge.",
-   "addedBy": "claude"
-  },
-  {
    "id": "boston-puppet-showplace-grand-reopening-variety-show",
    "city": "boston",
    "title": "Grand Reopening Variety Show",
@@ -1132,6 +938,107 @@
    ],
    "verified": "2026-12-06",
    "sourceNote": "puppetshowplace.org Mainstage Shows list (read 2026-12-06): Grand Reopening Variety Show!, Jan 30 (Sat) 10:30am pay-what-you-can and 1pm; Jan 31 (Sun) 10:30am and 1pm; all ages; tickets required for everyone over 12 months. Performers, run time and prices not listed. Ticket on-sale not confirmed; status set to open to match the theater's other listings.",
+   "addedBy": "claude"
+  },
+  {
+   "id": "boston-mass-audubon-blue-hills-nature-time-bears",
+   "city": "boston",
+   "title": "Nature Time Stories: Bears",
+   "organizer": "Mass Audubon Blue Hills Trailside Museum",
+   "type": "Class",
+   "venue": "Blue Hills Trailside Museum",
+   "address": "1904 Canton Avenue, Milton, MA 02186",
+   "neighborhood": "Milton",
+   "borough": "Milton",
+   "lat": 42.2187,
+   "lng": -71.1146,
+   "ageMinMonths": 24,
+   "ageMaxMonths": 60,
+   "ageLabel": "Ages 2 to 5 with a grown-up",
+   "sessions": [
+    {
+     "start": "2027-01-14T11:00:00-05:00",
+     "end": "2027-01-14T11:45:00-05:00"
+    }
+   ],
+   "schedule": "Thu Jan 14, 11am to 11:45am",
+   "recurring": false,
+   "anytime": false,
+   "priceMin": 0,
+   "priceMax": 15,
+   "priceLabel": "Kids $15, members $10. Grown-ups free",
+   "registration": {
+    "required": true,
+    "method": "Enrollment",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "open",
+    "note": "Register online with Mass Audubon. A grown-up must stay for the whole program."
+   },
+   "url": "https://www.massaudubon.org/programs/blue-hills/104842-nature-time-stories-bears",
+   "description": "A picture book about bears and how they get through the winter, followed by a craft, a game or a short walk, depending on the weather.",
+   "tags": [
+    "class",
+    "nature",
+    "story time",
+    "toddlers",
+    "preschool"
+   ],
+   "verified": "2026-12-13",
+   "sourceNote": "Dec 13, 2026: massaudubon.org program 104842 (Blue Hills): Nature Time Stories: Bears, Thu Jan 14, 2027, 11-11:45am, ages 2-5 with adult for the whole program, adults free, child members $10, nonmembers $15, story indoors then crafts/games/museum or trail time by weather. Registration widget showed \"Checking registration status\", so status set to open. Venue address not on the page; Blue Hills Trailside Museum address and coordinates are approximate.",
+   "addedBy": "claude"
+  },
+  {
+   "id": "boston-childrens-museum-snowmazing",
+   "city": "boston",
+   "title": "Snowmazing",
+   "organizer": "Boston Children's Museum",
+   "type": "Museum",
+   "venue": "Boston Children's Museum",
+   "address": "308 Congress Street, Boston, MA 02210",
+   "neighborhood": "Fort Point",
+   "borough": "Boston",
+   "lat": 42.3518,
+   "lng": -71.0498,
+   "ageMinMonths": 12,
+   "ageMaxMonths": 96,
+   "ageLabel": "Toddlers to early grade school. Babies under 1 free",
+   "sessions": [
+    {
+     "start": "2026-12-13T09:00:00-05:00",
+     "end": "2027-02-21T16:00:00-05:00"
+    }
+   ],
+   "schedule": "Through Feb 21. Wed to Mon 9am to 4pm, closed Tuesdays. Opens 10am on the first Saturday of the month",
+   "recurring": true,
+   "anytime": false,
+   "priceMin": 0,
+   "priceMax": 24,
+   "priceLabel": "Included with admission. $24 for adults and kids 1 and up, under 1 free",
+   "registration": {
+    "required": true,
+    "method": "Tickets",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "open",
+    "note": "Buy museum tickets online ahead of time. Snowmazing is included with admission."
+   },
+   "url": "https://bostonchildrensmuseum.org/pigeon/",
+   "description": "A winter play space inside the museum where kids can slide around in sock skating and build an igloo, no snow boots needed.",
+   "tags": [
+    "museum",
+    "indoor",
+    "toddlers",
+    "preschool",
+    "winter"
+   ],
+   "tips": [
+    "Pack an extra pair of grippy socks for sock skating.",
+    "Weekday mornings are calmest.",
+    "The museum is closed on Tuesdays."
+   ],
+   "verified": "2026-12-13",
+   "sourceNote": "Dec 13, 2026: bostonchildrensmuseum.org homepage: Snowmazing winter activities (sock skating, igloo building) open through Feb 21, 2027, free with admission; hours Wed-Mon 9am-4pm, closed Tue, 10am opening first Saturday; adults and kids 1-15 $24, under 12 months free, members free; advance online tickets recommended. Opening date and ages not stated; session starts today and ages are estimates.",
    "addedBy": "claude"
   }
  ]
