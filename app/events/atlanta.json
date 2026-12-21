@@ -1,7 +1,7 @@
 {
  "version": 1,
  "city": "atlanta",
- "updatedAt": "2026-12-14T02:03:37+00:00",
+ "updatedAt": "2026-12-21T02:05:08+00:00",
  "events": [
   {
    "id": "atlanta-history-center-toddler-storytime",
@@ -51,8 +51,8 @@
     "museum",
     "crafts"
    ],
-   "verified": "2026-11-16",
-   "sourceNote": "atlantahistorycenter.com Toddler Storytime page: ages 1-5, first Wednesday of each month, upcoming Dec 2 (Zoo Pals), Jan 6 (Winter Wonders), Feb 3 (People in My Neighborhood, start 10am only), events listed 10-11:40am, included with admission. Jan 6 event iCal: readings at 10am and 11am, each needs its own ticket, register after adding general admission to cart, address. Admission price not fetched. Rechecked 2026-11-16: atlantahistorycenter.com toddler storytime page lists Dec 2 2026 'Zoo Pals' and Jan 6 2027 'Winter Wonders', 10-11:40am, ages 1-5, included with admission.",
+   "verified": "2026-12-20",
+   "sourceNote": "atlantahistorycenter.com Toddler Storytime page: ages 1-5, first Wednesday of each month, upcoming Dec 2 (Zoo Pals), Jan 6 (Winter Wonders), Feb 3 (People in My Neighborhood, start 10am only), events listed 10-11:40am, included with admission. Jan 6 event iCal: readings at 10am and 11am, each needs its own ticket, register after adding general admission to cart, address. Admission price not fetched. Rechecked 2026-11-16: atlantahistorycenter.com toddler storytime page lists Dec 2 2026 'Zoo Pals' and Jan 6 2027 'Winter Wonders', 10-11:40am, ages 1-5, included with admission. Rechecked 2026-12-20: atlantahistorycenter.com toddler storytime page: first Wednesdays at 10am, Jan 6 (Winter Wonders), Feb 3 (People in My Neighborhood), ages 1-5, included with admission. Unchanged.",
    "addedBy": "claude",
    "city": "atlanta"
   },
@@ -192,8 +192,8 @@
     "museum",
     "weekend"
    ],
-   "verified": "2026-11-30",
-   "sourceNote": "high.org Toddler Saturday (Oct 2026 page) gives first Saturday monthly, 10am-12pm, ages 15 months through 3 years, 'Free with museum admission'. The High young-children listing shows Nov 7 and Dec 5, 2026, 10am-12pm, with no Jan-Mar dates yet. Registration requirement not stated, so Walk-in is an assumption. Rechecked 2026-11-16: high.org Toddler Saturdays category page lists only Sat Dec 5 2026, 10am-12pm (url switched to the December event page). December page itself could not be fetched; price and registration not re-confirmed. Nov 30, 2026: high.org Toddler Saturdays category lists Sat Dec 5, 2026 and Sat Jan 2, 2027, 10am-12pm. Added Jan 2.",
+   "verified": "2026-12-20",
+   "sourceNote": "high.org Toddler Saturday (Oct 2026 page) gives first Saturday monthly, 10am-12pm, ages 15 months through 3 years, 'Free with museum admission'. The High young-children listing shows Nov 7 and Dec 5, 2026, 10am-12pm, with no Jan-Mar dates yet. Registration requirement not stated, so Walk-in is an assumption. Rechecked 2026-11-16: high.org Toddler Saturdays category page lists only Sat Dec 5 2026, 10am-12pm (url switched to the December event page). December page itself could not be fetched; price and registration not re-confirmed. Nov 30, 2026: high.org Toddler Saturdays category lists Sat Dec 5, 2026 and Sat Jan 2, 2027, 10am-12pm. Added Jan 2. Rechecked 2026-12-20: high.org families events list shows Toddler Saturday Jan 2, 2027, 10am-12pm and Feb 6, 2027, 10am-12pm. Event pages not re-read.",
    "addedBy": "claude",
    "city": "atlanta"
   },
@@ -314,8 +314,8 @@
     "party",
     "toddlers"
    ],
-   "verified": "2026-12-13",
-   "sourceNote": "childrensmuseumatlanta.org/events/bubble-bash/ (fetched 2026-11-16): Dec 31 2026, Session A 9:30-11:30 (countdown 11am), B 12:30-2:30 (countdown 2pm), C 3:30-5:30 (countdown 5pm); members $10, non-members $25, prices increase the week of the event; member tickets on sale now, 'Non-member tickets will be available November 17' (no time given, so timeKnown false). Ages and infant pricing not listed; age range is an estimate. Rechecked 2026-11-23 on childrensmuseumatlanta.org/events/bubble-bash: Dec 31, sessions 9:30-11:30, 12:30-2:30, 3:30-5:30 with bubble wrap countdowns at 11, 2 and 5; $10 members, $25 non-members, prices rise event week; Buy Tickets buttons live, no sold-out notice. Status set to open (public sale began Nov 17). Dec 6, 2026: childrensmuseumatlanta.org/events/bubble-bash: Dec 31 sessions 9:30-11:30, 12:30-2:30, 3:30-5:30 with countdowns at 11, 2, 5; $10 members/$25 non-members; \"Prices will increase $5 more Saturday, December 26.\" Activities: bubble show, Baby Rave dance party with DJ, hat making, noisemakers, bubble wrap countdown. No sold-out notes. Dec 13, 2026: childrensmuseumatlanta.org/events/bubble-bash: Dec 31 sessions 9:30-11:30, 12:30-2:30, 3:30-5:30, countdowns 11, 2, 5; $10 members/$25 non-members, up $5 on Sat Dec 26; separate ticket required. No sold-out notes. Unchanged.",
+   "verified": "2026-12-20",
+   "sourceNote": "childrensmuseumatlanta.org/events/bubble-bash/ (fetched 2026-11-16): Dec 31 2026, Session A 9:30-11:30 (countdown 11am), B 12:30-2:30 (countdown 2pm), C 3:30-5:30 (countdown 5pm); members $10, non-members $25, prices increase the week of the event; member tickets on sale now, 'Non-member tickets will be available November 17' (no time given, so timeKnown false). Ages and infant pricing not listed; age range is an estimate. Rechecked 2026-11-23 on childrensmuseumatlanta.org/events/bubble-bash: Dec 31, sessions 9:30-11:30, 12:30-2:30, 3:30-5:30 with bubble wrap countdowns at 11, 2 and 5; $10 members, $25 non-members, prices rise event week; Buy Tickets buttons live, no sold-out notice. Status set to open (public sale began Nov 17). Dec 6, 2026: childrensmuseumatlanta.org/events/bubble-bash: Dec 31 sessions 9:30-11:30, 12:30-2:30, 3:30-5:30 with countdowns at 11, 2, 5; $10 members/$25 non-members; \"Prices will increase $5 more Saturday, December 26.\" Activities: bubble show, Baby Rave dance party with DJ, hat making, noisemakers, bubble wrap countdown. No sold-out notes. Dec 13, 2026: childrensmuseumatlanta.org/events/bubble-bash: Dec 31 sessions 9:30-11:30, 12:30-2:30, 3:30-5:30, countdowns 11, 2, 5; $10 members/$25 non-members, up $5 on Sat Dec 26; separate ticket required. No sold-out notes. Unchanged. Rechecked 2026-12-20: childrensmuseumatlanta.org/events/bubble-bash: Dec 31 sessions 9:30-11:30 (countdown 11), 12:30-2:30 (2pm), 3:30-5:30 (5pm); $10 members, $25 non-members, up $5 on Sat Dec 26; no sold-out marks. Unchanged.",
    "addedBy": "claude",
    "city": "atlanta"
   },
@@ -484,7 +484,7 @@
    "recurring": false,
    "anytime": false,
    "addedBy": "claude",
-   "verified": "2026-11-23",
+   "verified": "2026-12-20",
    "city": "atlanta",
    "id": "atlanta-puppetry-arts-shadow-quest",
    "title": "Shadow Quest",
@@ -553,61 +553,7 @@
     "indoor",
     "preschool"
    ],
-   "sourceNote": "puppet.org/shows-events/shadow-quest (2026-11-23): Jan 6-17, 2027, Wed-Sun (Jan 6-10, 13-17), 10:00 and 11:30am, ages 4+, 60 min, from $25 nonmembers / $20 members, museum included, presented by Mr. Damon's Shadow Puppets. Each session spans both showtimes (10am-12:30pm)."
-  },
-  {
-   "id": "atlanta-childrens-museum-holiday-celebrations",
-   "title": "Holiday Celebrations on the Museum Stage",
-   "organizer": "Children's Museum of Atlanta",
-   "type": "Music",
-   "venue": "Children's Museum of Atlanta (CMA Stage)",
-   "address": "275 Centennial Olympic Park Dr NW, Atlanta, GA 30313",
-   "neighborhood": "Downtown",
-   "borough": "Atlanta",
-   "lat": 33.7625,
-   "lng": -84.3924,
-   "ageMinMonths": 0,
-   "ageMaxMonths": 96,
-   "ageLabel": "All ages, best for kids 1 to 8",
-   "sessions": [
-    {
-     "start": "2026-12-12T12:00:00-05:00",
-     "end": "2026-12-12T12:45:00-05:00"
-    },
-    {
-     "start": "2026-12-19T12:00:00-05:00",
-     "end": "2026-12-19T12:45:00-05:00"
-    },
-    {
-     "start": "2026-12-19T14:00:00-05:00",
-     "end": "2026-12-19T14:45:00-05:00"
-    }
-   ],
-   "schedule": "Hanukkah Sun Dec 6 at noon. Las Posadas Sat Dec 12 at noon. Kwanzaa Sat Dec 19 at noon and 2pm",
-   "recurring": false,
-   "priceMin": 19.95,
-   "priceMax": 21.95,
-   "priceLabel": "Included with admission: kids $19.95, adults $21.95",
-   "registration": {
-    "required": false,
-    "method": "Walk-in",
-    "opensAt": null,
-    "closesAt": null,
-    "status": "none",
-    "note": "No extra ticket. Shows are part of a regular museum visit."
-   },
-   "url": "https://childrensmuseumatlanta.org/events/",
-   "description": "Short weekend stage shows for the winter holidays: Hanukkah songs, Las Posadas music and dance, and a Kwanzaa story performance. Kids can sit up front and join in.",
-   "tags": [
-    "holiday",
-    "music",
-    "indoor",
-    "toddlers"
-   ],
-   "verified": "2026-11-30",
-   "sourceNote": "Nov 30, 2026: childrensmuseumatlanta.org events: Celebrate Hanukkah Dec 6 12pm (Michael Levine), Celebrate Las Posadas Dec 12 12pm (Alma Mexicana), Celebrate Kwanzaa Dec 19 12pm and 2pm (Nguzo Babies, The Missing Candle), all on CMA Stage. Show length not listed (45 min end time is an estimate). Admission from homepage; inclusion with admission inferred from the stage programming format.",
-   "addedBy": "claude",
-   "city": "atlanta"
+   "sourceNote": "puppet.org/shows-events/shadow-quest (2026-11-23): Jan 6-17, 2027, Wed-Sun (Jan 6-10, 13-17), 10:00 and 11:30am, ages 4+, 60 min, from $25 nonmembers / $20 members, museum included, presented by Mr. Damon's Shadow Puppets. Each session spans both showtimes (10am-12:30pm). Rechecked 2026-12-20: puppet.org home page lists Shadow Quest from Jan 6, 2027 at 10am and 11:30am; no ages or prices on the home page. Show page not re-read."
   },
   {
    "id": "atlanta-childrens-museum-doc-mcstuffins-exhibit",
@@ -651,8 +597,8 @@
     "toddlers",
     "rainy-day"
    ],
-   "verified": "2026-11-30",
-   "sourceNote": "Nov 30, 2026: childrensmuseumatlanta.org events and homepage: Doc McStuffins: The Exhibit Sept 26, 2026-Jan 10, 2027. Hours and admission from homepage. Neither page says whether the exhibit costs extra; treated as part of admission. Holiday closures not checked.",
+   "verified": "2026-12-20",
+   "sourceNote": "Nov 30, 2026: childrensmuseumatlanta.org events and homepage: Doc McStuffins: The Exhibit Sept 26, 2026-Jan 10, 2027. Hours and admission from homepage. Neither page says whether the exhibit costs extra; treated as part of admission. Holiday closures not checked. Rechecked 2026-12-20: childrensmuseumatlanta.org/events still lists Doc McStuffins: The Exhibit through Jan 10, 2027. Unchanged.",
    "addedBy": "claude",
    "city": "atlanta"
   },
@@ -735,7 +681,7 @@
    "recurring": false,
    "anytime": false,
    "addedBy": "claude",
-   "verified": "2026-12-06",
+   "verified": "2026-12-20",
    "city": "atlanta",
    "id": "atlanta-botanical-garden-young-sprouts-winter-2027",
    "title": "Young Sprouts Winter Series",
@@ -788,7 +734,7 @@
     "outdoor",
     "class"
    ],
-   "sourceNote": "Dec 6, 2026: atlantabg.org/series/young-sprouts and kids calendar list a new series Jan 22, Jan 29, Feb 5, Feb 12, 2027, 9:30-11am, with Ms. Ally, no sold-out notice. Ages, price and registration status not shown on the series page; ages 2-4 carried over from the fall series page (?p=10012027: ages 2-4, $100/$80 members, capacity 10). Session detail pages were blocked this run. Status open is assumed; verify price and status."
+   "sourceNote": "Dec 6, 2026: atlantabg.org/series/young-sprouts and kids calendar list a new series Jan 22, Jan 29, Feb 5, Feb 12, 2027, 9:30-11am, with Ms. Ally, no sold-out notice. Ages, price and registration status not shown on the series page; ages 2-4 carried over from the fall series page (?p=10012027: ages 2-4, $100/$80 members, capacity 10). Session detail pages were blocked this run. Status open is assumed; verify price and status. Rechecked 2026-12-20: atlantabg.org/series/young-sprouts (stored copy Dec 10): Jan 22, 29, Feb 5, 12, 2027, 9:30-11am, not marked sold out. Unchanged."
   },
   {
    "recurring": false,
@@ -846,7 +792,7 @@
    "recurring": false,
    "anytime": false,
    "addedBy": "claude",
-   "verified": "2026-12-13",
+   "verified": "2026-12-20",
    "city": "atlanta",
    "id": "atlanta-stone-mountain-kids-early-new-years-eve",
    "title": "Kids' Early New Year's Eve at Stone Mountain",
@@ -888,7 +834,7 @@
     "fireworks",
     "outdoor"
    ],
-   "sourceNote": "Dec 6, 2026: stonemountainpark.com Kids' Early New Year's Eve Celebration page: 12/31/2026, park 12-9pm, 8pm Christmas Drone & Light Show with fire drones, 9pm countdown with music, dancing, snowfall, fireworks; no midnight countdown; included with daily Christmas Attractions Ticket, free for Mountain Members. No price listed. Coordinates approximate. Dec 13, 2026: stonemountainpark.com Kids Early New Year's Eve page: 12/31/2026, park attractions noon-9pm, drone and light show 8pm, countdown with snowfall and fireworks 9pm, Christmas attractions ticket or membership. Unchanged."
+   "sourceNote": "Dec 6, 2026: stonemountainpark.com Kids' Early New Year's Eve Celebration page: 12/31/2026, park 12-9pm, 8pm Christmas Drone & Light Show with fire drones, 9pm countdown with music, dancing, snowfall, fireworks; no midnight countdown; included with daily Christmas Attractions Ticket, free for Mountain Members. No price listed. Coordinates approximate. Dec 13, 2026: stonemountainpark.com Kids Early New Year's Eve page: 12/31/2026, park attractions noon-9pm, drone and light show 8pm, countdown with snowfall and fireworks 9pm, Christmas attractions ticket or membership. Unchanged. Rechecked 2026-12-20: stonemountainpark.com event page: Dec 31, 2026, park 12-9pm, drone show 8pm, countdown with fireworks 9pm, no midnight countdown, included with Christmas attractions ticket, free for members. Unchanged."
   },
   {
    "id": "atlanta-zoo-adventure-cubs",
@@ -992,10 +938,161 @@
     "indoor",
     "sensory"
    ],
-   "verified": "2026-12-13",
-   "sourceNote": "Dec 13, 2026: alliancetheatre.org production page (2026-27/the-birthday-of-the-world): Jan 23-Feb 14, 2027, about 30 minutes, newborn to 5, Selig Family Black Box Theatre on the third floor of the Memorial Arts Building, 1280 Peachtree St NE; ticket section read 'There are no tickets available for this production' (maybe not on sale yet or a loading issue), so status upcoming. Performance times and single-ticket prices not on the organizer page; resale sites list weekend shows at 10am, 11am and 3pm (e.g. Jan 24 3pm, Jan 30 10/11am, Feb 6 11am). One spanning session used. A person should check whether single tickets are on sale.",
+   "verified": "2026-12-20",
+   "sourceNote": "Dec 13, 2026: alliancetheatre.org production page (2026-27/the-birthday-of-the-world): Jan 23-Feb 14, 2027, about 30 minutes, newborn to 5, Selig Family Black Box Theatre on the third floor of the Memorial Arts Building, 1280 Peachtree St NE; ticket section read 'There are no tickets available for this production' (maybe not on sale yet or a loading issue), so status upcoming. Performance times and single-ticket prices not on the organizer page; resale sites list weekend shows at 10am, 11am and 3pm (e.g. Jan 24 3pm, Jan 30 10/11am, Feb 6 11am). One spanning session used. A person should check whether single tickets are on sale. Rechecked 2026-12-20: alliancetheatre.org production page (?p=26163) still reads \"There are no tickets available for this production\"; no on-sale date or member presale posted; Jan 23-Feb 14, ~30 min, newborn-5. Bernhardt Theatre for the Very Young package page ($40 adult, $20 ages 6-17, 5 and under free) gives no single-ticket on-sale date. Resale sites (TickPick) list weekend shows incl. Sat 10/11am and Sun 1:30/3pm, which suggests tickets exist in the system. Status kept upcoming; a person should check the Alliance box office.",
    "addedBy": "claude",
    "city": "atlanta"
+  },
+  {
+   "organizer": "Children's Museum of Atlanta",
+   "venue": "Children's Museum of Atlanta",
+   "address": "275 Centennial Olympic Park Dr NW, Atlanta, GA 30313",
+   "neighborhood": "Downtown",
+   "borough": "Atlanta",
+   "lat": 33.7625,
+   "lng": -84.3924,
+   "id": "atlanta-childrens-museum-amazing-castle-exhibit",
+   "title": "The Amazing Castle",
+   "type": "Museum",
+   "ageMinMonths": 12,
+   "ageMaxMonths": 96,
+   "ageLabel": "Toddlers to early grade school",
+   "sessions": [
+    {
+     "start": "2027-01-23T10:00:00-05:00",
+     "end": "2027-05-09T16:30:00-04:00"
+    }
+   ],
+   "schedule": "Jan 23 to May 9. Open during regular museum hours. Closed Wednesdays",
+   "priceMin": 19.95,
+   "priceMax": 21.95,
+   "priceLabel": "Museum admission: kids $19.95, adults $21.95",
+   "registration": {
+    "required": false,
+    "method": "Tickets",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "none",
+    "note": "No extra ticket. It is part of regular museum admission. The museum is closed on Wednesdays."
+   },
+   "url": "https://childrensmuseumatlanta.org/events/",
+   "description": "A new traveling exhibit where kids can explore a pretend castle. It replaces the Doc McStuffins exhibit and is a good rainy-day outing.",
+   "tags": [
+    "museum",
+    "indoor",
+    "pretend-play",
+    "toddlers",
+    "rainy-day"
+   ],
+   "sourceNote": "childrensmuseumatlanta.org/events (read 2026-12-20): The Amazing Castle exhibit Jan 23-May 9, 2027. No description, ages or times on the listing, so the description is general and hours/admission prices are copied from the Doc McStuffins exhibit entry in this feed (Nov 30 check). A person may want to confirm admission prices and ages.",
+   "addedBy": "claude",
+   "city": "atlanta",
+   "verified": "2026-12-20",
+   "recurring": false,
+   "anytime": false
+  },
+  {
+   "id": "atlanta-fernbank-discovery-days-winter-2027",
+   "title": "Fernbank Discovery Days",
+   "organizer": "Fernbank Museum",
+   "type": "Museum",
+   "venue": "Fernbank Museum",
+   "address": "767 Clifton Rd, Atlanta, GA 30307",
+   "neighborhood": "Druid Hills",
+   "borough": "Atlanta",
+   "lat": 33.7739,
+   "lng": -84.328,
+   "ageMinMonths": 24,
+   "ageMaxMonths": 144,
+   "ageLabel": "Families with kids",
+   "sessions": [
+    {
+     "start": "2027-01-23T10:00:00-05:00",
+     "end": "2027-01-23T13:00:00-05:00"
+    },
+    {
+     "start": "2027-02-06T10:00:00-05:00",
+     "end": "2027-02-06T13:00:00-05:00"
+    }
+   ],
+   "schedule": "Sat Jan 23 (Pirates and Princesses) and Sat Feb 6 (Color Me Wild), 10am to 1pm",
+   "priceMin": null,
+   "priceMax": null,
+   "priceLabel": "Museum admission. Members free",
+   "registration": {
+    "required": false,
+    "method": "Walk-in",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "none",
+    "note": "No sign-up listed. Buy museum admission online or at the door."
+   },
+   "url": "https://fernbankmuseum.org/events/calendar-of-events",
+   "description": "Themed Saturday mornings at the natural history museum with extra hands-on activities. Jan 23 is pirates and princesses, so costumes are fun. Feb 6 celebrates the colors of animals.",
+   "tags": [
+    "museum",
+    "indoor",
+    "weekend",
+    "dress-up"
+   ],
+   "sourceNote": "fernbankmuseum.org/events/calendar-of-events (read 2026-12-20): Discovery Day 'Pirates & Princesses Day' Sat Jan 23, 2027, 10am-1pm; Discovery Day 'Color Me Wild!' Sat Feb 6, 2027, 10am-1pm, tied to the Wild Color exhibit. No ages, prices or registration given on the calendar; treated as included with admission (members free) as with other Fernbank programs in this feed. Coordinates copied from the Winter Wonderland entry.",
+   "addedBy": "claude",
+   "city": "atlanta",
+   "verified": "2026-12-20",
+   "recurring": false,
+   "anytime": false
+  },
+  {
+   "id": "atlanta-botanical-garden-holiday-model-trains",
+   "title": "Holiday Model Trains at the Botanical Garden",
+   "organizer": "Atlanta Botanical Garden",
+   "type": "Sights",
+   "venue": "Atlanta Botanical Garden",
+   "address": "1345 Piedmont Ave NE, Atlanta, GA 30309",
+   "neighborhood": "Midtown",
+   "borough": "Atlanta",
+   "lat": 33.7899,
+   "lng": -84.3727,
+   "ageMinMonths": 0,
+   "ageMaxMonths": 216,
+   "ageLabel": "All ages",
+   "sessions": [
+    {
+     "start": "2026-11-14T09:00:00-05:00",
+     "end": "2027-01-10T15:00:00-05:00"
+    }
+   ],
+   "schedule": "Through Jan 10. Tue to Sun, 9am to 3pm, and during Garden Lights evenings",
+   "priceMin": null,
+   "priceMax": null,
+   "priceLabel": "Included with Garden admission",
+   "registration": {
+    "required": false,
+    "method": "Tickets",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "none",
+    "note": "No extra ticket. Book a timed Garden ticket for day or Garden Lights evening entry."
+   },
+   "url": "https://atlantabg.org/calendar/holiday-model-trains/2026-12-31/",
+   "description": "Little model trains chug through a holiday garden display. Toddlers who love trains can watch them loop again and again.",
+   "tips": [
+    "The trains don't run in the rain, so pick a dry day.",
+    "Daytime visits are calmer than the busy Garden Lights evenings.",
+    "The Garden is closed on Mondays."
+   ],
+   "tags": [
+    "holiday",
+    "trains",
+    "toddlers",
+    "garden"
+   ],
+   "sourceNote": "atlantabg.org/calendar/holiday-model-trains/2026-12-31 (read 2026-12-20): Holiday Model Trains Nov 14, 2026-Jan 10, 2027, presented by Norfolk Southern, included with Garden admission day and during Garden Lights, Holiday Nights; Garden open Tue-Sun 9am-3pm plus 5-11pm listing; trains can't run in rain. Location within the garden not stated. Coordinates copied from other Botanical Garden entries.",
+   "addedBy": "claude",
+   "city": "atlanta",
+   "verified": "2026-12-20",
+   "recurring": false,
+   "anytime": false
   }
  ]
 }

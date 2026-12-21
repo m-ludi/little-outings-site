@@ -1,7 +1,7 @@
 {
  "version": 1,
  "city": "philadelphia",
- "updatedAt": "2026-12-14T02:03:37+00:00",
+ "updatedAt": "2026-12-21T02:05:08+00:00",
  "events": [
   {
    "id": "philadelphia-orchestra-sound-all-around-percussion",
@@ -45,56 +45,8 @@
     "music",
     "indoor"
    ],
-   "verified": "2026-11-04",
-   "sourceNote": "Dates Feb 6-8, 2027, Commonwealth Plaza venue, host and description confirmed on the philorch.ensembleartsphilly.org Percussion page and the series page. The page shows no per-show times. Its event metadata gives a 10:00 AM start on Feb 6 and an 11:15 AM end on Feb 8, so only the Feb 6 10 AM start is listed. Ages 2-6 from the Orchestra's 2026-27 season press release. Prices not shown.",
-   "addedBy": "claude"
-  },
-  {
-   "id": "philadelphia-morris-arboretum-nighttime-express",
-   "city": "philadelphia",
-   "title": "Holiday Garden Railway: Nighttime Express",
-   "organizer": "Morris Arboretum & Gardens of the University of Pennsylvania",
-   "type": "Holiday",
-   "venue": "Morris Arboretum & Gardens",
-   "address": "100 E Northwestern Avenue, Philadelphia, PA 19118",
-   "neighborhood": "Chestnut Hill",
-   "borough": "Philadelphia",
-   "lat": 40.0875,
-   "lng": -75.2232,
-   "ageMinMonths": 0,
-   "ageMaxMonths": 216,
-   "ageLabel": "All ages, free for kids 2 and under",
-   "sessions": [
-    {
-     "start": "2026-12-17T16:30:00-05:00",
-     "end": "2026-12-20T20:00:00-05:00"
-    }
-   ],
-   "schedule": "Thu Dec 17 to Sun Dec 20, 4:30pm to 8pm",
-   "recurring": false,
-   "priceMin": 0,
-   "priceMax": 22,
-   "priceLabel": "$22 adults, $12 ages 3 to 17, free 2 and under, members less",
-   "registration": {
-    "required": true,
-    "method": "Tickets",
-    "opensAt": "2026-11-09T00:00:00-05:00",
-    "closesAt": null,
-    "status": "sold_out",
-    "note": "Online timed tickets are sold out. A few tickets may be sold at the door if space remains.",
-    "timeKnown": false
-   },
-   "url": "https://www.morrisarboretum.org/see-do/events/hgr-nighttime-express",
-   "description": "The garden railway after dark. Model trains run past laser lights in the trees and sparkling lights along the track. Trains stop in heavy rain, snow or ice.",
-   "tags": [
-    "holiday",
-    "outdoor",
-    "trains",
-    "lights",
-    "evening"
-   ],
-   "verified": "2026-12-13",
-   "sourceNote": "Rechecked 2026-11-16 on morrisarboretum.org HGR Nighttime Express page: 'Tickets are now on sale', advance tickets required, same nights (Nov 28-29, Dec 5-6, 10-13, 17-20), 4:30-8pm, prices unchanged (adult $22/member $17, youth 3-17 $12/member $10, 0-2 free). General sale was posted earlier as Nov 9, no time given. No sold-out nights shown. Dec 13, 2026: morrisarboretum.org Holiday Garden Railway page: Nighttime Express 4:30-8pm, timed tickets, remaining nights Dec 17-20; event labeled SOLD OUT (dates not specified); FAQ says door sales while space remains. Per-night sessions replaced with one span over the last four nights.",
+   "verified": "2026-12-20",
+   "sourceNote": "Dates Feb 6-8, 2027, Commonwealth Plaza venue, host and description confirmed on the philorch.ensembleartsphilly.org Percussion page and the series page. The page shows no per-show times. Its event metadata gives a 10:00 AM start on Feb 6 and an 11:15 AM end on Feb 8, so only the Feb 6 10 AM start is listed. Ages 2-6 from the Orchestra's 2026-27 season press release. Prices not shown. Rechecked 2026-12-20: Sound All Around series page lists Horn Dec 12-14, 2026 (past), Percussion Feb 6-8, 2027, Bassoon Apr 17-19, Ensemble May 8-10. No January show. Percussion page metadata still 10am Feb 6; no prices or sold-out notice.",
    "addedBy": "claude"
   },
   {
@@ -114,15 +66,15 @@
    "ageLabel": "Families",
    "sessions": [
     {
-     "start": "2026-12-31T17:00:00-05:00",
-     "end": "2026-12-31T21:00:00-05:00"
+     "start": "2026-11-19T17:00:00-05:00",
+     "end": "2027-01-09T21:00:00-05:00"
     }
    ],
    "schedule": "Select nights Nov 19 to Jan 9, 5pm to 9pm",
    "recurring": false,
    "priceMin": 27,
    "priceMax": 34,
-   "priceLabel": "$27 to $31 general, $29 to $34 anytime, members save 10 to 20%",
+   "priceLabel": "$27 to $33 general, $29 to $34 anytime, members save 10 to 20%",
    "registration": {
     "required": true,
     "method": "Tickets",
@@ -139,101 +91,8 @@
     "lights",
     "evening"
    ],
-   "verified": "2026-11-16",
-   "sourceNote": "Season Nov 19, 2026 to Jan 9, 2027, select nights 5-9 PM, closed Dec 24, 25 and Jan 1, open Dec 31, advance online reservations required, prices (general $27-31, anytime $29-34, members 10-20% off, parking $22) and highlights confirmed on philadelphiazoo.org/luminature. The page names no year for Nov 19, but its Dec 31, 2026 and Sat Dec 5 cocktail walk dates fix the season. The nightly calendar lives on the ticketing site, which was not reachable, so sessions list only opening night and Dec 31. Child and under-2 pricing are not stated. The LumiNature FAQ page still shows 2025-26 dates. Rechecked 2026-11-16: same dates, hours, prices and closures. Member value nights ($16) Nov 19-22, 24, Dec 2, 7-9, Jan 2-3.",
-   "addedBy": "claude"
-  },
-  {
-   "id": "philadelphia-flp-northeast-regional-read-baby-read",
-   "city": "philadelphia",
-   "title": "Read, Baby, Read Baby Storytime",
-   "organizer": "Free Library of Philadelphia",
-   "type": "Story time",
-   "venue": "Northeast Regional Library",
-   "address": "2228 Cottman Avenue, Philadelphia, PA 19149",
-   "neighborhood": "Northeast Philadelphia",
-   "borough": "Philadelphia",
-   "lat": 40.0484,
-   "lng": -75.062,
-   "ageMinMonths": 6,
-   "ageMaxMonths": 48,
-   "ageLabel": "Best for 6 months to 4 years, siblings welcome",
-   "sessions": [
-    {
-     "start": "2026-12-19T11:00:00-05:00",
-     "end": null
-    }
-   ],
-   "schedule": "Saturdays at 11am. Last listed date Dec 19",
-   "recurring": true,
-   "priceMin": 0,
-   "priceMax": 0,
-   "priceLabel": "Free",
-   "registration": {
-    "required": false,
-    "method": "Walk-in",
-    "opensAt": null,
-    "closesAt": null,
-    "status": "none",
-    "note": "Free. Questions go to the children's desk at 215-685-0509."
-   },
-   "url": "https://libwww.freelibrary.org/calendar/event/177480",
-   "description": "A family storytime full of stories, songs, bounces and rhymes for babies and toddlers.",
-   "tags": [
-    "free",
-    "babies",
-    "toddlers",
-    "library",
-    "weekend"
-   ],
-   "verified": "2026-12-13",
-   "sourceNote": "Saturday 11 AM program running Sept 12 to Dec 19 with no storytime Nov 28, ages 6 months to 4 years, description and phone confirmed on freelibrary.org event page 177480. The Nov 21, Dec 5, 12 and 19 dates also appear in the Free Library calendar search for 'read, baby, read'. Nov 7 and Nov 14 follow the stated Saturday schedule. No end time and no registration rule are given. Dec 13, 2026: Free Library calendar search for Read, Baby, Read: Northeast Regional Sat Dec 19, 2026, 11am (event 177491) still listed. No later dates seen on page 1 of the listing (page 2 could not be fetched).",
-   "addedBy": "claude"
-  },
-  {
-   "id": "philadelphia-flp-pci-read-baby-read",
-   "city": "philadelphia",
-   "title": "Read, Baby, Read Storytime",
-   "organizer": "Free Library of Philadelphia",
-   "type": "Story time",
-   "venue": "Philadelphia City Institute",
-   "address": "1905 Locust Street, Philadelphia, PA 19103",
-   "neighborhood": "Rittenhouse Square",
-   "borough": "Philadelphia",
-   "lat": 39.949,
-   "lng": -75.173,
-   "ageMinMonths": 0,
-   "ageMaxMonths": 24,
-   "ageLabel": "Babies with their grown-ups",
-   "sessions": [
-    {
-     "start": "2026-12-16T10:30:00-05:00",
-     "end": null
-    }
-   ],
-   "schedule": "Wednesdays at 10:30am. Last listed date Dec 16",
-   "recurring": true,
-   "priceMin": 0,
-   "priceMax": 0,
-   "priceLabel": "Free",
-   "registration": {
-    "required": false,
-    "method": "Walk-in",
-    "opensAt": null,
-    "closesAt": null,
-    "status": "none",
-    "note": "Free. Questions go to the library at 215-685-6621."
-   },
-   "url": "https://libwww.freelibrary.org/calendar/event/183958",
-   "description": "Bounces, songs and stories that build early literacy in babies, followed by baby playtime.",
-   "tags": [
-    "free",
-    "babies",
-    "library",
-    "indoor"
-   ],
-   "verified": "2026-12-13",
-   "sourceNote": "Dec 2, 9 and 16, 2026 sessions at 10:30 AM at Philadelphia City Institute come from the Free Library calendar search listing for 'read, baby, read' (event IDs 183958-183960). Those event pages returned errors when fetched. Description and phone come from the same program's summer 2026 page (calendar id 169702), which says it is 'specifically geared towards building early literacy in babies' and leaves the Ages field blank. ageMaxMonths 24 is an approximation for 'babies'. November dates were on a listing page that could not be loaded. Dec 13, 2026: Free Library calendar search for Read, Baby, Read: PCI Wed Dec 16, 2026, 10:30am (event 183960). No PCI dates listed Dec 23 or Dec 30, so likely a holiday pause; January dates not seen.",
+   "verified": "2026-12-20",
+   "sourceNote": "Season Nov 19, 2026 to Jan 9, 2027, select nights 5-9 PM, closed Dec 24, 25 and Jan 1, open Dec 31, advance online reservations required, prices (general $27-31, anytime $29-34, members 10-20% off, parking $22) and highlights confirmed on philadelphiazoo.org/luminature. The page names no year for Nov 19, but its Dec 31, 2026 and Sat Dec 5 cocktail walk dates fix the season. The nightly calendar lives on the ticketing site, which was not reachable, so sessions list only opening night and Dec 31. Child and under-2 pricing are not stated. The LumiNature FAQ page still shows 2025-26 dates. Rechecked 2026-11-16: same dates, hours, prices and closures. Member value nights ($16) Nov 19-22, 24, Dec 2, 7-9, Jan 2-3. Rechecked 2026-12-20: philadelphiazoo.org/luminature: through Jan 9, 2027, select nights 5-9pm, closed Dec 24, 25 and Jan 1, Dec 31 open; general now $27-33, anytime $29-34, members 10-20% off; advance online reservations required; parking $22, free for members. Sessions replaced with one span Nov 19-Jan 9 (only Dec 31 was left after pruning).",
    "addedBy": "claude"
   },
   {
@@ -440,8 +299,8 @@
     "sensory-friendly",
     "indoor"
    ],
-   "verified": "2026-12-13",
-   "sourceNote": "Sat Dec 26, 2026 at 12pm, adjusted lighting and sound, house lights low, movement and talking OK, quiet area on the lower level of the Academy of Music, loaner headphones, pre-visit materials, from philadelphiaballet.org sensory-friendly page. Venue inferred from the quiet-area note. No price or age policy shown, so 0-216 is a placeholder. Dec 6, 2026: philadelphiaballet.org sensory-friendly page still says Sat Dec 26, 2026 at 12pm. No prices or sold-out notice. Dec 13, 2026: philadelphiaballet.org sensory-friendly page (stored copy 2026-12-10): still Sat Dec 26, 2026 at 12pm, quiet area in the Academy of Music Canteen, tickets via performance 59919. No prices or sold-out notice.",
+   "verified": "2026-12-20",
+   "sourceNote": "Sat Dec 26, 2026 at 12pm, adjusted lighting and sound, house lights low, movement and talking OK, quiet area on the lower level of the Academy of Music, loaner headphones, pre-visit materials, from philadelphiaballet.org sensory-friendly page. Venue inferred from the quiet-area note. No price or age policy shown, so 0-216 is a placeholder. Dec 6, 2026: philadelphiaballet.org sensory-friendly page still says Sat Dec 26, 2026 at 12pm. No prices or sold-out notice. Dec 13, 2026: philadelphiaballet.org sensory-friendly page (stored copy 2026-12-10): still Sat Dec 26, 2026 at 12pm, quiet area in the Academy of Music Canteen, tickets via performance 59919. No prices or sold-out notice. Rechecked 2026-12-20: philadelphiaballet.org sensory-friendly page (stored copy 2026-12-20): still Sat Dec 26, 2026 at 12pm, tickets via performance 59919, 215-893-1999. No prices or sold-out notice.",
    "addedBy": "claude"
   },
   {
@@ -487,8 +346,8 @@
     "indoor",
     "kids"
    ],
-   "verified": "2026-11-30",
-   "sourceNote": "Run Nov 25, 2026-Jan 17, 2027, listed times 12pm, 4pm, 7pm plus 10:30am on Nov 25, 'most enjoyed by families with children ages 5 and older', box office 215-922-1122, group offer, from ardentheatre.org production page. Day-by-day schedule and single-ticket prices not shown; the Children's Theatre page lists a two-show bundle at $22.50 kids / $30.50 adults / $25.50 seniors per show. Nov 30, 2026: Restored after prune as one session spanning the run. ardentheatre.org production page: Nov 25, 2026-Jan 17, 2027, public shows at 12pm, 4pm, 7pm, ages 5+, group code $25 for 10-19, ASL Jan 14 10:30am (student) and Jan 16 4pm, caption glasses from Dec 12, box office 215-922-1122 daily 10-6. No sold-out notice. Single-ticket prices not shown. End time approximate.",
+   "verified": "2026-12-20",
+   "sourceNote": "Run Nov 25, 2026-Jan 17, 2027, listed times 12pm, 4pm, 7pm plus 10:30am on Nov 25, 'most enjoyed by families with children ages 5 and older', box office 215-922-1122, group offer, from ardentheatre.org production page. Day-by-day schedule and single-ticket prices not shown; the Children's Theatre page lists a two-show bundle at $22.50 kids / $30.50 adults / $25.50 seniors per show. Nov 30, 2026: Restored after prune as one session spanning the run. ardentheatre.org production page: Nov 25, 2026-Jan 17, 2027, public shows at 12pm, 4pm, 7pm, ages 5+, group code $25 for 10-19, ASL Jan 14 10:30am (student) and Jan 16 4pm, caption glasses from Dec 12, box office 215-922-1122 daily 10-6. No sold-out notice. Single-ticket prices not shown. End time approximate. Rechecked 2026-12-20: ardentheatre.org production page: Nov 25, 2026-Jan 17, 2027, 12pm/4pm/7pm shows, about 1h30 with intermission, most enjoyed by ages 5+, group code GROUPOZ $25 for 10-19. No sold-out notice.",
    "addedBy": "claude"
   },
   {
@@ -594,57 +453,6 @@
    "sourceNote": "Nov 30, 2026: sesameplace.com/philadelphia A Very Furry Christmas page and park-hours page: Nov 14, 2026-Jan 3, 2027 on select dates; Hanukkah Dec 4-12, Kwanzaa Dec 26-Jan 1, NYE fireworks Dec 31; parade, 1-2-3 Christmas Tree show, Santa, Dine with Elmo. Daily calendar did not render; session hours are placeholders from a one-day banner (11am-6pm). Prices and under-2 policy not shown."
   },
   {
-   "id": "philadelphia-tuba-christmas-2026",
-   "city": "philadelphia",
-   "title": "Tuba Christmas",
-   "organizer": "Ensemble Arts Philly",
-   "type": "Music",
-   "venue": "Commonwealth Plaza, Kimmel Center",
-   "address": "300 South Broad Street, Philadelphia, PA 19102",
-   "neighborhood": "Avenue of the Arts",
-   "borough": "Philadelphia",
-   "lat": 39.9466,
-   "lng": -75.1652,
-   "ageMinMonths": 0,
-   "ageMaxMonths": 216,
-   "ageLabel": "All ages",
-   "sessions": [
-    {
-     "start": "2026-12-20T12:00:00-05:00",
-     "end": null
-    },
-    {
-     "start": "2026-12-20T18:00:00-05:00",
-     "end": null
-    }
-   ],
-   "schedule": "Sun Dec 20, noon and 6pm",
-   "recurring": false,
-   "anytime": false,
-   "priceMin": 0,
-   "priceMax": 0,
-   "priceLabel": "Free",
-   "registration": {
-    "required": true,
-    "method": "Free RSVP",
-    "opensAt": null,
-    "closesAt": null,
-    "status": "open",
-    "note": "Free. RSVP online on the event page. Shows are outdoors on Commonwealth Plaza."
-   },
-   "url": "https://www.ensembleartsphilly.org/tickets-and-events/free-events/tuba-christmas",
-   "description": "More than a hundred tuba and brass players fill the plaza with holiday songs. The big warm sound is fun for babies and toddlers to feel up close.",
-   "tags": [
-    "free",
-    "holiday",
-    "music",
-    "indoor"
-   ],
-   "verified": "2026-12-13",
-   "addedBy": "claude",
-   "sourceNote": "Nov 30, 2026: ensembleartsphilly.org Tuba Christmas page: Sun Dec 20, 2026, free performances at 12pm and 6pm, Commonwealth Plaza, RSVP to Attend link, 100+ brass players. Run time not stated. Dec 6, 2026: ensembleartsphilly.org Tuba Christmas page: Dec 20, 2026 at noon and 6pm, Commonwealth Plaza, free, RSVP link. No changes. Dec 13, 2026: ensembleartsphilly.org Tuba Christmas page: Dec 20, 2026, free shows at noon and 6pm, Commonwealth Plaza, Kimmel Center, RSVP to Attend link. No full notice."
-  },
-  {
    "id": "philadelphia-please-touch-countdown-to-2027",
    "city": "philadelphia",
    "title": "Countdown to 2027",
@@ -696,8 +504,8 @@
     "Leave the stroller in the car. Space is tight.",
     "The gated lot is $20 and can fill up. Free street parking is out front."
    ],
-   "verified": "2026-12-06",
-   "sourceNote": "pleasetouchmuseum.org countdown2noon page and ptm.ticketapp.org products 163 (GA) and 164 (ACCESS) (read 2026-12-06): Thu Dec 31, 2026, sessions 9-11:30am and 1-3:30pm, ball drop 11am / 3pm, DJ Neeek Nyce, Johnny Shortcake, Give and Take Jugglers, Philly Elmo Band; registration only, no walk-ins; ACCESS/EBT up to 4 tickets per card; Member VIP add-on; strollers discouraged; gated lot $20 (free for members). Prices not shown on any page; no sold-out notice. Ages not stated.",
+   "verified": "2026-12-20",
+   "sourceNote": "pleasetouchmuseum.org countdown2noon page and ptm.ticketapp.org products 163 (GA) and 164 (ACCESS) (read 2026-12-06): Thu Dec 31, 2026, sessions 9-11:30am and 1-3:30pm, ball drop 11am / 3pm, DJ Neeek Nyce, Johnny Shortcake, Give and Take Jugglers, Philly Elmo Band; registration only, no walk-ins; ACCESS/EBT up to 4 tickets per card; Member VIP add-on; strollers discouraged; gated lot $20 (free for members). Prices not shown on any page; no sold-out notice. Ages not stated. Rechecked 2026-12-20: pleasetouchmuseum.org signature events page still lists this date (Countdown to New Year Dec 31 with two timed sessions; Rubber Ducky Day Jan 9; Beary Winter Day Jan 30). No sold-out notice shown.",
    "addedBy": "claude"
   },
   {
@@ -744,8 +552,8 @@
     "toddlers",
     "weekend"
    ],
-   "verified": "2026-12-06",
-   "sourceNote": "pleasetouchmuseum.org Upcoming Events page (read 2026-12-06): Rubber Ducky Day Sat Jan 9, 2027, rubber ducky rescues, boat-building, duck art, Quack Quack Philly performance; no ticket link or times listed, so museum hours and general admission ($24, visit page) assumed.",
+   "verified": "2026-12-20",
+   "sourceNote": "pleasetouchmuseum.org Upcoming Events page (read 2026-12-06): Rubber Ducky Day Sat Jan 9, 2027, rubber ducky rescues, boat-building, duck art, Quack Quack Philly performance; no ticket link or times listed, so museum hours and general admission ($24, visit page) assumed. Rechecked 2026-12-20: pleasetouchmuseum.org signature events page still lists this date (Countdown to New Year Dec 31 with two timed sessions; Rubber Ducky Day Jan 9; Beary Winter Day Jan 30). No sold-out notice shown.",
    "addedBy": "claude"
   },
   {
@@ -892,56 +700,6 @@
    "anytime": true
   },
   {
-   "id": "philadelphia-orchestra-sound-all-around-horn",
-   "city": "philadelphia",
-   "title": "Sound All Around: Horn",
-   "organizer": "The Philadelphia Orchestra (Ensemble Arts Philly)",
-   "type": "Music",
-   "venue": "Commonwealth Plaza, Kimmel Center",
-   "address": "300 South Broad Street, Philadelphia, PA 19102",
-   "neighborhood": "Avenue of the Arts",
-   "borough": "Philadelphia",
-   "lat": 39.9466,
-   "lng": -75.1652,
-   "ageMinMonths": 24,
-   "ageMaxMonths": 72,
-   "ageLabel": "Ages 2 to 6",
-   "sessions": [
-    {
-     "start": "2026-12-13T10:00:00-05:00",
-     "end": null
-    },
-    {
-     "start": "2026-12-14T10:00:00-05:00",
-     "end": null
-    }
-   ],
-   "schedule": "Sun Dec 13 and Mon Dec 14, first show 10am",
-   "recurring": false,
-   "priceMin": null,
-   "priceMax": null,
-   "priceLabel": "See the official page for prices",
-   "registration": {
-    "required": true,
-    "method": "Tickets",
-    "opensAt": null,
-    "closesAt": null,
-    "status": "open",
-    "note": "Buy online or call Ticket Sales at 215-893-1999. Pick three or more Sound All Around shows in one package to save."
-   },
-   "url": "https://philorch.ensembleartsphilly.org/philadelphia-orchestra-series-and-subscriptions/sound-all-around/horn",
-   "description": "Host Carol Jantsch and horn player Victoria Knudtson use story and music to introduce the French horn. Kids hear its heroic and magical sounds up close.",
-   "tags": [
-    "toddlers",
-    "preschool",
-    "music",
-    "indoor"
-   ],
-   "verified": "2026-12-13",
-   "sourceNote": "Dates Dec 12-14, 2026, Commonwealth Plaza venue, host Carol Jantsch, horn player Victoria Knudtson and phone line confirmed on the philorch.ensembleartsphilly.org Horn page and the Sound All Around series page (package of 3+ saves). The page shows no per-show times. Its event metadata gives a 10:00 AM start on Dec 12 and an 11:15 AM end on Dec 14, so only the Dec 12 10 AM start is listed. Ages 2-6 from the Orchestra's 2026-27 season press release ('curated for ages two to six'). Prices not shown. Rechecked 2026-11-16: Dec 12-14 at Commonwealth Plaza still listed with Buy Tickets; showtimes and prices still placeholders. Nov 30, 2026: Horn page still shows Dec 12-14 at Commonwealth Plaza with Buy Tickets, no sold-out notice; showtimes and prices still placeholders. Dec 6, 2026: philorch.ensembleartsphilly.org Horn page: Dec 12-14, 2026, Commonwealth Plaza, Kimmel Center, first show 10am. Prices and per-show availability not rendered; no sold-out notice. Dec 13, 2026: Sound All Around series page still lists Horn Dec 12-14, 2026 at Commonwealth Plaza. Per-show times still not shown; restored with Dec 13 and 14 sessions at the 10am first-show time.",
-   "addedBy": "claude"
-  },
-  {
    "id": "philadelphia-flp-fishtown-read-baby-read",
    "city": "philadelphia",
    "title": "Read, Baby, Read Storytime",
@@ -993,8 +751,8 @@
     "library",
     "indoor"
    ],
-   "verified": "2026-12-13",
-   "sourceNote": "Dec 13, 2026: freelibrary.org event 184788: Read, Baby, Read Storytime, Fishtown Community Library, Mon Dec 14, 2026, 11:30am, ages 0-2 but all welcome, playtime after, indoors on 3rd floor in cold weather (outdoors at Fishtown Rec Center in warm weather), phone 215-685-9990. Dec 21 (184789) and Dec 28 (184790) from the Free Library calendar search. End time not given. Coordinates approximate.",
+   "verified": "2026-12-20",
+   "sourceNote": "Dec 13, 2026: freelibrary.org event 184788: Read, Baby, Read Storytime, Fishtown Community Library, Mon Dec 14, 2026, 11:30am, ages 0-2 but all welcome, playtime after, indoors on 3rd floor in cold weather (outdoors at Fishtown Rec Center in warm weather), phone 215-685-9990. Dec 21 (184789) and Dec 28 (184790) from the Free Library calendar search. End time not given. Coordinates approximate. Rechecked 2026-12-20: freelibrary.org event 184789 still Mon Dec 21, 11:30am, playtime after. No January 2027 Fishtown dates found in the calendar listings I could reach; may need a person to check after the holidays.",
    "addedBy": "claude"
   },
   {
@@ -1014,10 +772,6 @@
    "ageLabel": "Babies and toddlers. Siblings welcome",
    "sessions": [
     {
-     "start": "2026-12-17T10:30:00-05:00",
-     "end": "2026-12-17T11:30:00-05:00"
-    },
-    {
      "start": "2026-12-24T10:30:00-05:00",
      "end": "2026-12-24T11:30:00-05:00"
     },
@@ -1028,6 +782,26 @@
     {
      "start": "2027-01-07T10:30:00-05:00",
      "end": "2027-01-07T11:30:00-05:00"
+    },
+    {
+     "start": "2027-01-14T10:30:00-05:00",
+     "end": "2027-01-14T11:30:00-05:00"
+    },
+    {
+     "start": "2027-01-21T10:30:00-05:00",
+     "end": "2027-01-21T11:30:00-05:00"
+    },
+    {
+     "start": "2027-01-28T10:30:00-05:00",
+     "end": "2027-01-28T11:30:00-05:00"
+    },
+    {
+     "start": "2027-02-04T10:30:00-05:00",
+     "end": "2027-02-04T11:30:00-05:00"
+    },
+    {
+     "start": "2027-02-11T10:30:00-05:00",
+     "end": "2027-02-11T11:30:00-05:00"
     }
    ],
    "schedule": "Thursdays 10:30am to 11:30am",
@@ -1053,8 +827,8 @@
     "library",
     "indoor"
    ],
-   "verified": "2026-12-13",
-   "sourceNote": "Dec 13, 2026: freelibrary.org event 186221: Read, Baby, Read Storytime and Playgroup, Oak Lane Library, Thursdays 10:30-11:30am, babies and toddlers, siblings and caregivers welcome, ends with bubbles then playgroup, phone 215-685-2848, no registration mentioned. Dates Dec 17 (186221), Dec 24 (186222), Dec 31 (186223), Jan 7, 2027 (186224) from the Free Library calendar search. ageMaxMonths 36 approximates \"toddlers\". Coordinates approximate.",
+   "verified": "2026-12-20",
+   "sourceNote": "Dec 13, 2026: freelibrary.org event 186221: Read, Baby, Read Storytime and Playgroup, Oak Lane Library, Thursdays 10:30-11:30am, babies and toddlers, siblings and caregivers welcome, ends with bubbles then playgroup, phone 215-685-2848, no registration mentioned. Dates Dec 17 (186221), Dec 24 (186222), Dec 31 (186223), Jan 7, 2027 (186224) from the Free Library calendar search. ageMaxMonths 36 approximates \"toddlers\". Coordinates approximate. Rechecked 2026-12-20: freelibrary.org event 186229: Thu Feb 11, 2027, 10:30-11:30am, Oak Lane, recurring Thursdays, led by Mr. Alec, bubbles then playgroup. Calendar IDs 186221-186229 run consecutively Dec 17-Feb 11, so Jan 14-Feb 4 sessions are added from that weekly series (Feb 11 seen directly, Jan 14-Feb 4 inferred). Past Dec 17 session dropped.",
    "addedBy": "claude"
   },
   {
@@ -1101,8 +875,226 @@
     "toddlers",
     "weekend"
    ],
-   "verified": "2026-12-13",
-   "sourceNote": "Dec 13, 2026: pleasetouchmuseum.org Upcoming Events page (stored copy 2026-12-13): Beary Winter Day Sat Jan 30, 2027, bear-themed storytime, snowman bowling, snowy art. No times or separate ticket listed, so museum hours and general admission ($24, from the Dec 6 visit-page check) assumed.",
+   "verified": "2026-12-20",
+   "sourceNote": "Dec 13, 2026: pleasetouchmuseum.org Upcoming Events page (stored copy 2026-12-13): Beary Winter Day Sat Jan 30, 2027, bear-themed storytime, snowman bowling, snowy art. No times or separate ticket listed, so museum hours and general admission ($24, from the Dec 6 visit-page check) assumed. Rechecked 2026-12-20: pleasetouchmuseum.org signature events page still lists this date (Countdown to New Year Dec 31 with two timed sessions; Rubber Ducky Day Jan 9; Beary Winter Day Jan 30). No sold-out notice shown.",
+   "addedBy": "claude"
+  },
+  {
+   "id": "philadelphia-flp-kingsessing-read-baby-read",
+   "city": "philadelphia",
+   "title": "Read, Baby, Read Storytime and Playgroup",
+   "type": "Story time",
+   "organizer": "Free Library of Philadelphia",
+   "borough": "Philadelphia",
+   "venue": "Kingsessing Library",
+   "address": "1201 South 51st Street, Philadelphia, PA 19143",
+   "neighborhood": "Kingsessing",
+   "lat": 39.9437,
+   "lng": -75.2141,
+   "ageMinMonths": 0,
+   "ageMaxMonths": 36,
+   "ageLabel": "Babies and toddlers. Older siblings welcome",
+   "sessions": [
+    {
+     "start": "2026-12-24T10:30:00-05:00",
+     "end": null
+    },
+    {
+     "start": "2027-01-07T10:30:00-05:00",
+     "end": null
+    },
+    {
+     "start": "2027-01-14T10:30:00-05:00",
+     "end": null
+    },
+    {
+     "start": "2027-01-21T10:30:00-05:00",
+     "end": null
+    },
+    {
+     "start": "2027-01-28T10:30:00-05:00",
+     "end": null
+    },
+    {
+     "start": "2027-02-04T10:30:00-05:00",
+     "end": null
+    },
+    {
+     "start": "2027-02-11T10:30:00-05:00",
+     "end": null
+    },
+    {
+     "start": "2027-02-18T10:30:00-05:00",
+     "end": null
+    }
+   ],
+   "schedule": "Thursdays at 10:30am",
+   "recurring": true,
+   "anytime": false,
+   "priceMin": 0,
+   "priceMax": 0,
+   "priceLabel": "Free",
+   "registration": {
+    "required": false,
+    "method": "Walk-in",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "none",
+    "note": "Free, just come. Questions go to the library at 215-685-2690."
+   },
+   "url": "https://libwww.freelibrary.org/calendar/event/185902",
+   "description": "A librarian leads stories, songs, tickles, bounces and bubbles. Afterward families can stay in the community room to play with baby toys and meet others.",
+   "tags": [
+    "free",
+    "babies",
+    "toddlers",
+    "library",
+    "indoor"
+   ],
+   "verified": "2026-12-20",
+   "sourceNote": "Dec 20, 2026: freelibrary.org event 185902: Read Baby Read Storytime & Playgroup, Kingsessing Library, 1201 S 51st St, 215-685-2690, Thu Jan 7, 2027, 10:30am, baby and toddler, older siblings welcome, stories/songs/tickles/bounces/bubbles/peek-a-boo, then play in community room; no end time; registration not mentioned. Dates Dec 24 (185901), Jan 7-Feb 18 (185902-185908) from the Free Library calendar search for 'read baby read'. Dec 31 not listed. ageMaxMonths 36 approximates 'toddler'. lat/lng approximate.",
+   "addedBy": "claude"
+  },
+  {
+   "id": "philadelphia-flp-pci-read-baby-read",
+   "city": "philadelphia",
+   "title": "Read, Baby, Read Storytime",
+   "type": "Story time",
+   "organizer": "Free Library of Philadelphia",
+   "borough": "Philadelphia",
+   "venue": "Philadelphia City Institute (downstairs meeting room)",
+   "address": "1905 Locust Street, Philadelphia, PA 19103",
+   "neighborhood": "Rittenhouse Square",
+   "lat": 39.9488,
+   "lng": -75.1729,
+   "ageMinMonths": 0,
+   "ageMaxMonths": 18,
+   "ageLabel": "Babies",
+   "sessions": [
+    {
+     "start": "2027-01-06T10:30:00-05:00",
+     "end": null
+    },
+    {
+     "start": "2027-01-13T10:30:00-05:00",
+     "end": null
+    },
+    {
+     "start": "2027-01-20T10:30:00-05:00",
+     "end": null
+    },
+    {
+     "start": "2027-01-27T10:30:00-05:00",
+     "end": null
+    },
+    {
+     "start": "2027-02-03T10:30:00-05:00",
+     "end": null
+    },
+    {
+     "start": "2027-02-10T10:30:00-05:00",
+     "end": null
+    },
+    {
+     "start": "2027-02-17T10:30:00-05:00",
+     "end": null
+    }
+   ],
+   "schedule": "Wednesdays at 10:30am, starting Jan 6",
+   "recurring": true,
+   "anytime": false,
+   "priceMin": 0,
+   "priceMax": 0,
+   "priceLabel": "Free",
+   "registration": {
+    "required": false,
+    "method": "Walk-in",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "none",
+    "note": "Free, just come. It meets in the downstairs meeting room. Questions go to 215-685-6621."
+   },
+   "url": "https://libwww.freelibrary.org/calendar/event/187238",
+   "description": "Bounces, songs and short stories made for babies, then time to play together on the floor.",
+   "tags": [
+    "free",
+    "babies",
+    "library",
+    "indoor"
+   ],
+   "verified": "2026-12-20",
+   "sourceNote": "Dec 20, 2026: freelibrary.org event 187238: Read, Baby, Read Storytime, Philadelphia City Institute, 1905 Locust St, 215-685-6621, Wednesdays 10:30am Jan 6-Apr 28, 2027, downstairs meeting room, ages Baby, bounces/songs/stories then baby playtime; no end time; registration not mentioned. PCI calendar lists Jan 6 (187238), Jan 13 (187248), Jan 20 (187249); Feb 17 (187253) in the storytimes listing. Jan 27-Feb 10 follow the stated weekly series. ageMaxMonths 18 approximates 'Baby'. lat/lng approximate.",
+   "addedBy": "claude"
+  },
+  {
+   "id": "philadelphia-flp-pci-toddler-storytime",
+   "city": "philadelphia",
+   "title": "Toddler Storytime",
+   "type": "Story time",
+   "organizer": "Free Library of Philadelphia",
+   "borough": "Philadelphia",
+   "venue": "Philadelphia City Institute (downstairs meeting room)",
+   "address": "1905 Locust Street, Philadelphia, PA 19103",
+   "neighborhood": "Rittenhouse Square",
+   "lat": 39.9488,
+   "lng": -75.1729,
+   "ageMinMonths": 12,
+   "ageMaxMonths": 36,
+   "ageLabel": "Toddlers",
+   "sessions": [
+    {
+     "start": "2027-01-05T11:15:00-05:00",
+     "end": null
+    },
+    {
+     "start": "2027-01-12T11:15:00-05:00",
+     "end": null
+    },
+    {
+     "start": "2027-01-19T11:15:00-05:00",
+     "end": null
+    },
+    {
+     "start": "2027-01-26T11:15:00-05:00",
+     "end": null
+    },
+    {
+     "start": "2027-02-02T11:15:00-05:00",
+     "end": null
+    },
+    {
+     "start": "2027-02-09T11:15:00-05:00",
+     "end": null
+    },
+    {
+     "start": "2027-02-16T11:15:00-05:00",
+     "end": null
+    }
+   ],
+   "schedule": "Tuesdays at 11:15am, starting Jan 5",
+   "recurring": true,
+   "anytime": false,
+   "priceMin": 0,
+   "priceMax": 0,
+   "priceLabel": "Free",
+   "registration": {
+    "required": false,
+    "method": "Walk-in",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "none",
+    "note": "Free, just come. It meets in the downstairs meeting room. Questions go to 215-685-6621."
+   },
+   "url": "https://libwww.freelibrary.org/calendar/event/187265",
+   "description": "Songs, rhymes and stories for toddlers, followed by a playtime just for them.",
+   "tags": [
+    "free",
+    "toddlers",
+    "library",
+    "indoor"
+   ],
+   "verified": "2026-12-20",
+   "sourceNote": "Dec 20, 2026: freelibrary.org event 187265: Toddler Storytime, Philadelphia City Institute, Tuesdays 11:15am Jan 5-Apr 27, 2027, downstairs meeting room, songs/stories/rhymes then toddler playtime; no end time; registration not mentioned. PCI calendar lists Jan 5 (187265), Jan 12 (187266), Jan 19 (187267); Feb 16 (187271) in the storytimes listing. Other dates follow the stated weekly series. Age range approximates 'Toddler'. lat/lng approximate.",
    "addedBy": "claude"
   }
  ]

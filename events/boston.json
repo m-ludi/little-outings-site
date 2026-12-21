@@ -1,7 +1,7 @@
 {
  "version": 1,
  "city": "boston",
- "updatedAt": "2026-12-14T02:03:37+00:00",
+ "updatedAt": "2026-12-21T02:05:08+00:00",
  "events": [
   {
    "id": "boston-pops-holiday-pops-kids-matinee",
@@ -61,54 +61,8 @@
     "toddlers",
     "indoor"
    ],
-   "verified": "2026-12-13",
-   "sourceNote": "Seven 11:00 AM dates (Dec 6, 12, 13, 19, 20, 23, 24), Symphony Hall, approx. one-hour run time with no intermission, free under-2 tickets by calling 617-266-1200, phone hours and meet-Santa note confirmed on bso.org/events/kids-matinee-2026. Prices and a formal age range are not stated. Dec 6 shows a Buy Tickets link. Other dates show a 'Tickets will be available on' line with the date left blank, so their on-sale date is unknown. Rechecked 2026-11-16: same seven 11am dates, about one hour, under-2 free by phone, meet Santa after. Dec 24 is flagged best availability. Prices still not shown. Nov 30, 2026: bso.org kids-matinee-2026 page: same seven 11am dates; Dec 12, 13, 19, 20 marked Limited Availability, Dec 23 Best Availability, none sold out. Under-2 free by phone unchanged. Prices still not shown. Dec 6, 2026: bso.org kids-matinee-2026 page: same seven 11am dates. Dec 13, 19, 20 marked Limited Availability, Dec 23 Best Availability, none sold out. Under-2 free by phone unchanged. Prices still not shown. Dec 13, 2026: bso.org kids-matinee-2026 page: remaining 11am dates Dec 19 and 20 Limited Availability, Dec 23 Best Availability, Dec 24 no label; none sold out. About one hour, no intermission, everyone needs a ticket, under-2 free tickets by phone. Prices still not shown.",
-   "addedBy": "claude"
-  },
-  {
-   "id": "boston-brookline-library-babytime",
-   "city": "boston",
-   "title": "Babytime",
-   "organizer": "Public Library of Brookline",
-   "type": "Story time",
-   "venue": "Hunneman Hall, Brookline Village Library",
-   "address": "361 Washington Street, Brookline, MA 02445",
-   "neighborhood": "Brookline Village",
-   "borough": "Brookline",
-   "lat": 42.3329,
-   "lng": -71.119,
-   "ageMinMonths": 0,
-   "ageMaxMonths": 12,
-   "ageLabel": "Babies who are not walking yet",
-   "sessions": [
-    {
-     "start": "2026-12-14T10:30:00-05:00",
-     "end": "2026-12-14T11:15:00-05:00"
-    }
-   ],
-   "schedule": "Mondays 10:30am to 11:15am. Next listed date Dec 14",
-   "recurring": true,
-   "priceMin": 0,
-   "priceMax": 0,
-   "priceLabel": "Free",
-   "registration": {
-    "required": false,
-    "method": "Walk-in",
-    "opensAt": null,
-    "closesAt": null,
-    "status": "none",
-    "note": "No registration or ticket needed. Head to Hunneman Hall at the Brookline Village Library."
-   },
-   "url": "https://brooklinelibrary.libcal.com/event/17268733",
-   "description": "A baby lapsit with songs and play. Grown-ups sit on the floor with babies on their laps. The second half is open play and time to meet other families.",
-   "tags": [
-    "free",
-    "babies",
-    "library",
-    "indoor"
-   ],
-   "verified": "2026-12-13",
-   "sourceNote": "Monday 10:30-11:15 AM sessions (Nov 9, 16, 30, Dec 7, 14), location, 'no registration required', format and the not-yet-walking rule confirmed on the Brookline Library LibCal Babytime page (Nov 2 session) and its listed series dates. No Nov 23 date is listed. The library gives no age in months, so ageMaxMonths 12 approximates babies not yet walking. Dec 13, 2026: brooklinelibrary.libcal.com sidebar shows Babytime Mon Dec 14, 10:30-11:15am, Hunneman Hall, Brookline Village as the only upcoming date. Dec 21 onward not listed, so not added.",
+   "verified": "2026-12-20",
+   "sourceNote": "Seven 11:00 AM dates (Dec 6, 12, 13, 19, 20, 23, 24), Symphony Hall, approx. one-hour run time with no intermission, free under-2 tickets by calling 617-266-1200, phone hours and meet-Santa note confirmed on bso.org/events/kids-matinee-2026. Prices and a formal age range are not stated. Dec 6 shows a Buy Tickets link. Other dates show a 'Tickets will be available on' line with the date left blank, so their on-sale date is unknown. Rechecked 2026-11-16: same seven 11am dates, about one hour, under-2 free by phone, meet Santa after. Dec 24 is flagged best availability. Prices still not shown. Nov 30, 2026: bso.org kids-matinee-2026 page: same seven 11am dates; Dec 12, 13, 19, 20 marked Limited Availability, Dec 23 Best Availability, none sold out. Under-2 free by phone unchanged. Prices still not shown. Dec 6, 2026: bso.org kids-matinee-2026 page: same seven 11am dates. Dec 13, 19, 20 marked Limited Availability, Dec 23 Best Availability, none sold out. Under-2 free by phone unchanged. Prices still not shown. Dec 13, 2026: bso.org kids-matinee-2026 page: remaining 11am dates Dec 19 and 20 Limited Availability, Dec 23 Best Availability, Dec 24 no label; none sold out. About one hour, no intermission, everyone needs a ticket, under-2 free tickets by phone. Prices still not shown. Rechecked 2026-12-20: bso.org/events/kids-matinee-2026: Wed Dec 23 11am Best Availability, Thu Dec 24 11am Limited Availability; about 1 hour; free under-2 tickets by phone. Unchanged.",
    "addedBy": "claude"
   },
   {
@@ -165,8 +119,8 @@
     "weekend",
     "indoor"
    ],
-   "verified": "2026-12-06",
-   "sourceNote": "Rechecked 2026-11-16 on the mfa.org Story Hour event page: Sun Dec 13, 2026 11am-12pm (and 1-2pm on the Kids and Family listing), drop-by, included with general admission, Mabel Louise Riley Seminar Room (Meeting Room 156). Jan 10, 2027 dates come from the earlier listing check (not visible on the Nov 15-Dec 21 listing page). No age range is given, so 0-216 is a placeholder. Dec 6, 2026: mfa.org Kids and Family Programs listing shows Story Hour Sun Dec 13 and Sun Jan 10, 2027, 11am-12pm and 1-2pm.",
+   "verified": "2026-12-20",
+   "sourceNote": "Rechecked 2026-11-16 on the mfa.org Story Hour event page: Sun Dec 13, 2026 11am-12pm (and 1-2pm on the Kids and Family listing), drop-by, included with general admission, Mabel Louise Riley Seminar Room (Meeting Room 156). Jan 10, 2027 dates come from the earlier listing check (not visible on the Nov 15-Dec 21 listing page). No age range is given, so 0-216 is a placeholder. Dec 6, 2026: mfa.org Kids and Family Programs listing shows Story Hour Sun Dec 13 and Sun Jan 10, 2027, 11am-12pm and 1-2pm. Rechecked 2026-12-20: mfa.org kids and family programs list: Story Hour Sun Jan 10, 2027 at 11am and 1pm. Unchanged.",
    "addedBy": "claude"
   },
   {
@@ -211,8 +165,8 @@
     "indoor",
     "free-for-kids"
    ],
-   "verified": "2026-11-04",
-   "sourceNote": "Special event 'Lunar New Year', Sun Feb 7, 2027, 10 AM-5 PM, 'Free admission for youths 18 and under', from the mfa.org Kids and Family Programs listing (special events). Program details, adult pricing and registration rules are not on the listing, and the event page could not be fetched.",
+   "verified": "2026-12-20",
+   "sourceNote": "Special event 'Lunar New Year', Sun Feb 7, 2027, 10 AM-5 PM, 'Free admission for youths 18 and under', from the mfa.org Kids and Family Programs listing (special events). Program details, adult pricing and registration rules are not on the listing, and the event page could not be fetched. Rechecked 2026-12-20: mfa.org kids and family programs list: Lunar New Year Sun Feb 7, 2027, 10am-5pm, free admission for youths 18 and under.",
    "addedBy": "claude"
   },
   {
@@ -304,8 +258,8 @@
     "music",
     "indoor"
    ],
-   "verified": "2026-12-06",
-   "sourceNote": "Dates/times Dec 18-24, 2026 (Dec 24 also has a 1pm show not listed because of the 12-session cap), 45 min, ages 2-9, $18.50 GA / $14.50 members plus $3 fee, Dec 18 4pm PWYC, from the puppetshowplace.org event page. Rechecked 2026-11-23 on the puppetshowplace.org Mainstage Shows list: dates, times and ages unchanged, not marked sold out. Dec 6, 2026: puppetshowplace.org Mainstage Shows list shows the same dates and times. No prices or sold-out marks on the list.",
+   "verified": "2026-12-20",
+   "sourceNote": "Dates/times Dec 18-24, 2026 (Dec 24 also has a 1pm show not listed because of the 12-session cap), 45 min, ages 2-9, $18.50 GA / $14.50 members plus $3 fee, Dec 18 4pm PWYC, from the puppetshowplace.org event page. Rechecked 2026-11-23 on the puppetshowplace.org Mainstage Shows list: dates, times and ages unchanged, not marked sold out. Dec 6, 2026: puppetshowplace.org Mainstage Shows list shows the same dates and times. No prices or sold-out marks on the list. Rechecked 2026-12-20: puppetshowplace.org/performances: Dec 22 and 23 at 4pm and 6pm, Dec 24 at 10:30am and 1pm, ages 2-9 especially. Dec 24 1pm not in sessions (12-session cap).",
    "addedBy": "claude"
   },
   {
@@ -322,7 +276,7 @@
    "priceMin": null,
    "priceMax": null,
    "priceLabel": "Ticket prices are on the theater's site",
-   "verified": "2026-12-06",
+   "verified": "2026-12-20",
    "addedBy": "claude",
    "id": "boston-puppet-showplace-hansel-gretel",
    "title": "Hansel and Gretel",
@@ -380,7 +334,7 @@
     "winter-break",
     "indoor"
    ],
-   "sourceNote": "puppetshowplace.org Mainstage Shows list (read 2026-11-23): Vacation Week Palooza, Hansel and Gretel by Tanglewood Marionettes, ages 4-9, Dec 27-30 at 10:30am and 1pm, tickets required for everyone over 12 months. Event page could not be fetched, so run time and price are not confirmed (other shows here are about 40-45 min). Dec 6, 2026: puppetshowplace.org Mainstage Shows list shows the same dates and times. No prices or sold-out marks on the list."
+   "sourceNote": "puppetshowplace.org Mainstage Shows list (read 2026-11-23): Vacation Week Palooza, Hansel and Gretel by Tanglewood Marionettes, ages 4-9, Dec 27-30 at 10:30am and 1pm, tickets required for everyone over 12 months. Event page could not be fetched, so run time and price are not confirmed (other shows here are about 40-45 min). Dec 6, 2026: puppetshowplace.org Mainstage Shows list shows the same dates and times. No prices or sold-out marks on the list. Rechecked 2026-12-20: puppetshowplace.org/performances: Dec 27 10:30/1/3, Dec 28-30 10:30 and 1pm, ages 4-9. Unchanged."
   },
   {
    "city": "boston",
@@ -396,7 +350,7 @@
    "priceMin": null,
    "priceMax": null,
    "priceLabel": "Ticket prices are on the theater's site",
-   "verified": "2026-12-06",
+   "verified": "2026-12-20",
    "addedBy": "claude",
    "id": "boston-puppet-showplace-rapunzel",
    "title": "Rapunzel",
@@ -458,7 +412,7 @@
     "winter-break",
     "indoor"
    ],
-   "sourceNote": "puppetshowplace.org Mainstage Shows list (read 2026-11-23): Vacation Week Palooza, Rapunzel by Elizabeth Dapo, glove puppets, ages 4-8, Jan 1-3, 2027 at 10:30am, 1pm and 3pm. Event page could not be fetched, so run time and price are not confirmed. Dec 6, 2026: puppetshowplace.org Mainstage Shows list shows the same dates and times. No prices or sold-out marks on the list."
+   "sourceNote": "puppetshowplace.org Mainstage Shows list (read 2026-11-23): Vacation Week Palooza, Rapunzel by Elizabeth Dapo, glove puppets, ages 4-8, Jan 1-3, 2027 at 10:30am, 1pm and 3pm. Event page could not be fetched, so run time and price are not confirmed. Dec 6, 2026: puppetshowplace.org Mainstage Shows list shows the same dates and times. No prices or sold-out marks on the list. Rechecked 2026-12-20: puppetshowplace.org/performances: Jan 1-3, 10:30am, 1pm, 3pm, ages 4-8. Unchanged."
   },
   {
    "city": "boston",
@@ -474,7 +428,7 @@
    "priceMin": null,
    "priceMax": null,
    "priceLabel": "Ticket prices are on the theater's site",
-   "verified": "2026-12-06",
+   "verified": "2026-12-20",
    "addedBy": "claude",
    "id": "boston-puppet-showplace-good-news-gus",
    "title": "The Good News Gus Show",
@@ -517,7 +471,7 @@
     "music",
     "indoor"
    ],
-   "sourceNote": "puppetshowplace.org Mainstage Shows list (read 2026-11-23): The Good News Gus Show by Harry LaCoste, hand puppets and live music, ages 2-7, Jan 23-24, 2027 at 10:30am and 1pm. Event page could not be fetched, so run time and price are not confirmed. Dec 6, 2026: puppetshowplace.org Mainstage Shows list shows the same dates and times. No prices or sold-out marks on the list."
+   "sourceNote": "puppetshowplace.org Mainstage Shows list (read 2026-11-23): The Good News Gus Show by Harry LaCoste, hand puppets and live music, ages 2-7, Jan 23-24, 2027 at 10:30am and 1pm. Event page could not be fetched, so run time and price are not confirmed. Dec 6, 2026: puppetshowplace.org Mainstage Shows list shows the same dates and times. No prices or sold-out marks on the list. Rechecked 2026-12-20: puppetshowplace.org/performances: Jan 23-24, 10:30am and 1pm, ages 2-7. Unchanged."
   },
   {
    "id": "boston-cambridge-library-baby-lapsit-main",
@@ -723,8 +677,8 @@
     "toddlers",
     "winter-break"
    ],
-   "verified": "2026-12-06",
-   "sourceNote": "bostonchildrensmuseum.org ages 0-3 event listing (read 2026-12-06) shows Happy NOON Year! special event Thu Dec 31, 9:30am-3:30pm. The event detail page found is from an older year (Dec 31, 2022) and describes a noon ball drop outside in good weather, so that detail is assumed to carry over. No separate price listed; general admission applies.",
+   "verified": "2026-12-20",
+   "sourceNote": "bostonchildrensmuseum.org ages 0-3 event listing (read 2026-12-06) shows Happy NOON Year! special event Thu Dec 31, 9:30am-3:30pm. The event detail page found is from an older year (Dec 31, 2022) and describes a noon ball drop outside in good weather, so that detail is assumed to carry over. No separate price listed; general admission applies. Rechecked 2026-12-20: bostonchildrensmuseum.org ages 0-3 listing still shows Happy NOON Year! Dec 31, 9:30am-3:30pm. Unchanged.",
    "addedBy": "claude"
   },
   {
@@ -775,8 +729,8 @@
     "toddlers",
     "sensory"
    ],
-   "verified": "2026-12-06",
-   "sourceNote": "bostonchildrensmuseum.org ages 0-3 event listing (read 2026-12-06): STEAM Sprouts: Exploring Ice, Wed Dec 9, 16, 23, 2026, 10:30am-12:30pm, 2nd floor bridge. No separate fee listed; general admission applies. Activity description is a summary of the title; no detail page read.",
+   "verified": "2026-12-20",
+   "sourceNote": "bostonchildrensmuseum.org ages 0-3 event listing (read 2026-12-06): STEAM Sprouts: Exploring Ice, Wed Dec 9, 16, 23, 2026, 10:30am-12:30pm, 2nd floor bridge. No separate fee listed; general admission applies. Activity description is a summary of the title; no detail page read. Rechecked 2026-12-20: bostonchildrensmuseum.org ages 0-3 listing shows STEAM Sprouts: Exploring Ice Dec 23, 10:30am-12:30pm, Second Floor bridge. Unchanged.",
    "addedBy": "claude"
   },
   {
@@ -830,54 +784,6 @@
    ],
    "verified": "2026-12-06",
    "sourceNote": "nebg.org Night Lights page (read 2026-12-06): Nov 21, 2026-Jan 3, 2027, daily 4-10pm; adults $26 standard/$29 peak, seniors $23/$26, children 4-12 $16/$19, 3 and under free but ticket required; members 25% off; reserve online or 508-869-6745; sensory-friendly hours Dec 3 and 8 (past). Peak-night calendar is an image, so peak dates not listed. Timed entry not stated. Coordinates approximate.",
-   "addedBy": "claude"
-  },
-  {
-   "id": "boston-drumlin-farm-to-table-toddlers-dec17",
-   "city": "boston",
-   "title": "Farm-to-Table for Toddlers",
-   "organizer": "Mass Audubon Drumlin Farm",
-   "type": "Class",
-   "venue": "Drumlin Farm Wildlife Sanctuary",
-   "address": "208 South Great Road, Lincoln, MA 01773",
-   "neighborhood": "Lincoln",
-   "borough": "Lincoln",
-   "lat": 42.4103,
-   "lng": -71.3294,
-   "ageMinMonths": 12,
-   "ageMaxMonths": 36,
-   "ageLabel": "Ages 1 to 3 with a grown-up",
-   "sessions": [
-    {
-     "start": "2026-12-17T10:00:00-05:00",
-     "end": "2026-12-17T11:30:00-05:00"
-    }
-   ],
-   "schedule": "Thu Dec 17, 10am to 11:30am",
-   "recurring": false,
-   "anytime": false,
-   "priceMin": 17,
-   "priceMax": 20,
-   "priceLabel": "$20 per person, $17 for members. Adults and kids both pay",
-   "registration": {
-    "required": true,
-    "method": "Enrollment",
-    "opensAt": null,
-    "closesAt": null,
-    "status": "open",
-    "note": "Register online with Mass Audubon. Each child and each grown-up needs a spot."
-   },
-   "url": "https://www.massaudubon.org/programs/drumlin-farm/103917-farm-to-table-for-toddlers",
-   "description": "Toddlers and their grown-ups make a simple snack with farm ingredients, visit a farm animal while it bakes, then share a story and eat what they made. The pace is relaxed and sensory friendly.",
-   "tags": [
-    "class",
-    "farm",
-    "toddlers",
-    "cooking",
-    "animals"
-   ],
-   "verified": "2026-12-06",
-   "sourceNote": "massaudubon.org program 103917 page (read 2026-12-06): Thu Dec 17, 2026, 10-11:30am, families with children 1-3, adult and child members $17, nonmembers $20, Drumlin Farm Wildlife Sanctuary, Lincoln. Registration status widget showed 'Checking registration status' so open/full could not be seen; status set to open. Street address is Mass Audubon's listed address in Lincoln (same site as Drumlin Farm). Coordinates approximate.",
    "addedBy": "claude"
   },
   {
@@ -936,8 +842,8 @@
     "toddlers",
     "preschool"
    ],
-   "verified": "2026-12-06",
-   "sourceNote": "puppetshowplace.org Mainstage Shows list (read 2026-12-06): Grand Reopening Variety Show!, Jan 30 (Sat) 10:30am pay-what-you-can and 1pm; Jan 31 (Sun) 10:30am and 1pm; all ages; tickets required for everyone over 12 months. Performers, run time and prices not listed. Ticket on-sale not confirmed; status set to open to match the theater's other listings.",
+   "verified": "2026-12-20",
+   "sourceNote": "puppetshowplace.org Mainstage Shows list (read 2026-12-06): Grand Reopening Variety Show!, Jan 30 (Sat) 10:30am pay-what-you-can and 1pm; Jan 31 (Sun) 10:30am and 1pm; all ages; tickets required for everyone over 12 months. Performers, run time and prices not listed. Ticket on-sale not confirmed; status set to open to match the theater's other listings. Rechecked 2026-12-20: puppetshowplace.org/performances: Jan 30 10:30am (PWYC) and 1pm, Jan 31 10:30am and 1pm, all ages. Unchanged.",
    "addedBy": "claude"
   },
   {
@@ -1040,6 +946,242 @@
    "verified": "2026-12-13",
    "sourceNote": "Dec 13, 2026: bostonchildrensmuseum.org homepage: Snowmazing winter activities (sock skating, igloo building) open through Feb 21, 2027, free with admission; hours Wed-Mon 9am-4pm, closed Tue, 10am opening first Saturday; adults and kids 1-15 $24, under 12 months free, members free; advance online tickets recommended. Opening date and ages not stated; session starts today and ages are estimates.",
    "addedBy": "claude"
+  },
+  {
+   "organizer": "Boston Children's Museum",
+   "venue": "Boston Children's Museum",
+   "address": "308 Congress Street, Boston, MA 02210",
+   "neighborhood": "Fort Point",
+   "borough": "Boston",
+   "lat": 42.3518,
+   "lng": -71.0498,
+   "id": "boston-childrens-museum-steam-sprouts-yarn",
+   "title": "STEAM Sprouts: Yarn Party",
+   "type": "Museum",
+   "ageMinMonths": 0,
+   "ageMaxMonths": 36,
+   "ageLabel": "Babies and toddlers up to 3",
+   "sessions": [
+    {
+     "start": "2027-01-06T10:30:00-05:00",
+     "end": "2027-01-06T11:30:00-05:00"
+    },
+    {
+     "start": "2027-01-13T10:30:00-05:00",
+     "end": "2027-01-13T11:30:00-05:00"
+    },
+    {
+     "start": "2027-01-20T10:30:00-05:00",
+     "end": "2027-01-20T11:30:00-05:00"
+    },
+    {
+     "start": "2027-01-27T10:30:00-05:00",
+     "end": "2027-01-27T11:30:00-05:00"
+    }
+   ],
+   "schedule": "Wednesdays Jan 6, 13, 20 and 27, 10:30 to 11:30am",
+   "recurring": true,
+   "priceMin": 0,
+   "priceMax": 24,
+   "priceLabel": "Included with admission. $24 for adults and kids 1 and up, under 1 free",
+   "registration": {
+    "required": true,
+    "method": "Tickets",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "open",
+    "note": "Buy museum tickets online. The activity is a drop-in on the second-floor bridge."
+   },
+   "url": "https://bostonchildrensmuseum.org/event-type-2/0-to-3",
+   "description": "A drop-in play station full of different yarns for little hands to wrap, pull and tie. Good for practicing grip and exploring textures.",
+   "tags": [
+    "museum",
+    "indoor",
+    "babies",
+    "toddlers",
+    "sensory"
+   ],
+   "sourceNote": "bostonchildrensmuseum.org ages 0-3 listing (read 2026-12-20): STEAM Sprouts: Yarn Party & Meet the CEO! Jan 6, then STEAM Sprouts: Yarn Party! Jan 13, 20, 27, 10:30-11:30am, Second Floor bridge, 'Wrap it! Pull it! Tie it!'. No year on the listing; Jan 6, 2027 is a Wednesday, matching the museum's Wednesday toddler slot. No separate fee; admission price copied from the other BCM entries in this feed.",
+   "addedBy": "claude",
+   "city": "boston",
+   "verified": "2026-12-20",
+   "anytime": false
+  },
+  {
+   "organizer": "Boston Children's Museum",
+   "venue": "Boston Children's Museum",
+   "address": "308 Congress Street, Boston, MA 02210",
+   "neighborhood": "Fort Point",
+   "borough": "Boston",
+   "lat": 42.3518,
+   "lng": -71.0498,
+   "id": "boston-childrens-museum-elephant-piggie-meet",
+   "title": "Meet Elephant and Piggie",
+   "type": "Museum",
+   "ageMinMonths": 12,
+   "ageMaxMonths": 96,
+   "ageLabel": "Toddlers and up",
+   "sessions": [
+    {
+     "start": "2026-12-28T10:30:00-05:00",
+     "end": "2026-12-28T12:30:00-05:00"
+    },
+    {
+     "start": "2026-12-30T13:30:00-05:00",
+     "end": "2026-12-30T15:30:00-05:00"
+    }
+   ],
+   "schedule": "Mon Dec 28, 10:30am to 12:30pm, and Wed Dec 30, 1:30 to 3:30pm",
+   "priceMin": 0,
+   "priceMax": 24,
+   "priceLabel": "Included with admission. $24 for adults and kids 1 and up, under 1 free",
+   "registration": {
+    "required": true,
+    "method": "Tickets",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "open",
+    "note": "Buy timed museum tickets online, since vacation week is busy. The characters are on KidStage on the first floor."
+   },
+   "url": "https://bostonchildrensmuseum.org/event-type-2/0-to-3",
+   "description": "Costumed Elephant and Piggie from the Mo Willems books stop by for hugs and photos. A sweet add-on to a museum visit during school vacation week.",
+   "tags": [
+    "museum",
+    "indoor",
+    "characters",
+    "winter-break",
+    "toddlers"
+   ],
+   "sourceNote": "bostonchildrensmuseum.org ages 0-3 listing (read 2026-12-20): Elephant & Piggie Costumed Character Meet and Greet, Dec 28 10:30am-12:30pm and Dec 30 1:30-3:30pm, KidStage, First Floor, listed for ages 0-3 and 3+. Ties in with the museum's Pigeon exhibit already in this feed. Admission price copied from other BCM entries.",
+   "addedBy": "claude",
+   "city": "boston",
+   "verified": "2026-12-20",
+   "recurring": false,
+   "anytime": false
+  },
+  {
+   "id": "boston-mfa-art-play-winter-2027",
+   "title": "Art Play! at the MFA",
+   "organizer": "Museum of Fine Arts, Boston",
+   "type": "Class",
+   "venue": "Museum of Fine Arts, Boston",
+   "address": "465 Huntington Avenue, Boston, MA 02115",
+   "neighborhood": "Fenway",
+   "borough": "Boston",
+   "lat": 42.3394,
+   "lng": -71.094,
+   "ageMinMonths": 36,
+   "ageMaxMonths": 71,
+   "ageLabel": "Ages 3 to 5 with a grown-up",
+   "sessions": [
+    {
+     "start": "2027-01-06T10:15:00-05:00",
+     "end": "2027-01-06T11:45:00-05:00"
+    },
+    {
+     "start": "2027-01-20T10:15:00-05:00",
+     "end": "2027-01-20T11:45:00-05:00"
+    },
+    {
+     "start": "2027-02-03T10:15:00-05:00",
+     "end": "2027-02-03T11:45:00-05:00"
+    }
+   ],
+   "schedule": "Wed Jan 6 and Jan 20 (The Snowy Day), Wed Feb 3 (Teeny Tiny Art), 10:15 to 11:45am",
+   "recurring": true,
+   "priceMin": null,
+   "priceMax": null,
+   "priceLabel": "See the museum's site for the fee",
+   "registration": {
+    "required": true,
+    "method": "Free RSVP",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "open",
+    "note": "Sign up ahead for each date with the museum's online form. Space is small. Sign-up closes at 1pm the day before."
+   },
+   "url": "https://mfa.org/programs/kids-and-family-programs",
+   "description": "A 90-minute morning for preschoolers with a story, a look at art in the galleries and a hands-on project. January sessions are built around The Snowy Day.",
+   "tags": [
+    "museum",
+    "art",
+    "preschool",
+    "indoor",
+    "weekday"
+   ],
+   "sourceNote": "mfa.org/programs/kids-and-family-programs (read 2026-12-20): Art Play! Wed Jan 6 and Jan 20, 2027 (The Snowy Day) and Wed Feb 3 (Teeny Tiny Art), 10:15-11:45am, registration required via a Microsoft Forms link, space limited. Ages 3-5 with adults, 90 minutes, stories + art + hands-on, registration closes 1pm day before, '$30 admission' come from thebostoncalendar.com listing (not the organizer page), so price left null. Method set to Free RSVP because sign-up is a form, not a ticket; a person may want to check the fee.",
+   "addedBy": "claude",
+   "city": "boston",
+   "verified": "2026-12-20",
+   "anytime": false
+  },
+  {
+   "id": "boston-puppet-showplace-billy-goats-gruff",
+   "title": "Three Billy Goats Gruff and The Lion and the Mouse",
+   "organizer": "Puppet Showplace Theater (Pumpernickel Puppets)",
+   "type": "Theater",
+   "venue": "Puppet Showplace Theater",
+   "address": "32 Station Street, Brookline, MA 02445",
+   "neighborhood": "Brookline Village",
+   "borough": "Brookline",
+   "lat": 42.3319,
+   "lng": -71.1163,
+   "ageMinMonths": 36,
+   "ageMaxMonths": 96,
+   "ageLabel": "Best for ages 3 to 8",
+   "sessions": [
+    {
+     "start": "2027-02-13T10:30:00-05:00",
+     "end": null
+    },
+    {
+     "start": "2027-02-14T09:30:00-05:00",
+     "end": null
+    },
+    {
+     "start": "2027-02-14T11:30:00-05:00",
+     "end": null
+    },
+    {
+     "start": "2027-02-14T14:00:00-05:00",
+     "end": null
+    },
+    {
+     "start": "2027-02-15T10:30:00-05:00",
+     "end": null
+    },
+    {
+     "start": "2027-02-16T10:30:00-05:00",
+     "end": null
+    }
+   ],
+   "schedule": "Sat Feb 13 10:30am, Sun Feb 14 9:30am, 11:30am and 2pm, Mon Feb 15 and Tue Feb 16 10:30am",
+   "priceMin": null,
+   "priceMax": null,
+   "priceLabel": "Ticket prices are on the theater's site",
+   "registration": {
+    "required": true,
+    "method": "Tickets",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "open",
+    "note": "Buy tickets on the theater's calendar page. Every adult and every child over 12 months needs a ticket."
+   },
+   "url": "https://puppetshowplace.org/performances",
+   "description": "Two classic animal fables told with puppets in a small, cozy theater. A good first show for preschoolers during February vacation week.",
+   "tags": [
+    "theater",
+    "puppets",
+    "preschool",
+    "indoor",
+    "winter-break"
+   ],
+   "sourceNote": "puppetshowplace.org/performances (read 2026-12-20): Vacation Week Palooza! Three Billy Goats Gruff + The Lion and the Mouse by Pumpernickel Puppets, ages 3-8, Feb 13 10:30am, Feb 14 9:30/11:30am/2pm, Feb 15 10:30am, Feb 16 10:30am (2027). Tickets required for adults and kids over 12 months. Event page could not be fetched, so price and run time not confirmed. Theater address/coords copied from other Puppet Showplace entries.",
+   "addedBy": "claude",
+   "city": "boston",
+   "verified": "2026-12-20",
+   "recurring": false,
+   "anytime": false
   }
  ]
 }

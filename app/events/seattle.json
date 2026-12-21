@@ -1,7 +1,7 @@
 {
  "version": 1,
  "city": "seattle",
- "updatedAt": "2026-12-14T02:03:37+00:00",
+ "updatedAt": "2026-12-21T02:05:08+00:00",
  "events": [
   {
    "id": "seattle-woodland-park-zoo-wildlanterns",
@@ -160,19 +160,11 @@
    "ageLabel": "All ages welcome. Best for ages 3 and up",
    "sessions": [
     {
-     "start": "2026-12-13T11:00:00-08:00",
-     "end": null
-    },
-    {
-     "start": "2026-12-19T10:00:00-08:00",
-     "end": null
-    },
-    {
-     "start": "2026-12-20T11:00:00-08:00",
-     "end": null
-    },
-    {
      "start": "2026-12-22T10:00:00-08:00",
+     "end": null
+    },
+    {
+     "start": "2026-12-22T14:00:00-08:00",
      "end": null
     },
     {
@@ -192,6 +184,10 @@
      "end": null
     },
     {
+     "start": "2026-12-27T15:00:00-08:00",
+     "end": null
+    },
+    {
      "start": "2026-12-29T10:00:00-08:00",
      "end": null
     },
@@ -205,6 +201,10 @@
     },
     {
      "start": "2027-01-02T10:00:00-08:00",
+     "end": null
+    },
+    {
+     "start": "2027-01-02T14:00:00-08:00",
      "end": null
     }
    ],
@@ -222,7 +222,7 @@
     "note": "Book each performance on the show page or call the box office at 206-441-3322. Dec 27 at 11am is a sensory-friendly show that also has ASL and audio description."
    },
    "url": "https://www.sct.org/onstage/productions/chicka-chicka-boom-boom-holiday-2026/",
-   "description": "A holiday musical based on the beloved alphabet picture book. The show runs about 65 minutes with a 10-minute intermission.",
+   "description": "A holiday musical based on the beloved alphabet picture book. The show runs about 65 minutes with a 10-minute intermission. The Sun Dec 27 11am show is a relaxed, sensory-friendly performance with ASL.",
    "tags": [
     "theater",
     "holiday",
@@ -230,8 +230,8 @@
     "preschool",
     "sensory-friendly-option"
    ],
-   "verified": "2026-12-13",
-   "sourceNote": "Nov 19 2026 to Jan 3 2027 run, Charlotte Martin Theatre at 201 Thomas St, 'All ages welcome. Content aimed at children ages 3+', approx. 65 min with 10-min intermission, performance calendar through Dec 5 (Nov 19 preview, Nov 20 opening, then the listed times), ASL Dec 5 2pm, sensory-friendly Dec 12 2pm and the Dec 27 11am access performance (sensory accommodations, ASL, audio description) confirmed on the sct.org production page, which shows Buy Tickets links per performance. The calendar after Dec 5 was not shown, so later sessions are only the stated access performances. Prices and lap-seat policy are not listed. End times left null. ageMinMonths 36 reflects the 3+ content guidance even though all ages are welcome. Rechecked 2026-11-16: sct.org show page confirms Nov 19 2026-Jan 3 2027 run, ~65 min incl. 10-min intermission, aimed at 3+, ASL Dec 5 2pm, sensory-friendly Dec 12 2pm, access show Dec 27 11am, box office 206-441-3322. Calendar only shows dates through Dec 5; prices and availability not shown on the page. Rechecked 2026-11-23: sct.org production page calendar shows Nov 25 5pm, Nov 27 2pm/5pm, Nov 28 10am/2pm/6pm, Nov 29 11am/3pm, Dec 5 10am/2pm (ASL)/6pm; sensory-friendly Dec 12 2pm; access show Dec 27 11am; none marked sold out. Dec 5 6pm left out to stay within 12 sessions. Prices still not listed. Nov 30, 2026: sct.org production page calendar shows Nov 29 11am/3pm and Dec 5 10am, 2pm (ASL), 6pm; sensory-friendly Dec 12 2pm; access show Dec 27 11am. Calendar for Dec 6-Jan 3 not shown; prices, lap policy and sold-out status not shown. Dec 6, 2026: sct.org production page calendar now shows Dec 6 11am/3pm; Dec 12 10am/2pm (sensory-friendly); Dec 13 11am/3pm; Dec 19 10am/2pm; Dec 20 11am/3pm; Dec 22 10am/2pm; Dec 23 11am/3pm; Dec 24 11am; Dec 26 10am/2pm; Dec 27 11am (access: sensory, ASL, audio description)/3pm; Dec 29 10am/2pm; Dec 30 11am/3pm; Dec 31 11am; Jan 2 10am/2pm. None marked sold out. Sessions = 12 picks favoring morning shows plus the sensory and access shows. Last listed date is Jan 2. Prices and lap policy still not shown. Dec 13, 2026: sct.org production page calendar Dec 13-Jan 2: Dec 13 11/3, Dec 19 10/2, Dec 20 11/3, Dec 22 10/2, Dec 23 11/3, Dec 24 11, Dec 26 10/2, Dec 27 11 (access: sensory-friendly, ASL, audio description)/3, Dec 29 10/2, Dec 30 11/3, Dec 31 11, Jan 2 10/2. No sold-out marks, no prices. All ages welcome, content for 3+, ~65 min with 10-min intermission. Sessions = morning shows from Dec 13.",
+   "verified": "2026-12-20",
+   "sourceNote": "Nov 19 2026 to Jan 3 2027 run, Charlotte Martin Theatre at 201 Thomas St, 'All ages welcome. Content aimed at children ages 3+', approx. 65 min with 10-min intermission, performance calendar through Dec 5 (Nov 19 preview, Nov 20 opening, then the listed times), ASL Dec 5 2pm, sensory-friendly Dec 12 2pm and the Dec 27 11am access performance (sensory accommodations, ASL, audio description) confirmed on the sct.org production page, which shows Buy Tickets links per performance. The calendar after Dec 5 was not shown, so later sessions are only the stated access performances. Prices and lap-seat policy are not listed. End times left null. ageMinMonths 36 reflects the 3+ content guidance even though all ages are welcome. Rechecked 2026-11-16: sct.org show page confirms Nov 19 2026-Jan 3 2027 run, ~65 min incl. 10-min intermission, aimed at 3+, ASL Dec 5 2pm, sensory-friendly Dec 12 2pm, access show Dec 27 11am, box office 206-441-3322. Calendar only shows dates through Dec 5; prices and availability not shown on the page. Rechecked 2026-11-23: sct.org production page calendar shows Nov 25 5pm, Nov 27 2pm/5pm, Nov 28 10am/2pm/6pm, Nov 29 11am/3pm, Dec 5 10am/2pm (ASL)/6pm; sensory-friendly Dec 12 2pm; access show Dec 27 11am; none marked sold out. Dec 5 6pm left out to stay within 12 sessions. Prices still not listed. Nov 30, 2026: sct.org production page calendar shows Nov 29 11am/3pm and Dec 5 10am, 2pm (ASL), 6pm; sensory-friendly Dec 12 2pm; access show Dec 27 11am. Calendar for Dec 6-Jan 3 not shown; prices, lap policy and sold-out status not shown. Dec 6, 2026: sct.org production page calendar now shows Dec 6 11am/3pm; Dec 12 10am/2pm (sensory-friendly); Dec 13 11am/3pm; Dec 19 10am/2pm; Dec 20 11am/3pm; Dec 22 10am/2pm; Dec 23 11am/3pm; Dec 24 11am; Dec 26 10am/2pm; Dec 27 11am (access: sensory, ASL, audio description)/3pm; Dec 29 10am/2pm; Dec 30 11am/3pm; Dec 31 11am; Jan 2 10am/2pm. None marked sold out. Sessions = 12 picks favoring morning shows plus the sensory and access shows. Last listed date is Jan 2. Prices and lap policy still not shown. Dec 13, 2026: sct.org production page calendar Dec 13-Jan 2: Dec 13 11/3, Dec 19 10/2, Dec 20 11/3, Dec 22 10/2, Dec 23 11/3, Dec 24 11, Dec 26 10/2, Dec 27 11 (access: sensory-friendly, ASL, audio description)/3, Dec 29 10/2, Dec 30 11/3, Dec 31 11, Jan 2 10/2. No sold-out marks, no prices. All ages welcome, content for 3+, ~65 min with 10-min intermission. Sessions = morning shows from Dec 13. Rechecked 2026-12-20: sct.org production page lists remaining shows Dec 22 10am/2pm, Dec 23 11am/3pm, Dec 24 11am, Dec 26 10am/2pm, Dec 27 11am (access performance: sensory-friendly, ASL, audio description) and 3pm, Dec 29 10am/2pm, Dec 30 11am/3pm, Dec 31 11am, Jan 2 10am/2pm; run listed Nov 19-Jan 3 but no Jan 3 shows. No sold-out markers. About 65 min with a 10-min intermission, aimed at 3+. Prices not on page. Sessions list 12 of the 17 remaining shows (skips Dec 23 3pm, Dec 26 2pm, Dec 29 2pm, Dec 30 3pm).",
    "addedBy": "claude",
    "city": "seattle"
   },
@@ -250,10 +250,6 @@
    "ageMaxMonths": 36,
    "ageLabel": "Toddlers with a grown-up",
    "sessions": [
-    {
-     "start": "2026-12-14T09:30:00-08:00",
-     "end": "2026-12-14T12:00:00-08:00"
-    },
     {
      "start": "2027-01-10T09:30:00-08:00",
      "end": "2027-01-10T12:00:00-08:00"
@@ -289,9 +285,21 @@
     {
      "start": "2027-02-08T09:30:00-08:00",
      "end": "2027-02-08T12:00:00-08:00"
+    },
+    {
+     "start": "2027-02-14T09:30:00-08:00",
+     "end": "2027-02-14T12:00:00-08:00"
+    },
+    {
+     "start": "2027-02-15T09:30:00-08:00",
+     "end": "2027-02-15T12:00:00-08:00"
+    },
+    {
+     "start": "2027-02-21T09:30:00-08:00",
+     "end": "2027-02-21T12:00:00-08:00"
     }
    ],
-   "schedule": "Select Sundays and Mondays, 9:30am to noon. Mon Dec 14, then back Jan 10 after a winter break",
+   "schedule": "Select Sundays and Mondays, 9:30am to noon. Back Jan 10 after a winter break",
    "recurring": true,
    "priceMin": 0,
    "priceMax": null,
@@ -313,106 +321,8 @@
     "animals",
     "under-3-free"
    ],
-   "verified": "2026-12-13",
-   "sourceNote": "Select Sundays and Mondays 9:30am-12pm, themed dates Nov 8-9 (Diwali), Nov 15-16 (Salmon Tales), Nov 22-23 (Shells), Nov 29-30 (Whales of the Salish Sea), Dec 6-7 (Winter Critters), Dec 13-14 (Winter Solstice, last of 2026), 'free with Aquarium admission', 'No reservations needed', adult must accompany children, confirmed on the Toddler Time program page ('Dates are subject to change'). 'Kids 3 and under are always free' from the Plan Your Visit page. The aquarium gives no age range, so 12-36 months approximates 'toddlers'. Rechecked 2026-11-16: seattleaquarium.org Toddler Time page confirms 9:30am-noon on Nov 15-16, 22-23, 29-30, Dec 6-7, 13-14, drop-in, free with admission. No January dates posted yet. Rechecked 2026-11-23: seattleaquarium.org Toddler Time page unchanged: Nov 22-23, 29-30, Dec 6-7, 13-14 (last of 2026), 9:30am-noon, drop-in, free with admission; January 2027 dates not posted yet. Nov 30, 2026: seattleaquarium.org Toddler Time page: Dec 6-7 (Winter Critters) and Dec 13-14 (Winter Solstice, last of 2026), 9:30am-noon, drop-in, free with admission. No 2027 dates yet. Dec 6, 2026: seattleaquarium.org Toddler Time page: Dec 6-7 Winter Critters, Dec 13-14 Winter Solstice (last of 2026), 9:30am-noon, drop-in, free with admission. No 2027 dates. Past sessions removed. Dec 13, 2026: seattleaquarium.org Toddler Time page: Sundays and Mondays 9:30am-12pm; Dec 13-14 Winter Solstice (last of 2026); Jan 10, 2027 New Year's Cheers (only Sunday listed); Jan 17-18 Tropics in Town; Jan 24-25 Winter Critters; Jan 31-Feb 1 Birds of a Feather; Feb 7-8 Lunar New Year; later Feb 14-15, 21-22, Feb 28-Mar 1. Drop-in, free with admission, dates subject to change.",
-   "addedBy": "claude",
-   "city": "seattle"
-  },
-  {
-   "id": "seattle-kcls-bothell-toddler-story-time",
-   "title": "Toddler Story Time at Bothell Library",
-   "organizer": "King County Library System",
-   "type": "Story time",
-   "venue": "Bothell Library",
-   "address": "18215 98th Ave NE, Bothell, WA 98011",
-   "neighborhood": "Downtown Bothell",
-   "borough": "Bothell",
-   "lat": 47.7592,
-   "lng": -122.2058,
-   "ageMinMonths": 18,
-   "ageMaxMonths": 36,
-   "ageLabel": "18 months to 3 years, with an adult",
-   "sessions": [
-    {
-     "start": "2026-12-14T10:00:00-08:00",
-     "end": "2026-12-14T10:30:00-08:00"
-    }
-   ],
-   "schedule": "Mon Dec 14, 10 to 10:30am (last one of the fall season)",
-   "recurring": true,
-   "priceMin": 0,
-   "priceMax": 0,
-   "priceLabel": "Free",
-   "registration": {
-    "required": false,
-    "method": "Walk-in",
-    "opensAt": null,
-    "closesAt": null,
-    "status": "none",
-    "note": "No registration needed. Space is limited and doors close once the room is full, so arrive on time."
-   },
-   "url": "https://kcls.bibliocommons.com/v2/events/6a80c21d3b6c71003e5919e4",
-   "description": "Stories, music, movement and rhymes sized just right for busy toddlers.",
-   "tags": [
-    "free",
-    "toddlers",
-    "library",
-    "indoor",
-    "drop-in"
-   ],
-   "verified": "2026-12-13",
-   "sourceNote": "Mondays Nov 9, 16, 23, 30 and Dec 7, 14 2026, 10-10:30am, 'For 18 months to age 3 with adult', 'Registration not required. Space is limited', door-closing rule confirmed on the KCLS BiblioCommons events list filtered to Bothell (toddler and preschool audiences, early learning and story time types). No toddler sessions were listed after Dec 14. Address from kcls.org/locations/bothell/. Individual event pages could not be fetched. 2026-11-23: kcls.org/locations/bothell lists Toddler Story Time Mon Nov 23 and Nov 30, 10-10:30am. BiblioCommons pages could not be fetched, so later dates were not rechecked. Nov 30, 2026: kcls.org/locations/bothell lists Toddler Story Time Mon Nov 30, 10-10:30am. BiblioCommons event pages could not be fetched, so Dec dates not rechecked. Dec 13, 2026: kcls.org/locations/bothell lists Toddler Story Time Dec 14 10-10:30am and no later dates (list ends Dec 17). No 2027 dates posted yet.",
-   "addedBy": "claude",
-   "city": "seattle"
-  },
-  {
-   "id": "seattle-kcls-bothell-family-story-time",
-   "title": "Family Story Time at Bothell Library",
-   "organizer": "King County Library System",
-   "type": "Story time",
-   "venue": "Bothell Library",
-   "address": "18215 98th Ave NE, Bothell, WA 98011",
-   "neighborhood": "Downtown Bothell",
-   "borough": "Bothell",
-   "lat": 47.7592,
-   "lng": -122.2058,
-   "ageMinMonths": 0,
-   "ageMaxMonths": 71,
-   "ageLabel": "All ages with an adult, geared to kids under 6",
-   "sessions": [
-    {
-     "start": "2026-12-17T10:00:00-08:00",
-     "end": "2026-12-17T10:30:00-08:00"
-    },
-    {
-     "start": "2026-12-17T10:45:00-08:00",
-     "end": "2026-12-17T11:15:00-08:00"
-    }
-   ],
-   "schedule": "Thu Dec 17 at 10am and 10:45am (last ones of the fall season)",
-   "recurring": true,
-   "priceMin": 0,
-   "priceMax": 0,
-   "priceLabel": "Free",
-   "registration": {
-    "required": false,
-    "method": "Walk-in",
-    "opensAt": null,
-    "closesAt": null,
-    "status": "none",
-    "note": "No registration needed. Two sessions run each Thursday. Space is limited and doors close once the room is full."
-   },
-   "url": "https://kcls.bibliocommons.com/v2/events/6a80df8ad4b10d003006ba6a",
-   "description": "Stories, music, movement and rhymes that help build early literacy skills. Babies, toddlers and preschoolers are all welcome.",
-   "tags": [
-    "free",
-    "babies",
-    "toddlers",
-    "library",
-    "drop-in"
-   ],
-   "verified": "2026-12-13",
-   "sourceNote": "Thursdays Nov 5, 12, 19 and Dec 3, 10, 17 2026 at 10-10:30am and 10:45-11:15am, 'All ages welcome with adult', tagged Babies (0-1), Toddlers and Preschool (3-5), 'Registration not required. Space is limited. Doors will close once the room reaches capacity' confirmed on the KCLS BiblioCommons events list filtered to Bothell. No Nov 26 session is listed. kcls.org/locations/bothell/ also shows the Nov 5 pair and gives the address. ageMaxMonths 71 reflects the audience tags rather than a stated cap. Nov 30, 2026: kcls.org/locations/bothell lists Family Story Time Thu Dec 3 at 10-10:30 and 10:45-11:15am. Dec 13, 2026: kcls.org/locations/bothell lists Family Story Time Dec 17 10-10:30am and 10:45-11:15am; no later dates posted.",
+   "verified": "2026-12-20",
+   "sourceNote": "Select Sundays and Mondays 9:30am-12pm, themed dates Nov 8-9 (Diwali), Nov 15-16 (Salmon Tales), Nov 22-23 (Shells), Nov 29-30 (Whales of the Salish Sea), Dec 6-7 (Winter Critters), Dec 13-14 (Winter Solstice, last of 2026), 'free with Aquarium admission', 'No reservations needed', adult must accompany children, confirmed on the Toddler Time program page ('Dates are subject to change'). 'Kids 3 and under are always free' from the Plan Your Visit page. The aquarium gives no age range, so 12-36 months approximates 'toddlers'. Rechecked 2026-11-16: seattleaquarium.org Toddler Time page confirms 9:30am-noon on Nov 15-16, 22-23, 29-30, Dec 6-7, 13-14, drop-in, free with admission. No January dates posted yet. Rechecked 2026-11-23: seattleaquarium.org Toddler Time page unchanged: Nov 22-23, 29-30, Dec 6-7, 13-14 (last of 2026), 9:30am-noon, drop-in, free with admission; January 2027 dates not posted yet. Nov 30, 2026: seattleaquarium.org Toddler Time page: Dec 6-7 (Winter Critters) and Dec 13-14 (Winter Solstice, last of 2026), 9:30am-noon, drop-in, free with admission. No 2027 dates yet. Dec 6, 2026: seattleaquarium.org Toddler Time page: Dec 6-7 Winter Critters, Dec 13-14 Winter Solstice (last of 2026), 9:30am-noon, drop-in, free with admission. No 2027 dates. Past sessions removed. Dec 13, 2026: seattleaquarium.org Toddler Time page: Sundays and Mondays 9:30am-12pm; Dec 13-14 Winter Solstice (last of 2026); Jan 10, 2027 New Year's Cheers (only Sunday listed); Jan 17-18 Tropics in Town; Jan 24-25 Winter Critters; Jan 31-Feb 1 Birds of a Feather; Feb 7-8 Lunar New Year; later Feb 14-15, 21-22, Feb 28-Mar 1. Drop-in, free with admission, dates subject to change. Rechecked 2026-12-20: seattleaquarium.org toddler-time page lists Jan 10 (New Year's Cheers), Jan 17-18, 24-25, Jan 31-Feb 1, Feb 7-8 (Lunar New Year), 14-15, 21-22, Feb 28-Mar 1, Mar 14-15; 9:30am-noon, free with admission, no reservations. Past Dec 14 session dropped; sessions run Jan 10 to Feb 21.",
    "addedBy": "claude",
    "city": "seattle"
   },
@@ -459,8 +369,8 @@
     "library",
     "registration-required"
    ],
-   "verified": "2026-11-04",
-   "sourceNote": "Title, Tuesday Dec 29 2026 10:15-11:15am, Bothell location, audience tags Toddlers (Age 2) and Preschool (Ages 3 to 5), description, and 'Registration opens in 52 days (December 27 at 11:00am)' quoted from the KCLS BiblioCommons Bothell events list. The relative '52 days' is one off from the Nov 4 to Dec 27 gap, so the absolute date and time were used. The individual event page could not be fetched. Address from kcls.org/locations/bothell/. Nov 30, 2026: BiblioCommons event page could not be fetched and kcls.org/locations/bothell does not list the event yet; Dec 27 11am opening kept from the Nov 4 listing. Dec 6, 2026: KCLS BiblioCommons event page blocked (fetch not permitted this run); kcls.org/locations/bothell lists only events through Dec 9 and no Little Builders yet. Dec 27 11am opening kept from the Nov 4 listing; status still upcoming. Dec 13, 2026: could not recheck: KCLS BiblioCommons event page blocked and kcls.org/locations/bothell lists events only through Dec 17 (no Little Builders). Dec 27 11am opening kept from the Nov 4 listing; still upcoming. Needs a manual check.",
+   "verified": "2026-12-20",
+   "sourceNote": "Title, Tuesday Dec 29 2026 10:15-11:15am, Bothell location, audience tags Toddlers (Age 2) and Preschool (Ages 3 to 5), description, and 'Registration opens in 52 days (December 27 at 11:00am)' quoted from the KCLS BiblioCommons Bothell events list. The relative '52 days' is one off from the Nov 4 to Dec 27 gap, so the absolute date and time were used. The individual event page could not be fetched. Address from kcls.org/locations/bothell/. Nov 30, 2026: BiblioCommons event page could not be fetched and kcls.org/locations/bothell does not list the event yet; Dec 27 11am opening kept from the Nov 4 listing. Dec 6, 2026: KCLS BiblioCommons event page blocked (fetch not permitted this run); kcls.org/locations/bothell lists only events through Dec 9 and no Little Builders yet. Dec 27 11am opening kept from the Nov 4 listing; status still upcoming. Dec 13, 2026: could not recheck: KCLS BiblioCommons event page blocked and kcls.org/locations/bothell lists events only through Dec 17 (no Little Builders). Dec 27 11am opening kept from the Nov 4 listing; still upcoming. Needs a manual check. Rechecked 2026-12-20: kcls.org/locations/bothell still lists Little Builders Tue Dec 29 10:15-11:15am. The BiblioCommons event page could not be fetched (blocked this run), so the Dec 27 11am opening could not be re-read; kept from the Nov 4 listing. Still upcoming.",
    "addedBy": "claude",
    "city": "seattle"
   },
@@ -652,61 +562,6 @@
    "addedBy": "claude"
   },
   {
-   "id": "seattle-parks-ballard-tot-gym",
-   "city": "seattle",
-   "title": "Indoor Tot Gym at Ballard Community Center",
-   "organizer": "Seattle Parks and Recreation",
-   "type": "Play",
-   "venue": "Ballard Community Center",
-   "address": "6020 28th Ave NW, Seattle, WA 98107",
-   "neighborhood": "Ballard",
-   "borough": "Seattle",
-   "lat": 47.6727,
-   "lng": -122.3926,
-   "ageMinMonths": 0,
-   "ageMaxMonths": 71,
-   "ageLabel": "Ages 5 and under, with a grown-up",
-   "sessions": [
-    {
-     "start": "2026-12-14T10:00:00-08:00",
-     "end": "2026-12-14T12:30:00-08:00"
-    },
-    {
-     "start": "2026-12-16T10:00:00-08:00",
-     "end": "2026-12-16T12:30:00-08:00"
-    },
-    {
-     "start": "2026-12-18T10:00:00-08:00",
-     "end": "2026-12-18T12:30:00-08:00"
-    }
-   ],
-   "schedule": "Mondays, Wednesdays and Fridays, 10am to 12:30pm, through Dec 18",
-   "recurring": true,
-   "priceMin": 0,
-   "priceMax": 0,
-   "priceLabel": "Free",
-   "registration": {
-    "required": false,
-    "method": "Walk-in",
-    "opensAt": null,
-    "closesAt": null,
-    "status": "none",
-    "note": "Free drop-in, no sign-up. Check in at the front desk with a free Seattle Parks account, which you can set up on your first visit. A grown-up 14 or older must stay with each child."
-   },
-   "url": "https://www.seattle.gov/parks/learning-and-childcare/toddler-indoor-play-areas",
-   "description": "The gym fills with ride-on toys, balls and climbing gear for little ones to burn off energy indoors. A good rainy-morning stop.",
-   "tags": [
-    "free",
-    "toddlers",
-    "indoor",
-    "drop-in",
-    "play"
-   ],
-   "verified": "2026-12-13",
-   "sourceNote": "seattle.gov Indoor Tot Gyms & Tot Rooms page: free drop-in, children 5 and under with a caregiver 14+, check-in with a Quick Card / Active Net account. Ballard: Mon/Wed/Fri 10am-12:30pm, season 9/8-12/18. Holiday closures are not listed, so Nov 27 (day after Thanksgiving) was left out. Street address and lat/lng from general knowledge of the center, not from this page. Equipment description is generic for tot gyms. Dec 13, 2026: seattle.gov Indoor Tot Gyms page (Fall 2026): Ballard Mon/Wed/Fri 9/8-12/18 10am-12:30pm; Magnuson Wed 9/9-12/30 9:30-11:30am and Sat 9/19-12/26 12:30-2:15pm. Winter 2027 schedule not posted; holiday closures not listed.",
-   "addedBy": "claude"
-  },
-  {
    "id": "seattle-parks-magnuson-tot-gym",
    "city": "seattle",
    "title": "Indoor Tot Gym at Magnuson Community Center",
@@ -773,7 +628,7 @@
   {
    "recurring": true,
    "addedBy": "claude",
-   "verified": "2026-12-06",
+   "verified": "2026-12-20",
    "city": "seattle",
    "id": "seattle-wpz-shake-rattle-roar-singalong",
    "title": "Shake, Rattle and Roar Singalong",
@@ -789,22 +644,6 @@
    "ageMaxMonths": 48,
    "ageLabel": "Toddlers with a grown-up",
    "sessions": [
-    {
-     "start": "2026-12-08T10:30:00-08:00",
-     "end": null
-    },
-    {
-     "start": "2026-12-10T10:30:00-08:00",
-     "end": null
-    },
-    {
-     "start": "2026-12-15T10:30:00-08:00",
-     "end": null
-    },
-    {
-     "start": "2026-12-17T10:30:00-08:00",
-     "end": null
-    },
     {
      "start": "2026-12-22T10:30:00-08:00",
      "end": null
@@ -836,6 +675,22 @@
     {
      "start": "2027-01-21T10:30:00-08:00",
      "end": null
+    },
+    {
+     "start": "2027-01-26T10:30:00-08:00",
+     "end": null
+    },
+    {
+     "start": "2027-01-28T10:30:00-08:00",
+     "end": null
+    },
+    {
+     "start": "2027-02-02T10:30:00-08:00",
+     "end": null
+    },
+    {
+     "start": "2027-02-04T10:30:00-08:00",
+     "end": null
     }
    ],
    "schedule": "Tuesdays and Thursdays at 10:30am",
@@ -858,12 +713,12 @@
     "indoor",
     "animals"
    ],
-   "sourceNote": "Nov 30, 2026: zoo.org press release dated Oct 17, 2026 (fall and winter at the zoo): Shake, Rattle and Roar Singalong for toddlers and caregivers in Zoomazium, 10:30am Tue and Thu; programs free with admission unless noted. zoo.org/zoomazium: open daily 9:30am-3pm, kids 8 and under, included with zoo tickets and memberships. Sessions derived from the weekly schedule through Dec 22; holiday closures and end time not stated. Age range approximate. Dec 6, 2026: zoo.org/today/youthprograms lists Shake, Rattle and Roar Singalong Tue and Thu 10:30am in Zoomazium, included with admission, daily activities offered through Apr 30, 2027. Sessions extended into January; Dec 24 and Dec 31 skipped since holiday hours are not stated."
+   "sourceNote": "Nov 30, 2026: zoo.org press release dated Oct 17, 2026 (fall and winter at the zoo): Shake, Rattle and Roar Singalong for toddlers and caregivers in Zoomazium, 10:30am Tue and Thu; programs free with admission unless noted. zoo.org/zoomazium: open daily 9:30am-3pm, kids 8 and under, included with zoo tickets and memberships. Sessions derived from the weekly schedule through Dec 22; holiday closures and end time not stated. Age range approximate. Dec 6, 2026: zoo.org/today/youthprograms lists Shake, Rattle and Roar Singalong Tue and Thu 10:30am in Zoomazium, included with admission, daily activities offered through Apr 30, 2027. Sessions extended into January; Dec 24 and Dec 31 skipped since holiday hours are not stated. Rechecked 2026-12-20: zoo.org/today/youthprograms still lists Tue/Thu 10:30am in Zoomazium, free with admission, offered through Apr 30 2027. Zoo closes 3pm Dec 24 and is closed Dec 25. Past sessions dropped; kept the earlier skip of Dec 24 and Dec 31."
   },
   {
    "recurring": true,
    "addedBy": "claude",
-   "verified": "2026-12-06",
+   "verified": "2026-12-20",
    "city": "seattle",
    "id": "seattle-wpz-look-listen-feel-storytime",
    "title": "Look, Listen and Feel Storytime",
@@ -880,14 +735,6 @@
    "ageLabel": "Young kids with a grown-up",
    "sessions": [
     {
-     "start": "2026-12-11T10:30:00-08:00",
-     "end": null
-    },
-    {
-     "start": "2026-12-18T10:30:00-08:00",
-     "end": null
-    },
-    {
      "start": "2027-01-08T10:30:00-08:00",
      "end": null
     },
@@ -901,6 +748,22 @@
     },
     {
      "start": "2027-01-29T10:30:00-08:00",
+     "end": null
+    },
+    {
+     "start": "2027-02-05T10:30:00-08:00",
+     "end": null
+    },
+    {
+     "start": "2027-02-12T10:30:00-08:00",
+     "end": null
+    },
+    {
+     "start": "2027-02-19T10:30:00-08:00",
+     "end": null
+    },
+    {
+     "start": "2027-02-26T10:30:00-08:00",
      "end": null
     }
    ],
@@ -926,7 +789,7 @@
     "animals",
     "sensory-friendly"
    ],
-   "sourceNote": "Nov 30, 2026: zoo.org Oct 17, 2026 press release: Look, Listen and Feel Storytime, multisensory, Fridays 10:30am in Cathy Herzig Basecamp Northwest, themes change by season; programs free with admission. zoo.org/zoomazium: low-sensory Fridays. Sessions derived from the weekly schedule; age range approximate. Dec 6, 2026: zoo.org/today/youthprograms lists Look, Listen and Feel Storytime Fridays 10:30am at Cathy Herzig Basecamp Northwest (Living Northwest Trail near the African Savanna overlook), included with admission, through Apr 30, 2027. Sessions extended into January; Dec 25 and Jan 1 skipped."
+   "sourceNote": "Nov 30, 2026: zoo.org Oct 17, 2026 press release: Look, Listen and Feel Storytime, multisensory, Fridays 10:30am in Cathy Herzig Basecamp Northwest, themes change by season; programs free with admission. zoo.org/zoomazium: low-sensory Fridays. Sessions derived from the weekly schedule; age range approximate. Dec 6, 2026: zoo.org/today/youthprograms lists Look, Listen and Feel Storytime Fridays 10:30am at Cathy Herzig Basecamp Northwest (Living Northwest Trail near the African Savanna overlook), included with admission, through Apr 30, 2027. Sessions extended into January; Dec 25 and Jan 1 skipped. Rechecked 2026-12-20: zoo.org/today/youthprograms still lists Fridays 10:30am at Basecamp Northwest, free with admission, through Apr 30 2027. Past sessions dropped and February Fridays added; kept the earlier skip of Dec 25 and Jan 1."
   },
   {
    "recurring": false,
@@ -972,12 +835,12 @@
     "indoor",
     "library"
    ],
-   "sourceNote": "Nov 30, 2026: blog.spl.org Nov 19, 2026 post: New Year's Eve celebrations with crafts, music, noisemakers and snacks at Greenwood (Dec 31, 11am-12:30pm), Lake City (11am-1pm) and Southwest (3-4:30pm); registration not required unless noted. No age range stated. Address and lat/lng from general knowledge."
+   "sourceNote": "Nov 30, 2026: blog.spl.org Nov 19, 2026 post: New Year's Eve celebrations with crafts, music, noisemakers and snacks at Greenwood (Dec 31, 11am-12:30pm), Lake City (11am-1pm) and Southwest (3-4:30pm); registration not required unless noted. No age range stated. Address and lat/lng from general knowledge. Rechecked 2026-12-20: could not reach the SPL blog post or branch event pages this run. spl.org holidays page confirms branches open Dec 31 (closing early at 6pm) and closed Jan 1, so the morning event is unaffected. Details kept from the earlier check."
   },
   {
    "recurring": true,
    "addedBy": "claude",
-   "verified": "2026-12-06",
+   "verified": "2026-12-20",
    "city": "seattle",
    "id": "seattle-wpz-weekend-toddler-program",
    "title": "Weekend Toddler Time at the Zoo",
@@ -993,22 +856,6 @@
    "ageMaxMonths": 48,
    "ageLabel": "Toddlers with a grown-up",
    "sessions": [
-    {
-     "start": "2026-12-12T10:30:00-08:00",
-     "end": null
-    },
-    {
-     "start": "2026-12-13T10:30:00-08:00",
-     "end": null
-    },
-    {
-     "start": "2026-12-19T10:30:00-08:00",
-     "end": null
-    },
-    {
-     "start": "2026-12-20T10:30:00-08:00",
-     "end": null
-    },
     {
      "start": "2026-12-26T10:30:00-08:00",
      "end": null
@@ -1040,6 +887,22 @@
     {
      "start": "2027-01-17T10:30:00-08:00",
      "end": null
+    },
+    {
+     "start": "2027-01-23T10:30:00-08:00",
+     "end": null
+    },
+    {
+     "start": "2027-01-24T10:30:00-08:00",
+     "end": null
+    },
+    {
+     "start": "2027-01-30T10:30:00-08:00",
+     "end": null
+    },
+    {
+     "start": "2027-01-31T10:30:00-08:00",
+     "end": null
     }
    ],
    "schedule": "Saturdays and Sundays at 10:30am",
@@ -1062,7 +925,7 @@
     "animals",
     "weekend"
    ],
-   "sourceNote": "Dec 6, 2026: zoo.org/today/youthprograms lists a Toddler Program on Saturdays and Sundays at 10:30am in Zoomazium for toddlers and caregivers, included with zoo admission; daily activities offered through Apr 30, 2027. Zoomazium open daily 9:30am-3pm for birth to 8. Activity content, length and holiday closures not stated; age range approximate."
+   "sourceNote": "Dec 6, 2026: zoo.org/today/youthprograms lists a Toddler Program on Saturdays and Sundays at 10:30am in Zoomazium for toddlers and caregivers, included with zoo admission; daily activities offered through Apr 30, 2027. Zoomazium open daily 9:30am-3pm for birth to 8. Activity content, length and holiday closures not stated; age range approximate. Rechecked 2026-12-20: zoo.org/today/youthprograms still lists Sat/Sun 10:30am in Zoomazium, free with admission, through Apr 30 2027. Past sessions dropped."
   },
   {
    "recurring": false,
@@ -1121,7 +984,7 @@
    "recurring": false,
    "anytime": false,
    "addedBy": "claude",
-   "verified": "2026-12-13",
+   "verified": "2026-12-20",
    "city": "seattle",
    "id": "seattle-burke-museum-noon-years-eve-2026",
    "title": "Fossil Finders Noon Year's Eve Party at the Burke Museum",
@@ -1163,7 +1026,7 @@
     "new-years",
     "dinosaurs"
    ],
-   "sourceNote": "Dec 13, 2026: burkemuseum.org Fossil Finders It's About Time Noon Year's Eve page: Thursday Dec 31, 2026, 10am-1pm, countdown 11:50am, museum closes 2pm; included with admission, free for members; tickets via visit.burkemuseum.org; fossils, dig pit, crafts, balloon drop, dance party; 'learners of all ages'. Page also showed an 'event is in the past' banner, likely stale template text; worth a look. Hours & Admissions page: adult $24, youth 4-14 $16, 3 and under free; 4303 Memorial Way NE. ageMax is an estimate. Coordinates approximate."
+   "sourceNote": "Dec 13, 2026: burkemuseum.org Fossil Finders It's About Time Noon Year's Eve page: Thursday Dec 31, 2026, 10am-1pm, countdown 11:50am, museum closes 2pm; included with admission, free for members; tickets via visit.burkemuseum.org; fossils, dig pit, crafts, balloon drop, dance party; 'learners of all ages'. Page also showed an 'event is in the past' banner, likely stale template text; worth a look. Hours & Admissions page: adult $24, youth 4-14 $16, 3 and under free; 4303 Memorial Way NE. ageMax is an estimate. Coordinates approximate. Rechecked 2026-12-20: burkemuseum.org event page still shows Thu Dec 31 10am-1pm, countdown with balloon drop and dance party at 11:50am, drop-in, included with admission and free for members; museum closes 2pm that day. No sold-out notice."
   },
   {
    "recurring": false,
@@ -1210,7 +1073,239 @@
     "indoor",
     "library"
    ],
-   "sourceNote": "Dec 13, 2026: blog.spl.org Nov 19, 2026 post: New Year's Eve celebrations with crafts, music, noisemakers and snacks on Dec 31 at Lake City (11am-1pm), Greenwood (11am-12:30pm) and Southwest (3-4:30pm); registration not required unless noted. No age range stated. Address and lat/lng from general knowledge."
+   "sourceNote": "Dec 13, 2026: blog.spl.org Nov 19, 2026 post: New Year's Eve celebrations with crafts, music, noisemakers and snacks on Dec 31 at Lake City (11am-1pm), Greenwood (11am-12:30pm) and Southwest (3-4:30pm); registration not required unless noted. No age range stated. Address and lat/lng from general knowledge. Rechecked 2026-12-20: could not reach the SPL blog post or branch event pages this run. spl.org holidays page confirms branches open Dec 31 (closing early at 6pm) and closed Jan 1, so the morning event is unaffected. Details kept from the earlier check."
+  },
+  {
+   "id": "seattle-childrens-museum-noon-years-eve-2026",
+   "city": "seattle",
+   "title": "Noon Year's Eve Ball Bash at Seattle Children's Museum",
+   "organizer": "Seattle Children's Museum",
+   "type": "Holiday",
+   "venue": "Seattle Children's Museum, Seattle Center Armory",
+   "address": "305 Harrison St, Seattle, WA 98109",
+   "neighborhood": "Seattle Center",
+   "borough": "Seattle",
+   "lat": 47.6215,
+   "lng": -122.3509,
+   "ageMinMonths": 0,
+   "ageMaxMonths": 120,
+   "ageLabel": "Best for ages 0 to 10",
+   "sessions": [
+    {
+     "start": "2026-12-31T10:00:00-08:00",
+     "end": "2026-12-31T15:00:00-08:00"
+    }
+   ],
+   "schedule": "Thu Dec 31, 10am to 3pm. Ball drops at 11am, noon and 1pm. Members get in at 9:30am",
+   "recurring": false,
+   "priceMin": 0,
+   "priceMax": 22,
+   "priceLabel": "Kids 1 and up $22, or $12 for members. Babies under 1 free. Member adults free",
+   "registration": {
+    "required": true,
+    "method": "Tickets",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "open",
+    "note": "Buy a timed-entry ticket online ahead of time. Pick an entry window that starts before the ball drop you want to see. Some windows are expected to sell out."
+   },
+   "url": "https://seattlechildrensmuseum.org/noon-years-eve/",
+   "description": "Thousands of balls tumble from the ceiling at each countdown. There is a DJ dance party, crafts and a ball pit for kids 3 and under.",
+   "tags": [
+    "holiday",
+    "indoor",
+    "toddlers",
+    "preschool",
+    "new-years"
+   ],
+   "verified": "2026-12-20",
+   "sourceNote": "seattlechildrensmuseum.org/noon-years-eve (Dec 20 2026): Thu Dec 31 10am-3pm, member early access 9:30-10am, three ball drops at 11am, 12pm, 1pm (~10,000 balls each); general pricing member adults free, member children 1+ $12, non-member children 1+ $22, infants free (early bird ended Dec 8); timed entry, buy ahead, several windows expected to sell out; DJ, bracelet making, glitter, Orca Cove ball pit (0-3), plexi painting; designed for ages 0-10. Non-member adult price not shown on the page. Coordinates approximate for the Armory.",
+   "addedBy": "claude"
+  },
+  {
+   "id": "seattle-kidsquest-story-time-2027",
+   "city": "seattle",
+   "title": "Story Time at KidsQuest Children's Museum",
+   "organizer": "KidsQuest Children's Museum",
+   "type": "Story time",
+   "venue": "KidsQuest Children's Museum",
+   "address": "1116 108th Ave NE, Bellevue, WA 98004",
+   "neighborhood": "Downtown Bellevue",
+   "borough": "Bellevue",
+   "lat": 47.6196,
+   "lng": -122.1966,
+   "ageMinMonths": 0,
+   "ageMaxMonths": 96,
+   "ageLabel": "All ages, great for toddlers and preschoolers",
+   "sessions": [
+    {
+     "start": "2027-01-05T11:00:00-08:00",
+     "end": "2027-01-05T11:30:00-08:00"
+    },
+    {
+     "start": "2027-01-07T11:00:00-08:00",
+     "end": "2027-01-07T11:30:00-08:00"
+    },
+    {
+     "start": "2027-01-12T11:00:00-08:00",
+     "end": "2027-01-12T11:30:00-08:00"
+    },
+    {
+     "start": "2027-01-14T11:00:00-08:00",
+     "end": "2027-01-14T11:30:00-08:00"
+    },
+    {
+     "start": "2027-01-19T11:00:00-08:00",
+     "end": "2027-01-19T11:30:00-08:00"
+    },
+    {
+     "start": "2027-01-21T11:00:00-08:00",
+     "end": "2027-01-21T11:30:00-08:00"
+    },
+    {
+     "start": "2027-01-26T11:00:00-08:00",
+     "end": "2027-01-26T11:30:00-08:00"
+    },
+    {
+     "start": "2027-01-28T11:00:00-08:00",
+     "end": "2027-01-28T11:30:00-08:00"
+    },
+    {
+     "start": "2027-02-02T11:00:00-08:00",
+     "end": "2027-02-02T11:30:00-08:00"
+    },
+    {
+     "start": "2027-02-04T11:00:00-08:00",
+     "end": "2027-02-04T11:30:00-08:00"
+    },
+    {
+     "start": "2027-02-09T11:00:00-08:00",
+     "end": "2027-02-09T11:30:00-08:00"
+    },
+    {
+     "start": "2027-02-11T11:00:00-08:00",
+     "end": "2027-02-11T11:30:00-08:00"
+    }
+   ],
+   "schedule": "Tuesdays and Thursdays, 11 to 11:30am",
+   "recurring": true,
+   "priceMin": null,
+   "priceMax": null,
+   "priceLabel": "Included with museum admission or membership",
+   "registration": {
+    "required": true,
+    "method": "Tickets",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "open",
+    "note": "No separate sign-up. Buy museum admission or come as a member, then join the story time."
+   },
+   "url": "https://www.kidsquestmuseum.org/programs/free-programming/",
+   "description": "A short half-hour story time inside the children's museum. Stay afterward to play in the exhibits.",
+   "tags": [
+    "story-time",
+    "indoor",
+    "toddlers",
+    "preschool",
+    "museum"
+   ],
+   "verified": "2026-12-20",
+   "sourceNote": "kidsquestmuseum.org/programs/free-programming (Dec 20 2026): Story Time Tuesdays and Thursdays 11-11:30am, all ages, free with admission or membership, no registration mentioned. No specific January dates or holiday breaks posted; sessions are the next 12 Tue/Thu from Jan 5. Admission price not checked. Address from kidsquestmuseum.org event page; coordinates approximate.",
+   "addedBy": "claude"
+  },
+  {
+   "id": "seattle-kcls-bothell-toddler-story-time-2027",
+   "city": "seattle",
+   "title": "Toddler Story Time at Bothell Library",
+   "organizer": "King County Library System",
+   "type": "Story time",
+   "venue": "Bothell Library",
+   "address": "18215 98th Ave NE, Bothell, WA 98011",
+   "neighborhood": "Downtown Bothell",
+   "borough": "Bothell",
+   "lat": 47.7592,
+   "lng": -122.2058,
+   "ageMinMonths": 18,
+   "ageMaxMonths": 36,
+   "ageLabel": "Ages 18 months to 3, with a grown-up",
+   "sessions": [
+    {
+     "start": "2027-01-05T10:00:00-08:00",
+     "end": "2027-01-05T10:30:00-08:00"
+    }
+   ],
+   "schedule": "Tue Jan 5, 10 to 10:30am. More dates may be posted later",
+   "recurring": false,
+   "priceMin": 0,
+   "priceMax": 0,
+   "priceLabel": "Free",
+   "registration": {
+    "required": false,
+    "method": "Walk-in",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "none",
+    "note": "Free. No sign-up needed, just come to the library."
+   },
+   "url": "https://kcls.org/locations/bothell",
+   "description": "Stories, songs, rhymes and movement sized for busy toddlers. A relaxed way to start the new year at the library.",
+   "tags": [
+    "free",
+    "story-time",
+    "library",
+    "indoor",
+    "toddlers"
+   ],
+   "verified": "2026-12-20",
+   "sourceNote": "kcls.org/locations/bothell (Dec 20 2026) lists Toddler Story Time Jan 5 10:00-10:30 at Bothell (BiblioCommons event page could not be fetched). Age range and 'registration not required' taken from other KCLS Toddler Story Time event pages on kcls.bibliocommons.com, not the Bothell page itself. Only Jan 5 is posted so far; check for more January dates next run. Replacement for the ended fall Bothell story times.",
+   "addedBy": "claude"
+  },
+  {
+   "id": "seattle-kcls-bothell-baby-story-time-2027",
+   "city": "seattle",
+   "title": "Baby Story Time at Bothell Library",
+   "organizer": "King County Library System",
+   "type": "Story time",
+   "venue": "Bothell Library",
+   "address": "18215 98th Ave NE, Bothell, WA 98011",
+   "neighborhood": "Downtown Bothell",
+   "borough": "Bothell",
+   "lat": 47.7592,
+   "lng": -122.2058,
+   "ageMinMonths": 0,
+   "ageMaxMonths": 18,
+   "ageLabel": "Newborns to 18 months, with a grown-up",
+   "sessions": [
+    {
+     "start": "2027-01-05T11:00:00-08:00",
+     "end": "2027-01-05T11:30:00-08:00"
+    }
+   ],
+   "schedule": "Tue Jan 5, 11 to 11:30am. More dates may be posted later",
+   "recurring": false,
+   "priceMin": 0,
+   "priceMax": 0,
+   "priceLabel": "Free",
+   "registration": {
+    "required": false,
+    "method": "Walk-in",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "none",
+    "note": "Free. No sign-up needed, just come to the library."
+   },
+   "url": "https://kcls.org/locations/bothell",
+   "description": "Nursery rhymes, songs and simple stories for babies who are not walking yet. A good chance to meet other new parents.",
+   "tags": [
+    "free",
+    "story-time",
+    "library",
+    "indoor",
+    "babies"
+   ],
+   "verified": "2026-12-20",
+   "sourceNote": "kcls.org/locations/bothell (Dec 20 2026) lists Baby Story Time Jan 5 11:00-11:30 at Bothell (BiblioCommons event page could not be fetched). Age range and 'registration not required' taken from other KCLS Baby Story Time event pages on kcls.bibliocommons.com, not the Bothell page itself. Only Jan 5 is posted so far; check for more January dates next run. Replacement for the ended fall Bothell story times.",
+   "addedBy": "claude"
   }
  ]
 }

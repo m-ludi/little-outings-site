@@ -1,7 +1,7 @@
 {
  "version": 1,
  "city": "la",
- "updatedAt": "2026-12-14T02:03:37+00:00",
+ "updatedAt": "2026-12-21T02:05:08+00:00",
  "events": [
   {
    "id": "la-zoo-lights-2026",
@@ -182,8 +182,8 @@
     "indoor",
     "story-time"
    ],
-   "verified": "2026-11-30",
-   "sourceNote": "All 12 dates, 10:30-11am times, Community Room, address and 'designed especially for children ages 0 to 18 months, but all are welcome' from the LAPL event page, which lists dates 11/4/2026 to 2/24/2027 and skips 11/11 (Veterans Day closure), 11/25 and 12/30. The 11/4 session was left out as same-day. Registration requirement not stated on the page, treated as drop-in. Nov 30, 2026: lapl.org Venice event page lists Wednesdays 10:30-11am Dec 2, 9, 16, 23, Jan 6-27, Feb 3-24, Mar 3, 10; ages 0-18 months, all welcome. No registration info.",
+   "verified": "2026-12-20",
+   "sourceNote": "All 12 dates, 10:30-11am times, Community Room, address and 'designed especially for children ages 0 to 18 months, but all are welcome' from the LAPL event page, which lists dates 11/4/2026 to 2/24/2027 and skips 11/11 (Veterans Day closure), 11/25 and 12/30. The 11/4 session was left out as same-day. Registration requirement not stated on the page, treated as drop-in. Nov 30, 2026: lapl.org Venice event page lists Wednesdays 10:30-11am Dec 2, 9, 16, 23, Jan 6-27, Feb 3-24, Mar 3, 10; ages 0-18 months, all welcome. No registration info. Rechecked 2026-12-20: lapl.org Venice page lists Wed Dec 23, Jan 6-27, Feb 3-24 (and March), 10:30-11am, ages 0-18 months, skips Dec 30. Library closed Dec 25, open 10am-1pm Dec 24. No changes.",
    "addedBy": "claude"
   },
   {
@@ -334,61 +334,6 @@
    ],
    "verified": "2026-11-30",
    "sourceNote": "Weekly Wednesday 10-10:45am dates through 1/13/2027 (no 11/11 session), ages 18 months to 3 years, branch address from the LAPL event page. The 11/4 session was left out as same-day. Registration requirement not stated on the page, treated as drop-in. Page lists the branch as 'West Los Angeles'. Nov 30, 2026: lapl.org event page lists Wednesdays 10-10:45am Dec 2-30, Jan 6-27, Feb 3-24; ages 18 months-3 years. Registration not mentioned.",
-   "addedBy": "claude"
-  },
-  {
-   "id": "la-kidspace-toddler-tuesday",
-   "city": "la",
-   "title": "Toddler Tuesday",
-   "organizer": "Kidspace Children's Museum",
-   "type": "Museum",
-   "venue": "Kidspace Children's Museum",
-   "address": "480 N. Arroyo Boulevard, Pasadena, CA 91103",
-   "neighborhood": "Arroyo Seco",
-   "borough": "Pasadena",
-   "lat": 34.1468,
-   "lng": -118.165,
-   "ageMinMonths": 0,
-   "ageMaxMonths": 47,
-   "ageLabel": "Geared to toddlers. The museum is open to all ages",
-   "sessions": [
-    {
-     "start": "2026-12-01T10:00:00-08:00",
-     "end": "2026-12-01T12:00:00-08:00"
-    },
-    {
-     "start": "2026-12-08T10:00:00-08:00",
-     "end": "2026-12-08T12:00:00-08:00"
-    },
-    {
-     "start": "2026-12-15T10:00:00-08:00",
-     "end": "2026-12-15T12:00:00-08:00"
-    }
-   ],
-   "schedule": "Select Tuesdays, 10am to noon",
-   "recurring": true,
-   "priceMin": null,
-   "priceMax": null,
-   "priceLabel": "Included with museum admission. Free for members",
-   "registration": {
-    "required": true,
-    "method": "Tickets",
-    "opensAt": null,
-    "closesAt": null,
-    "status": "open",
-    "note": "Toddler Tuesday comes with general admission, and members get in free. Museum tickets are sold on the Kidspace website."
-   },
-   "url": "https://kidspacemuseum.org/calendar/category/toddler/",
-   "description": "Play spaces are adapted for little ones on these school-day mornings. Winter Frolic adds sock skating and a winter trike ride through Jan 10.",
-   "tags": [
-    "toddlers",
-    "babies",
-    "play",
-    "indoor",
-    "holiday"
-   ],
-   "verified": "2026-12-13",
-   "sourceNote": "Dates Nov 10, 17, Dec 1, 8, 15 at 10am-12pm from the Kidspace toddler calendar and events list. 'Included with Admission' and 'free for members', play spaces adapted for 'littles', no Tuesdays during school breaks, from a Toddler Tuesday event page. Winter Frolic Nov 6, 2026 to Jan 10, 2027 from the events list, activities from the Winter Frolic page (sock skating is a separate $6 ticket). Admission price and age range not stated, so ageMaxMonths 47 is an approximation. Rechecked 2026-11-16 on kidspacemuseum.org calendar: Nov 17, Dec 1, 8, 15 at 10am-12pm. Dec 6, 2026: kidspacemuseum.org toddler calendar lists Toddler Tuesday Dec 8 and Dec 15, 10am-12pm; no January 2027 dates posted yet. Dec 13, 2026: kidspacemuseum.org event listing shows Toddler Tuesday Dec 15, 10am-12pm, included with admission, free for members; museum closed Dec 25. No later dates posted yet.",
    "addedBy": "claude"
   },
   {
@@ -563,57 +508,7 @@
   {
    "recurring": false,
    "addedBy": "claude",
-   "verified": "2026-12-13",
-   "id": "la-laphil-holiday-sing-along-2026",
-   "city": "la",
-   "title": "Holiday Sing-Along at Disney Hall",
-   "organizer": "Los Angeles Philharmonic",
-   "type": "Music",
-   "venue": "Walt Disney Concert Hall",
-   "address": "111 S. Grand Avenue, Los Angeles, CA 90012",
-   "neighborhood": "Downtown LA",
-   "borough": "Los Angeles",
-   "lat": 34.0553,
-   "lng": -118.2498,
-   "ageMinMonths": 24,
-   "ageMaxMonths": 216,
-   "ageLabel": "Ages 2 and up",
-   "sessions": [
-    {
-     "start": "2026-12-19T11:30:00-08:00",
-     "end": "2026-12-19T13:30:00-08:00"
-    },
-    {
-     "start": "2026-12-19T14:30:00-08:00",
-     "end": "2026-12-19T16:30:00-08:00"
-    }
-   ],
-   "schedule": "Sat Dec 19, 11:30am or 2:30pm",
-   "priceMin": 39,
-   "priceMax": null,
-   "priceLabel": "From $39",
-   "registration": {
-    "required": true,
-    "method": "Tickets",
-    "opensAt": null,
-    "closesAt": null,
-    "status": "open",
-    "note": "Buy tickets on the LA Phil website. Kids 2 and up are allowed, and everyone needs a ticket. All sales are final, and ticket limits may apply."
-   },
-   "url": "https://www.laphil.com/events/holiday-sing-along-2026",
-   "description": "A big holiday sing-along with a choir, a jazz combo and the hall's pipe organ. Families sing carols together in a festive, relaxed show.",
-   "tags": [
-    "holiday",
-    "music",
-    "indoor",
-    "concert"
-   ],
-   "sourceNote": "Sat Dec 19, 2026 at 11:30am and 2:30pm, about 1.5-2 hours, from $39, children ages 2 and up permitted, all sales final, from laphil.com Holiday Sing-Along 2026 pages. Ticket availability not stated; end times approximate. Nov 30, 2026: laphil.com page: Sat Dec 19 11:30am and 2:30pm, from $39, ages 2+, about 1.5-2 hours. No sold-out notice. Dec 6, 2026: laphil.com event page: Sat Dec 19, 11:30am and 2:30pm, Walt Disney Concert Hall, from $39, ages 2 and up permitted, about 1.5-2 hrs. Availability not stated; kept open. Dec 13, 2026: laphil.com event page: Sat Dec 19, 11:30am and 2:30pm, from $39, ages 2 and up. No sold-out notice."
-  },
-  {
-   "recurring": false,
-   "addedBy": "claude",
-   "verified": "2026-11-16",
+   "verified": "2026-12-20",
    "id": "la-kidspace-winter-frolic-2026",
    "city": "la",
    "title": "Winter Frolic at Kidspace",
@@ -634,7 +529,7 @@
      "end": "2027-01-10T17:00:00-08:00"
     }
    ],
-   "schedule": "Daily museum hours, Nov 6 to Jan 10, 10am to 5pm",
+   "schedule": "Through Jan 10, 10am to 5pm. Closed Dec 25 and Jan 1. Open the Mondays of Dec 21, Dec 28 and Jan 4",
    "priceMin": null,
    "priceMax": null,
    "priceLabel": "Included with museum admission. Sock skating $6 extra",
@@ -654,7 +549,7 @@
     "play",
     "toddlers"
    ],
-   "sourceNote": "Nov 6, 2026 to Jan 10, 2027, activities, $6 sock skating, daily storytime times from kidspacemuseum.org Winter Frolic event page; 10am-5pm is the museum banner hours. Admission price not listed. Age range approximate. Museum closed Thanksgiving Day per calendar."
+   "sourceNote": "Nov 6, 2026 to Jan 10, 2027, activities, $6 sock skating, daily storytime times from kidspacemuseum.org Winter Frolic event page; 10am-5pm is the museum banner hours. Admission price not listed. Age range approximate. Museum closed Thanksgiving Day per calendar. Rechecked 2026-12-20: kidspacemuseum.org calendar: Winter Frolic Nov 6, 2026-Jan 10, 2027; museum closed Dec 25 and Jan 1; Open Mondays Dec 21, Dec 28, Jan 4 10am-5pm for winter break (museum normally closed Mondays). Schedule text fixed from \"daily\"."
   },
   {
    "recurring": false,
@@ -763,7 +658,7 @@
   {
    "recurring": true,
    "addedBy": "claude",
-   "verified": "2026-12-06",
+   "verified": "2026-12-20",
    "city": "la",
    "id": "la-lapl-cypress-park-baby-toddler-storytime-play",
    "title": "Baby and Toddler Storytime and Play",
@@ -826,7 +721,7 @@
     "story-time",
     "play"
    ],
-   "sourceNote": "Nov 30, 2026: lapl.org event page: Cypress Park Community Room, ages 0-3, Mondays 10:30-11:20am (play 10:50-11:20), dates 11/30, 12/7, 12/14/2026, no storytime Dec 21-Jan 4. Registration not mentioned, treated as drop-in. Lat/lng approximate. Dec 6, 2026: lapl.org event page lists Mondays 10:30-11:20am (play 10:50-11:20) on 12/7, 12/14, 1/11, 1/25, 2/1, 2/8; no session Dec 21-Jan 4 (winter break); 1/18 not listed. Ages 0-3. Added Jan/Feb dates, dropped Nov 30."
+   "sourceNote": "Nov 30, 2026: lapl.org event page: Cypress Park Community Room, ages 0-3, Mondays 10:30-11:20am (play 10:50-11:20), dates 11/30, 12/7, 12/14/2026, no storytime Dec 21-Jan 4. Registration not mentioned, treated as drop-in. Lat/lng approximate. Dec 6, 2026: lapl.org event page lists Mondays 10:30-11:20am (play 10:50-11:20) on 12/7, 12/14, 1/11, 1/25, 2/1, 2/8; no session Dec 21-Jan 4 (winter break); 1/18 not listed. Ages 0-3. Added Jan/Feb dates, dropped Nov 30. Rechecked 2026-12-20: lapl.org page: Mondays 10:30-11:20am, ages 0-3, winter break Dec 21-Jan 4, listed dates 12/14, 1/11, 1/25, 2/1, 2/8, 3/1. No changes."
   },
   {
    "addedBy": "claude",
@@ -881,7 +776,7 @@
   },
   {
    "addedBy": "claude",
-   "verified": "2026-12-06",
+   "verified": "2026-12-20",
    "city": "la",
    "recurring": false,
    "id": "la-laphil-carnival-of-the-animals-2027",
@@ -928,7 +823,7 @@
     "preschool",
     "kids"
    ],
-   "sourceNote": "Dec 6, 2026: laphil.com Symphonies for Youth page: Carnival of the Animals Jan 9 and 16, 2027, pre-concert activities 10am, concert 11am, ages 5-11. Jan 9 event page: from $33.50, under 2 not admitted, about 45 min, art activations 10am. Whether ages 2-4 are welcome not stated; end time approximate."
+   "sourceNote": "Dec 6, 2026: laphil.com Symphonies for Youth page: Carnival of the Animals Jan 9 and 16, 2027, pre-concert activities 10am, concert 11am, ages 5-11. Jan 9 event page: from $33.50, under 2 not admitted, about 45 min, art activations 10am. Whether ages 2-4 are welcome not stated; end time approximate. Rechecked 2026-12-20: laphil.com Jan 9 instance page: Sat Jan 9, 2027 11am, Walt Disney Concert Hall, ages 5-11, under 2 not admitted, from $33.50, about 45 min, art activities from 10am. No sold-out notice. Jan 16 not shown on that page; kept from the Dec 6 series page."
   },
   {
    "addedBy": "claude",
@@ -1005,7 +900,7 @@
      "end": "2027-01-17T17:30:00-08:00"
     }
    ],
-   "schedule": "Saturdays and Sundays through Jan 17. Pick a show time when you book. Sensory-friendly show Sat Dec 19 at 10:30am",
+   "schedule": "Saturdays and Sundays through Jan 17. Pick a show time when you book",
    "priceMin": null,
    "priceMax": null,
    "priceLabel": "Tickets sold on the theater's website",
@@ -1015,7 +910,7 @@
     "opensAt": null,
     "closesAt": null,
     "status": "open",
-    "note": "Buy tickets for a set show time on the theater's website. Kids sit close to the stage, so come a little early. The Dec 19 morning show is sensory-friendly, and Jan 16 shows have ASL interpreters."
+    "note": "Buy tickets for a set show time on the theater's website. Kids sit close to the stage, so come a little early. Shows on Jan 16 have ASL interpreters."
    },
    "url": "https://www.bobbakermarionettetheater.com/shows1",
    "description": "Classic marionettes put on a holiday variety show, like an old TV special. Puppets come right up to the kids, who sit on the floor near the stage.",
@@ -1027,7 +922,256 @@
     "all-ages",
     "sensory-friendly"
    ],
-   "sourceNote": "Dec 13, 2026: bobbakermarionettetheater.com Shows page: A Holiday Wonderland Special, Nov 14, 2026-Jan 17, 2027; performances Saturdays and Sundays, closed Mondays; sensory-friendly show Sat Dec 19 10:30am; ASL shows Sat Jan 16 10:30am, 1:30pm, 4:30pm; ticketing via OvationTix (not fetched). Mommy Poppins lists extra holiday-week dates (Dec 22-24, 29-31, Jan 5-8), $28 and 2 and under free, but not confirmed on the organizer site, so price left null. Sessions are the weekend dates with a 10:30am start as a placeholder (10:30 confirmed only for Dec 19 and Jan 16); run time about an hour per Mommy Poppins. Kids-on-floor detail is general knowledge of the venue. lat/lng approximate. Coordinator: replaced guessed 10:30am weekend sessions with one span Dec 13-Jan 17 (only the run and the Dec 19/Jan 16 times are confirmed)."
+   "sourceNote": "Dec 13, 2026: bobbakermarionettetheater.com Shows page: A Holiday Wonderland Special, Nov 14, 2026-Jan 17, 2027; performances Saturdays and Sundays, closed Mondays; sensory-friendly show Sat Dec 19 10:30am; ASL shows Sat Jan 16 10:30am, 1:30pm, 4:30pm; ticketing via OvationTix (not fetched). Mommy Poppins lists extra holiday-week dates (Dec 22-24, 29-31, Jan 5-8), $28 and 2 and under free, but not confirmed on the organizer site, so price left null. Sessions are the weekend dates with a 10:30am start as a placeholder (10:30 confirmed only for Dec 19 and Jan 16); run time about an hour per Mommy Poppins. Kids-on-floor detail is general knowledge of the venue. lat/lng approximate. Coordinator: replaced guessed 10:30am weekend sessions with one span Dec 13-Jan 17 (only the run and the Dec 19/Jan 16 times are confirmed). Rechecked 2026-12-20: Removed the past Dec 19 sensory-friendly mention from schedule and note. Run still listed through Jan 17 on funwithkidsinla.com lead; organizer page not re-fetched this week."
+  },
+  {
+   "id": "la-bob-baker-nutcracker-sierra-madre-2026",
+   "city": "la",
+   "title": "Bob Baker's Nutcracker (marionettes)",
+   "organizer": "Sierra Madre Playhouse and Bob Baker Marionette Theater",
+   "type": "Theater",
+   "venue": "Sierra Madre Playhouse",
+   "address": "87 West Sierra Madre Boulevard, Sierra Madre, CA 91024",
+   "neighborhood": "Sierra Madre",
+   "borough": "Sierra Madre",
+   "lat": 34.1617,
+   "lng": -118.053,
+   "ageMinMonths": 0,
+   "ageMaxMonths": 216,
+   "ageLabel": "All ages. Under 3 can sit on a lap for free",
+   "sessions": [
+    {
+     "start": "2026-12-20T10:30:00-08:00",
+     "end": "2026-12-20T17:35:00-08:00"
+    },
+    {
+     "start": "2026-12-22T13:30:00-08:00",
+     "end": "2026-12-22T20:35:00-08:00"
+    },
+    {
+     "start": "2026-12-23T13:30:00-08:00",
+     "end": "2026-12-23T20:35:00-08:00"
+    },
+    {
+     "start": "2026-12-26T10:30:00-08:00",
+     "end": "2026-12-26T17:35:00-08:00"
+    },
+    {
+     "start": "2026-12-27T10:30:00-08:00",
+     "end": "2026-12-27T17:35:00-08:00"
+    },
+    {
+     "start": "2026-12-29T13:30:00-08:00",
+     "end": "2026-12-29T20:35:00-08:00"
+    },
+    {
+     "start": "2026-12-30T13:30:00-08:00",
+     "end": "2026-12-30T20:35:00-08:00"
+    },
+    {
+     "start": "2027-01-02T10:30:00-08:00",
+     "end": "2027-01-02T17:35:00-08:00"
+    },
+    {
+     "start": "2027-01-03T10:30:00-08:00",
+     "end": "2027-01-03T14:35:00-08:00"
+    }
+   ],
+   "schedule": "Dec 20 to Jan 3. Weekends at 10:30am, 1:30pm and 4:30pm. Dec 22, 23, 29 and 30 at 1:30pm, 4:30pm and 7:30pm. Last show Jan 3 at 1:30pm",
+   "recurring": false,
+   "anytime": false,
+   "priceMin": 25,
+   "priceMax": 25,
+   "priceLabel": "$25 a seat. Under 3 free on a lap",
+   "registration": {
+    "required": true,
+    "method": "Tickets",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "open",
+    "note": "Pick a show and buy seats on the playhouse website. Everyone 3 and up needs a ticket. Younger children can sit on a lap for free."
+   },
+   "url": "https://www.sierramadreplayhouse.org/event/nutcracker2026",
+   "description": "The classic Bob Baker marionettes dance through the Nutcracker story. The show runs just over an hour with no break, which suits short attention spans.",
+   "tags": [
+    "theater",
+    "puppets",
+    "holiday",
+    "indoor",
+    "all-ages"
+   ],
+   "verified": "2026-12-20",
+   "sourceNote": "Dec 20, 2026: sierramadreplayhouse.org/event/nutcracker2026: run Nov 28, 2026-Jan 3, 2027; showtimes Dec 20 10:30/1:30/4:30, Dec 22-23 1:30/4:30/7:30, Dec 26-27 10:30/1:30/4:30, Dec 29-30 1:30/4:30/7:30, Jan 2 10:30/1:30/4:30, Jan 3 10:30/1:30; $25 single price; only children under 3 may sit on laps without a ticket; 65 min, no intermission; tickets via smph.arts.neonone.com. Sessions span first to last show of each day (end = last start + 65 min). Lead from funwithkidsinla.com. Sold-out shows not shown. lat/lng approximate.",
+   "addedBy": "claude"
+  },
+  {
+   "id": "la-wallis-family-fest-lunar-new-year-2027",
+   "city": "la",
+   "title": "Family Fest: Lunar New Year",
+   "organizer": "The Wallis Annenberg Center for the Performing Arts",
+   "type": "Holiday",
+   "venue": "The Wallis, East West Bank Plaza (Promenade Event Terrace)",
+   "address": "9390 N. Santa Monica Boulevard, Beverly Hills, CA 90210",
+   "neighborhood": "Beverly Hills",
+   "borough": "Beverly Hills",
+   "lat": 34.0697,
+   "lng": -118.4006,
+   "ageMinMonths": 0,
+   "ageMaxMonths": 216,
+   "ageLabel": "All ages",
+   "sessions": [
+    {
+     "start": "2027-01-23T11:00:00-08:00",
+     "end": null
+    }
+   ],
+   "schedule": "Sat Jan 23, starts at 11am",
+   "recurring": false,
+   "anytime": false,
+   "priceMin": null,
+   "priceMax": null,
+   "priceLabel": "RSVP on The Wallis website",
+   "registration": {
+    "required": true,
+    "method": "Free RSVP",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "open",
+    "note": "RSVP online on The Wallis event page before you go. The party is outdoors on the plaza."
+   },
+   "url": "https://thewallis.org/show-details/family-fest-lunar-new-year-2027",
+   "description": "An outdoor party for the Year of the Fire Goat with lion and dragon dancers and taiko drummers. Kids can also make crafts and listen to stories.",
+   "tags": [
+    "holiday",
+    "lunar-new-year",
+    "outdoor",
+    "all-ages",
+    "music"
+   ],
+   "verified": "2026-12-20",
+   "sourceNote": "Dec 20, 2026: thewallis.org Family Fest | Lunar New Year 2027 page: Jan 23, 2027, 11:00 AM, East West Bank Plaza (Promenade Event Terrace), 9390 N. Santa Monica Blvd; performances by Qing Wei Lion & Dragon Dance troupe, East Wind Foundation for Youth, Asano Taiko U.S.; arts and crafts, storytelling, food; 'RSVP TODAY' link. Page gives no end time or price. funwithkidsinla.com lead says free, 11am-3pm (not on organizer page, so not used). lat/lng approximate.",
+   "addedBy": "claude"
+  },
+  {
+   "id": "la-lapl-eagle-rock-baby-toddler-play",
+   "city": "la",
+   "title": "Baby and Toddler Play",
+   "organizer": "Los Angeles Public Library",
+   "type": "Play",
+   "venue": "Eagle Rock Branch Library",
+   "address": "5027 Caspar Avenue, Los Angeles, CA 90041",
+   "neighborhood": "Eagle Rock",
+   "borough": "Los Angeles",
+   "lat": 34.1395,
+   "lng": -118.2133,
+   "ageMinMonths": 0,
+   "ageMaxMonths": 36,
+   "ageLabel": "Ages 3 and under with a grown-up",
+   "sessions": [
+    {
+     "start": "2026-12-23T11:00:00-08:00",
+     "end": "2026-12-23T12:00:00-08:00"
+    },
+    {
+     "start": "2026-12-30T11:00:00-08:00",
+     "end": "2026-12-30T12:00:00-08:00"
+    },
+    {
+     "start": "2027-01-06T11:00:00-08:00",
+     "end": "2027-01-06T12:00:00-08:00"
+    },
+    {
+     "start": "2027-01-13T11:00:00-08:00",
+     "end": "2027-01-13T12:00:00-08:00"
+    },
+    {
+     "start": "2027-01-20T11:00:00-08:00",
+     "end": "2027-01-20T12:00:00-08:00"
+    },
+    {
+     "start": "2027-01-27T11:00:00-08:00",
+     "end": "2027-01-27T12:00:00-08:00"
+    },
+    {
+     "start": "2027-02-03T11:00:00-08:00",
+     "end": "2027-02-03T12:00:00-08:00"
+    }
+   ],
+   "schedule": "Wednesdays 11am to noon, through Feb 3",
+   "recurring": true,
+   "anytime": false,
+   "priceMin": 0,
+   "priceMax": 0,
+   "priceLabel": "Free",
+   "registration": {
+    "required": false,
+    "method": "Walk-in",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "none",
+    "note": "Free, just come. A grown-up stays with each child."
+   },
+   "url": "https://www.lapl.org/events/baby-and-toddler-play-0",
+   "description": "An hour of open play with sensory toys and materials. Little ones meet other babies while grown-ups chat.",
+   "tags": [
+    "free",
+    "babies",
+    "toddlers",
+    "library",
+    "indoor",
+    "sensory-friendly"
+   ],
+   "verified": "2026-12-20",
+   "sourceNote": "Dec 20, 2026: lapl.org/events/baby-and-toddler-play-0: Eagle Rock Branch, 5027 Caspar Ave, (323) 258-8078; weekly Wednesdays 11am-12pm through Feb 3, 2027; dates Dec 23, Dec 30, Jan 6, 13, 20, 27, Feb 3; ages 3 and under with caregivers; sensory-friendly tag; registration not mentioned, treated as drop-in. lat/lng approximate.",
+   "addedBy": "claude"
+  },
+  {
+   "id": "la-kidspace-free-first-friday-jan-2027",
+   "city": "la",
+   "title": "Free First Friday at Kidspace",
+   "type": "Museum",
+   "organizer": "Kidspace Children's Museum",
+   "venue": "Kidspace Children's Museum",
+   "address": "480 N. Arroyo Boulevard, Pasadena, CA 91103",
+   "neighborhood": "Arroyo Seco",
+   "borough": "Pasadena",
+   "lat": 34.1468,
+   "lng": -118.165,
+   "ageMinMonths": 0,
+   "ageMaxMonths": 120,
+   "ageLabel": "Babies to young kids",
+   "sessions": [
+    {
+     "start": "2027-01-08T14:00:00-08:00",
+     "end": "2027-01-08T17:00:00-08:00"
+    }
+   ],
+   "schedule": "Fri Jan 8, 2pm to 5pm",
+   "recurring": false,
+   "anytime": false,
+   "priceMin": 0,
+   "priceMax": 0,
+   "priceLabel": "Free entry. Sock skating $6",
+   "registration": {
+    "required": true,
+    "method": "Free RSVP",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "upcoming",
+    "note": "Free tickets must be reserved online. They come out about two weeks before the date and go fast, so check the Kidspace ticket page from late December."
+   },
+   "url": "https://kidspacemuseum.org/event/free-first-friday/",
+   "description": "Free afternoon entry to the Pasadena children's museum. It falls in the last weekend of the Winter Frolic, so the sock skating rink is still up.",
+   "tags": [
+    "free",
+    "museum",
+    "toddlers",
+    "indoor",
+    "outdoor"
+   ],
+   "verified": "2026-12-20",
+   "sourceNote": "Dec 20, 2026: kidspacemuseum.org Free First Friday page (stored copy 2026-12-19): Fri Jan 8, 2027, 2-5pm, free general admission, Sock Skating $6, advance reservations required at kidspacemuseum.org/tickets, tickets released about two weeks before the visit date (no exact release time). Winter Frolic runs through Jan 10 per calendar. Feb date not listed. Ages not stated; range approximate.",
+   "addedBy": "claude"
   }
  ]
 }

@@ -1,7 +1,7 @@
 {
  "version": 1,
  "city": "denver",
- "updatedAt": "2026-12-14T02:03:37+00:00",
+ "updatedAt": "2026-12-21T02:05:08+00:00",
  "events": [
   {
    "id": "denver-zoo-lights-sensory-friendly-night",
@@ -351,66 +351,6 @@
    "city": "denver"
   },
   {
-   "id": "denver-childrens-museum-bloom-early-learners",
-   "title": "Early Learners' Programming in Bloom",
-   "organizer": "Children's Museum of Denver at Marsico Campus",
-   "type": "Play",
-   "venue": "Children's Museum of Denver at Marsico Campus (Bloom)",
-   "address": "2121 Children's Museum Dr., Denver, CO 80211",
-   "neighborhood": "Jefferson Park",
-   "borough": "Denver",
-   "lat": 39.751,
-   "lng": -105.012,
-   "ageMinMonths": 0,
-   "ageMaxMonths": 36,
-   "ageLabel": "Newborn to 36 months with a caregiver",
-   "sessions": [
-    {
-     "start": "2026-11-30T10:15:00-07:00"
-    },
-    {
-     "start": "2026-12-01T10:15:00-07:00"
-    },
-    {
-     "start": "2026-12-07T10:15:00-07:00"
-    },
-    {
-     "start": "2026-12-08T10:15:00-07:00"
-    },
-    {
-     "start": "2026-12-14T10:15:00-07:00"
-    },
-    {
-     "start": "2026-12-15T10:15:00-07:00"
-    }
-   ],
-   "schedule": "Mondays and Tuesdays at 10:15am, with a new activity each day",
-   "recurring": true,
-   "priceMin": 0,
-   "priceMax": 19.75,
-   "priceLabel": "With admission. Under 1 free, age 1 $17.75, ages 2–59 $19.75",
-   "registration": {
-    "required": false,
-    "method": "Walk-in",
-    "opensAt": null,
-    "closesAt": null,
-    "status": "none",
-    "note": "Drop in. Included with museum admission, sold at the door. Members get in free."
-   },
-   "url": "https://www.mychildsmuseum.org/events/EventDetail/tuesdays-at-the-museum",
-   "description": "Drop-in activities made just for newborns through 3-year-olds and their caregivers, in the museum's Bloom space.",
-   "tags": [
-    "babies",
-    "toddlers",
-    "drop-in",
-    "indoor"
-   ],
-   "verified": "2026-12-06",
-   "sourceNote": "Both the 'Mondays at the Museum' and 'Tuesdays at the Museum' event pages on mychildsmuseum.org list Early Learners' Programming in Bloom at 10:15am, drop-in daily activities for children newborn-36 months and their caregivers, each day different. Session length not stated. Other weekdays were not checked, so only Monday and Tuesday sessions are listed. Schedule subject to change. Dec 6, 2026: mychildsmuseum.org Monday and Tuesday pages both list Early Learners' Programming 10:15am in Bloom, newborn-36 months with caregivers; no holiday changes listed.",
-   "addedBy": "claude",
-   "city": "denver"
-  },
-  {
    "recurring": false,
    "anytime": false,
    "addedBy": "claude",
@@ -467,7 +407,7 @@
    "recurring": false,
    "anytime": false,
    "addedBy": "claude",
-   "verified": "2026-12-13",
+   "verified": "2026-12-20",
    "city": "denver",
    "id": "denver-childrens-museum-noon-years-eve",
    "title": "Noon Year's Eve at the Children's Museum",
@@ -484,11 +424,11 @@
    "ageLabel": "Babies to young kids, with an adult",
    "sessions": [
     {
-     "start": "2026-12-31T09:00:00-07:00",
-     "end": "2026-12-31T16:00:00-07:00"
+     "start": "2026-12-31T10:00:00-07:00",
+     "end": "2026-12-31T15:00:00-07:00"
     }
    ],
-   "schedule": "Thu Dec 31, 9am to 4pm. Ball drops every hour on the hour, 10am to 3pm",
+   "schedule": "Thu Dec 31, 10am to 3pm, with a ball drop every hour on the hour",
    "priceMin": 0,
    "priceMax": 19.75,
    "priceLabel": "With admission. Under 1 free, age 1 $17.75, ages 2 to 59 $19.75",
@@ -509,7 +449,7 @@
     "toddlers",
     "preschool"
    ],
-   "sourceNote": "mychildsmuseum.org Noon Year's Eve event page (fetched 2026-11-16): Thursday, December 31, 2026, museum 9am-4pm, ball drops at the top of every hour 10am-3pm on the outdoor plaza in the SNOW DAYS seasonal experience, music, sock skating, sledding; included with admission (under 1 free, age 1 and 60+ $17.75, ages 2-59 $19.75, members free); tickets bought at the museum the day of, first come first served; no adults without a child. Age max 96 months is an editorial choice for a children's museum. Dec 6, 2026: mychildsmuseum.org Noon Year's Eve 2026 page unchanged: Thu Dec 31, open 9am-4pm, ball drops hourly 10am-3pm on the SNOW DAYS plaza, sock skating and sledding, admission at the door only, first come first served; no sold-out notice. Dec 13, 2026: mychildsmuseum.org Noon Year's Eve 2026: Dec 31, 9am-4pm, ball drops on the hour 10am-3pm on the plaza; with admission; tickets only at the door the same day, first come first served, not sold online. Unchanged."
+   "sourceNote": "mychildsmuseum.org Noon Year's Eve event page (fetched 2026-11-16): Thursday, December 31, 2026, museum 9am-4pm, ball drops at the top of every hour 10am-3pm on the outdoor plaza in the SNOW DAYS seasonal experience, music, sock skating, sledding; included with admission (under 1 free, age 1 and 60+ $17.75, ages 2-59 $19.75, members free); tickets bought at the museum the day of, first come first served; no adults without a child. Age max 96 months is an editorial choice for a children's museum. Dec 6, 2026: mychildsmuseum.org Noon Year's Eve 2026 page unchanged: Thu Dec 31, open 9am-4pm, ball drops hourly 10am-3pm on the SNOW DAYS plaza, sock skating and sledding, admission at the door only, first come first served; no sold-out notice. Dec 13, 2026: mychildsmuseum.org Noon Year's Eve 2026: Dec 31, 9am-4pm, ball drops on the hour 10am-3pm on the plaza; with admission; tickets only at the door the same day, first come first served, not sold online. Unchanged. Rechecked 2026-12-20: mychildsmuseum.org Noon Year's Eve 2026 page: celebration runs 10am-3pm, ball drops at the top of every hour on the SNOW DAYS plaza, sock skating and sledding, with admission (under 1 free, 1 $17.75, 2-59 $19.75), same-day tickets at the museum only. Session narrowed to the 10-3 celebration window."
   },
   {
    "id": "denver-childrens-museum-nature-babies",
@@ -744,57 +684,6 @@
    ]
   },
   {
-   "recurring": false,
-   "addedBy": "claude",
-   "verified": "2026-12-13",
-   "city": "denver",
-   "id": "denver-wings-santa-in-the-hangar",
-   "title": "Santa in the Hangar",
-   "organizer": "Wings Over the Rockies Air & Space Museum",
-   "type": "Holiday",
-   "venue": "Wings Over the Rockies Air & Space Museum",
-   "address": "7711 E. Academy Blvd., Denver, CO 80230",
-   "neighborhood": "Lowry",
-   "borough": "Denver",
-   "lat": 39.7206,
-   "lng": -104.8957,
-   "ageMinMonths": 0,
-   "ageMaxMonths": 216,
-   "ageLabel": "All ages",
-   "sessions": [
-    {
-     "start": "2026-12-19T10:00:00-07:00",
-     "end": "2026-12-19T14:00:00-07:00"
-    }
-   ],
-   "schedule": "Sat Dec 19, 10am–2pm. Santa lands by helicopter around 10am",
-   "priceMin": null,
-   "priceMax": null,
-   "priceLabel": "Museum admission. See the museum for prices",
-   "registration": {
-    "required": false,
-    "method": "Tickets",
-    "opensAt": null,
-    "closesAt": null,
-    "status": "open",
-    "note": "Buy museum admission ahead online or at the door. Arrive early to watch Santa fly in."
-   },
-   "url": "https://wingsmuseum.org/events/santa-in-the-hangar-museum/",
-   "description": "Santa arrives by helicopter, weather permitting, then visits with families inside a hangar full of airplanes. Kids can climb into some open cockpits on the same day.",
-   "tags": [
-    "holiday",
-    "santa",
-    "indoor",
-    "airplanes"
-   ],
-   "sourceNote": "Nov 30, 2026: wingsmuseum.org events list shows Santa in the Hangar at the Air & Space Museum Sat Dec 19, 2026, 10am-2pm, helicopter arrival 10am weather permitting, members early patio seating 9:30am; Cockpit Demo Day same day 10am-2pm. Detail page still describes the 2025 event (Dec 13, 2025; meet Santa and Mrs. Claus, open cockpits, pre-purchase tickets; arrive 9:30am). Prices and age range not listed. Food tip from the Exploration of Flight 2025 page. Dec 6, 2026: wingsmuseum.org Air & Space Museum detail page still shows the 2025 event (Sat Dec 13, 2025, 10am-2pm, helicopter 10-10:15am, park from 9:30am). The Dec 19, 2026 date rests on the Nov 30 events-list check; events list not re-read this run. Dec 13, 2026: wingsmuseum.org detail page still shows the 2025 event (Dec 13, 2025). Dec 19, 2026 date still rests on the Nov 30 events-list check; a person should confirm.",
-   "tips": [
-    "Get there by 9:30am to park and see the helicopter land.",
-    "The hangar is indoors, so dress light under coats.",
-    "Food is not included."
-   ]
-  },
-  {
    "id": "denver-art-museum-create-and-play",
    "title": "Create & Play at the Art Museum",
    "organizer": "Denver Art Museum",
@@ -810,15 +699,15 @@
    "ageLabel": "Birth to 5, with family",
    "sessions": [
     {
-     "start": "2026-12-17T10:00:00-07:00",
-     "end": "2026-12-17T12:00:00-07:00"
-    },
-    {
      "start": "2027-01-21T10:00:00-07:00",
      "end": "2027-01-21T12:00:00-07:00"
+    },
+    {
+     "start": "2027-02-18T10:00:00-07:00",
+     "end": "2027-02-18T12:00:00-07:00"
     }
    ],
-   "schedule": "Third Thursday of the month, 10am to noon. Next: Dec 17 and Jan 21",
+   "schedule": "Third Thursday of the month, 10am to noon. Next: Jan 21 and Feb 18",
    "recurring": true,
    "priceMin": 0,
    "priceMax": null,
@@ -829,10 +718,10 @@
     "opensAt": null,
     "closesAt": null,
     "status": "open",
-    "note": "Register ahead on the museum's ticket site for the date you want. It comes with general admission, which is free for kids."
+    "note": "Register ahead on the museum's ticket site for the date you want. It comes with general admission, which is free for kids. Dates can fill up."
    },
    "url": "https://www.denverartmuseum.org/en/calendar/create-play",
-   "description": "A morning for little ones with a live show, hands-on art making and playful activities in the galleries. In December the theme is music in art, with live musicians and costumed characters.",
+   "description": "A morning for little ones with a live show, hands-on art making and playful activities in the galleries.",
    "tags": [
     "art",
     "music",
@@ -842,8 +731,8 @@
     "indoor",
     "registration-required"
    ],
-   "verified": "2026-12-06",
-   "sourceNote": "Dec 6, 2026: denverartmuseum.org/en/calendar/create-play: early-childhood program for ages 0-5 with families, performance, artmaking and in-gallery activities; 10am-12pm third Thursday, 2026-27 dates Oct 15, Nov 19, Dec 17, Jan 21, Feb 18, Mar 18, Apr 15, May 20; Hamilton Building Level 1; included in general admission; \"please register to attend\" via the ticketing site. December theme: music in art with Inside the Orchestra and Imagination Factory characters. Fall 2026 family guide blog confirms Dec 17 and free admission for 18 and under. Adult admission price not listed on the page. Address and coordinates from general knowledge.",
+   "verified": "2026-12-20",
+   "sourceNote": "Dec 6, 2026: denverartmuseum.org/en/calendar/create-play: early-childhood program for ages 0-5 with families, performance, artmaking and in-gallery activities; 10am-12pm third Thursday, 2026-27 dates Oct 15, Nov 19, Dec 17, Jan 21, Feb 18, Mar 18, Apr 15, May 20; Hamilton Building Level 1; included in general admission; \"please register to attend\" via the ticketing site. December theme: music in art with Inside the Orchestra and Imagination Factory characters. Fall 2026 family guide blog confirms Dec 17 and free admission for 18 and under. Adult admission price not listed on the page. Address and coordinates from general knowledge. Rechecked 2026-12-20: denverartmuseum.org Create & Play page: ages 0-5, third Thursdays 10am-12pm, Dec 17 fully booked (past), next Jan 21 and Feb 18, 2027; included with admission, 18 and under free. Dropped past Dec 17 session and the December theme line; added Feb 18.",
    "addedBy": "claude",
    "city": "denver"
   },
@@ -1050,6 +939,71 @@
     "Bring cash or a card for feed cones, which are $5 or 2 for $8.",
     "Barns are crowded, so a carrier is easier than a stroller in the aisles."
    ]
+  },
+  {
+   "recurring": false,
+   "anytime": false,
+   "addedBy": "claude",
+   "verified": "2026-12-20",
+   "city": "denver",
+   "id": "denver-arvada-center-pete-the-cat-2027",
+   "title": "Pete the Cat at the Arvada Center",
+   "organizer": "Arvada Center for the Arts and Humanities",
+   "type": "Theater",
+   "venue": "Arvada Center, Main Stage Theatre",
+   "address": "6901 Wadsworth Blvd., Arvada, CO 80003",
+   "neighborhood": "Arvada",
+   "borough": "Arvada",
+   "lat": 39.8227,
+   "lng": -105.0811,
+   "ageMinMonths": 60,
+   "ageMaxMonths": 132,
+   "ageLabel": "Kindergarten to 5th grade",
+   "sessions": [
+    {
+     "start": "2027-02-12T13:00:00-07:00",
+     "end": "2027-02-12T14:00:00-07:00"
+    },
+    {
+     "start": "2027-02-13T11:00:00-07:00",
+     "end": "2027-02-13T12:00:00-07:00"
+    },
+    {
+     "start": "2027-02-13T13:00:00-07:00",
+     "end": "2027-02-13T14:00:00-07:00"
+    },
+    {
+     "start": "2027-02-20T11:00:00-07:00",
+     "end": "2027-02-20T12:00:00-07:00"
+    },
+    {
+     "start": "2027-02-20T13:00:00-07:00",
+     "end": "2027-02-20T14:00:00-07:00"
+    }
+   ],
+   "schedule": "Sat Feb 13 and 20 at 11am and 1pm. Sensory-friendly show Fri Feb 12 at 1pm. More shows in late April and May",
+   "priceMin": 20,
+   "priceMax": null,
+   "priceLabel": "From $20",
+   "registration": {
+    "required": true,
+    "method": "Tickets",
+    "status": "open",
+    "note": "Buy tickets online from the Arvada Center box office. The Feb 12 show is a sensory-friendly performance.",
+    "opensAt": null,
+    "closesAt": null
+   },
+   "url": "https://www.arvadacenter.org/events/pete-the-cat",
+   "description": "A bouncy musical about the groovy blue cat from the picture books, with songs kids can join. Best for kids starting school who can sit through a full show.",
+   "tags": [
+    "theater",
+    "musical",
+    "preschool",
+    "indoor",
+    "weekend",
+    "sensory-friendly"
+   ],
+   "sourceNote": "Added 2026-12-20. arvadacenter.org Pete the Cat page: run Jan 26-May 7, 2027 (Main Stage Jan 26-Feb 26, Black Box Apr 16-May 7, mostly school shows); public shows Sat Feb 13 and 20, Apr 24, May 1 at 11am and 1pm; Fri Feb 12 1pm sensory-friendly; grades K-5; general tickets from $20. Run time not stated; end times estimated at 1 hour. Coordinates approximate."
   }
  ]
 }

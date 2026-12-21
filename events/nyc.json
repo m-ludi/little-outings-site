@@ -1,7 +1,7 @@
 {
  "version": 1,
  "city": "nyc",
- "updatedAt": "2026-12-14T02:03:37+00:00",
+ "updatedAt": "2026-12-21T02:05:08+00:00",
  "events": [
   {
    "id": "carnegie-hall-huddle-early-childhood-concert",
@@ -39,8 +39,8 @@
     "toddlers",
     "indoor"
    ],
-   "verified": "2026-12-13",
-   "sourceNote": "Ages, party cap and the Sept 28, 11 AM release confirmed on carnegiehall.org calendar pages for the Oct 22 and Oct 24, 2026 huddle shows. Free price and Oct 20–31 run from Carnegie's 2026–27 season release PDF. The Feb 23 release for the March 2026 run is from Carnegie's Jan 8, 2026 press release. No 2027 huddle dates appear on any page I could fetch, and several Carnegie pages (including Early Childhood Concerts) blocked automated access. Nov 16, 2026: Oct 27, 2026 huddle calendar page and Jan 2026 press release re-checked; no 2027 dates. Family Events page fetch was blocked. Nov 23, 2026: Family Events page shows five huddle listings marked \"check back later for ticketing information\" but the fetch exposed no dates; Oct 27, 2026 huddle page lists no future dates. Still no release date. Nov 30, 2026: Searched carnegiehall.org; only 2026 huddle calendar pages turn up (Oct 27 page lists no future dates). Family Events and Family Concerts pages could not be fetched (robots/permission). Jan 8, 2026 press release re-read; nothing on 2027. Still no release date. Dec 6, 2026: Searched carnegiehall.org for 2027 huddle calendar pages; none found (only 2026 pages). Family Events page fetch not approved. Still no release date. Dec 13, 2026: Search of carnegiehall.org turns up only 2025/2026 huddle calendar pages; Jan 8, 2026 press release re-read (March 2026 run only). No 2027 dates or release date.",
+   "verified": "2026-12-20",
+   "sourceNote": "Ages, party cap and the Sept 28, 11 AM release confirmed on carnegiehall.org calendar pages for the Oct 22 and Oct 24, 2026 huddle shows. Free price and Oct 20–31 run from Carnegie's 2026–27 season release PDF. The Feb 23 release for the March 2026 run is from Carnegie's Jan 8, 2026 press release. No 2027 huddle dates appear on any page I could fetch, and several Carnegie pages (including Early Childhood Concerts) blocked automated access. Nov 16, 2026: Oct 27, 2026 huddle calendar page and Jan 2026 press release re-checked; no 2027 dates. Family Events page fetch was blocked. Nov 23, 2026: Family Events page shows five huddle listings marked \"check back later for ticketing information\" but the fetch exposed no dates; Oct 27, 2026 huddle page lists no future dates. Still no release date. Nov 30, 2026: Searched carnegiehall.org; only 2026 huddle calendar pages turn up (Oct 27 page lists no future dates). Family Events and Family Concerts pages could not be fetched (robots/permission). Jan 8, 2026 press release re-read; nothing on 2027. Still no release date. Dec 6, 2026: Searched carnegiehall.org for 2027 huddle calendar pages; none found (only 2026 pages). Family Events page fetch not approved. Still no release date. Dec 13, 2026: Search of carnegiehall.org turns up only 2025/2026 huddle calendar pages; Jan 8, 2026 press release re-read (March 2026 run only). No 2027 dates or release date. Rechecked 2026-12-20: search of carnegiehall.org still turns up only 2025/2026 huddle calendar pages (and a Spring Fest Apr 11, 2027 page); no 2027 huddle dates or release date.",
    "addedBy": "claude",
    "city": "nyc"
   },
@@ -187,8 +187,8 @@
     "sensory-friendly",
     "indoor"
    ],
-   "verified": "2026-12-13",
-   "sourceNote": "Date, three showtimes, length, ages, venue, relaxed format and ticket-for-all policy confirmed on the chambermusicsociety.org event page and the CMS Family Programs page. Price and on-sale date not posted. Nov 16, 2026: event page re-fetched; still no on-sale date or price (button shows a 'Not Yet On Sale/Sold Out' placeholder). Nov 23, 2026: event page re-fetched; Feb 21, 2027 at 11am/1pm/3pm, ages 3-6, Rose Studio unchanged; still no price or on-sale date (contradictory Not Yet On Sale/Sold Out placeholder). Nov 30, 2026: Event page re-fetched; Feb 21, 2027 at 11am/1pm/3pm, ages 3-6, Rose Studio unchanged; still no price or on-sale date (Not Yet On Sale/Sold Out placeholder). Dec 6, 2026: Event page re-fetched; Feb 21, 2027 11am/1pm/3pm, ages 3-6, Rose Studio unchanged; still no price or on-sale date (Not Yet On Sale/Sold Out placeholder). Dec 13, 2026: Event page re-fetched; Feb 21, 2027 11am/1pm/3pm, ages 3-6 unchanged; still no price or on-sale date (Not Yet On Sale/Sold Out placeholder).",
+   "verified": "2026-12-20",
+   "sourceNote": "Date, three showtimes, length, ages, venue, relaxed format and ticket-for-all policy confirmed on the chambermusicsociety.org event page and the CMS Family Programs page. Price and on-sale date not posted. Nov 16, 2026: event page re-fetched; still no on-sale date or price (button shows a 'Not Yet On Sale/Sold Out' placeholder). Nov 23, 2026: event page re-fetched; Feb 21, 2027 at 11am/1pm/3pm, ages 3-6, Rose Studio unchanged; still no price or on-sale date (contradictory Not Yet On Sale/Sold Out placeholder). Nov 30, 2026: Event page re-fetched; Feb 21, 2027 at 11am/1pm/3pm, ages 3-6, Rose Studio unchanged; still no price or on-sale date (Not Yet On Sale/Sold Out placeholder). Dec 6, 2026: Event page re-fetched; Feb 21, 2027 11am/1pm/3pm, ages 3-6, Rose Studio unchanged; still no price or on-sale date (Not Yet On Sale/Sold Out placeholder). Dec 13, 2026: Event page re-fetched; Feb 21, 2027 11am/1pm/3pm, ages 3-6 unchanged; still no price or on-sale date (Not Yet On Sale/Sold Out placeholder). Rechecked 2026-12-20: event page re-fetched; Feb 21, 2027 11am/1pm/3pm, ages 3-6, Rose Studio unchanged; still no price or on-sale date (Not Yet On Sale/Sold Out placeholder).",
    "addedBy": "claude",
    "city": "nyc"
   },
@@ -236,59 +236,6 @@
    ],
    "verified": "2026-11-03",
    "sourceNote": "Ages 4–11, $30 single and $70 subscription prices, Jan 31 program and the Feb 28 and Apr 4 series dates confirmed on the Kaufman Music Center Rodgers & Hammerstein page. The Sondheim page's own age and price were not shown.",
-   "addedBy": "claude",
-   "city": "nyc"
-  },
-  {
-   "id": "little-orchestra-society-carnival-of-the-animals",
-   "title": "L.O.S. KIDS: Carnival of the Animals!",
-   "organizer": "The Little Orchestra Society",
-   "type": "Music",
-   "venue": "The Kaye Playhouse at Hunter College",
-   "address": "695 Park Avenue (68th St between Park and Lexington), New York, NY 10065",
-   "neighborhood": "Upper East Side",
-   "borough": "Manhattan",
-   "lat": 40.7686,
-   "lng": -73.9646,
-   "ageMinMonths": 36,
-   "ageMaxMonths": 131,
-   "ageLabel": "Children ages 3–10 and their families",
-   "sessions": [
-    {
-     "start": "2026-12-19T11:30:00-05:00"
-    },
-    {
-     "start": "2026-12-19T13:00:00-05:00"
-    },
-    {
-     "start": "2026-12-20T11:30:00-05:00"
-    },
-    {
-     "start": "2026-12-20T13:00:00-05:00"
-    }
-   ],
-   "schedule": "Sat Dec 19 and Sun Dec 20, 11:30am and 1pm",
-   "recurring": false,
-   "priceMin": 20,
-   "priceMax": 60,
-   "priceLabel": "$20, $40 or $60, plus a $7 fee per ticket",
-   "registration": {
-    "required": true,
-    "method": "Tickets",
-    "opensAt": null,
-    "closesAt": null,
-    "status": "open",
-    "note": "Single tickets and season subscriptions are on sale through the OvationTix links on littleorchestra.org. All sales are final. Children must come with an adult. Questions go to tickets@littleorchestra.org or 212-971-9500."
-   },
-   "url": "https://www.littleorchestra.org/loskids",
-   "description": "A live orchestra concert for families built around Saint-Saëns' Carnival of the Animals, including The Swan, the lions' march and The Elephant.",
-   "tags": [
-    "preschool",
-    "orchestra",
-    "indoor"
-   ],
-   "verified": "2026-12-13",
-   "sourceNote": "Dates, times, ages 3–10, venue, price tiers and $7 fee confirmed on littleorchestra.org/loskids. Nov 16, 2026: littleorchestra.org/loskids re-fetched; Dec 19-20 at 11:30am and 1pm, Kaye Playhouse, ages 3-10, $60/$40/$20 + $7 fee; no sold-out note. Nov 30, 2026: littleorchestra.org/loskids re-fetched; Dec 19-20 at 11:30am and 1pm, Kaye Playhouse, ages 3-10, $60/$40/$20 + $7 fee, ticket link live; no sold-out status shown. Dec 6, 2026: littleorchestra.org/loskids re-fetched; Dec 19-20 at 11:30am and 1pm, Kaye Playhouse, ages 3-10, $60/$40/$20 + $7 fee; no sold-out status shown. Dec 13, 2026: littleorchestra.org/loskids re-fetched: Dec 19-20, 2026 at 11:30am and 1pm, Kaye Playhouse; $60/$40/$20 + $7 fee; ages 3-10; no sold-out notice.",
    "addedBy": "claude",
    "city": "nyc"
   },
@@ -498,8 +445,8 @@
     "preschool",
     "indoor"
    ],
-   "verified": "2026-12-13",
-   "sourceNote": "2027 dates, age groupings, venue, free lobby activities and 'not yet announced' pricing confirmed on bam.org/bkff. Last year's Dec 11, 1 PM release and prices from bam.org/bkff26. This is a film event, filed under Theater for lack of a film type. Nov 16, 2026: bam.org/bkff still says to check back in 2027 for on-sale dates and prices. Nov 23, 2026: bam.org/bkff still says to check back in 2027 for on-sale dates and prices; Feb 6-7, 2027 unchanged. Nov 30, 2026: bam.org/bkff re-fetched; still says check back in 2027 for on-sale dates and prices; Feb 6-7, 2027 unchanged. Dec 6, 2026: bam.org/bkff re-fetched; still says check back in 2027 for on-sale dates and prices; Feb 6-7, 2027 unchanged. Dec 13, 2026: bam.org/bkff re-fetched; still 'Check back in 2027 for on-sale dates and ticket prices'; Feb 6-7, 2027 unchanged.",
+   "verified": "2026-12-20",
+   "sourceNote": "2027 dates, age groupings, venue, free lobby activities and 'not yet announced' pricing confirmed on bam.org/bkff. Last year's Dec 11, 1 PM release and prices from bam.org/bkff26. This is a film event, filed under Theater for lack of a film type. Nov 16, 2026: bam.org/bkff still says to check back in 2027 for on-sale dates and prices. Nov 23, 2026: bam.org/bkff still says to check back in 2027 for on-sale dates and prices; Feb 6-7, 2027 unchanged. Nov 30, 2026: bam.org/bkff re-fetched; still says check back in 2027 for on-sale dates and prices; Feb 6-7, 2027 unchanged. Dec 6, 2026: bam.org/bkff re-fetched; still says check back in 2027 for on-sale dates and prices; Feb 6-7, 2027 unchanged. Dec 13, 2026: bam.org/bkff re-fetched; still 'Check back in 2027 for on-sale dates and ticket prices'; Feb 6-7, 2027 unchanged. Rechecked 2026-12-20: bam.org/bkff re-fetched; still 'Check back in 2027 for on-sale dates and ticket prices'; Feb 6-7, 2027 unchanged; age groups 3-5, 6-8, 9+.",
    "addedBy": "claude",
    "city": "nyc"
   },
@@ -741,8 +688,8 @@
     "method": "Enrollment",
     "opensAt": "2026-11-10T10:00:00-05:00",
     "closesAt": "2026-12-04T17:00:00-05:00",
-    "status": "open",
-    "note": "Registration is open now at engage.metmuseum.org until Fri Dec 4 at 5pm, or until classes fill. Family-level Met Members got early access."
+    "status": "closed",
+    "note": "Sign-up for the winter term has closed. Watch for spring classes on the Met's children's classes page."
    },
    "url": "https://www.metmuseum.org/events/programs/met-creates/childrens-classes/winter/hello-met-2-to-4",
    "description": "The Met's winter workshop for its youngest artists, ages 2 to 4. The class meets on eight Thursday mornings.",
@@ -752,8 +699,8 @@
     "museum",
     "indoor"
    ],
-   "verified": "2026-11-16",
-   "sourceNote": "Dates, 11 am time, ages, registration open and close dates: Met winter children's classes page and visit-guides/families/childrens-classes. The registration page could not be fetched, so price, length and caregiver rules are unconfirmed. Nov 16, 2026: winter Hello, Met! page re-fetched; public registration opened Nov 10 at 10am ET and closes Dec 4, 5pm ET or when full. Dates unchanged. Fill status not shown.",
+   "verified": "2026-12-20",
+   "sourceNote": "Dates, 11 am time, ages, registration open and close dates: Met winter children's classes page and visit-guides/families/childrens-classes. The registration page could not be fetched, so price, length and caregiver rules are unconfirmed. Nov 16, 2026: winter Hello, Met! page re-fetched; public registration opened Nov 10 at 10am ET and closes Dec 4, 5pm ET or when full. Dates unchanged. Fill status not shown. Rechecked 2026-12-20: winter Hello, Met! page and Met family programs page re-fetched: registration closed Fri Dec 4, 2026, 5pm ET; dates unchanged (Jan 7-Mar 4, no Feb 18). Status set to closed.",
    "addedBy": "claude",
    "city": "nyc"
   },
@@ -920,8 +867,8 @@
     "cultural",
     "indoor"
    ],
-   "verified": "2026-12-13",
-   "sourceNote": "Dates, 10-5 hours, per-day ticket links, partner, 19th year, address: brooklynkids.org/programs/kwanzaa. The page gives no year, but the weekdays match 2026 and the footer reads 2026. Ages and price are not listed. Dec 13, 2026: brooklynkids.org/programs re-fetched: Celebrate Kwanzaa Dec 26-30 still listed.",
+   "verified": "2026-12-20",
+   "sourceNote": "Dates, 10-5 hours, per-day ticket links, partner, 19th year, address: brooklynkids.org/programs/kwanzaa. The page gives no year, but the weekdays match 2026 and the footer reads 2026. Ages and price are not listed. Dec 13, 2026: brooklynkids.org/programs re-fetched: Celebrate Kwanzaa Dec 26-30 still listed. Rechecked 2026-12-20: brooklynkids.org/kwanzaa re-fetched: Sat Dec 26-Wed Dec 30, 10am-5pm, separate ticket link per day; no sold-out flags, no price or ages shown.",
    "addedBy": "claude",
    "city": "nyc"
   },
@@ -1007,8 +954,8 @@
     "method": "Enrollment",
     "opensAt": "2026-12-16T09:00:00-05:00",
     "closesAt": null,
-    "status": "upcoming",
-    "note": "Winter sign-up opens Wed Dec 16 on the Jazz at Lincoln Center website. The time isn't posted, so check early. Baby and toddler classes filled fast in the fall. Levels: Hipsters 8-15 months, Scatters walkers to 23 months, Stompers 2 to 3.5, Gumbo Group 3.5 to 5.",
+    "status": "open",
+    "note": "Winter sign-up is open on the Jazz at Lincoln Center website. Baby and toddler classes filled fast in the fall, so sign up soon. Levels: Hipsters 8-15 months, Scatters walkers to 23 months, Stompers 2 to 3.5, Gumbo Group 3.5 to 5.",
     "timeKnown": false
    },
    "url": "https://jazz.org/education/public-programs/webop/",
@@ -1020,8 +967,8 @@
     "caregiver-and-me",
     "indoor"
    ],
-   "verified": "2026-12-13",
-   "sourceNote": "The WeBop program page confirmed the fall term dates, $440 price, level age ranges, location and schedule (most baby/toddler sections sold out). It says nothing on winter 2027 dates or registration. jazz.org/education/public-programs confirmed the overall 8 months-7 years range. Nov 16, 2026: WeBop page still shows only the fall term (Sep 28-Nov 22); no winter dates. Nov 23, 2026: jazz.org/webop still shows only the fall term (Sep 28-Nov 22) and says terms run 8 weeks; no winter dates or registration date. Nov 30, 2026: jazz.org/webop re-fetched; still shows only the fall term (Sep 28-Nov 22), $440; no winter dates or registration date. Dec 6, 2026: jazz.org/webop says \"Winter Term JAN 25-MAR 21\" and \"Winter Term goes on sale on December 16\" (no time, no year; weekdays match 2027). opensAt set to Dec 16 09:00 with timeKnown false. Winter price not posted; $440 is fall. Weekday pattern in schedule is from the fall grid. Dec 13, 2026: jazz.org/education/public-programs/webop re-fetched: 'Winter Term goes on sale on December 16' (no time); Winter Term Jan 25-Mar 21; $440 per child now shown for winter; grid Mon Jan 25-Mar 15 (9:30 Scatters, 10:30/12:30/4:45 Stompers, 11:30 Hipsters, 3:45 Gumbo), Tue Jan 26-Mar 16, Fri Jan 29-Mar 19, Sat Jan 30-Mar 20, Sun Jan 31-Mar 21. No sold-out flags.",
+   "verified": "2026-12-20",
+   "sourceNote": "The WeBop program page confirmed the fall term dates, $440 price, level age ranges, location and schedule (most baby/toddler sections sold out). It says nothing on winter 2027 dates or registration. jazz.org/education/public-programs confirmed the overall 8 months-7 years range. Nov 16, 2026: WeBop page still shows only the fall term (Sep 28-Nov 22); no winter dates. Nov 23, 2026: jazz.org/webop still shows only the fall term (Sep 28-Nov 22) and says terms run 8 weeks; no winter dates or registration date. Nov 30, 2026: jazz.org/webop re-fetched; still shows only the fall term (Sep 28-Nov 22), $440; no winter dates or registration date. Dec 6, 2026: jazz.org/webop says \"Winter Term JAN 25-MAR 21\" and \"Winter Term goes on sale on December 16\" (no time, no year; weekdays match 2027). opensAt set to Dec 16 09:00 with timeKnown false. Winter price not posted; $440 is fall. Weekday pattern in schedule is from the fall grid. Dec 13, 2026: jazz.org/education/public-programs/webop re-fetched: 'Winter Term goes on sale on December 16' (no time); Winter Term Jan 25-Mar 21; $440 per child now shown for winter; grid Mon Jan 25-Mar 15 (9:30 Scatters, 10:30/12:30/4:45 Stompers, 11:30 Hipsters, 3:45 Gumbo), Tue Jan 26-Mar 16, Fri Jan 29-Mar 19, Sat Jan 30-Mar 20, Sun Jan 31-Mar 21. No sold-out flags. Rechecked 2026-12-20: jazz.org/education/public-programs/webop still reads 'Winter Term goes on sale on December 16' (date now passed), so status set to open. Term Jan 25-Mar 21, $440 per child, grid unchanged; no class marked sold out or waitlisted. Live cart availability not checked.",
    "addedBy": "claude",
    "city": "nyc"
   },
@@ -1222,21 +1169,34 @@
    "ageMinMonths": 12,
    "ageMaxMonths": 42,
    "ageLabel": "Baby's 1–2.5 years, Toddler's 2–3.5 years",
-   "sessions": [],
-   "schedule": "Spring schedule TBA. Fall classes met Fri and Sat mornings.",
+   "sessions": [
+    {
+     "start": "2027-02-05T09:30:00-05:00",
+     "end": "2027-02-05T10:15:00-05:00"
+    },
+    {
+     "start": "2027-02-05T10:30:00-05:00",
+     "end": "2027-02-05T11:15:00-05:00"
+    },
+    {
+     "start": "2027-02-06T09:00:00-05:00",
+     "end": "2027-02-06T09:45:00-05:00"
+    }
+   ],
+   "schedule": "Spring term starts Fri Feb 5 and runs 17 weeks. Baby's: Fri 9:30am or Sat 9am. Toddler's: Fri 10:30am. Classes are 45 minutes.",
    "recurring": true,
    "priceMin": 408,
    "priceMax": 782,
-   "priceLabel": "$782 per semester or $408 for 8 drop-ins (fall rates)",
+   "priceLabel": "$782 per semester, or $408 for 8 drop-in Fridays (Toddler's)",
    "registration": {
     "required": true,
     "method": "Enrollment",
     "opensAt": null,
     "closesAt": null,
-    "status": "upcoming",
-    "note": "Spring registration dates aren't posted yet. A free trial class is offered in the first week of each semester, so contact ponorato@bsmny.org. A caregiver must attend."
+    "status": "open",
+    "note": "Spring enrollment is open on the school's website. Pick a section and enroll online, or call the registration office at 212-663-6021. A caregiver must attend."
    },
-   "url": "https://www.bsmny.org/early-childhood-fall-2026/",
+   "url": "https://www.bsmny.org/classes/classes-for-early-childhood/",
    "description": "Caregiver-and-child music classes for babies and toddlers at a long-running community music school on West 108th Street. Drop-in packages suit families who can't come every week.",
    "tags": [
     "babies",
@@ -1245,8 +1205,8 @@
     "caregiver-and-me",
     "free-trial"
    ],
-   "verified": "2026-12-13",
-   "sourceNote": "The BSM Early Childhood Fall 2026 page confirmed the under-3 class list, ages, days and times, $782/$408 prices, the free first-week trial and the fall cancellations. The Baby's Musical Mornings class page confirmed 17 weeks, the caregiver requirement and fall start dates (Sep 11/12, 2026). The contact page confirmed the address. No spring 2027 info was posted. Nov 16, 2026: no spring 2027 registration info on bsmny.org pages or the 2026-27 calendar PDF. Nov 23, 2026: early-childhood-fall-2026 and winter-registration pages re-fetched; no spring 2027 dates or registration info. Nov 30, 2026: bsmny.org/winter-registration re-fetched; no spring 2027 dates, prices or registration date for the Musical Mornings classes. Dec 6, 2026: bsmny.org/winter-registration and classes-for-early-childhood re-fetched; both still fall 2026 only ($782 / $408 drop-in); no spring 2027 dates or registration date. Dec 13, 2026: bsmny.org/winter-registration re-fetched; lists only winter classes and a Spring 2026 aid deadline; no spring 2027 Musical Mornings dates, prices or registration date. 2026-27 calendar PDF not fetched.",
+   "verified": "2026-12-20",
+   "sourceNote": "The BSM Early Childhood Fall 2026 page confirmed the under-3 class list, ages, days and times, $782/$408 prices, the free first-week trial and the fall cancellations. The Baby's Musical Mornings class page confirmed 17 weeks, the caregiver requirement and fall start dates (Sep 11/12, 2026). The contact page confirmed the address. No spring 2027 info was posted. Nov 16, 2026: no spring 2027 registration info on bsmny.org pages or the 2026-27 calendar PDF. Nov 23, 2026: early-childhood-fall-2026 and winter-registration pages re-fetched; no spring 2027 dates or registration info. Nov 30, 2026: bsmny.org/winter-registration re-fetched; no spring 2027 dates, prices or registration date for the Musical Mornings classes. Dec 6, 2026: bsmny.org/winter-registration and classes-for-early-childhood re-fetched; both still fall 2026 only ($782 / $408 drop-in); no spring 2027 dates or registration date. Dec 13, 2026: bsmny.org/winter-registration re-fetched; lists only winter classes and a Spring 2026 aid deadline; no spring 2027 Musical Mornings dates, prices or registration date. 2026-27 calendar PDF not fetched. Rechecked 2026-12-20: bsmny.org/classes/classes-for-early-childhood (modified Dec 7, 2026) says 'Enroll now for Spring Semester · Classes start Feb 5'; Baby's Musical Mornings page: Spring 2027 Fri 9:30-10:15 (starts 02/05/27) and Sat 9:00-9:45 (starts 02/06/27), ages 1-2.5, 17 weeks, $782; Toddler's drop-in page: Spring 2027 Fri 10:30-11:15 starting 02/05/27, ages 2.5-3.5, $408 for 8 Fridays Feb 5-Jun 25. Toddler's semester sections (4 options) times not seen; enroll page blocked. Free trial week not re-confirmed so removed from note. Status set to open.",
    "addedBy": "claude",
    "city": "nyc"
   },
@@ -1394,8 +1354,8 @@
     "method": "Enrollment",
     "opensAt": "2026-12-15T00:00:00-05:00",
     "closesAt": null,
-    "status": "upcoming",
-    "note": "General registration opens Tue Dec 15 and closes Feb 28. Classes fill first come, first served. Tuition runs $640, $545 or $450 depending on what your family can pay, plus a $30 fee. Scholarship applications open Dec 8. Questions go to schooladmin@mmdg.org.",
+    "status": "open",
+    "note": "Registration is open until Feb 28 and classes fill first come, first served. Tuition runs $640, $545 or $450 depending on what your family can pay, plus a $30 fee. Questions go to schooladmin@mmdg.org.",
     "timeKnown": false
    },
    "url": "https://markmorrisdancegroup.org/dance-center/the-school/school-calendar-policies-and-procedures/registration-and-tuition/",
@@ -1407,8 +1367,8 @@
     "live-music",
     "indoor"
    ],
-   "verified": "2026-12-13",
-   "sourceNote": "The MMDG Registration and Tuition page confirmed the spring 2027 dates (registration Dec 8, 2026-Feb 28, 2027; classes Feb 1-Jun 14, 2027) and the tuition tiers and $30 fee. The Early Childhood page confirmed ages 18 months-4 years, live music and caregiver participation. The Class Schedule page confirmed the fall section ages. The School page confirmed the address. CORRECTION Nov 16, 2026: the MMDG Registration & Tuition page (markmorrisdancegroup.org/the_school/adults/registration and ?p=21072) says 'General Registration Opens: December 15, 2026' (no time); Dec 8 is the scholarship application opening, not registration. Spring Feb 1-Jun 14, 2027; closes Feb 28. We Dance tiers $640/$545/$450 + $30 fee. Nov 23, 2026: Registration & Tuition page re-fetched; general registration Dec 15, 2026 (no time), scholarships Dec 8, classes Feb 1-Jun 14, 2027, We Dance $640/$545/$450 unchanged. Nov 30, 2026: Registration & Tuition page re-fetched; general registration Dec 15, 2026 (still no time), scholarships Dec 8-Jan 19, classes Feb 1-Jun 14, 2027, registration closes Feb 28, tiers $640/$545/$450 + $30 fee unchanged. Dec 6, 2026: Registration & Tuition page re-fetched; general registration Dec 15, 2026 (no time), scholarships Dec 8-Jan 19, classes Feb 1-Jun 14, 2027, tiers $640/$545/$450 + $30 unchanged. Dec 13, 2026: MMDG Registration & Tuition page re-fetched: 'General Registration Opens: December 15, 2026' (no time), spring Feb 1-Jun 14, 2027, closes Feb 28, We Dance $640/$545/$450 + $30 unchanged.",
+   "verified": "2026-12-20",
+   "sourceNote": "The MMDG Registration and Tuition page confirmed the spring 2027 dates (registration Dec 8, 2026-Feb 28, 2027; classes Feb 1-Jun 14, 2027) and the tuition tiers and $30 fee. The Early Childhood page confirmed ages 18 months-4 years, live music and caregiver participation. The Class Schedule page confirmed the fall section ages. The School page confirmed the address. CORRECTION Nov 16, 2026: the MMDG Registration & Tuition page (markmorrisdancegroup.org/the_school/adults/registration and ?p=21072) says 'General Registration Opens: December 15, 2026' (no time); Dec 8 is the scholarship application opening, not registration. Spring Feb 1-Jun 14, 2027; closes Feb 28. We Dance tiers $640/$545/$450 + $30 fee. Nov 23, 2026: Registration & Tuition page re-fetched; general registration Dec 15, 2026 (no time), scholarships Dec 8, classes Feb 1-Jun 14, 2027, We Dance $640/$545/$450 unchanged. Nov 30, 2026: Registration & Tuition page re-fetched; general registration Dec 15, 2026 (still no time), scholarships Dec 8-Jan 19, classes Feb 1-Jun 14, 2027, registration closes Feb 28, tiers $640/$545/$450 + $30 fee unchanged. Dec 6, 2026: Registration & Tuition page re-fetched; general registration Dec 15, 2026 (no time), scholarships Dec 8-Jan 19, classes Feb 1-Jun 14, 2027, tiers $640/$545/$450 + $30 unchanged. Dec 13, 2026: MMDG Registration & Tuition page re-fetched: 'General Registration Opens: December 15, 2026' (no time), spring Feb 1-Jun 14, 2027, closes Feb 28, We Dance $640/$545/$450 + $30 unchanged. Rechecked 2026-12-20: MMDG Registration & Tuition page (markmorrisdancegroup.org/the_school/adults/registration) re-fetched: General Registration Opens Dec 15, 2026 (now passed), closes Feb 28, 2027; spring Feb 1-Jun 14, 2027; We Dance $640/$545/$450 + $30 unchanged. Status set to open based on the passed date; live class availability not checked.",
    "addedBy": "claude",
    "city": "nyc"
   },
@@ -2464,7 +2424,7 @@
    "city": "nyc",
    "recurring": true,
    "anytime": false,
-   "verified": "2026-12-13",
+   "verified": "2026-12-20",
    "addedBy": "claude",
    "id": "nyc-ymca-dodge-baby-and-me-winter-2027",
    "title": "Baby & Me Stretch, Sing & Play (Winter 2027)",
@@ -2524,8 +2484,8 @@
     "memberOpensAt": "2026-12-12T00:00:00-05:00",
     "timeKnown": false,
     "closesAt": null,
-    "status": "upcoming",
-    "note": "Y members can sign up now. Non-members sign up as program members from Fri Dec 18. Only 8 spots per class."
+    "status": "open",
+    "note": "Sign-up is open to Y members and non-members (as program members). Only 8 spots per class."
    },
    "url": "https://register.ymcanyc.org/programs/EE",
    "description": "A small weekly class where babies and grown-ups stretch, sing and play together. A gentle way to meet other new families nearby.",
@@ -2535,7 +2495,7 @@
     "music",
     "indoor"
    ],
-   "sourceNote": "register.ymcanyc.org/programs/EE (fetched Nov 23, 2026): Winter session Jan 4-Feb 28, 2027; Dodge YMCA, Tue 11:15am-12:00pm, ages up to 2, class size 8, $263 member / $354 program member, registration Member 12/12/2026, Program Member 12/18/2026 (no time). opensAt is the program-member (non-member) date Dec 18; memberOpensAt is Dec 12. Tuesday dates computed from the session range (no holiday skips listed). Address from general knowledge; the branch about page could not be fetched. Nov 30, 2026: YMCA NYC registration site (programs/A1) re-fetched: Winter Jan 4-Feb 28, 2027; Member registration Dec 12, Program Member Dec 18 for most branches (LIC Dec 19); no time of day given. Program-specific page not re-fetched. Dec 6, 2026: register.ymcanyc.org/programs/PS re-fetched: Winter Jan 4-Feb 28, 2027; Member registration 12/12/2026, Program Member 12/12 or 12/18 depending on class; no time of day. Consistent with this listing. Program-specific page not re-fetched. Dec 13, 2026: register.ymcanyc.org/programs/EE re-fetched: winter (Jan 4-Feb 28, 2027) section is THURSDAY 11:15am-12:00pm (fall II was also Thu; Tuesday applies to spring). Sessions changed to Thursdays. Member price $263 (no register date shown, so open to members), Program Member 'Register 12/18/2026' $354, class size 8."
+   "sourceNote": "register.ymcanyc.org/programs/EE (fetched Nov 23, 2026): Winter session Jan 4-Feb 28, 2027; Dodge YMCA, Tue 11:15am-12:00pm, ages up to 2, class size 8, $263 member / $354 program member, registration Member 12/12/2026, Program Member 12/18/2026 (no time). opensAt is the program-member (non-member) date Dec 18; memberOpensAt is Dec 12. Tuesday dates computed from the session range (no holiday skips listed). Address from general knowledge; the branch about page could not be fetched. Nov 30, 2026: YMCA NYC registration site (programs/A1) re-fetched: Winter Jan 4-Feb 28, 2027; Member registration Dec 12, Program Member Dec 18 for most branches (LIC Dec 19); no time of day given. Program-specific page not re-fetched. Dec 6, 2026: register.ymcanyc.org/programs/PS re-fetched: Winter Jan 4-Feb 28, 2027; Member registration 12/12/2026, Program Member 12/12 or 12/18 depending on class; no time of day. Consistent with this listing. Program-specific page not re-fetched. Dec 13, 2026: register.ymcanyc.org/programs/EE re-fetched: winter (Jan 4-Feb 28, 2027) section is THURSDAY 11:15am-12:00pm (fall II was also Thu; Tuesday applies to spring). Sessions changed to Thursdays. Member price $263 (no register date shown, so open to members), Program Member 'Register 12/18/2026' $354, class size 8. Rechecked 2026-12-20: register.ymcanyc.org re-fetched: winter Jan 4-Feb 28, 2027 listing no longer shows a 'Register <date>' line, so sign-up is open to all. Times and prices unchanged; no Class Full flag."
   },
   {
    "city": "nyc",
@@ -2618,7 +2578,7 @@
    "city": "nyc",
    "recurring": true,
    "anytime": false,
-   "verified": "2026-12-13",
+   "verified": "2026-12-20",
    "addedBy": "claude",
    "id": "nyc-ymca-west-side-ballet-jazz-3-4-winter-2027",
    "title": "Ballet & Movement for 3 and 4 Year Olds (Winter 2027)",
@@ -2667,7 +2627,7 @@
      "end": "2027-02-27T11:05:00-05:00"
     }
    ],
-   "schedule": "Saturdays Jan 9 to Feb 27. Beginner 9:30 to 10:15am, Intermediate 10:20 to 11:05am.",
+   "schedule": "Saturdays Jan 9 to Feb 27. Beginner 9:30 to 10:15am (Intermediate 10:20am is full).",
    "priceMin": 275,
    "priceMax": 340,
    "priceLabel": "$275 for Y members, $340 for program members",
@@ -2678,8 +2638,8 @@
     "memberOpensAt": "2026-12-12T00:00:00-05:00",
     "timeKnown": false,
     "closesAt": null,
-    "status": "upcoming",
-    "note": "Y members can sign up now. Non-members sign up as program members from Fri Dec 18 for Intermediate and Sat Dec 19 for Beginner. Only 8 spots per class."
+    "status": "open",
+    "note": "Sign-up is open for the Beginner class. The Intermediate class is full. Only 8 spots per class."
    },
    "url": "https://register.ymcanyc.org/programs/DU",
    "description": "A first ballet class with lots of movement for preschoolers, in a small group of up to 8. Pick the beginner or intermediate group.",
@@ -2688,13 +2648,13 @@
     "dance",
     "indoor"
    ],
-   "sourceNote": "register.ymcanyc.org/programs/DU (fetched Nov 23, 2026): Winter Jan 4-Feb 28, 2027, West Side YMCA, Ballet/Jazz 3-4 yrs, Sat 10:00-10:45am, class size 8, $250 member / $320 program member, registration Member 12/12/2026, Program Member 12/18/2026 (no time). Whether caregivers stay is not stated. Address from general knowledge; branch page not fetched. Nov 30, 2026: YMCA NYC registration site (programs/A1) re-fetched: Winter Jan 4-Feb 28, 2027; Member registration Dec 12, Program Member Dec 18 for most branches (LIC Dec 19); no time of day given. Program-specific page not re-fetched. Dec 6, 2026: register.ymcanyc.org/programs/PS re-fetched: Winter Jan 4-Feb 28, 2027; Member registration 12/12/2026, Program Member 12/12 or 12/18 depending on class; no time of day. Consistent with this listing. Program-specific page not re-fetched. Dec 13, 2026: register.ymcanyc.org/programs/DU re-fetched: no 'Ballet/Jazz 3-4' in winter any more. West Side YMCA winter lists 'Ballet&Movement 3-4yr Beginner' Sat 9:30-10:15 (Program Member register 12/19/2026) and 'Ballet&Movement 3-4yr Intermed' Sat 10:20-11:05 (Program Member register 12/18/2026), $275 member / $340 program member, class size 8. Listing switched to these classes (id kept). Sessions span both groups."
+   "sourceNote": "register.ymcanyc.org/programs/DU (fetched Nov 23, 2026): Winter Jan 4-Feb 28, 2027, West Side YMCA, Ballet/Jazz 3-4 yrs, Sat 10:00-10:45am, class size 8, $250 member / $320 program member, registration Member 12/12/2026, Program Member 12/18/2026 (no time). Whether caregivers stay is not stated. Address from general knowledge; branch page not fetched. Nov 30, 2026: YMCA NYC registration site (programs/A1) re-fetched: Winter Jan 4-Feb 28, 2027; Member registration Dec 12, Program Member Dec 18 for most branches (LIC Dec 19); no time of day given. Program-specific page not re-fetched. Dec 6, 2026: register.ymcanyc.org/programs/PS re-fetched: Winter Jan 4-Feb 28, 2027; Member registration 12/12/2026, Program Member 12/12 or 12/18 depending on class; no time of day. Consistent with this listing. Program-specific page not re-fetched. Dec 13, 2026: register.ymcanyc.org/programs/DU re-fetched: no 'Ballet/Jazz 3-4' in winter any more. West Side YMCA winter lists 'Ballet&Movement 3-4yr Beginner' Sat 9:30-10:15 (Program Member register 12/19/2026) and 'Ballet&Movement 3-4yr Intermed' Sat 10:20-11:05 (Program Member register 12/18/2026), $275 member / $340 program member, class size 8. Listing switched to these classes (id kept). Sessions span both groups. Rechecked 2026-12-20: register.ymcanyc.org/programs/DU re-fetched: Beginner Sat 9:30-10:15 open (class size 8, no register date), Intermed Sat 10:20-11:05 'Class Full'; $275/$340 unchanged. Status open (beginner)."
   },
   {
    "city": "nyc",
    "recurring": true,
    "anytime": false,
-   "verified": "2026-12-13",
+   "verified": "2026-12-20",
    "addedBy": "claude",
    "id": "nyc-ymca-park-slope-little-engineers-winter-2027",
    "title": "Little Engineers (Winter 2027)",
@@ -2746,8 +2706,8 @@
     "memberOpensAt": "2026-12-12T00:00:00-05:00",
     "timeKnown": false,
     "closesAt": null,
-    "status": "upcoming",
-    "note": "Y members can register from Sat Dec 12. Non-members sign up as program members from Sat Dec 19. Only 10 spots."
+    "status": "open",
+    "note": "Sign-up is open to Y members and non-members (as program members). Only 10 spots."
    },
    "url": "https://register.ymcanyc.org/programs/PN",
    "description": "A hands-on building and problem-solving class for preschoolers, in a small group of up to 10.",
@@ -2756,7 +2716,7 @@
     "stem",
     "indoor"
    ],
-   "sourceNote": "register.ymcanyc.org/programs/PN (fetched Nov 23, 2026): Little Engineers ages 3-4, Park Slope Armory YMCA, winter Jan 4-Feb 28, 2027, Mon 3:15-4:00pm, class size 10, $220 (1 day) / $420 (2 days) member, $304 / $608 program member, registration Member 12/12/2026, Program Member 12/19/2026. Page lists only Mondays here although a 2-day price exists. Sessions skip MLK Day and Presidents Day by assumption. Class content description is general. Address from general knowledge. Nov 30, 2026: YMCA NYC registration site (programs/A1) re-fetched: Winter Jan 4-Feb 28, 2027; Member registration Dec 12, Program Member Dec 18 for most branches (LIC Dec 19); no time of day given. Program-specific page not re-fetched. Dec 6, 2026: register.ymcanyc.org/programs/PS re-fetched: Winter Jan 4-Feb 28, 2027; Member registration 12/12/2026, Program Member 12/12 or 12/18 depending on class; no time of day. Consistent with this listing. Program-specific page not re-fetched. Dec 13, 2026: register.ymcanyc.org/programs/PN re-fetched: Little Engineers (3-4) Mon 3:15-4:00pm, $220/$420 member, Program Member register 12/19/2026 $304/$608, class size 10, not full. Unchanged."
+   "sourceNote": "register.ymcanyc.org/programs/PN (fetched Nov 23, 2026): Little Engineers ages 3-4, Park Slope Armory YMCA, winter Jan 4-Feb 28, 2027, Mon 3:15-4:00pm, class size 10, $220 (1 day) / $420 (2 days) member, $304 / $608 program member, registration Member 12/12/2026, Program Member 12/19/2026. Page lists only Mondays here although a 2-day price exists. Sessions skip MLK Day and Presidents Day by assumption. Class content description is general. Address from general knowledge. Nov 30, 2026: YMCA NYC registration site (programs/A1) re-fetched: Winter Jan 4-Feb 28, 2027; Member registration Dec 12, Program Member Dec 18 for most branches (LIC Dec 19); no time of day given. Program-specific page not re-fetched. Dec 6, 2026: register.ymcanyc.org/programs/PS re-fetched: Winter Jan 4-Feb 28, 2027; Member registration 12/12/2026, Program Member 12/12 or 12/18 depending on class; no time of day. Consistent with this listing. Program-specific page not re-fetched. Dec 13, 2026: register.ymcanyc.org/programs/PN re-fetched: Little Engineers (3-4) Mon 3:15-4:00pm, $220/$420 member, Program Member register 12/19/2026 $304/$608, class size 10, not full. Unchanged. Rechecked 2026-12-20: register.ymcanyc.org re-fetched: winter Jan 4-Feb 28, 2027 listing no longer shows a 'Register <date>' line, so sign-up is open to all. Times and prices unchanged; no Class Full flag."
   },
   {
    "city": "nyc",
@@ -3298,7 +3258,7 @@
   {
    "city": "nyc",
    "addedBy": "claude",
-   "verified": "2026-12-13",
+   "verified": "2026-12-20",
    "recurring": true,
    "anytime": false,
    "tags": [
@@ -3362,19 +3322,19 @@
     "method": "Enrollment",
     "opensAt": "2026-12-19T00:00:00-05:00",
     "closesAt": null,
-    "status": "upcoming",
-    "note": "Y members can sign up now. Non-members sign up as program members from Sat Dec 19. Only 10 spots.",
+    "status": "open",
+    "note": "Sign-up is open to Y members and non-members (as program members). Only 10 spots.",
     "timeKnown": false,
     "memberOpensAt": "2026-12-12T00:00:00-05:00"
    },
    "url": "https://register.ymcanyc.org/programs/PN",
    "description": "A small building and problem-solving class for young toddlers, with blocks and simple hands-on challenges.",
-   "sourceNote": "register.ymcanyc.org/programs/PN (Dec 13, 2026): Little Engineers (2-3), Park Slope Armory YMCA, winter Jan 4-Feb 28, 2027, Wed 11:00-11:45am, class size 10, not full; $220 (1 day) member, $304 program member; Program Member 'Register 12/19/2026'; member register date not shown (members opened Dec 12 per earlier YMCA checks). Wednesday dates computed (Feb 17 kept; no holiday skips listed). Whether caregivers stay not stated. Address from general knowledge."
+   "sourceNote": "register.ymcanyc.org/programs/PN (Dec 13, 2026): Little Engineers (2-3), Park Slope Armory YMCA, winter Jan 4-Feb 28, 2027, Wed 11:00-11:45am, class size 10, not full; $220 (1 day) member, $304 program member; Program Member 'Register 12/19/2026'; member register date not shown (members opened Dec 12 per earlier YMCA checks). Wednesday dates computed (Feb 17 kept; no holiday skips listed). Whether caregivers stay not stated. Address from general knowledge. Rechecked 2026-12-20: register.ymcanyc.org re-fetched: winter Jan 4-Feb 28, 2027 listing no longer shows a 'Register <date>' line, so sign-up is open to all. Times and prices unchanged; no Class Full flag."
   },
   {
    "city": "nyc",
    "addedBy": "claude",
-   "verified": "2026-12-13",
+   "verified": "2026-12-20",
    "recurring": true,
    "anytime": false,
    "tags": [
@@ -3431,19 +3391,19 @@
     "method": "Enrollment",
     "opensAt": "2026-12-19T00:00:00-05:00",
     "closesAt": null,
-    "status": "upcoming",
-    "note": "Y members can sign up now. Non-members sign up as program members from Sat Dec 19. Only 10 spots.",
+    "status": "open",
+    "note": "Sign-up is open to Y members and non-members (as program members). Only 10 spots.",
     "timeKnown": false,
     "memberOpensAt": "2026-12-12T00:00:00-05:00"
    },
    "url": "https://register.ymcanyc.org/programs/PN",
    "description": "Simple science play for toddlers and preschoolers: mixing, pouring, sorting and finding out what happens next.",
-   "sourceNote": "register.ymcanyc.org/programs/PN (Dec 13, 2026): Ready,Set,Science (2-4), Park Slope Armory YMCA, winter Jan 4-Feb 28, 2027, Mon 10:45-11:30am, class size 10; $220/$440 member, $304/$608 program member; Program Member 'Register 12/19/2026'. Sessions skip MLK Day and Presidents Day by assumption. Class content description is general."
+   "sourceNote": "register.ymcanyc.org/programs/PN (Dec 13, 2026): Ready,Set,Science (2-4), Park Slope Armory YMCA, winter Jan 4-Feb 28, 2027, Mon 10:45-11:30am, class size 10; $220/$440 member, $304/$608 program member; Program Member 'Register 12/19/2026'. Sessions skip MLK Day and Presidents Day by assumption. Class content description is general. Rechecked 2026-12-20: register.ymcanyc.org re-fetched: winter Jan 4-Feb 28, 2027 listing no longer shows a 'Register <date>' line, so sign-up is open to all. Times and prices unchanged; no Class Full flag."
   },
   {
    "city": "nyc",
    "addedBy": "claude",
-   "verified": "2026-12-13",
+   "verified": "2026-12-20",
    "recurring": true,
    "anytime": false,
    "tags": [
@@ -3508,19 +3468,19 @@
     "method": "Enrollment",
     "opensAt": "2026-12-18T00:00:00-05:00",
     "closesAt": null,
-    "status": "upcoming",
-    "note": "Y members can sign up now. Non-members sign up as program members from Fri Dec 18. Up to 10 kids.",
+    "status": "open",
+    "note": "Sign-up is open to Y members and non-members (as program members). Up to 10 kids.",
     "timeKnown": false,
     "memberOpensAt": "2026-12-12T00:00:00-05:00"
    },
    "url": "https://register.ymcanyc.org/programs/A1",
    "description": "A gentle half-hour swim class where toddlers splash, kick and get used to the water in a parent's arms.",
-   "sourceNote": "register.ymcanyc.org/programs/A1 (Dec 13, 2026): Water Exploration 18-36 months, Harlem YMCA, winter Jan 4-Feb 28, 2027, Sat 10:40-11:10am, class size 10; $230 member, $315 program member, Program Member 'Register 12/18/2026'. Address from general knowledge; lat/lng approximate."
+   "sourceNote": "register.ymcanyc.org/programs/A1 (Dec 13, 2026): Water Exploration 18-36 months, Harlem YMCA, winter Jan 4-Feb 28, 2027, Sat 10:40-11:10am, class size 10; $230 member, $315 program member, Program Member 'Register 12/18/2026'. Address from general knowledge; lat/lng approximate. Rechecked 2026-12-20: register.ymcanyc.org re-fetched: winter Jan 4-Feb 28, 2027 listing no longer shows a 'Register <date>' line, so sign-up is open to all. Times and prices unchanged; no Class Full flag."
   },
   {
    "city": "nyc",
    "addedBy": "claude",
-   "verified": "2026-12-13",
+   "verified": "2026-12-20",
    "recurring": true,
    "anytime": false,
    "tags": [
@@ -3586,19 +3546,19 @@
     "method": "Enrollment",
     "opensAt": "2026-12-18T00:00:00-05:00",
     "closesAt": null,
-    "status": "upcoming",
-    "note": "Y members can sign up now. Non-members sign up as program members from Fri Dec 18. Saturday groups take 10 kids, weekday groups 5.",
+    "status": "open",
+    "note": "Sign-up is open to Y members and non-members (as program members). Saturday groups take 10 kids, weekday groups 5. The Wednesday group was almost full.",
     "timeKnown": false,
     "memberOpensAt": "2026-12-12T00:00:00-05:00"
    },
    "url": "https://register.ymcanyc.org/programs/A1",
    "description": "A first swim class for babies and toddlers with a parent in the pool. Songs and games help little ones feel safe in the water.",
-   "sourceNote": "register.ymcanyc.org/programs/A1 (Dec 13, 2026): Water Discovery 6-36 mos, McBurney YMCA, winter Jan 4-Feb 28, 2027: Sat 9:00-9:30 and 11:20-11:50 (size 10), Wed and Fri 10:00-10:30 (size 5); member $276/1 day, program member $382, Program Member 'Register 12/18/2026'. Sessions list the Sat 9am group. Address from general knowledge."
+   "sourceNote": "register.ymcanyc.org/programs/A1 (Dec 13, 2026): Water Discovery 6-36 mos, McBurney YMCA, winter Jan 4-Feb 28, 2027: Sat 9:00-9:30 and 11:20-11:50 (size 10), Wed and Fri 10:00-10:30 (size 5); member $276/1 day, program member $382, Program Member 'Register 12/18/2026'. Sessions list the Sat 9am group. Address from general knowledge. Rechecked 2026-12-20: register.ymcanyc.org re-fetched: winter Jan 4-Feb 28, 2027 listing no longer shows a 'Register <date>' line, so sign-up is open to all. Times and prices unchanged; no Class Full flag. Wed 10am group shows 'Only 3 spots left'."
   },
   {
    "city": "nyc",
    "addedBy": "claude",
-   "verified": "2026-12-13",
+   "verified": "2026-12-20",
    "recurring": true,
    "anytime": false,
    "tags": [
@@ -3622,39 +3582,39 @@
    "ageLabel": "6 to 18 months with a grown-up in the water",
    "sessions": [
     {
-     "start": "2027-01-09T09:00:00-05:00",
-     "end": "2027-01-09T09:30:00-05:00"
+     "start": "2027-01-08T09:30:00-05:00",
+     "end": "2027-01-08T10:00:00-05:00"
     },
     {
-     "start": "2027-01-16T09:00:00-05:00",
-     "end": "2027-01-16T09:30:00-05:00"
+     "start": "2027-01-15T09:30:00-05:00",
+     "end": "2027-01-15T10:00:00-05:00"
     },
     {
-     "start": "2027-01-23T09:00:00-05:00",
-     "end": "2027-01-23T09:30:00-05:00"
+     "start": "2027-01-22T09:30:00-05:00",
+     "end": "2027-01-22T10:00:00-05:00"
     },
     {
-     "start": "2027-01-30T09:00:00-05:00",
-     "end": "2027-01-30T09:30:00-05:00"
+     "start": "2027-01-29T09:30:00-05:00",
+     "end": "2027-01-29T10:00:00-05:00"
     },
     {
-     "start": "2027-02-06T09:00:00-05:00",
-     "end": "2027-02-06T09:30:00-05:00"
+     "start": "2027-02-05T09:30:00-05:00",
+     "end": "2027-02-05T10:00:00-05:00"
     },
     {
-     "start": "2027-02-13T09:00:00-05:00",
-     "end": "2027-02-13T09:30:00-05:00"
+     "start": "2027-02-12T09:30:00-05:00",
+     "end": "2027-02-12T10:00:00-05:00"
     },
     {
-     "start": "2027-02-20T09:00:00-05:00",
-     "end": "2027-02-20T09:30:00-05:00"
+     "start": "2027-02-19T09:30:00-05:00",
+     "end": "2027-02-19T10:00:00-05:00"
     },
     {
-     "start": "2027-02-27T09:00:00-05:00",
-     "end": "2027-02-27T09:30:00-05:00"
+     "start": "2027-02-26T09:30:00-05:00",
+     "end": "2027-02-26T10:00:00-05:00"
     }
    ],
-   "schedule": "Saturdays 9 to 9:30am, Jan 9 to Feb 27. Also Sundays 9:35am.",
+   "schedule": "Fridays 9:30 to 10am, Jan 8 to Feb 26. The Saturday and Sunday groups are full.",
    "priceMin": 214,
    "priceMax": 354,
    "priceLabel": "$214 for Y members, $354 for program members (one day a week)",
@@ -3663,19 +3623,19 @@
     "method": "Enrollment",
     "opensAt": "2026-12-19T00:00:00-05:00",
     "closesAt": null,
-    "status": "upcoming",
-    "note": "Y members can sign up now. Non-members sign up as program members from Sat Dec 19. Up to 10 babies.",
+    "status": "open",
+    "note": "Sign-up is open for the Friday group only. The weekend groups are full. Up to 10 babies.",
     "timeKnown": false,
     "memberOpensAt": "2026-12-12T00:00:00-05:00"
    },
    "url": "https://register.ymcanyc.org/programs/A1",
    "description": "A short weekend swim class for babies and a parent. Babies float, splash and sing along in warm water.",
-   "sourceNote": "register.ymcanyc.org/programs/A1 (Dec 13, 2026): Water Discovery 6-18 months, Prospect Park YMCA, winter Jan 4-Feb 28, 2027, Sat 9:00-9:30am and Sun 9:35-10:05am, class size 10; member $214 (1 day), program member $354, Program Member 'Register 12/19/2026'. Address from general knowledge; 'warm water' description general."
+   "sourceNote": "register.ymcanyc.org/programs/A1 (Dec 13, 2026): Water Discovery 6-18 months, Prospect Park YMCA, winter Jan 4-Feb 28, 2027, Sat 9:00-9:30am and Sun 9:35-10:05am, class size 10; member $214 (1 day), program member $354, Program Member 'Register 12/19/2026'. Address from general knowledge; 'warm water' description general. Rechecked 2026-12-20: register.ymcanyc.org/programs/A1 re-fetched: Prospect Park Water Discovery 6-18 months now Sun 9:35 'Class Full', Sat 9:00 'Class Full', Fri 9:30-10:00 open (size 10); $214/$354 unchanged; no register date line. Sessions switched to the Friday group (Fridays computed Jan 8-Feb 26)."
   },
   {
    "city": "nyc",
    "addedBy": "claude",
-   "verified": "2026-12-13",
+   "verified": "2026-12-20",
    "recurring": true,
    "anytime": false,
    "tags": [
@@ -3741,14 +3701,154 @@
     "method": "Enrollment",
     "opensAt": "2026-12-18T00:00:00-05:00",
     "closesAt": null,
-    "status": "upcoming",
-    "note": "Y members can sign up now. Non-members sign up as program members from Fri Dec 18. Up to 12 kids.",
+    "status": "open",
+    "note": "Sign-up is open to Y members and non-members (as program members). Up to 12 kids.",
     "timeKnown": false,
     "memberOpensAt": "2026-12-12T00:00:00-05:00"
    },
    "url": "https://register.ymcanyc.org/programs/A1",
    "description": "A Saturday morning swim class where babies and toddlers learn to enjoy the water with a parent beside them.",
-   "sourceNote": "register.ymcanyc.org/programs/A1 (Dec 13, 2026): Water Discovery 6mon-36mo, Northeast Bronx YMCA, winter Jan 4-Feb 28, 2027, Sat 9:00-9:30am, class size 12; member $168, program member $295, Program Member 'Register 12/18/2026'. Address and lat/lng from general knowledge, approximate."
+   "sourceNote": "register.ymcanyc.org/programs/A1 (Dec 13, 2026): Water Discovery 6mon-36mo, Northeast Bronx YMCA, winter Jan 4-Feb 28, 2027, Sat 9:00-9:30am, class size 12; member $168, program member $295, Program Member 'Register 12/18/2026'. Address and lat/lng from general knowledge, approximate. Rechecked 2026-12-20: register.ymcanyc.org re-fetched: winter Jan 4-Feb 28, 2027 listing no longer shows a 'Register <date>' line, so sign-up is open to all. Times and prices unchanged; no Class Full flag."
+  },
+  {
+   "id": "nyc-very-hungry-caterpillar-show-dr2-2026",
+   "title": "The Very Hungry Caterpillar Show",
+   "organizer": "Daryl Roth Theatre / Mermaid Theatre of Nova Scotia",
+   "type": "Theater",
+   "venue": "DR2 Theatre",
+   "address": "101 East 15th Street, New York, NY 10003",
+   "neighborhood": "Union Square",
+   "borough": "Manhattan",
+   "lat": 40.7353,
+   "lng": -73.9889,
+   "ageMinMonths": 6,
+   "ageMaxMonths": 71,
+   "ageLabel": "6 months and up",
+   "sessions": [
+    {
+     "start": "2026-12-26T11:30:00-05:00",
+     "end": "2026-12-26T12:25:00-05:00"
+    },
+    {
+     "start": "2026-12-26T15:30:00-05:00",
+     "end": "2026-12-26T16:25:00-05:00"
+    },
+    {
+     "start": "2026-12-27T10:00:00-05:00",
+     "end": "2026-12-27T10:55:00-05:00"
+    },
+    {
+     "start": "2026-12-27T12:00:00-05:00",
+     "end": "2026-12-27T12:55:00-05:00"
+    },
+    {
+     "start": "2027-01-02T11:30:00-05:00",
+     "end": "2027-01-02T12:25:00-05:00"
+    },
+    {
+     "start": "2027-01-02T15:30:00-05:00",
+     "end": "2027-01-02T16:25:00-05:00"
+    },
+    {
+     "start": "2027-01-03T10:00:00-05:00",
+     "end": "2027-01-03T10:55:00-05:00"
+    },
+    {
+     "start": "2027-01-03T12:00:00-05:00",
+     "end": "2027-01-03T12:55:00-05:00"
+    },
+    {
+     "start": "2027-01-09T11:30:00-05:00",
+     "end": "2027-01-09T12:25:00-05:00"
+    },
+    {
+     "start": "2027-01-09T15:30:00-05:00",
+     "end": "2027-01-09T16:25:00-05:00"
+    },
+    {
+     "start": "2027-01-10T10:00:00-05:00",
+     "end": "2027-01-10T10:55:00-05:00"
+    },
+    {
+     "start": "2027-01-10T12:00:00-05:00",
+     "end": "2027-01-10T12:55:00-05:00"
+    }
+   ],
+   "schedule": "Weekends through Sun Jan 10. Sat 11:30am and 3:30pm, Sun 10am and noon. About 55 minutes, no intermission.",
+   "recurring": true,
+   "anytime": false,
+   "priceMin": null,
+   "priceMax": null,
+   "priceLabel": "See the official page for prices",
+   "registration": {
+    "required": true,
+    "method": "Tickets",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "open",
+    "note": "Buy tickets online through Telecharge or by phone at 212-239-6200. The run ends Jan 10, so book soon."
+   },
+   "url": "https://www.darylroththeatre.com/production/the-very-hungry-caterpillar-show-2026/",
+   "description": "Big glowing puppets bring four Eric Carle picture books to life, including the hungry caterpillar. The show is short, gentle and made for very young first-time theatergoers.",
+   "tags": [
+    "puppets",
+    "babies",
+    "toddlers",
+    "indoor",
+    "theater"
+   ],
+   "verified": "2026-12-20",
+   "sourceNote": "Added 2026-12-20. darylroththeatre.com production page: DR2 Theatre, 101 E 15th St; run June 27, 2026-Jan 10, 2027; ages 1 to 99; about an hour; tickets via Telecharge, 212.239.6200. broadwaydirect.com show page (retrieved Dec 21): weekly Sat 11:30am/3:30pm, Sun 10am/12pm; 'On Sale Through January 10 2027'; recommended 6 months+; ~55 min no intermission. Prices and holiday-week extra shows not shown. Four Eric Carle stories detail from general knowledge of the Mermaid Theatre production. Lat/lng approximate.",
+   "addedBy": "claude",
+   "city": "nyc"
+  },
+  {
+   "id": "nyc-musica-reginae-marvelous-marimba-2027",
+   "title": "Marvelous Marimba: Free Family Concert",
+   "organizer": "Musica Reginae Productions",
+   "type": "Music",
+   "venue": "The Church-in-the-Gardens",
+   "address": "50 Ascan Avenue, Queens, NY 11375",
+   "neighborhood": "Forest Hills",
+   "borough": "Queens",
+   "lat": 40.7166,
+   "lng": -73.8424,
+   "ageMinMonths": 0,
+   "ageMaxMonths": 71,
+   "ageLabel": "All ages",
+   "sessions": [
+    {
+     "start": "2027-01-23T16:00:00-05:00",
+     "end": "2027-01-23T17:00:00-05:00"
+    }
+   ],
+   "schedule": "Sat Jan 23, 4 to 5pm. Doors open 3:45pm.",
+   "recurring": false,
+   "anytime": false,
+   "priceMin": 0,
+   "priceMax": 0,
+   "priceLabel": "Free (donations welcome)",
+   "registration": {
+    "required": true,
+    "method": "Free RSVP",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "open",
+    "note": "Reserve free spots on Eventbrite. If your plans change, cancel your reservation so another family can go."
+   },
+   "url": "https://www.eventbrite.com/e/marvelous-marimba-an-interactive-concert-for-kids-registration-2001892328845",
+   "description": "An hour-long interactive concert where kids hear how the marimba makes its sounds. A marimba player and a teaching artist lead the show in a church in Forest Hills.",
+   "tags": [
+    "free",
+    "music",
+    "indoor",
+    "toddlers",
+    "preschool"
+   ],
+   "verified": "2026-12-20",
+   "sourceNote": "Added 2026-12-20. Musica Reginae Productions' Eventbrite registration page (retrieved Dec 9): Sat Jan 23, 2027, 4-5pm, doors 3:45pm, Church-in-the-Gardens, 50 Ascan Ave, Queens 11375; all ages; free with suggested donation; Makoto Nakura (marimba), Barbara Podgurski (host); asks attendees to reserve and cancel if not attending. Lat/lng approximate.",
+   "addedBy": "claude",
+   "city": "nyc"
   }
  ]
 }

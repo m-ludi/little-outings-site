@@ -1,7 +1,7 @@
 {
  "version": 1,
  "city": "dc",
- "updatedAt": "2026-12-14T02:03:37+00:00",
+ "updatedAt": "2026-12-21T02:05:08+00:00",
  "events": [
   {
    "id": "dc-national-zoo-zoolights",
@@ -91,8 +91,8 @@
     "indoor",
     "outdoor"
    ],
-   "verified": "2026-11-16",
-   "sourceNote": "From usbg.gov/holiday (2026 show): Nov 26, 2026 to Jan 3, 2027, Conservatory and outdoor train display 10am-5pm daily, closed Dec 25, open to 8pm with live music 5-8pm on Dec 8, 10, 15, 17, 22 and 29, free with no tickets for any area, trains may not run in bad weather, strollers welcome, address 100 Maryland Ave SW. Sessions are opening weekend, all six evening nights and closing day. Rechecked 2026-11-16 on usbg.gov/holiday: details unchanged. Dec 13, 2026: usbg.gov/holiday could not be fetched this run (permission not granted). Per-night sessions replaced with one spanning session from today to Jan 3, using the run, hours and evening dates from the Nov 16 check.",
+   "verified": "2026-12-20",
+   "sourceNote": "From usbg.gov/holiday (2026 show): Nov 26, 2026 to Jan 3, 2027, Conservatory and outdoor train display 10am-5pm daily, closed Dec 25, open to 8pm with live music 5-8pm on Dec 8, 10, 15, 17, 22 and 29, free with no tickets for any area, trains may not run in bad weather, strollers welcome, address 100 Maryland Ave SW. Sessions are opening weekend, all six evening nights and closing day. Rechecked 2026-11-16 on usbg.gov/holiday: details unchanged. Dec 13, 2026: usbg.gov/holiday could not be fetched this run (permission not granted). Per-night sessions replaced with one spanning session from today to Jan 3, using the run, hours and evening dates from the Nov 16 check. Rechecked 2026-12-20: usbg.gov/holiday: Nov 26, 2026-Jan 3, 2027, 10am-5pm daily, closed Dec 25; open to 8pm Dec 22 and 29 with live music; free, no tickets; sensory-friendly evening Jan 2 needs registration.",
    "addedBy": "claude",
    "city": "dc"
   },
@@ -153,11 +153,11 @@
    "borough": "Washington",
    "recurring": false,
    "anytime": false,
-   "verified": "2026-11-23",
+   "verified": "2026-12-20",
    "addedBy": "claude",
    "city": "dc",
    "id": "dc-nbm-winter-skate-spectacular",
-   "title": "Winter Skate Spectacular",
+   "title": "Great Hall Roller Rink",
    "organizer": "National Building Museum",
    "type": "Play",
    "venue": "National Building Museum, Great Hall",
@@ -174,7 +174,7 @@
      "end": "2027-01-10T17:00:00-05:00"
     }
    ],
-   "schedule": "Dec 17 to Jan 10, Thu to Mon 10am-5pm, 45-minute sessions. Closed Christmas",
+   "schedule": "Dec 17 to Jan 10, Thu to Mon 10am-5pm, plus Tue and Wed Dec 22, 23, 28 and 29. 45-minute sessions. Closed Christmas",
    "priceMin": 12,
    "priceMax": 15,
    "priceLabel": "Adults $15, kids $12, skate rental $5",
@@ -187,63 +187,14 @@
     "note": "Book a skate time online. Kids 6 and under must skate with a ticketed adult in skates. Everyone signs a waiver. Sales are final."
    },
    "url": "https://nbm.org/skate-spectacular/",
-   "description": "An indoor skating rink set up in the museum's huge columned hall. Sessions are short, which suits first-time preschool skaters. A Noon Year's Eve party is held on Dec 31.",
+   "description": "A roller rink set up in the museum's huge columned hall. Sessions are short, which suits first-time preschool skaters.",
    "tags": [
     "indoor",
     "skating",
     "holiday",
     "winter-break"
    ],
-   "sourceNote": "nbm.org/skate-spectacular (read 2026-11-23): rink Dec 17, 2026-Jan 10, 2027, museum hours Thu-Mon 10am-5pm, closed Christmas, 45-min sessions, adults $15, youth/seniors $12, rental $5, children 6 and under need a ticketed chaperone in skates, waiver, tickets via orders.nbm.org, Noon Year's Eve Bash Dec 31 (time not given). Skating session times not listed. No minimum age stated; 36 months is a placeholder."
-  },
-  {
-   "borough": "Washington",
-   "recurring": false,
-   "anytime": false,
-   "verified": "2026-11-23",
-   "addedBy": "claude",
-   "city": "dc",
-   "id": "dc-nmah-dcpl-story-time-dec-2026",
-   "title": "Story Time at the American History Museum",
-   "organizer": "National Museum of American History with DC Public Library",
-   "type": "Story time",
-   "venue": "National Museum of American History, Coulter Performance Plaza (1st floor west)",
-   "address": "1300 Constitution Ave NW, Washington, DC 20560",
-   "neighborhood": "National Mall",
-   "lat": 38.8913,
-   "lng": -77.03,
-   "ageMinMonths": 0,
-   "ageMaxMonths": 60,
-   "ageLabel": "Ages 5 and under with a grown-up",
-   "sessions": [
-    {
-     "start": "2026-12-16T10:45:00-05:00",
-     "end": "2026-12-16T11:15:00-05:00"
-    }
-   ],
-   "schedule": "Wed Dec 16, 10:45am to 11:15am",
-   "priceMin": 0,
-   "priceMax": 0,
-   "priceLabel": "Free",
-   "registration": {
-    "required": false,
-    "method": "Walk-in",
-    "opensAt": null,
-    "closesAt": null,
-    "status": "none",
-    "note": "Free museum entry. Head to the performance plaza on the first floor, west side."
-   },
-   "url": "https://www.smithsonianmag.com/blogs/national-museum-american-history/2026/11/17/were-decking-the-halls-and-inviting-the-muppets-for-some-holiday-fun/",
-   "description": "A half-hour of interactive stories and songs led by DC Public Library staff inside the museum. Afterward, the hands-on Wegmans Wonderplace play space for little kids is nearby, and the decorated Doll's House is on the same floor.",
-   "tags": [
-    "free",
-    "story time",
-    "museum",
-    "indoor",
-    "toddlers",
-    "preschool"
-   ],
-   "sourceNote": "Smithsonian NMAH blog post dated 2026-11-17 (read 2026-11-23): Story Time with D.C. Public Library Wed Dec 16, 10:45-11:15am, Wallace H. Coulter Performance Plaza, First Floor West, for ages 5 and under with grown-ups; Wonderplace open daily except Dec 24-25; Doll's House decorated from Dec 1; museum free, 10am-5:30pm. No registration mentioned, so walk-in assumed. Coordinates from general knowledge."
+   "sourceNote": "nbm.org/skate-spectacular (read 2026-11-23): rink Dec 17, 2026-Jan 10, 2027, museum hours Thu-Mon 10am-5pm, closed Christmas, 45-min sessions, adults $15, youth/seniors $12, rental $5, children 6 and under need a ticketed chaperone in skates, waiver, tickets via orders.nbm.org, Noon Year's Eve Bash Dec 31 (time not given). Skating session times not listed. No minimum age stated; 36 months is a placeholder. Rechecked 2026-12-20: nbm.org/skate-spectacular and nbm.org holiday press page: now called Great Hall Roller Rink (roller skates, not ice), Dec 17, 2026-Jan 10, 2027; open Dec 22, 23, 28, 29 in addition to usual Thu-Mon; $15 adults, $12 youth/seniors, $5 rental; 45-min session per ticket; kids 6 and under need a ticketed adult in skates; Noon Year's Eve Bash Dec 31 10am-1pm (added as its own event)."
   },
   {
    "id": "dc-sight-national-christmas-tree-2026",
@@ -466,8 +417,8 @@
     "indoor",
     "winter-break"
    ],
-   "verified": "2026-12-13",
-   "sourceNote": "Dec 13, 2026: thepuppetco.org homepage (stored copy 2026-12-13): Tiny Tots for ages 18 months to 4, 30 min, 10am: Fizz the Fox Dec 13, Jennie the Cat Gives a Gift Dec 16 and 30, Happy Theatre Dancing thru the Rain Forest Dec 19, NEST Dec 20, Beech Tree Puppets Dec 23, Penny's Puppets Stone Soup Dec 27; tickets via SimpleTix. thepuppetco.org/tiny-tots: no dark room, no sudden loud noises, open doors; prices not listed (\"family-friendly prices\"). SimpleTix page could not be fetched. Coordinates approximate (Glen Echo Park).",
+   "verified": "2026-12-20",
+   "sourceNote": "Dec 13, 2026: thepuppetco.org homepage (stored copy 2026-12-13): Tiny Tots for ages 18 months to 4, 30 min, 10am: Fizz the Fox Dec 13, Jennie the Cat Gives a Gift Dec 16 and 30, Happy Theatre Dancing thru the Rain Forest Dec 19, NEST Dec 20, Beech Tree Puppets Dec 23, Penny's Puppets Stone Soup Dec 27; tickets via SimpleTix. thepuppetco.org/tiny-tots: no dark room, no sudden loud noises, open doors; prices not listed (\"family-friendly prices\"). SimpleTix page could not be fetched. Coordinates approximate (Glen Echo Park). Rechecked 2026-12-20: thepuppetco.org home page: Tiny Tots remaining shows Dec 20 (Happy Theatre: NEST), Dec 23 (Beech Tree Puppets), Dec 27 (Penny's Puppets: Stone Soup), Dec 30 (Jennie the Cat Gives a Gift), all 10am, ages 18 months-4, ~30 min, tickets available. Per-show pages not opened.",
    "addedBy": "claude"
   },
   {
@@ -514,8 +465,8 @@
     "preschool",
     "indoor"
    ],
-   "verified": "2026-12-13",
-   "sourceNote": "Dec 13, 2026: thepuppetco.org homepage and /mainstage-2026 (stored copies 2026-12-13): 38th annual Nutcracker Nov 27-Dec 31, 2026, recommended 4+, about 60 min, tickets via SimpleTix; performance page lists Dec 24 11:30am and links Dec 23 and a second Dec 24 show. Full showtime list and prices not shown; session is one span from today to Dec 31 with placeholder times.",
+   "verified": "2026-12-20",
+   "sourceNote": "Dec 13, 2026: thepuppetco.org homepage and /mainstage-2026 (stored copies 2026-12-13): 38th annual Nutcracker Nov 27-Dec 31, 2026, recommended 4+, about 60 min, tickets via SimpleTix; performance page lists Dec 24 11:30am and links Dec 23 and a second Dec 24 show. Full showtime list and prices not shown; session is one span from today to Dec 31 with placeholder times. Rechecked 2026-12-20: thepuppetco.org home page: 38th Annual Nutcracker runs Nov 27-Dec 31, 2026, tickets available; no sold-out notice.",
    "addedBy": "claude"
   },
   {
@@ -562,8 +513,8 @@
     "preschool",
     "indoor"
    ],
-   "verified": "2026-12-13",
-   "sourceNote": "Dec 13, 2026: thepuppetco.org homepage (stored copy 2026-12-13): Peter and the Wolf Jan 16-Feb 15, 2027, ages 4+, about 40 min, $18 card incl. fees / $16 cash, tickets via SimpleTix. /mainstage-2026 page shows the run as \"Jan 16-Feb 15, 2026\" (likely a typo) with tickets available now. Showtimes not listed; session is one span with placeholder times.",
+   "verified": "2026-12-20",
+   "sourceNote": "Dec 13, 2026: thepuppetco.org homepage (stored copy 2026-12-13): Peter and the Wolf Jan 16-Feb 15, 2027, ages 4+, about 40 min, $18 card incl. fees / $16 cash, tickets via SimpleTix. /mainstage-2026 page shows the run as \"Jan 16-Feb 15, 2026\" (likely a typo) with tickets available now. Showtimes not listed; session is one span with placeholder times. Rechecked 2026-12-20: thepuppetco.org home page: Peter and the Wolf Jan 16-Feb 15, 2027, ages 4+, about 40 min, $18 card incl. fees / $16 cash, tickets available. No change.",
    "addedBy": "claude"
   },
   {
@@ -654,8 +605,8 @@
     "indoor",
     "weekend"
    ],
-   "verified": "2026-12-13",
-   "sourceNote": "Dec 13, 2026: imaginationstage.org Wake Up, Brother Bear! page (stored copy 2026-12-13): Jan 16-Feb 21, 2027, best for ages 1-4, Sat/Sun 10am every date and 11:30am on most (Jan 16-17 10am only), ASL Jan 30 11:30am, from $16 with dynamic pricing, under-1 lap pass $5 by phone/box office only, age 1+ full ticket, box office 301-280-1660. Run time not stated; 45-min end times are estimates. Theatre (Reeve vs Lerner) conflicts on the page. Story summary in description is general. Coordinates approximate.",
+   "verified": "2026-12-20",
+   "sourceNote": "Dec 13, 2026: imaginationstage.org Wake Up, Brother Bear! page (stored copy 2026-12-13): Jan 16-Feb 21, 2027, best for ages 1-4, Sat/Sun 10am every date and 11:30am on most (Jan 16-17 10am only), ASL Jan 30 11:30am, from $16 with dynamic pricing, under-1 lap pass $5 by phone/box office only, age 1+ full ticket, box office 301-280-1660. Run time not stated; 45-min end times are estimates. Theatre (Reeve vs Lerner) conflicts on the page. Story summary in description is general. Coordinates approximate. Rechecked 2026-12-20: imaginationstage.org page: Jan 16-Feb 21, 2027, ages 1-4, 10am all dates plus 11:30 from Jan 23, ASL Jan 30 11:30, from $16 dynamic, under-1 $5 lap pass at box office only. No sold-out shows. Feb 7-21 dates not in sessions (12 max).",
    "addedBy": "claude"
   },
   {
@@ -674,18 +625,6 @@
    "ageMaxMonths": 216,
    "ageLabel": "Whole family. Babies under 1 free on a lap, ages 1 to 2 $5 lap pass",
    "sessions": [
-    {
-     "start": "2026-12-18T10:30:00-05:00",
-     "end": "2026-12-18T12:10:00-05:00"
-    },
-    {
-     "start": "2026-12-19T11:00:00-05:00",
-     "end": "2026-12-19T12:40:00-05:00"
-    },
-    {
-     "start": "2026-12-19T15:00:00-05:00",
-     "end": "2026-12-19T16:40:00-05:00"
-    },
     {
      "start": "2026-12-20T11:00:00-05:00",
      "end": "2026-12-20T12:40:00-05:00"
@@ -721,9 +660,21 @@
     {
      "start": "2026-12-28T15:00:00-05:00",
      "end": "2026-12-28T16:40:00-05:00"
+    },
+    {
+     "start": "2026-12-29T11:00:00-05:00",
+     "end": "2026-12-29T12:40:00-05:00"
+    },
+    {
+     "start": "2026-12-30T11:00:00-05:00",
+     "end": "2026-12-30T12:40:00-05:00"
+    },
+    {
+     "start": "2026-12-30T15:00:00-05:00",
+     "end": "2026-12-30T16:40:00-05:00"
     }
    ],
-   "schedule": "Through Jan 3, mostly 11am and 3pm. Sensory-friendly show Fri Dec 18 at 10:30am. ASL show Dec 27 at 11am. About 90 minutes with a break",
+   "schedule": "Through Jan 3, mostly 11am and 3pm. Also Dec 31 at 11am and Jan 2 and 3 at 11am and 3pm. ASL show Dec 27 at 11am. About 90 minutes with a break",
    "recurring": false,
    "anytime": false,
    "priceMin": 16,
@@ -747,8 +698,8 @@
     "indoor",
     "sensory-friendly"
    ],
-   "verified": "2026-12-13",
-   "sourceNote": "Dec 13, 2026: imaginationstage.org Grinch page (stored copy 2026-12-13): Nov 18, 2026-Jan 3, 2027, 90 min with 10-min intermission, \"great for the whole family\", showtimes Dec 18 10:30 (sensory friendly), Dec 19/20 11 and 3, Dec 22 10:30, Dec 26-28 11 and 3, Dec 29 11, Dec 30 11 and 3, Dec 31 11, Jan 2/3 11 and 3; most marked Limited Availability, none sold out; from $16 dynamic; Lerner Theatre lap policy under 1 free, 1-2 $5, 3+ full ticket, lap passes by phone/box office only. Sessions are the first 12 from Dec 18. ageMin 36 reflects the full-ticket age, not a stated minimum.",
+   "verified": "2026-12-20",
+   "sourceNote": "Dec 13, 2026: imaginationstage.org Grinch page (stored copy 2026-12-13): Nov 18, 2026-Jan 3, 2027, 90 min with 10-min intermission, \"great for the whole family\", showtimes Dec 18 10:30 (sensory friendly), Dec 19/20 11 and 3, Dec 22 10:30, Dec 26-28 11 and 3, Dec 29 11, Dec 30 11 and 3, Dec 31 11, Jan 2/3 11 and 3; most marked Limited Availability, none sold out; from $16 dynamic; Lerner Theatre lap policy under 1 free, 1-2 $5, 3+ full ticket, lap passes by phone/box office only. Sessions are the first 12 from Dec 18. ageMin 36 reflects the full-ticket age, not a stated minimum. Rechecked 2026-12-20: imaginationstage.org Grinch page: run through Jan 3, 2027; Dec 20 11/3, Dec 22 10:30, Dec 26/28/30 11/3, Dec 27 11 (ASL)/3, Dec 29 11, Dec 31 11, Jan 2/3 11/3; most marked Limited Availability, none sold out; from $16 dynamic; lap pass free under 1, $5 ages 1-2 at box office. Past sessions dropped; sessions list the first 12 from today.",
    "addedBy": "claude"
   },
   {
@@ -805,56 +756,301 @@
    ]
   },
   {
-   "id": "dc-mount-vernon-christmas-illuminations-2026",
+   "recurring": false,
+   "anytime": false,
+   "addedBy": "claude",
+   "verified": "2026-12-20",
    "city": "dc",
-   "title": "Christmas Illuminations at Mount Vernon",
-   "organizer": "George Washington's Mount Vernon",
+   "id": "dc-adventure-theatre-frosty-the-snow-man-2026",
+   "title": "Frosty the Snow Man",
+   "organizer": "Adventure Theatre MTC",
+   "type": "Theater",
+   "venue": "Adventure Theatre MTC, Glen Echo Park",
+   "address": "7300 MacArthur Blvd, Glen Echo, MD 20812",
+   "neighborhood": "Glen Echo",
+   "borough": "Montgomery County",
+   "lat": 38.9661,
+   "lng": -77.1383,
+   "ageMinMonths": 0,
+   "ageMaxMonths": 216,
+   "ageLabel": "All ages",
+   "sessions": [
+    {
+     "start": "2026-12-20T11:00:00-05:00",
+     "end": "2027-01-03T11:40:00-05:00"
+    }
+   ],
+   "schedule": "Through Jan 3. About 40 minutes. Show times are on the theater's ticket calendar",
+   "priceMin": null,
+   "priceMax": null,
+   "priceLabel": "See the ticket calendar for prices",
+   "registration": {
+    "required": true,
+    "method": "Tickets",
+    "status": "open",
+    "note": "Buy tickets online or call the box office at 301-634-2270. Babies under 1 get in free, but call ahead for their ticket. Be in the box office line 15 minutes before the show, or you may be moved to another time.",
+    "opensAt": null,
+    "closesAt": null
+   },
+   "url": "https://www.adventuretheatre-mtc.org/shows/2026-2027-professional-shows/frosty-the-snow-man-2026/",
+   "description": "A short, cheerful musical about the snowman who comes to life, played in a small theater in Glen Echo Park. At 40 minutes it is a good first show for toddlers.",
+   "tags": [
+    "theater",
+    "holiday",
+    "toddlers",
+    "preschool",
+    "indoor",
+    "winter-break"
+   ],
+   "sourceNote": "Added 2026-12-20. adventuretheatre-mtc.org Frosty 2026 page: Nov 21, 2026-Jan 3, 2027, about 40 min, strobe lighting used, late seating policy, 7300 MacArthur Blvd, box office 301.634.2270. Season list page confirms run. Ticketing policies page: children under 1 admitted free; FAQ: everyone entering needs a ticket, shows for ages 0-99, free parking shared with Glen Echo Park, Sundays and 11am most popular. Showtimes and prices not readable (ticket calendar did not load), so the session is one span with placeholder times. Coordinates copied from Puppet Co. (same park)."
+  },
+  {
+   "recurring": false,
+   "anytime": false,
+   "addedBy": "claude",
+   "verified": "2026-12-20",
+   "city": "dc",
+   "id": "dc-nbm-noon-years-eve-bash-2026",
+   "title": "Noon Year's Eve Bash at the Building Museum",
+   "organizer": "National Building Museum",
    "type": "Holiday",
+   "venue": "National Building Museum, Great Hall",
+   "address": "401 F St NW, Washington, DC 20001",
+   "neighborhood": "Judiciary Square",
+   "borough": "Washington",
+   "lat": 38.8977,
+   "lng": -77.0177,
+   "ageMinMonths": 0,
+   "ageMaxMonths": 96,
+   "ageLabel": "Kids 8 and under, with an adult",
+   "sessions": [
+    {
+     "start": "2026-12-31T10:00:00-05:00",
+     "end": "2026-12-31T13:00:00-05:00"
+    }
+   ],
+   "schedule": "Thu Dec 31, 10am to 1pm, with a countdown at noon",
+   "priceMin": null,
+   "priceMax": null,
+   "priceLabel": "See the ticket page for prices",
+   "registration": {
+    "required": true,
+    "method": "Tickets",
+    "status": "open",
+    "note": "Buy tickets on the museum's ticket site. Kids must come with a parent or guardian. Skating depends on room at the rink.",
+    "opensAt": null,
+    "closesAt": null
+   },
+   "url": "https://nbm.org/holiday-fun-is-on-a-roll-at-the-national-building-museum/",
+   "description": "A morning New Year's party in the museum's giant hall, with a family dance party, festive activities and a noon countdown with an apple juice toast. Kids can also try the indoor roller rink if there is room.",
+   "tags": [
+    "holiday",
+    "new-years",
+    "indoor",
+    "toddlers",
+    "preschool"
+   ],
+   "sourceNote": "Added 2026-12-20. nbm.org holiday press page (2026-27): Noon Year's Eve Bash Thu Dec 31, 2026, 10am-1pm, for kids 8 and under, roller skating subject to rink capacity, family dance party, noon countdown with apple juice toast; links to tickets. orders.nbm.org ticket page did not render, so price unknown. nbm.org/skate-spectacular also mentions the bash."
+  },
+  {
+   "recurring": false,
+   "anytime": false,
+   "addedBy": "claude",
+   "verified": "2026-12-20",
+   "city": "dc",
+   "id": "dc-nmnh-play-date-investigating-insects-2027",
+   "title": "Play Date at Natural History: Investigating Insects",
+   "organizer": "Smithsonian National Museum of Natural History",
+   "type": "Museum",
+   "venue": "Q?rius, National Museum of Natural History",
+   "address": "10th St and Constitution Ave NW, Washington, DC 20560",
+   "neighborhood": "National Mall",
+   "borough": "Washington",
+   "lat": 38.8913,
+   "lng": -77.0261,
+   "ageMinMonths": 0,
+   "ageMaxMonths": 71,
+   "ageLabel": "Birth to 5, with a grown-up",
+   "sessions": [
+    {
+     "start": "2027-01-05T10:30:00-05:00",
+     "end": "2027-01-05T12:00:00-05:00"
+    }
+   ],
+   "schedule": "Tue Jan 5, 10:30am to noon",
+   "priceMin": 0,
+   "priceMax": 0,
+   "priceLabel": "Free",
+   "registration": {
+    "required": false,
+    "method": "Walk-in",
+    "status": "none",
+    "note": "Just drop in. Space can fill up, so come early. Use the Constitution Avenue entrance. Q?rius is on the ground floor to the right.",
+    "opensAt": null,
+    "closesAt": null
+   },
+   "url": "https://naturalhistory.si.edu/events/play-date-nmnh-investigating-insects",
+   "description": "A free hands-on morning about bugs for babies, toddlers and preschoolers, in the museum's science learning space. Expect simple hands-on activities to do together.",
+   "tags": [
+    "museum",
+    "science",
+    "free",
+    "babies",
+    "toddlers",
+    "preschool",
+    "indoor"
+   ],
+   "sourceNote": "Added 2026-12-20. naturalhistory.si.edu event page: Play Date at NMNH: Investigating Insects, Tue Jan 5, 2027, 10:30am-12pm EST, early learners ages 0-5 with caregivers, free, drop-in, Q?rius (ground floor, Constitution Ave entrance, on the right). Past Play Dates note they may reach capacity. Description of activities is general. Coordinates approximate."
+  },
+  {
+   "recurring": false,
+   "anytime": false,
+   "addedBy": "claude",
+   "verified": "2026-12-20",
+   "city": "dc",
+   "id": "dc-national-childrens-museum-dinosaurs-winter-break",
+   "title": "Dinosaurs Exhibit at National Children's Museum",
+   "organizer": "National Children's Museum",
+   "type": "Museum",
+   "venue": "National Children's Museum",
+   "address": "1300 Pennsylvania Ave NW, Washington, DC 20004",
+   "neighborhood": "Federal Triangle",
+   "borough": "Washington",
+   "lat": 38.8941,
+   "lng": -77.0306,
+   "ageMinMonths": 0,
+   "ageMaxMonths": 120,
+   "ageLabel": "Exhibit best for ages 3 to 10. Under 1 free",
+   "sessions": [
+    {
+     "start": "2026-12-20T09:30:00-05:00",
+     "end": "2027-01-10T16:30:00-05:00"
+    }
+   ],
+   "schedule": "Through Jan 10. Usually 9:30am to 4:30pm, closed Tuesdays. Dec 26 to Jan 3 open 9am to 5pm. Closed Dec 24 and 25",
+   "priceMin": 0,
+   "priceMax": 23.95,
+   "priceLabel": "$19.95 per person age 1 and up, $23.95 at peak times like Dec 26 to Jan 3. Under 1 free",
+   "registration": {
+    "required": true,
+    "method": "Tickets",
+    "status": "open",
+    "note": "Book a timed entry online and arrive within your hour. Walk-ups are not guaranteed. Each group needs at least one adult and one child.",
+    "opensAt": null,
+    "closesAt": null
+   },
+   "url": "https://nationalchildrensmuseum.org/explore/exhibits/dinosaurs-land-of-fire-and-ice",
+   "description": "A visiting dinosaur exhibit at the downtown children's museum, in its last weeks. The rest of the museum has climbing, water and building play, plus short daily programs for babies and toddlers.",
+   "tags": [
+    "museum",
+    "dinosaurs",
+    "indoor",
+    "winter-break",
+    "toddlers",
+    "preschool"
+   ],
+   "sourceNote": "Added 2026-12-20. nationalchildrensmuseum.org Dinosaurs: Land of Fire and Ice page: Sept 26, 2026-Jan 10, 2027, ages 3-10 (does not say if included with admission; assumed). Tickets page: $19.95 age 1+, peak $23.95 (holiday breaks), under 1 free, hourly timed entry, closed Tuesdays, closed Dec 24-25, Dec 26-Jan 3 9am-5pm and peak, 1300 Pennsylvania Ave NW. Programs page: Baby Jam Mon, STEAM Story Time Wed, Tinker Tots Thu, Fine Art Fri (times not listed). Coordinates approximate."
+  },
+  {
+   "recurring": false,
+   "anytime": false,
+   "addedBy": "claude",
+   "verified": "2026-12-20",
+   "city": "dc",
+   "id": "dc-sight-mount-vernon-christmas-2026",
+   "title": "Christmas at Mount Vernon",
+   "organizer": "George Washington's Mount Vernon",
+   "type": "Sights",
    "venue": "George Washington's Mount Vernon",
-   "address": "3200 Mount Vernon Memorial Highway, Mount Vernon, VA 22121",
+   "address": "3200 Mount Vernon Memorial Hwy, Mount Vernon, VA 22121",
    "neighborhood": "Mount Vernon",
    "borough": "Fairfax County",
    "lat": 38.7293,
-   "lng": -77.1074,
+   "lng": -77.1073,
    "ageMinMonths": 0,
    "ageMaxMonths": 216,
    "ageLabel": "All ages. Kids 5 and under free",
    "sessions": [
     {
-     "start": "2026-12-19T17:30:00-05:00",
-     "end": "2026-12-19T20:30:00-05:00"
-    },
-    {
-     "start": "2026-12-20T17:30:00-05:00",
-     "end": "2026-12-20T20:30:00-05:00"
+     "start": "2026-12-20T09:00:00-05:00",
+     "end": "2027-01-07T16:00:00-05:00"
     }
    ],
-   "schedule": "Sat Dec 19 and Sun Dec 20, 5:30pm to 8:30pm. Fireworks around 8pm",
-   "recurring": false,
-   "anytime": false,
+   "schedule": "Through Jan 7, 9am to 4pm. Aladdin the camel visits daily with some exceptions",
    "priceMin": 0,
-   "priceMax": 58,
-   "priceLabel": "Adults $58, ages 6 to 11 $36, 5 and under free. Members save 20%",
+   "priceMax": 30,
+   "priceLabel": "Adults $30, ages 6 to 11 $16, 5 and under free",
    "registration": {
     "required": true,
     "method": "Tickets",
-    "opensAt": null,
-    "closesAt": null,
     "status": "open",
-    "note": "Buy tickets online ahead of time. Going inside the Mansion is a $5 add-on."
+    "note": "Buy admission online or at the gate. Mansion tour times can be reserved online for $2 a person, or at the gate for free when there is space.",
+    "opensAt": null,
+    "closesAt": null
    },
-   "url": "https://www.mountvernon.org/illuminations",
-   "description": "An evening on George Washington's estate with carols, a straw bale maze, a camel and costumed Washingtons. The night ends with fireworks over the Potomac.",
+   "url": "https://www.mountvernon.org/plan-your-visit/things-to-do/christmas-at-mount-vernon",
+   "description": "George Washington's estate dressed for the holidays, with Aladdin the Christmas camel, holiday fife music on some days and chocolate-making demos. Little ones can roam the big outdoor grounds by the river.",
    "tags": [
     "holiday",
     "outdoor",
-    "evening",
-    "fireworks",
-    "history"
+    "animals",
+    "history",
+    "winter-break"
    ],
-   "verified": "2026-12-13",
-   "sourceNote": "Dec 13, 2026: mountvernon.org/illuminations (stored copy 2026-12-13): 2026 Christmas Illuminations Dec 19-20, 5:30-8:30pm (structured data lists only Dec 19), fireworks over the Potomac about 8pm, adults 12+ $58/$46.40 members, youth 6-11 $36/$28.80, 5 and under free, Mansion tour add-on $5, carols, greenhouse music, straw bale maze, Aladdin the Camel, artisan market. Coordinates approximate.",
-   "addedBy": "claude"
+   "tips": [
+    "Come in the morning to see Aladdin the camel before the grounds get busy.",
+    "Paths are gravel and grass, so a sturdy stroller or a carrier works best.",
+    "Kids 5 and under are free, so the ticket cost is only for grown-ups and older kids."
+   ],
+   "sourceNote": "Added 2026-12-20. mountvernon.org Christmas at Mount Vernon page: Aladdin the Camel Dec 20-Jan 7 (camel talks daily Nov 24-Jan 7 with exceptions), chocolate making Dec 20-Jan 6, holiday fifing Dec 23-24, 30-31, Jan 6 and Wed-Fri daytime through Jan 8, candlelight Dec 21-22; hours 9am-4pm; adults $30, youth 6-11 $16, 0-5 free; mansion tour reservations $2 online. Gravel paths and riverside grounds are general knowledge, not on this page. Coordinates approximate."
+  },
+  {
+   "recurring": false,
+   "anytime": false,
+   "addedBy": "claude",
+   "verified": "2026-12-20",
+   "city": "dc",
+   "id": "dc-imagination-stage-disability-in-the-arts-festival-2027",
+   "title": "Disability in the Arts Festival",
+   "organizer": "Imagination Stage",
+   "type": "Play",
+   "venue": "Imagination Stage",
+   "address": "4908 Auburn Avenue, Bethesda, MD 20814",
+   "neighborhood": "Bethesda",
+   "borough": "Montgomery County",
+   "lat": 38.9888,
+   "lng": -77.096,
+   "ageMinMonths": 0,
+   "ageMaxMonths": 216,
+   "ageLabel": "Whole family",
+   "sessions": [
+    {
+     "start": "2027-01-21T18:00:00-05:00",
+     "end": "2027-01-21T20:00:00-05:00"
+    }
+   ],
+   "schedule": "Thu Jan 21, 6 to 8pm",
+   "priceMin": null,
+   "priceMax": null,
+   "priceLabel": "See the ticket page for prices",
+   "registration": {
+    "required": true,
+    "method": "Tickets",
+    "status": "open",
+    "note": "Get tickets online and pick them up at the box office that evening. ASL interpreters, a quiet room and a sensory cart are on hand. Box office: 301-280-1660.",
+    "opensAt": null,
+    "closesAt": null
+   },
+   "url": "https://imaginationstage.org/on-our-stages/second-annual-disability-in-the-arts-festival",
+   "description": "An evening of circus workshops, a kid parkour course, short performances and balloon animals, built to welcome disabled and Deaf families. Local arts groups share what they offer, and there are snacks and ice cream for sale.",
+   "tags": [
+    "festival",
+    "indoor",
+    "sensory-friendly",
+    "accessible",
+    "evening"
+   ],
+   "sourceNote": "Added 2026-12-20. imaginationstage.org event page: Second Annual Disability in the Arts Festival, Jan 21, 2027, 6-8pm, \"Great for the Whole Family\", Omnium Circus workshops, MindShift Gym parkour, ArtStream players, balloon animals, resource fair, Rosetta Bakery and Max's Best Ice Cream for sale; ASL, large print/Braille guides, quiet space, sensory cart; Buy Tickets link with 6pm showtime, will-call pickup; price not stated (site says tickets from $16 dynamic, may not apply)."
   }
  ]
 }

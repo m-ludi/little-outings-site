@@ -1,56 +1,8 @@
 {
  "version": 1,
  "city": "chicago",
- "updatedAt": "2026-12-14T02:03:37+00:00",
+ "updatedAt": "2026-12-21T02:05:08+00:00",
  "events": [
-  {
-   "id": "chicago-lincoln-park-zoo-zoolights-free-mondays",
-   "title": "ZooLights Free Admission Mondays",
-   "organizer": "Lincoln Park Zoo",
-   "type": "Holiday",
-   "venue": "Lincoln Park Zoo",
-   "address": "2001 N. Clark St., Chicago, IL 60614",
-   "neighborhood": "Lincoln Park",
-   "borough": "Chicago",
-   "lat": 41.9212,
-   "lng": -87.634,
-   "ageMinMonths": 0,
-   "ageMaxMonths": 216,
-   "ageLabel": "All ages. Every guest, kids included, needs a ticket",
-   "sessions": [
-    {
-     "start": "2026-12-14T16:30:00-06:00",
-     "end": "2026-12-14T21:00:00-06:00"
-    }
-   ],
-   "schedule": "Mon Dec 14, 4:30–9pm (last entry 8:30pm). This is the last free Monday",
-   "recurring": true,
-   "priceMin": 0,
-   "priceMax": 0,
-   "priceLabel": "Free with a reservation",
-   "registration": {
-    "required": true,
-    "method": "Free RSVP",
-    "opensAt": "2026-12-07T11:00:00-06:00",
-    "closesAt": null,
-    "status": "open",
-    "note": "Free tickets for Mon Dec 14 came out Dec 7 and go fast. Everyone in the group, kids too, needs a ticket. If none are left, the zoo may sell a few $20 tickets at the gates that night, cash only.",
-    "timeKnown": true
-   },
-   "url": "https://www.lpzoo.org/event/zoolights/",
-   "description": "Lincoln Park Zoo glows with holiday light displays every evening of the season. On most Mondays, entry is free with a reservation.",
-   "tags": [
-    "free",
-    "holiday",
-    "outdoor",
-    "evening",
-    "all-ages"
-   ],
-   "verified": "2026-12-13",
-   "sourceNote": "lpzoo.org ZooLights page: season Nov 20, 2026 to Jan 3, 2027, 4:30-9pm with last entry 8pm. Closed Nov 26, Dec 1, 8, 15, 24, 25. Free with required reservation on Mondays except Dec 21 and 28. 'Tickets for Free Admission Mondays will be released one week in advance at 11 a.m. CT.' Every individual including children must have a ticket. Other nights: fixed-date tickets $7-$12 in advance, $20 day-of or flexible. Monday session dates derived from the season dates and listed exceptions. opensAt is the release for the Nov 23 night (Nov 30 releases Nov 23, and so on). Address is the zoo's administrative address from the Hours & Location page. Rechecked 2026-11-16 on lpzoo.org ZooLights page: same season, closures, free Mondays Nov 23, Nov 30, Dec 7, Dec 14 (not Dec 21, 28) and the one-week-ahead 11am CT release. Kept as upcoming because the Nov 23 release is 11am today. 2026-11-23 refresh: lpzoo.org ZooLights page still lists free Mondays Nov 23, Nov 30, Dec 7, Dec 14 (none Dec 21/28), tickets released one week in advance at 11am CT, reservation required; season Nov 20-Jan 3, 4:30-9pm, last entry 8pm. opensAt moved to the next release (Mon Nov 23 11am for the Nov 30 night). Availability of the Nov 23 night not shown. Nov 30, 2026: lpzoo.org/event/zoolights rechecked: free Mondays still Nov 23, Nov 30, Dec 7, Dec 14 (not Dec 21/28); tickets released one week in advance at 11am CT; season Nov 20, 2026-Jan 3, 2027, 4:30-9pm, last entry 8pm; closed Nov 26, Dec 1, 8, 15, 24, 25. Paid nights $7-$12 advance, $20 day-of/flexible. Page notes donation tickets all claimed and limited gate tickets. Past Nov 23 session removed; opensAt is the Nov 30 11am CT release for the Dec 7 night (run time was Sun Nov 29 evening CT, so still upcoming). Next release after that: Mon Dec 7 11am for Dec 14. Dec 6, 2026: lpzoo.org ZooLights page (fetched via ?p=20909): free Mondays Nov 23, Nov 30, Dec 7, Dec 14 (not Dec 21/28); released one week in advance at 11am CT; season Nov 20-Jan 3, 4:30-9pm; last entry now listed as 8:30pm (was 8pm); closed Nov 26, Dec 1, 8, 15, 24, 25. Paid nights $7-$12 advance, $20 day-of/flex/gate. Donation tickets all claimed. opensAt moved to Mon Dec 7 11am CT (release for Dec 14 night, the last free Monday). Past Nov 30 session pruned. Dec 7 night availability not shown. Dec 13, 2026: lpzoo.org ZooLights page (?p=20909): free Mondays Nov 23, Nov 30, Dec 7, Dec 14 (not Dec 21/28), released one week ahead at 11am CT, so Dec 14 release was Mon Dec 7 11am (past). Page does not show whether Dec 14 free tickets remain; status set open (release passed), availability unknown. Season Nov 20-Jan 3, 4:30-9pm, last entry 8:30pm; closed Nov 26, Dec 1, 8, 15, 24, 25. Paid $7-$12 fixed date ahead, $20 day-of/flex; same-day gate tickets $20 cash only if available. Past Dec 7 session pruned.",
-   "addedBy": "claude",
-   "city": "chicago"
-  },
   {
    "id": "chicago-cso-once-upon-a-symphony-stone-soup",
    "title": "Once Upon a Symphony: Stone Soup",
@@ -282,55 +234,8 @@
     "preschool",
     "indoor"
    ],
-   "verified": "2026-12-06",
-   "sourceNote": "chicagochildrenstheatre.org event page: runs Dec 5-Dec 27, 2026, public shows Saturdays and Sundays at 9:30am and 11:30am (school shows Wed-Fri), Pritzker Family Studio Theatre at 100 S. Racine, ideal for ages up to 8, 75 minutes (subject to change), lap seats $13 plus fees for 18 months and under by phone or at the box office day-of. Stories: Jeremy Fisher, The Tailor of Gloucester, Mrs. Tittlemouse, Peter Rabbit. Full ticket prices and on-sale date not shown. Status 'open' based on the live 'Pick your show' link. Sessions list the first 12 public shows (Dec 26-27 also fall in the run). Rechecked 2026-11-16 on chicagochildrenstheatre.org 2026 event page: opens Dec 5, runs to Dec 27, 2026, Sat and Sun 9:30 and 11:30am, lap seats $13 plus fees, 75 minutes. No sold-out shows noted. Rechecked 2026-11-23 on chicagochildrenstheatre.org: Dec 5-27, Sat/Sun 9:30 and 11:30am, 75 min, lap seats 18 months and under $13 by phone or box office, 100 S. Racine. No sold-out notes on the page. Dec 6, 2026: chicagochildrenstheatre.org/?p=30946 (2026 run page): Dec 5-27, 2026, public shows Sat/Sun 9:30 and 11:30am, lap seats (18 months and under) $13 plus fees by phone (312) 374-8835 or box office day of show, 100 S. Racine. No sold-out notes. Past Dec 5-6 shows pruned; Dec 26-27 sessions added.",
-   "addedBy": "claude",
-   "city": "chicago"
-  },
-  {
-   "id": "chicago-cpl-austin-irving-play-date",
-   "title": "Play Date at Austin-Irving Branch",
-   "organizer": "Chicago Public Library",
-   "type": "Play",
-   "venue": "Austin-Irving Branch, Chicago Public Library (2nd floor meeting room)",
-   "address": "6100 W. Irving Park Rd., Chicago, IL 60634",
-   "neighborhood": "Portage Park",
-   "borough": "Chicago",
-   "lat": 41.953,
-   "lng": -87.779,
-   "ageMinMonths": 6,
-   "ageMaxMonths": 60,
-   "ageLabel": "6 months to 5 years with a grown-up",
-   "sessions": [
-    {
-     "start": "2026-12-17T11:00:00-06:00",
-     "end": "2026-12-17T11:45:00-06:00"
-    }
-   ],
-   "schedule": "Thu Dec 17, 11–11:45am",
-   "recurring": false,
-   "priceMin": 0,
-   "priceMax": 0,
-   "priceLabel": "Free",
-   "registration": {
-    "required": false,
-    "method": "Walk-in",
-    "opensAt": null,
-    "closesAt": null,
-    "status": "none",
-    "note": "Free. Accommodation requests need at least 14 business days' notice."
-   },
-   "url": "https://chipublib.bibliocommons.com/v2/events/6adbd590a85a2c003381bbd6",
-   "description": "Open play and social time with the library's toys, music and books. An easy way to meet other parents and caregivers.",
-   "tags": [
-    "free",
-    "babies",
-    "toddlers",
-    "preschool",
-    "indoor"
-   ],
-   "verified": "2026-11-04",
-   "sourceNote": "CPL BiblioCommons event page: Play Date, Austin-Irving, 6100 W. Irving Park Road, Meeting Room 2nd Floor, Thursday, December 17, 2026, 11:00-11:45am, children 6 months to 5 with a participating adult. No registration requirement shown, so Walk-in is inferred. Only this date is listed. Neighborhood is an approximation. Dec 6, 2026: could not recheck (library event page not reachable this run). Dec 13, 2026: could not recheck; CPL BiblioCommons event page not reachable this run. Kept as listed.",
+   "verified": "2026-12-20",
+   "sourceNote": "chicagochildrenstheatre.org event page: runs Dec 5-Dec 27, 2026, public shows Saturdays and Sundays at 9:30am and 11:30am (school shows Wed-Fri), Pritzker Family Studio Theatre at 100 S. Racine, ideal for ages up to 8, 75 minutes (subject to change), lap seats $13 plus fees for 18 months and under by phone or at the box office day-of. Stories: Jeremy Fisher, The Tailor of Gloucester, Mrs. Tittlemouse, Peter Rabbit. Full ticket prices and on-sale date not shown. Status 'open' based on the live 'Pick your show' link. Sessions list the first 12 public shows (Dec 26-27 also fall in the run). Rechecked 2026-11-16 on chicagochildrenstheatre.org 2026 event page: opens Dec 5, runs to Dec 27, 2026, Sat and Sun 9:30 and 11:30am, lap seats $13 plus fees, 75 minutes. No sold-out shows noted. Rechecked 2026-11-23 on chicagochildrenstheatre.org: Dec 5-27, Sat/Sun 9:30 and 11:30am, 75 min, lap seats 18 months and under $13 by phone or box office, 100 S. Racine. No sold-out notes on the page. Dec 6, 2026: chicagochildrenstheatre.org/?p=30946 (2026 run page): Dec 5-27, 2026, public shows Sat/Sun 9:30 and 11:30am, lap seats (18 months and under) $13 plus fees by phone (312) 374-8835 or box office day of show, 100 S. Racine. No sold-out notes. Past Dec 5-6 shows pruned; Dec 26-27 sessions added. Rechecked 2026-12-20: chicagochildrenstheatre.org 2026 run page: Dec 5-27, 2026, public shows Sat/Sun 9:30 and 11:30am (Dec 20, 26, 27 left), ideal up to age 8, 75 min, lap seats $13 for 18 months and under by phone or box office; standby line for sold-out shows; no shows marked sold out.",
    "addedBy": "claude",
    "city": "chicago"
   },
@@ -495,53 +400,6 @@
    "anytime": false
   },
   {
-   "id": "chicago-ypt-pigeon-holiday-extravaganza",
-   "title": "The Pigeon Gets a Big Time Holiday Extravaganza",
-   "organizer": "Young People's Theatre of Chicago",
-   "type": "Theater",
-   "venue": "Greenhouse Theater Center",
-   "address": "2257 N. Lincoln Ave., Chicago, IL 60614",
-   "neighborhood": "Lincoln Park",
-   "borough": "Chicago",
-   "lat": 41.9227,
-   "lng": -87.6466,
-   "ageMinMonths": 36,
-   "ageMaxMonths": 144,
-   "ageLabel": "Best for ages 3 and up",
-   "sessions": [
-    {
-     "start": "2026-11-21T11:00:00-06:00",
-     "end": "2026-12-20T12:00:00-06:00"
-    }
-   ],
-   "schedule": "Runs through Sun Dec 20. Pick a date and showtime when you buy. About 60 minutes",
-   "recurring": false,
-   "anytime": false,
-   "priceMin": 22.95,
-   "priceMax": 38.95,
-   "priceLabel": "Kids 12 and under from $22.95, adults from $32.95",
-   "registration": {
-    "required": true,
-    "method": "Tickets",
-    "opensAt": null,
-    "closesAt": null,
-    "status": "open",
-    "note": "Buy tickets through the theatre's site or the Greenhouse box office. Peak showtimes cost a few dollars more than Super-Saver ones."
-   },
-   "url": "https://yptchi.org/pigeon-holiday-extravaganza",
-   "description": "Mo Willems' bossy Pigeon stars in a silly holiday stage show. It is an hour long, which suits preschoolers.",
-   "tags": [
-    "theater",
-    "holiday",
-    "indoor",
-    "preschool"
-   ],
-   "verified": "2026-12-06",
-   "addedBy": "claude",
-   "city": "chicago",
-   "sourceNote": "yptchi.org/pigeon-holiday-extravaganza and /buy-tickets-1 (2026-11-23): run Nov 21-Dec 20, 2026, best for 3+, 60 min, Peak $38.95 adult / $26.95 child 12 and under, Super-Saver $32.95 / $22.95, venue Greenhouse Theater Center 2257 N. Lincoln. Organizer page gives no showtimes; Choose Chicago lists Sat/Sun 11am, so entered as one span session. Box office 773-404-7336. Dec 6, 2026: yptchi.org/pigeon-holiday-extravaganza: Nov 21-Dec 20, ages 3+, 60 min, Greenhouse Theater Center 2257 N. Lincoln Ave. Peak $38.95 adult/$26.95 child (12 and under); Super-Saver $32.95/$22.95. Not marked sold out."
-  },
-  {
    "recurring": true,
    "anytime": false,
    "addedBy": "claude",
@@ -587,53 +445,6 @@
     "toddlers"
    ],
    "sourceNote": "Dec 6, 2026: chicagochildrensmuseum.org/winter-weeks-of-play: Dec 21-Jan 3; hours Dec 21-23 10-5, Dec 24 10-2, Dec 25 closed, Dec 26-30 10-5, Dec 31 10-2, Jan 1 noon-5, Jan 2-3 10-5. Great Hall dance party 11:15am (1:15 Jan 1) on Dec 21-24, 28, 31, Jan 1; Craft a Crown Dec 26, 27, 29, 30, Jan 2; Holiday Dough Dec 16-Jan 4 (all ages); Pritzker Playspace Lights and Shadows for little ones; Tinkering Lab 4+. Workshop passes free 1 hour before. Admission from hours-tickets-and-faq page: $21 IL residents, $25 non-residents, under 1 free, $5 Museums for All; one adult and one child required; timed entry. ageMax 120 is an estimate; the page gives no age range. Coordinates approximate."
-  },
-  {
-   "recurring": false,
-   "anytime": false,
-   "addedBy": "claude",
-   "verified": "2026-12-13",
-   "city": "chicago",
-   "id": "chicago-field-museum-itty-bitty-explorers-trex",
-   "title": "Itty Bitty Explorers: T. rex Teeth and Tails",
-   "organizer": "Field Museum",
-   "type": "Class",
-   "venue": "Crown Family PlayLab, Field Museum",
-   "address": "1400 S. DuSable Lake Shore Dr., Chicago, IL 60605",
-   "neighborhood": "Museum Campus",
-   "borough": "Chicago",
-   "lat": 41.8663,
-   "lng": -87.617,
-   "ageMinMonths": 36,
-   "ageMaxMonths": 71,
-   "ageLabel": "Ages 3 to 5 with a caregiver",
-   "sessions": [
-    {
-     "start": "2026-12-19T09:30:00-06:00",
-     "end": "2026-12-19T11:30:00-06:00"
-    }
-   ],
-   "schedule": "Sat Dec 19, 9:30 to 11:30am",
-   "priceMin": 35,
-   "priceMax": 40,
-   "priceLabel": "$40, members $35",
-   "registration": {
-    "required": true,
-    "method": "Tickets",
-    "opensAt": null,
-    "closesAt": null,
-    "status": "open",
-    "note": "Buy a workshop ticket online ahead of time. A grown-up stays with each child."
-   },
-   "url": "https://www.fieldmuseum.org/our-events/itty-bitty-explorers",
-   "description": "A dinosaur-themed morning workshop for preschoolers in the museum's play lab. Kids and their grown-ups learn about T. rex teeth and tails through hands-on play.",
-   "tags": [
-    "dinosaurs",
-    "museum",
-    "preschool",
-    "class"
-   ],
-   "sourceNote": "Dec 6, 2026: fieldmuseum.org/our-events/itty-bitty-explorers: ages 3-5 with caregiver, Dec 19, 2026 T. rex Teeth & Tails, 9:30-11:30am CST, tickets required via tickets.fieldmuseum.org/playlab-camp-tickets; next dates Feb 20 and 27, 2027 (Fossil Finder, outside window). Price not listed on the page; status open assumed from active ticket link (sold-out state not shown). Coordinates approximate. Dec 13, 2026: fieldmuseum.org event page itty-bitty-explorers-t-rex-teeth-and-tails-2026-12-19: Dec 19, 9:30-11:30am CST, Member $35 / Non-member $40, ticket required, 1400 S DuSable Lake Shore Dr. Event page says 'All ages' but series page says ages 3-5 with caregiver; kept 3-5. No sold-out note."
   },
   {
    "recurring": true,
@@ -789,54 +600,6 @@
    "addedBy": "claude",
    "verified": "2026-12-13",
    "city": "chicago",
-   "id": "chicago-msi-naughty-or-nice-all-ages",
-   "title": "Naughty or Nice: All Ages Night at the Museum of Science and Industry",
-   "organizer": "Griffin Museum of Science and Industry",
-   "type": "Holiday",
-   "venue": "Griffin Museum of Science and Industry",
-   "address": "5700 S. DuSable Lake Shore Dr., Chicago, IL 60637",
-   "neighborhood": "Hyde Park",
-   "borough": "Chicago",
-   "lat": 41.7906,
-   "lng": -87.583,
-   "ageMinMonths": 0,
-   "ageMaxMonths": 216,
-   "ageLabel": "All ages. Under 2 free",
-   "sessions": [
-    {
-     "start": "2026-12-19T18:00:00-06:00",
-     "end": "2026-12-19T22:00:00-06:00"
-    }
-   ],
-   "schedule": "Sat Dec 19, 6 to 10pm",
-   "priceMin": 25,
-   "priceMax": 35,
-   "priceLabel": "Adults $35, kids 2 to 12 $28. Members $28 and $25. Under 2 free",
-   "registration": {
-    "required": true,
-    "method": "Tickets",
-    "opensAt": null,
-    "closesAt": null,
-    "status": "open",
-    "note": "Buy tickets online ahead of time. Members use the member ticket link. Parking in the museum garage is free that night."
-   },
-   "url": "https://www.griffinmsi.org/events/all-access/naughty-or-nice-family-edition",
-   "description": "An after-hours holiday party at the museum with smaller crowds in the holiday tree exhibit. Kids can meet Santa and Mrs. Claus, pose with the Grinch, get their faces painted and make an ornament.",
-   "tags": [
-    "holiday",
-    "indoor",
-    "museum",
-    "evening",
-    "santa"
-   ],
-   "sourceNote": "Dec 13, 2026: griffinmsi.org naughty-or-nice-family-edition: Saturday Dec 19, 2026, 6-10pm, all ages; Adult $35, Child (2-12) $28, Under 2 free; Members $28/$25; tickets via tickets.msichicago.org; low-capacity viewing of Christmas Around the World, Santa and Mrs. Claus, Grinch photo ops, face painting, ornament making, free Coal Mine tours, DJ, food for purchase, free underground parking. Sold-out state not shown (the 21+ Dec 10 version was sold out)."
-  },
-  {
-   "recurring": false,
-   "anytime": false,
-   "addedBy": "claude",
-   "verified": "2026-12-13",
-   "city": "chicago",
    "id": "chicago-christkindlmarket-daley-plaza",
    "title": "Christkindlmarket at Daley Plaza",
    "organizer": "Christkindlmarket",
@@ -971,7 +734,7 @@
    "recurring": false,
    "anytime": false,
    "addedBy": "claude",
-   "verified": "2026-12-13",
+   "verified": "2026-12-20",
    "city": "chicago",
    "id": "chicago-kohl-childrens-museum-new-years-eve-bash-2026",
    "title": "New Year's Eve Bash at Kohl Children's Museum",
@@ -1017,7 +780,7 @@
     "new-years",
     "toddlers"
    ],
-   "sourceNote": "Dec 13, 2026: kohlchildrensmuseum.org/?p=2041: Thursday Dec 31, sessions 8:30-11am and 12:30-3pm; tickets required for adults and children, infants under 12 months free; Members $26, Non-members $36 per person; non-refundable; children's concert (morning), DJ dance party (afternoon), bubble show, crafts, confetti drop at 'midnight' each session; 2100 Patriot Boulevard, Glenview. No age range stated; ageMax 96 is an estimate. Coordinates approximate."
+   "sourceNote": "Dec 13, 2026: kohlchildrensmuseum.org/?p=2041: Thursday Dec 31, sessions 8:30-11am and 12:30-3pm; tickets required for adults and children, infants under 12 months free; Members $26, Non-members $36 per person; non-refundable; children's concert (morning), DJ dance party (afternoon), bubble show, crafts, confetti drop at 'midnight' each session; 2100 Patriot Boulevard, Glenview. No age range stated; ageMax 96 is an estimate. Coordinates approximate. Rechecked 2026-12-20: kohlchildrensmuseum.org/special-events/nye: Dec 31, 8:30-11am and 12:30-3pm, $36 / members $26, under 12 months free, non-refundable, concert with Wendy and DB (morning), DJ (afternoon), bubble show, confetti drop. No sold-out notice. Unchanged."
   },
   {
    "recurring": true,
@@ -1098,6 +861,395 @@
     "indoor"
    ],
    "sourceNote": "Dec 13, 2026: lpzoo.org LEAP page: ages 2-4 with an adult, 9:30-10:30am; $146 members/$165 nonmembers per child for Wed or Thu nine-week series; stand-alone $19/$21 per date per child; Wed Jan 6-Mar 3, Thu Jan 7-Mar 4; stand-alone Sat/Mon Jan 9, 18, 23, Feb 6, 15, 20, Mar 6; 'Registration opens Tuesday, December 8' (past, so status open; sold-out state not shown); winter sessions at Regenstein Center for African Apes and Regenstein African Journey. Year not printed; weekdays match 2027."
+  },
+  {
+   "recurring": false,
+   "anytime": false,
+   "addedBy": "claude",
+   "verified": "2026-12-20",
+   "city": "chicago",
+   "id": "chicago-lincoln-park-zoo-zoolights-2026",
+   "title": "ZooLights at Lincoln Park Zoo",
+   "organizer": "Lincoln Park Zoo",
+   "type": "Sights",
+   "venue": "Lincoln Park Zoo",
+   "address": "2001 N. Clark St., Chicago, IL 60614",
+   "neighborhood": "Lincoln Park",
+   "borough": "Chicago",
+   "lat": 41.9211,
+   "lng": -87.634,
+   "ageMinMonths": 0,
+   "ageMaxMonths": 216,
+   "ageLabel": "All ages. Babies need a ticket too",
+   "sessions": [
+    {
+     "start": "2026-12-20T16:30:00-06:00",
+     "end": "2027-01-03T21:00:00-06:00"
+    }
+   ],
+   "schedule": "Through Jan 3, 4:30 to 9pm, last entry 8:30pm. Closed Dec 24 and 25. Open New Year's Eve and Day",
+   "priceMin": 7,
+   "priceMax": 20,
+   "priceLabel": "$7 to $12 a night if bought ahead, $20 on the day or for a flexible ticket",
+   "registration": {
+    "required": true,
+    "method": "Tickets",
+    "status": "open",
+    "note": "Buy a dated ticket online ahead to save money. Everyone needs a ticket, including babies. Dated tickets can't be changed or refunded. A flexible ticket works any night.",
+    "opensAt": null,
+    "closesAt": null
+   },
+   "url": "https://www.lpzoo.org/event/zoolights/",
+   "description": "The city zoo glows with holiday lights after dark, with live ice carving on Friday and Saturday nights. New Year's Eve has an early countdown every hour so kids can be home by bedtime.",
+   "tags": [
+    "holiday",
+    "outdoor",
+    "evening",
+    "lights",
+    "toddlers",
+    "winter-break"
+   ],
+   "tips": [
+    "Go right at 4:30 on a weeknight for thinner crowds with a stroller.",
+    "Parking in the Cannon Drive lot is limited and fills on Fridays and Saturdays, so take transit or a rideshare.",
+    "On Dec 31 there is a countdown every hour, so little ones can celebrate early."
+   ],
+   "sourceNote": "Added 2026-12-20. lpzoo.org ZooLights page: Nov 20, 2026-Jan 3, 2027, 4:30-9pm, last entry 8:30; closed Nov 26, Dec 1, 8, 15, 24, 25; open Dec 31 and Jan 1; fixed date $7-$12 advance, $20 day-of, flexible $20; free Mondays except Dec 21 and 28 (so none left); every person including infants needs a ticket; Cannon Drive paid parking may fill; ice carving Fri/Sat; rain or shine. Theme nights page: New Year's Eve Dec 31 with hourly countdown at Pepper Family Wildlife Center. Coordinates approximate."
+  },
+  {
+   "recurring": false,
+   "anytime": false,
+   "addedBy": "claude",
+   "verified": "2026-12-20",
+   "city": "chicago",
+   "id": "chicago-maggie-daley-skating-ribbon-2026-27",
+   "title": "Ice Skating Ribbon at Maggie Daley Park",
+   "organizer": "Maggie Daley Park (Chicago Park District)",
+   "type": "Play",
+   "venue": "Maggie Daley Park Ice Skating Ribbon",
+   "address": "337 E. Randolph St., Chicago, IL 60601",
+   "neighborhood": "Loop",
+   "borough": "Chicago",
+   "lat": 41.8826,
+   "lng": -87.6189,
+   "ageMinMonths": 36,
+   "ageMaxMonths": 216,
+   "ageLabel": "Best for kids steady on their feet, about 3 and up",
+   "sessions": [
+    {
+     "start": "2026-12-20T08:00:00-06:00",
+     "end": "2027-03-07T22:00:00-06:00"
+    }
+   ],
+   "schedule": "Through Mar 7. Two-hour sessions. Holiday season Dec 11 to Jan 3 runs 8am to 10pm. Shorter hours Christmas Eve, Christmas and New Year's Eve",
+   "priceMin": 0,
+   "priceMax": 21,
+   "priceLabel": "Own skates $5 (free at 11am on weekdays, 8am on weekends and holidays). Rentals $17 to $21 online",
+   "registration": {
+    "required": true,
+    "method": "Tickets",
+    "status": "open",
+    "note": "Reserve a ticket for a set session online. Walk-up tickets are sold only if the session isn't full. Skate aids are $11 and first come, first served.",
+    "opensAt": null,
+    "closesAt": null
+   },
+   "url": "https://www.maggiedaleypark.com/things-to-do-see/ice-skating-ribbon",
+   "description": "A winding loop of ice that curves around a park next to the lakefront skyline. Skate aids help little ones keep their balance, and the early free sessions are the calmest.",
+   "tags": [
+    "outdoor",
+    "skating",
+    "winter",
+    "winter-break",
+    "preschool"
+   ],
+   "tips": [
+    "Pick the free 8am weekend session for the emptiest ice with a beginner.",
+    "Rental skates start at child size 8, so very small kids may need their own skates.",
+    "Grab a skate aid early, since they can't be reserved."
+   ],
+   "sourceNote": "Added 2026-12-20. maggiedaleypark.com Ice Skating Ribbon page: reservations Nov 13, 2026-Mar 7, 2027; weekday sessions 11-1, 2-4, 5-7, 8-10; weekends add 8-10am; holiday season 12/11-1/3 all five sessions; Christmas Eve/Day 8am-4pm sessions; NYE to 7pm; BYO skates $5, free at 11am weekdays and 8am weekends/holidays; rental Mon-Thu $17 online/$19 walk-up, Fri-Sun/holidays $21/$23; skate aids $11 FCFS; rental sizes child 8 to adult 15; ticket needed for every skater, no waitlist. No minimum age stated; 36 months is our estimate. Coordinates approximate."
+  },
+  {
+   "recurring": false,
+   "anytime": false,
+   "addedBy": "claude",
+   "verified": "2026-12-20",
+   "city": "chicago",
+   "id": "chicago-old-town-school-justin-roberts-2027-01-17",
+   "title": "Justin Roberts & the Not Ready for Naptime Players",
+   "organizer": "Old Town School of Folk Music",
+   "type": "Music",
+   "venue": "Maurer Concert Hall, Old Town School of Folk Music",
+   "address": "4544 N. Lincoln Ave., Chicago, IL 60625",
+   "neighborhood": "Lincoln Square",
+   "borough": "Chicago",
+   "lat": 41.9645,
+   "lng": -87.6853,
+   "ageMinMonths": 0,
+   "ageMaxMonths": 120,
+   "ageLabel": "Kids and families",
+   "sessions": [
+    {
+     "start": "2027-01-17T10:30:00-06:00",
+     "end": "2027-01-17T11:30:00-06:00"
+    }
+   ],
+   "schedule": "Sun Jan 17, 10:30am",
+   "priceMin": 24,
+   "priceMax": 26,
+   "priceLabel": "$26, members $24 (fees included)",
+   "registration": {
+    "required": true,
+    "method": "Tickets",
+    "status": "open",
+    "note": "Buy tickets online or by phone at 773-728-6000. Call to ask about babies on laps.",
+    "opensAt": null,
+    "closesAt": null
+   },
+   "url": "https://www.oldtownschool.org/concerts/2027/01-17-2027-justin-roberts-and-the-not-ready-for-naptime-players",
+   "description": "A Sunday morning kids' rock show from a Chicago family-music favorite and his band. Expect sing-along songs about everyday kid life and plenty of room to dance.",
+   "tags": [
+    "music",
+    "concert",
+    "toddlers",
+    "preschool",
+    "indoor",
+    "weekend"
+   ],
+   "sourceNote": "Added 2026-12-20. oldtownschool.org concert page: Sun Jan 17, 2027, 10:30am CST, Maurer Concert Hall, 4544 N Lincoln Ave, $26 public ($20 + $6 fee), $24 members; doors, ages, child/lap pricing and sold-out status not stated. End time estimated at 1 hour. Coordinates approximate."
+  },
+  {
+   "recurring": false,
+   "anytime": false,
+   "addedBy": "claude",
+   "verified": "2026-12-20",
+   "city": "chicago",
+   "id": "chicago-old-town-school-dan-claudia-zanes-2027-01-31",
+   "title": "Dan + Claudia Zanes Family Concert",
+   "organizer": "Old Town School of Folk Music",
+   "type": "Music",
+   "venue": "Maurer Concert Hall, Old Town School of Folk Music",
+   "address": "4544 N. Lincoln Ave., Chicago, IL 60625",
+   "neighborhood": "Lincoln Square",
+   "borough": "Chicago",
+   "lat": 41.9645,
+   "lng": -87.6853,
+   "ageMinMonths": 0,
+   "ageMaxMonths": 216,
+   "ageLabel": "All ages",
+   "sessions": [
+    {
+     "start": "2027-01-31T10:30:00-06:00",
+     "end": "2027-01-31T11:30:00-06:00"
+    }
+   ],
+   "schedule": "Sun Jan 31, 10:30am",
+   "priceMin": 30,
+   "priceMax": 32,
+   "priceLabel": "$32, members $30 (fees included)",
+   "registration": {
+    "required": true,
+    "method": "Tickets",
+    "status": "open",
+    "note": "Buy tickets online or by phone at 773-728-6000. Call to ask about babies on laps.",
+    "opensAt": null,
+    "closesAt": null
+   },
+   "url": "https://www.oldtownschool.org/concerts/2027/01-31-2027-dan-claudia-zanes",
+   "description": "A relaxed morning of folk songs for all ages from a well-loved family-music duo. It feels like a front-porch party, with lots of singing and dancing along.",
+   "tags": [
+    "music",
+    "concert",
+    "folk",
+    "toddlers",
+    "preschool",
+    "indoor",
+    "weekend"
+   ],
+   "sourceNote": "Added 2026-12-20. oldtownschool.org concert page: Sun Jan 31, 2027, 10:30am CST, Maurer Concert Hall, $32 public ($25 + $7 fee), $30 members, buy button live; ages, lap policy and doors not stated. End time estimated at 1 hour. Coordinates approximate."
+  },
+  {
+   "recurring": false,
+   "anytime": false,
+   "addedBy": "claude",
+   "verified": "2026-12-20",
+   "city": "chicago",
+   "id": "chicago-childrens-theatre-leonardo-2027",
+   "title": "Leonardo! A Wonderful Show About a Terrible Monster",
+   "organizer": "Chicago Children's Theatre",
+   "type": "Theater",
+   "venue": "Pritzker Family Studio Theatre at Chicago Children's Theatre",
+   "address": "100 S. Racine Ave., Chicago, IL 60607",
+   "neighborhood": "West Loop",
+   "borough": "Chicago",
+   "lat": 41.8797,
+   "lng": -87.6567,
+   "ageMinMonths": 0,
+   "ageMaxMonths": 216,
+   "ageLabel": "Best for 5 and up, all ages welcome. Lap seats for 18 months and under",
+   "sessions": [
+    {
+     "start": "2027-02-13T09:30:00-06:00",
+     "end": "2027-02-13T10:45:00-06:00"
+    },
+    {
+     "start": "2027-02-13T11:30:00-06:00",
+     "end": "2027-02-13T12:45:00-06:00"
+    },
+    {
+     "start": "2027-02-14T09:30:00-06:00",
+     "end": "2027-02-14T10:45:00-06:00"
+    },
+    {
+     "start": "2027-02-14T11:30:00-06:00",
+     "end": "2027-02-14T12:45:00-06:00"
+    },
+    {
+     "start": "2027-02-20T09:30:00-06:00",
+     "end": "2027-02-20T10:45:00-06:00"
+    },
+    {
+     "start": "2027-02-20T11:30:00-06:00",
+     "end": "2027-02-20T12:45:00-06:00"
+    },
+    {
+     "start": "2027-02-21T09:30:00-06:00",
+     "end": "2027-02-21T10:45:00-06:00"
+    },
+    {
+     "start": "2027-02-21T11:30:00-06:00",
+     "end": "2027-02-21T12:45:00-06:00"
+    },
+    {
+     "start": "2027-02-27T09:30:00-06:00",
+     "end": "2027-02-27T10:45:00-06:00"
+    },
+    {
+     "start": "2027-02-27T11:30:00-06:00",
+     "end": "2027-02-27T12:45:00-06:00"
+    },
+    {
+     "start": "2027-02-28T09:30:00-06:00",
+     "end": "2027-02-28T10:45:00-06:00"
+    },
+    {
+     "start": "2027-02-28T11:30:00-06:00",
+     "end": "2027-02-28T12:45:00-06:00"
+    }
+   ],
+   "schedule": "Feb 13 to Mar 7, Sat and Sun at 9:30am and 11:30am (75 min)",
+   "priceMin": 13,
+   "priceMax": null,
+   "priceLabel": "Lap seats $13 (18 months and under). Other seats on the ticket page",
+   "registration": {
+    "required": true,
+    "method": "Tickets",
+    "status": "open",
+    "note": "Pick a show on the theatre's ticket page. Reserve lap seats by phone at (312) 374-8835 or buy them at the box office on show day. Strollers can't go in the theater.",
+    "opensAt": null,
+    "closesAt": null
+   },
+   "url": "https://chicagochildrenstheatre.org/event/leonardo-2027/",
+   "description": "A stage version of the picture book about a monster who can't scare anyone, made by the Chicago company Manual Cinema. It is a gentle, funny story about friendship.",
+   "tags": [
+    "theater",
+    "preschool",
+    "indoor",
+    "weekend"
+   ],
+   "sourceNote": "Added 2026-12-20. chicagochildrenstheatre.org Leonardo 2027 page: Manual Cinema presentation, Feb 13-Mar 7, 2027, public Sat/Sun 9:30 and 11:30am, school shows Thu/Fri, ideal 5+ but suitable for all ages incl. toddlers, 75 min, Pritzker Family Studio Theatre, 100 S. Racine, lap seats 18 months and under $13 + fees via (312) 374-8835 or box office. Full ticket prices not shown. Ticket policies page: no strollers in the performance space, limited free lot parking. Sessions list Feb 13-28 (12 max); Mar 6-7 also run."
+  },
+  {
+   "recurring": false,
+   "anytime": false,
+   "addedBy": "claude",
+   "verified": "2026-12-20",
+   "city": "chicago",
+   "id": "chicago-lifeline-click-clack-moo-2027",
+   "title": "Click, Clack, Moo: Cows That Type",
+   "organizer": "Lifeline Theatre",
+   "type": "Theater",
+   "venue": "Lifeline Theatre",
+   "address": "6912 N. Glenwood Ave., Chicago, IL 60626",
+   "neighborhood": "Rogers Park",
+   "borough": "Chicago",
+   "lat": 42.0072,
+   "lng": -87.6662,
+   "ageMinMonths": 60,
+   "ageMaxMonths": 144,
+   "ageLabel": "Ages 5 and up",
+   "sessions": [
+    {
+     "start": "2027-02-13T11:00:00-06:00",
+     "end": "2027-02-13T12:00:00-06:00"
+    },
+    {
+     "start": "2027-02-13T13:00:00-06:00",
+     "end": "2027-02-13T14:00:00-06:00"
+    },
+    {
+     "start": "2027-02-14T11:00:00-06:00",
+     "end": "2027-02-14T12:00:00-06:00"
+    },
+    {
+     "start": "2027-02-14T13:00:00-06:00",
+     "end": "2027-02-14T14:00:00-06:00"
+    },
+    {
+     "start": "2027-02-20T11:00:00-06:00",
+     "end": "2027-02-20T12:00:00-06:00"
+    },
+    {
+     "start": "2027-02-20T13:00:00-06:00",
+     "end": "2027-02-20T14:00:00-06:00"
+    },
+    {
+     "start": "2027-02-21T11:00:00-06:00",
+     "end": "2027-02-21T12:00:00-06:00"
+    },
+    {
+     "start": "2027-02-21T13:00:00-06:00",
+     "end": "2027-02-21T14:00:00-06:00"
+    },
+    {
+     "start": "2027-02-27T11:00:00-06:00",
+     "end": "2027-02-27T12:00:00-06:00"
+    },
+    {
+     "start": "2027-02-27T13:00:00-06:00",
+     "end": "2027-02-27T14:00:00-06:00"
+    },
+    {
+     "start": "2027-02-28T11:00:00-06:00",
+     "end": "2027-02-28T12:00:00-06:00"
+    },
+    {
+     "start": "2027-02-28T13:00:00-06:00",
+     "end": "2027-02-28T14:00:00-06:00"
+    }
+   ],
+   "schedule": "Feb 13 to Mar 14, Sat and Sun at 11am and 1pm. Sensory-friendly show Sun Mar 7 at 1pm",
+   "priceMin": 17,
+   "priceMax": 22,
+   "priceLabel": "$22. Preview shows Feb 13 and 14 are $17",
+   "registration": {
+    "required": true,
+    "method": "Tickets",
+    "status": "open",
+    "note": "Buy tickets online from the theatre's box office. Preview weekend shows are cheaper.",
+    "opensAt": null,
+    "closesAt": null
+   },
+   "url": "https://lifelinetheatre.com/performances/2026-2027/click-clack-moo-cows-that-type-2027/",
+   "description": "A musical version of the picture book where farm cows find a typewriter and start making demands. It is silly and short enough for a kindergartner's first play.",
+   "tags": [
+    "theater",
+    "musical",
+    "preschool",
+    "indoor",
+    "weekend"
+   ],
+   "sourceNote": "Added 2026-12-20. lifelinetheatre.com show page: Feb 13-Mar 14, 2027; previews Feb 13-14 at $17 (11am and 1pm); opening Feb 14 1pm $22; regular Sat/Sun 11am and 1pm $22; ages 5 and up; sensory-friendly Mar 7 1pm; understudy show Feb 27 1pm; 6912 N Glenwood Ave. Run time not stated; end times estimated at 1 hour. Feb 14 11am listed as preview. Sessions list Feb 13-28 (12 max). Coordinates approximate."
   }
  ]
 }
