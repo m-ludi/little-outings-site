@@ -1,7 +1,7 @@
 {
  "version": 1,
  "city": "denver",
- "updatedAt": "2026-12-21T02:05:08+00:00",
+ "updatedAt": "2026-12-28T01:55:23+00:00",
  "events": [
   {
    "id": "denver-zoo-lights-sensory-friendly-night",
@@ -209,22 +209,6 @@
    "ageLabel": "6 months to 3 years",
    "sessions": [
     {
-     "start": "2026-12-01T09:00:00-07:00",
-     "end": "2026-12-01T10:00:00-07:00"
-    },
-    {
-     "start": "2026-12-08T09:00:00-07:00",
-     "end": "2026-12-08T10:00:00-07:00"
-    },
-    {
-     "start": "2026-12-15T09:00:00-07:00",
-     "end": "2026-12-15T10:00:00-07:00"
-    },
-    {
-     "start": "2026-12-22T09:00:00-07:00",
-     "end": "2026-12-22T10:00:00-07:00"
-    },
-    {
      "start": "2026-12-29T09:00:00-07:00",
      "end": "2026-12-29T10:00:00-07:00"
     },
@@ -267,8 +251,8 @@
     "sensory",
     "indoor"
    ],
-   "verified": "2026-12-06",
-   "sourceNote": "mychildsmuseum.org 'Tuesdays at the Museum' event page: 9-10am Baby Artists in The Art Studio, sensory materials like clay, polyfill, string and paint, designed for ages 6 months-3 years. Weekly Tuesday listing runs Feb 17, 2026 through Feb 6, 2029. Daily programming is subject to change. Admission: under 1 free, age 1 $17.75, ages 2-59 $19.75, 60+ $17.75, members free, tickets not sold online. No adults without a child and no children without an adult. Museum open 9am-4pm daily per the What's Happening page. Address from the same page. Dec 6, 2026: mychildsmuseum.org Tuesdays page unchanged: Baby Artists 9-10am in The Art Studio, 6 months-3 years; weekly listing runs to Feb 2029; no holiday changes listed; admission unchanged (under 1 free, age 1 $17.75, 2-59 $19.75), not sold online.",
+   "verified": "2026-12-27",
+   "sourceNote": "mychildsmuseum.org 'Tuesdays at the Museum' event page: 9-10am Baby Artists in The Art Studio, sensory materials like clay, polyfill, string and paint, designed for ages 6 months-3 years. Weekly Tuesday listing runs Feb 17, 2026 through Feb 6, 2029. Daily programming is subject to change. Admission: under 1 free, age 1 $17.75, ages 2-59 $19.75, 60+ $17.75, members free, tickets not sold online. No adults without a child and no children without an adult. Museum open 9am-4pm daily per the What's Happening page. Address from the same page. Dec 6, 2026: mychildsmuseum.org Tuesdays page unchanged: Baby Artists 9-10am in The Art Studio, 6 months-3 years; weekly listing runs to Feb 2029; no holiday changes listed; admission unchanged (under 1 free, age 1 $17.75, 2-59 $19.75), not sold online. Rechecked 2026-12-27: mychildsmuseum.org fun-for-early-learners page still lists Baby Artists Tuesdays 9-10am, The Art Studio, newborn-36 months; no Dec-Feb changes posted. Past sessions pruned.",
    "addedBy": "claude",
    "city": "denver"
   },
@@ -287,22 +271,6 @@
    "ageMaxMonths": 36,
    "ageLabel": "6 months to 3 years",
    "sessions": [
-    {
-     "start": "2026-11-30T09:15:00-07:00",
-     "end": "2026-11-30T11:15:00-07:00"
-    },
-    {
-     "start": "2026-12-07T09:15:00-07:00",
-     "end": "2026-12-07T11:15:00-07:00"
-    },
-    {
-     "start": "2026-12-14T09:15:00-07:00",
-     "end": "2026-12-14T11:15:00-07:00"
-    },
-    {
-     "start": "2026-12-21T09:15:00-07:00",
-     "end": "2026-12-21T11:15:00-07:00"
-    },
     {
      "start": "2026-12-28T09:15:00-07:00",
      "end": "2026-12-28T11:15:00-07:00"
@@ -345,8 +313,8 @@
     "cooking",
     "indoor"
    ],
-   "verified": "2026-12-06",
-   "sourceNote": "mychildsmuseum.org 'Mondays at the Museum' event page: 9:15-11:15am Baby Chefs in The Teaching Kitchen, mixing, pouring, sorting and tastings, designed for ages 6 months-3 years. Weekly Monday listing runs Mar 9, 2026 through Feb 26, 2029. Schedule is typical and subject to change, and Teaching Kitchen programs may be swapped for tastings or food StoryTimes. No registration is mentioned for Baby Chefs, so Walk-in is inferred. Admission details from the What's Happening page. Dec 6, 2026: mychildsmuseum.org Mondays page unchanged: Baby Chefs 9:15-11:15am in The Teaching Kitchen, 6 months-3 years; Dec 14-Jan 25 Mondays listed with no holiday changes; admission unchanged, not sold online.",
+   "verified": "2026-12-27",
+   "sourceNote": "mychildsmuseum.org 'Mondays at the Museum' event page: 9:15-11:15am Baby Chefs in The Teaching Kitchen, mixing, pouring, sorting and tastings, designed for ages 6 months-3 years. Weekly Monday listing runs Mar 9, 2026 through Feb 26, 2029. Schedule is typical and subject to change, and Teaching Kitchen programs may be swapped for tastings or food StoryTimes. No registration is mentioned for Baby Chefs, so Walk-in is inferred. Admission details from the What's Happening page. Dec 6, 2026: mychildsmuseum.org Mondays page unchanged: Baby Chefs 9:15-11:15am in The Teaching Kitchen, 6 months-3 years; Dec 14-Jan 25 Mondays listed with no holiday changes; admission unchanged, not sold online. Rechecked 2026-12-27: mychildsmuseum.org fun-for-early-learners page still lists Baby Chefs Mondays 9:15-11:15am, The Teaching Kitchen, newborn-36 months; no Dec-Feb changes posted. Past sessions pruned.",
    "addedBy": "claude",
    "city": "denver"
   },
@@ -407,7 +375,7 @@
    "recurring": false,
    "anytime": false,
    "addedBy": "claude",
-   "verified": "2026-12-20",
+   "verified": "2026-12-27",
    "city": "denver",
    "id": "denver-childrens-museum-noon-years-eve",
    "title": "Noon Year's Eve at the Children's Museum",
@@ -449,7 +417,7 @@
     "toddlers",
     "preschool"
    ],
-   "sourceNote": "mychildsmuseum.org Noon Year's Eve event page (fetched 2026-11-16): Thursday, December 31, 2026, museum 9am-4pm, ball drops at the top of every hour 10am-3pm on the outdoor plaza in the SNOW DAYS seasonal experience, music, sock skating, sledding; included with admission (under 1 free, age 1 and 60+ $17.75, ages 2-59 $19.75, members free); tickets bought at the museum the day of, first come first served; no adults without a child. Age max 96 months is an editorial choice for a children's museum. Dec 6, 2026: mychildsmuseum.org Noon Year's Eve 2026 page unchanged: Thu Dec 31, open 9am-4pm, ball drops hourly 10am-3pm on the SNOW DAYS plaza, sock skating and sledding, admission at the door only, first come first served; no sold-out notice. Dec 13, 2026: mychildsmuseum.org Noon Year's Eve 2026: Dec 31, 9am-4pm, ball drops on the hour 10am-3pm on the plaza; with admission; tickets only at the door the same day, first come first served, not sold online. Unchanged. Rechecked 2026-12-20: mychildsmuseum.org Noon Year's Eve 2026 page: celebration runs 10am-3pm, ball drops at the top of every hour on the SNOW DAYS plaza, sock skating and sledding, with admission (under 1 free, 1 $17.75, 2-59 $19.75), same-day tickets at the museum only. Session narrowed to the 10-3 celebration window."
+   "sourceNote": "mychildsmuseum.org Noon Year's Eve event page (fetched 2026-11-16): Thursday, December 31, 2026, museum 9am-4pm, ball drops at the top of every hour 10am-3pm on the outdoor plaza in the SNOW DAYS seasonal experience, music, sock skating, sledding; included with admission (under 1 free, age 1 and 60+ $17.75, ages 2-59 $19.75, members free); tickets bought at the museum the day of, first come first served; no adults without a child. Age max 96 months is an editorial choice for a children's museum. Dec 6, 2026: mychildsmuseum.org Noon Year's Eve 2026 page unchanged: Thu Dec 31, open 9am-4pm, ball drops hourly 10am-3pm on the SNOW DAYS plaza, sock skating and sledding, admission at the door only, first come first served; no sold-out notice. Dec 13, 2026: mychildsmuseum.org Noon Year's Eve 2026: Dec 31, 9am-4pm, ball drops on the hour 10am-3pm on the plaza; with admission; tickets only at the door the same day, first come first served, not sold online. Unchanged. Rechecked 2026-12-20: mychildsmuseum.org Noon Year's Eve 2026 page: celebration runs 10am-3pm, ball drops at the top of every hour on the SNOW DAYS plaza, sock skating and sledding, with admission (under 1 free, 1 $17.75, 2-59 $19.75), same-day tickets at the museum only. Session narrowed to the 10-3 celebration window. Rechecked 2026-12-27: mychildsmuseum.org Noon Year's Eve 2026 page: Thu Dec 31, ball drops on the hour 10am-3pm, included with admission (under 1 free, age 1 $17.75, 2-59 $19.75), tickets sold at the museum that day only, first come first served. No sold-out or cancellation notice. Unchanged."
   },
   {
    "id": "denver-childrens-museum-nature-babies",
@@ -466,22 +434,6 @@
    "ageMaxMonths": 36,
    "ageLabel": "6 months to 3 years",
    "sessions": [
-    {
-     "start": "2026-12-02T11:00:00-07:00",
-     "end": "2026-12-02T12:00:00-07:00"
-    },
-    {
-     "start": "2026-12-09T11:00:00-07:00",
-     "end": "2026-12-09T12:00:00-07:00"
-    },
-    {
-     "start": "2026-12-16T11:00:00-07:00",
-     "end": "2026-12-16T12:00:00-07:00"
-    },
-    {
-     "start": "2026-12-23T11:00:00-07:00",
-     "end": "2026-12-23T12:00:00-07:00"
-    },
     {
      "start": "2026-12-30T11:00:00-07:00",
      "end": "2026-12-30T12:00:00-07:00"
@@ -524,112 +476,10 @@
     "outdoor",
     "nature"
    ],
-   "verified": "2026-11-30",
-   "sourceNote": "Nov 30, 2026: mychildsmuseum.org Wednesdays at the Museum page: Nature Babies 11am, Joy Park, designed for ages 6 months-3 years; weekly Wednesday listing Feb 18, 2026-Feb 7, 2029; programming subject to change. fun-for-early-learners page: Nature Babies Wednesdays 11am-12pm, Joy Park, weather permitting; admission under 1 free, age 1 $17.75, ages 2-59 $19.75, members free. Holiday closures not checked.",
+   "verified": "2026-12-27",
+   "sourceNote": "Nov 30, 2026: mychildsmuseum.org Wednesdays at the Museum page: Nature Babies 11am, Joy Park, designed for ages 6 months-3 years; weekly Wednesday listing Feb 18, 2026-Feb 7, 2029; programming subject to change. fun-for-early-learners page: Nature Babies Wednesdays 11am-12pm, Joy Park, weather permitting; admission under 1 free, age 1 $17.75, ages 2-59 $19.75, members free. Holiday closures not checked. Rechecked 2026-12-27: mychildsmuseum.org fun-for-early-learners page still lists Nature Babies Wednesdays 11am-noon, Joy Park, weather permitting, newborn-36 months; no Dec-Feb changes posted. Past sessions pruned.",
    "addedBy": "claude",
    "city": "denver"
-  },
-  {
-   "recurring": false,
-   "addedBy": "claude",
-   "verified": "2026-11-30",
-   "city": "denver",
-   "id": "denver-christkindlmarket",
-   "title": "Denver Christkindlmarket",
-   "organizer": "Denver Christkindlmarket",
-   "type": "Sights",
-   "venue": "Tivoli Quad, Auraria Campus",
-   "address": "1000 Larimer St., Denver, CO 80204",
-   "neighborhood": "Downtown",
-   "borough": "Denver",
-   "lat": 39.7458,
-   "lng": -105.005,
-   "ageMinMonths": 0,
-   "ageMaxMonths": 216,
-   "ageLabel": "All ages",
-   "sessions": [
-    {
-     "start": "2026-11-30T13:00:00-07:00",
-     "end": "2026-12-23T21:00:00-07:00"
-    }
-   ],
-   "schedule": "Through Dec 23. Mon–Thu 1–9pm. Fri–Sun 11am–9pm, and daily 11am–9pm Dec 17–23",
-   "priceMin": 0,
-   "priceMax": 0,
-   "priceLabel": "Free to enter",
-   "registration": {
-    "required": false,
-    "method": "Walk-in",
-    "opensAt": null,
-    "closesAt": null,
-    "status": "none",
-    "note": "Just show up. Paid parking is on campus and books through the ParkMobile app."
-   },
-   "url": "https://aurariacampus.edu/announcement/holidays-at-auraria-denver-christkindlmarket-and-mile-high-tree",
-   "description": "A German-style holiday market with wooden huts, warm food and lots of twinkle lights. It shares the lawn with the Mile High Tree, so little ones can see both in one trip.",
-   "tags": [
-    "holiday",
-    "market",
-    "free",
-    "outdoor"
-   ],
-   "sourceNote": "Nov 30, 2026: Auraria Campus announcement (venue): Denver Christkindlmarket Nov 20-Dec 23, 2026 on the Tivoli Quad; Mon-Thu 1-9pm, Fri-Sun and Dec 17-23 11am-9pm; parking $10 surface, $15 7th St garage, $30 Tivoli garage via ParkMobile. Free entry per Denverite 2026 market roundup. Organizer site christkindlmarketdenver.com/faqs could not be fetched (permission not granted). Address and coordinates copied from the Mile High Tree entry on the same lawn.",
-   "tips": [
-    "Go on a weekday afternoon for the smallest crowds.",
-    "Pair it with the Mile High Tree light shows once it gets dark.",
-    "Parking is $10 to $30 by lot. Light rail stops nearby."
-   ]
-  },
-  {
-   "recurring": false,
-   "addedBy": "claude",
-   "verified": "2026-11-30",
-   "city": "denver",
-   "id": "denver-cherry-creek-holiday-market",
-   "title": "Cherry Creek Holiday Market",
-   "organizer": "Cherry Creek North",
-   "type": "Sights",
-   "venue": "Fillmore Plaza, Cherry Creek North",
-   "address": "Fillmore Plaza, 1st Ave. and Fillmore St., Denver, CO 80206",
-   "neighborhood": "Cherry Creek",
-   "borough": "Denver",
-   "lat": 39.7186,
-   "lng": -104.9531,
-   "ageMinMonths": 0,
-   "ageMaxMonths": 216,
-   "ageLabel": "All ages",
-   "sessions": [
-    {
-     "start": "2026-11-30T12:00:00-07:00",
-     "end": "2026-12-24T15:00:00-07:00"
-    }
-   ],
-   "schedule": "Through Dec 24. Mon–Wed noon–7pm, Thu–Sat 11am–9pm, Sun 11am–7pm. Daily 11am–9pm Dec 18–23. Dec 24 noon–3pm",
-   "priceMin": 0,
-   "priceMax": 0,
-   "priceLabel": "Free",
-   "registration": {
-    "required": false,
-    "method": "Walk-in",
-    "opensAt": null,
-    "closesAt": null,
-    "status": "none",
-    "note": "No tickets. Open to everyone."
-   },
-   "url": "https://cherrycreeknorth.com/event/cherry-creek-holiday-market/",
-   "description": "An outdoor holiday market on a car-free plaza with dozens of local makers, live music and festive decorations. Easy to stroll with little ones.",
-   "tags": [
-    "holiday",
-    "market",
-    "free",
-    "outdoor"
-   ],
-   "sourceNote": "Nov 30, 2026: cherrycreeknorth.com event page: Nov 19-Dec 24, 2026, Fillmore Plaza north of 1st Ave (closed to traffic 1st-2nd Ave); Mon-Wed 12-7pm, Thu-Sat 11am-9pm, Sun 11am-7pm, final week Dec 18-23 daily 11am-9pm, Nov 26 and Dec 24 12-3pm; free; 50+ makers, live concerts, themed nights. Coordinates approximate from general knowledge.",
-   "tips": [
-    "The plaza is closed to cars, so it is easy with a stroller.",
-    "Weekday afternoons are calmest.",
-    "Christmas Eve hours are short, noon to 3pm."
-   ]
   },
   {
    "recurring": false,
@@ -782,6 +632,22 @@
     {
      "start": "2027-01-29T09:15:00-07:00",
      "end": null
+    },
+    {
+     "start": "2027-02-04T09:15:00-07:00",
+     "end": null
+    },
+    {
+     "start": "2027-02-05T09:15:00-07:00",
+     "end": null
+    },
+    {
+     "start": "2027-02-11T09:15:00-07:00",
+     "end": null
+    },
+    {
+     "start": "2027-02-12T09:15:00-07:00",
+     "end": null
     }
    ],
    "schedule": "Thursdays (ages 2-3) and Fridays (18-24 months), 9:15 or 10:30am, Jan 7 to Feb 26",
@@ -807,8 +673,8 @@
     "outdoor",
     "registration-required"
    ],
-   "verified": "2026-12-06",
-   "sourceNote": "Dec 6, 2026: botanicgardens.org Winter & Spring Seedlings Program Schedule (node/251872): sessions 9:15am or 10:30am; Wed ages 3-6, Thu ages 24-36 months, Fri ages 18-24 months; themes Nature's Art (Jan 6-8), Winter Terrariums (Jan 13-15), The Alphabet Garden (Jan 20-22), Winter Wonderland (Jan 27-29), continuing weekly to Feb 26; $14 non-member, $12 member per child, one adult free; sales opened Mon Nov 2 at 9am; cancellations over a week ahead cost 15%, under a week non-refundable. Year inferred from weekdays (Jan 6 = Wednesday in 2027). Seedlings at York Street page: ages 18 months-6, caregiver joins, indoor and outdoor, messy clothes, some tasting. Class length and room not stated, so end times null. Sold-out status not shown. Only January sessions listed (9:15am) to stay in the window.",
+   "verified": "2026-12-27",
+   "sourceNote": "Dec 6, 2026: botanicgardens.org Winter & Spring Seedlings Program Schedule (node/251872): sessions 9:15am or 10:30am; Wed ages 3-6, Thu ages 24-36 months, Fri ages 18-24 months; themes Nature's Art (Jan 6-8), Winter Terrariums (Jan 13-15), The Alphabet Garden (Jan 20-22), Winter Wonderland (Jan 27-29), continuing weekly to Feb 26; $14 non-member, $12 member per child, one adult free; sales opened Mon Nov 2 at 9am; cancellations over a week ahead cost 15%, under a week non-refundable. Year inferred from weekdays (Jan 6 = Wednesday in 2027). Seedlings at York Street page: ages 18 months-6, caregiver joins, indoor and outdoor, messy clothes, some tasting. Class length and room not stated, so end times null. Sold-out status not shown. Only January sessions listed (9:15am) to stay in the window. Rechecked 2026-12-27: botanicgardens.org node/251872 Winter & Spring Seedlings schedule: 18-24 mo Fridays, 24-36 mo Thursdays, Jan 7/8 through Feb 25/26, 9:15 or 10:30am; $14, members $12, one adult free; on sale since Nov 2 9am. Per-session sold-out status not shown on the schedule page. Added Feb 4/5 and 11/12 sessions (9:15am) to fill 12.",
    "addedBy": "claude",
    "city": "denver"
   },
@@ -858,6 +724,22 @@
     {
      "start": "2027-01-27T10:30:00-07:00",
      "end": null
+    },
+    {
+     "start": "2027-02-03T09:15:00-07:00",
+     "end": null
+    },
+    {
+     "start": "2027-02-03T10:30:00-07:00",
+     "end": null
+    },
+    {
+     "start": "2027-02-10T09:15:00-07:00",
+     "end": null
+    },
+    {
+     "start": "2027-02-10T10:30:00-07:00",
+     "end": null
     }
    ],
    "schedule": "Wednesdays at 9:15 or 10:30am, Jan 6 to Feb 24",
@@ -883,8 +765,8 @@
     "outdoor",
     "registration-required"
    ],
-   "verified": "2026-12-06",
-   "sourceNote": "Dec 6, 2026: botanicgardens.org Winter & Spring Seedlings Program Schedule (node/251872): sessions 9:15am or 10:30am; Wed ages 3-6, Thu ages 24-36 months, Fri ages 18-24 months; themes Nature's Art (Jan 6-8), Winter Terrariums (Jan 13-15), The Alphabet Garden (Jan 20-22), Winter Wonderland (Jan 27-29), continuing weekly to Feb 26; $14 non-member, $12 member per child, one adult free; sales opened Mon Nov 2 at 9am; cancellations over a week ahead cost 15%, under a week non-refundable. Year inferred from weekdays (Jan 6 = Wednesday in 2027). Seedlings at York Street page: ages 18 months-6, caregiver joins, indoor and outdoor, messy clothes, some tasting. Class length and room not stated, so end times null. Sold-out status not shown. Only January sessions listed (9:15am) to stay in the window.",
+   "verified": "2026-12-27",
+   "sourceNote": "Dec 6, 2026: botanicgardens.org Winter & Spring Seedlings Program Schedule (node/251872): sessions 9:15am or 10:30am; Wed ages 3-6, Thu ages 24-36 months, Fri ages 18-24 months; themes Nature's Art (Jan 6-8), Winter Terrariums (Jan 13-15), The Alphabet Garden (Jan 20-22), Winter Wonderland (Jan 27-29), continuing weekly to Feb 26; $14 non-member, $12 member per child, one adult free; sales opened Mon Nov 2 at 9am; cancellations over a week ahead cost 15%, under a week non-refundable. Year inferred from weekdays (Jan 6 = Wednesday in 2027). Seedlings at York Street page: ages 18 months-6, caregiver joins, indoor and outdoor, messy clothes, some tasting. Class length and room not stated, so end times null. Sold-out status not shown. Only January sessions listed (9:15am) to stay in the window. Rechecked 2026-12-27: botanicgardens.org node/251872: ages 3-6 Wednesdays Jan 6 through Feb 24, 9:15 or 10:30am; $14, members $12. Per-session sold-out status not shown. Added Feb 3 and Feb 10 sessions.",
    "addedBy": "claude",
    "city": "denver"
   },
@@ -930,8 +812,8 @@
     "seasonal",
     "petting-zoo"
    ],
-   "verified": "2026-12-13",
-   "sourceNote": "Dec 13, 2026: nationalwestern.com grounds admission page: Jan 9-24, 2027; adults 12+ $5-$37 and kids 3-11 $2-$9 incl. fees, varies by day; 2 and under free; 16-day badge $88; King Soopers Petting Farm 60+ animals free with grounds admission, feed cones $5 or 2/$8; National Western Nursery with newborn animals; pony trails; Mutton Bustin' Jan 13 and 16. Daily grounds hours not on page (session 9am-8pm uses the gallery hours as a guide). Address is the National Western Complex. Carrier and morning tips are general advice. Status open inferred from listed prices.",
+   "verified": "2026-12-27",
+   "sourceNote": "Dec 13, 2026: nationalwestern.com grounds admission page: Jan 9-24, 2027; adults 12+ $5-$37 and kids 3-11 $2-$9 incl. fees, varies by day; 2 and under free; 16-day badge $88; King Soopers Petting Farm 60+ animals free with grounds admission, feed cones $5 or 2/$8; National Western Nursery with newborn animals; pony trails; Mutton Bustin' Jan 13 and 16. Daily grounds hours not on page (session 9am-8pm uses the gallery hours as a guide). Address is the National Western Complex. Carrier and morning tips are general advice. Status open inferred from listed prices. Rechecked 2026-12-27: nationalwestern.com grounds admission page: Jan 9-24, 2027; adults (12+) $5-$37, kids 3-11 $2-$9, 2 and under free, price by day of week, $88 guest badge; general grounds hours still not posted. Family shows page lists Stock Dogs demos Jan 10-13 (free with grounds) but its other dates still show 2026, so not used. Unchanged.",
    "addedBy": "claude",
    "city": "denver",
    "tips": [
@@ -1004,6 +886,238 @@
     "sensory-friendly"
    ],
    "sourceNote": "Added 2026-12-20. arvadacenter.org Pete the Cat page: run Jan 26-May 7, 2027 (Main Stage Jan 26-Feb 26, Black Box Apr 16-May 7, mostly school shows); public shows Sat Feb 13 and 20, Apr 24, May 1 at 11am and 1pm; Fri Feb 12 1pm sensory-friendly; grades K-5; general tickets from $20. Run time not stated; end times estimated at 1 hour. Coordinates approximate."
+  },
+  {
+   "borough": "Denver",
+   "recurring": false,
+   "addedBy": "claude",
+   "city": "denver",
+   "verified": "2026-12-27",
+   "id": "denver-clyfford-still-art-crawl-winter-2027",
+   "title": "Art Crawl for Babies",
+   "organizer": "Clyfford Still Museum",
+   "type": "Museum",
+   "venue": "Clyfford Still Museum, The Making Space (2nd floor)",
+   "address": "1250 Bannock St., Denver, CO 80204",
+   "neighborhood": "Golden Triangle",
+   "lat": 39.7366,
+   "lng": -104.9897,
+   "ageMinMonths": 0,
+   "ageMaxMonths": 14,
+   "ageLabel": "Newborn to 14 months, with a grown-up",
+   "sessions": [
+    {
+     "start": "2027-01-24T10:30:00-07:00",
+     "end": "2027-01-24T11:15:00-07:00"
+    },
+    {
+     "start": "2027-01-27T10:30:00-07:00",
+     "end": "2027-01-27T11:15:00-07:00"
+    },
+    {
+     "start": "2027-01-30T10:30:00-07:00",
+     "end": "2027-01-30T11:15:00-07:00"
+    },
+    {
+     "start": "2027-02-07T10:30:00-07:00",
+     "end": "2027-02-07T11:15:00-07:00"
+    },
+    {
+     "start": "2027-02-10T10:30:00-07:00",
+     "end": "2027-02-10T11:15:00-07:00"
+    }
+   ],
+   "schedule": "Jan 24, 27 and 30 (Baby Rave) and Feb 7 and 10 (Into the Archives), 10:30 to 11:15am",
+   "priceMin": 0,
+   "priceMax": 15,
+   "priceLabel": "Kids free. Adults $15, seniors $13. Members free",
+   "registration": {
+    "required": true,
+    "method": "Tickets",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "upcoming",
+    "note": "Sign-up is required and groups are small. Registration for these dates has not opened yet. Arrive 10 minutes early."
+   },
+   "url": "https://clyffordstillmuseum.org/educators-families/artcrawl",
+   "description": "A museum educator leads a small group of babies and grown-ups through the galleries. Babies crawl, look and play with simple art activities at their own pace.",
+   "tags": [
+    "babies",
+    "art",
+    "indoor",
+    "registration-required"
+   ],
+   "sourceNote": "Added 2026-12-27: clyffordstillmuseum.org Art Crawl page: newborns-14 months with caregivers, included with admission, free for 17 and under and members, registration required, space limited; 2027 dates Jan 24, 27, 30 (Baby Rave) and Feb 7, 10 (Into the Archives); museum closed Feb 15-26. Feb 10, 2027 event page: Wed 10:30-11:15am MST, 'Registration will open soon' (no open date posted). Dec 26, 2026 event page: Sat 10:30-11:15am, The Making Space 2nd floor, arrive 10 min early, adults $15, seniors $13, teachers/military $10, $1 with EBT. Times for Jan 24/27/30 and Feb 7 assumed same 10:30-11:15 slot (only Feb 10 page read). Address and coordinates from general knowledge. A person should watch for the registration open date."
+  },
+  {
+   "borough": "Lone Tree",
+   "recurring": false,
+   "addedBy": "claude",
+   "city": "denver",
+   "verified": "2026-12-27",
+   "id": "denver-lone-tree-seedlings-winter-2027",
+   "title": "Seedlings Shows for Little Ones",
+   "organizer": "Lone Tree Arts Center",
+   "type": "Theater",
+   "venue": "Lone Tree Arts Center",
+   "address": "10075 Commons St., Lone Tree, CO 80124",
+   "neighborhood": "Lone Tree",
+   "lat": 39.5436,
+   "lng": -104.8717,
+   "ageMinMonths": 12,
+   "ageMaxMonths": 71,
+   "ageLabel": "Toddlers to kindergarten. Babies 12 months and under free",
+   "sessions": [
+    {
+     "start": "2027-01-12T09:30:00-07:00",
+     "end": null
+    },
+    {
+     "start": "2027-01-12T11:00:00-07:00",
+     "end": null
+    },
+    {
+     "start": "2027-02-09T09:30:00-07:00",
+     "end": null
+    },
+    {
+     "start": "2027-02-09T11:00:00-07:00",
+     "end": null
+    }
+   ],
+   "schedule": "Tue Jan 12 (Colorado Ballet movement storytime) and Tue Feb 9 (world dance and drumming), 9:30am or 11am",
+   "priceMin": 5,
+   "priceMax": 5,
+   "priceLabel": "$5. Babies 12 months and under free but need a ticket",
+   "registration": {
+    "required": true,
+    "method": "Tickets",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "open",
+    "note": "Buy tickets online from the arts center. Babies 12 months and under are free but still need a ticket. The Jan 12 9:30am show is nearly full."
+   },
+   "url": "https://lonetreeartscenter.org/series/seedlings",
+   "description": "Short, hands-on shows made for toddlers and preschoolers. In January kids move like dancers to a story with the Colorado Ballet. In February they try drums and dances from around the world.",
+   "tags": [
+    "theater",
+    "dance",
+    "music",
+    "toddlers",
+    "preschool",
+    "indoor"
+   ],
+   "sourceNote": "Added 2026-12-27: lonetreeartscenter.org Seedlings series page: toddlers-kindergarten, $5, 12 months and under free with ticket; Jan 12, 2027 Colorado Ballet Movement Storytime (limited availability), Feb 9, 2027 Children's Museum World Dance and Drumming. Show pages: both days 9:30am and 11am; Jan 12 9:30 limited availability. Run time not listed, so end times null. Coordinates approximate."
+  },
+  {
+   "borough": "Denver",
+   "recurring": false,
+   "addedBy": "claude",
+   "city": "denver",
+   "verified": "2026-12-27",
+   "id": "denver-botanic-gardens-lunar-new-year-market-2027",
+   "title": "Lunar New Year Market at the Gardens",
+   "organizer": "Denver Botanic Gardens",
+   "type": "Holiday",
+   "venue": "Denver Botanic Gardens, York Street",
+   "address": "1007 York St., Denver, CO 80206",
+   "neighborhood": "Cheesman Park",
+   "lat": 39.732,
+   "lng": -104.96,
+   "ageMinMonths": 0,
+   "ageMaxMonths": 216,
+   "ageLabel": "All ages",
+   "sessions": [
+    {
+     "start": "2027-02-13T09:00:00-07:00",
+     "end": "2027-02-13T16:00:00-07:00"
+    },
+    {
+     "start": "2027-02-14T09:00:00-07:00",
+     "end": "2027-02-14T16:00:00-07:00"
+    }
+   ],
+   "schedule": "Sat Feb 13 and Sun Feb 14, 9am to 4pm. Lion dances at 11am, 1pm and 3pm",
+   "priceMin": 0,
+   "priceMax": 16.25,
+   "priceLabel": "With Garden admission. Adults $16.25, kids 3 to 15 $12, 2 and under free",
+   "registration": {
+    "required": false,
+    "method": "Walk-in",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "none",
+    "note": "No extra ticket. It comes with regular Garden admission. Lion dances are first come, first served, so get a spot early."
+   },
+   "url": "https://botanicgardens.org/node/254348",
+   "description": "A weekend market for the Year of the Goat with lion dances, music and family activities. Little ones love the drums and the bright lion costumes.",
+   "tags": [
+    "lunar-new-year",
+    "festival",
+    "family",
+    "indoor",
+    "outdoor",
+    "weekend"
+   ],
+   "tips": [
+    "Come for the 11am lion dance before the afternoon crowds.",
+    "Drums are loud, so bring ear protection for babies.",
+    "Street parking fills fast on weekends. Arrive early or take a rideshare."
+   ],
+   "sourceNote": "Added 2026-12-27: botanicgardens.org node/254348: 2027 Lunar New Year Market (Year of the Goat) with the Far East Center, Feb 13-14, 2027, market 9am-4pm, lion dances 11am, 1pm, 3pm (no tickets, first come), family activities, included with general admission. Admission prices from botanicgardens.org/york-street (adults $16.25, 3-15 $12, seniors $12.50, 2 and under free, members free). Tips are general advice."
+  },
+  {
+   "borough": "Evergreen",
+   "recurring": false,
+   "addedBy": "claude",
+   "city": "denver",
+   "verified": "2026-12-27",
+   "id": "denver-evergreen-lake-skating-2026-27",
+   "title": "Skating on Evergreen Lake",
+   "organizer": "Evergreen Park & Recreation District",
+   "type": "Sights",
+   "venue": "Evergreen Lake (Lake House)",
+   "address": "29612 Upper Bear Creek Rd., Evergreen, CO 80439",
+   "neighborhood": "Evergreen",
+   "lat": 39.6316,
+   "lng": -105.3318,
+   "ageMinMonths": 0,
+   "ageMaxMonths": 216,
+   "ageLabel": "All ages. Kids 4 and under skate free",
+   "sessions": [
+    {
+     "start": "2026-12-27T09:00:00-07:00",
+     "end": "2027-01-10T19:00:00-07:00"
+    }
+   ],
+   "schedule": "Daily when the ice is good, mostly 9am to 7pm. Jan 1 opens at 1pm. Jan 6 to 8 opens at 3pm",
+   "priceMin": 0,
+   "priceMax": 20,
+   "priceLabel": "$15 a person, $20 with skate rental. Kids 4 and under free",
+   "registration": {
+    "required": false,
+    "method": "Walk-in",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "none",
+    "note": "Pay at the Lake House. Free skate helpers for kids are first come, first served. Ice depends on the weather, so call the hotline at 720-880-1391 before you drive up."
+   },
+   "url": "https://www.evergreenrecreation.com/public-ice-skating",
+   "description": "A big natural lake rink in the foothills, ringed by pines. Small kids can push a skate helper or just watch the skaters from the Lake House.",
+   "tags": [
+    "skating",
+    "outdoor",
+    "winter",
+    "mountains",
+    "all-ages"
+   ],
+   "tips": [
+    "Weekday mornings are the quietest time to go.",
+    "On weekends and holidays, park at Stagecoach Park and take the free shuttle, since the Lake House lot fills up.",
+    "Skate helpers go fast, so get there early if your child needs one.",
+    "Leave the stroller in the car. A carrier is easier on the ice and the snowy paths."
+   ],
+   "sourceNote": "Added 2026-12-27: evergreenrecreation.com public ice skating page (2026/27 season, hours updated 12/22/2026): daily hours posted through Jan 10 (Dec 26-31 and Jan 2-5 9am-7pm, Jan 1 1-7pm, Jan 6-8 3-7pm, Jan 9-10 9am-7pm); $15 admission, $20 with rentals, rentals from child 8T; free skate helpers first come; kids 4 and under free (punch-pass section says 3 and under, a conflict); weekend shuttles from Stagecoach Park. Ice is weather dependent. Session ends Jan 10 because hours are only posted that far; a person should extend it when later hours are posted. Coordinates approximate. Weekday-morning and carrier tips are general advice."
   }
  ]
 }

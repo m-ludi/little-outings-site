@@ -1,7 +1,7 @@
 {
  "version": 1,
  "city": "nyc",
- "updatedAt": "2026-12-21T02:05:08+00:00",
+ "updatedAt": "2026-12-28T01:55:23+00:00",
  "events": [
   {
    "id": "carnegie-hall-huddle-early-childhood-concert",
@@ -39,8 +39,8 @@
     "toddlers",
     "indoor"
    ],
-   "verified": "2026-12-20",
-   "sourceNote": "Ages, party cap and the Sept 28, 11 AM release confirmed on carnegiehall.org calendar pages for the Oct 22 and Oct 24, 2026 huddle shows. Free price and Oct 20–31 run from Carnegie's 2026–27 season release PDF. The Feb 23 release for the March 2026 run is from Carnegie's Jan 8, 2026 press release. No 2027 huddle dates appear on any page I could fetch, and several Carnegie pages (including Early Childhood Concerts) blocked automated access. Nov 16, 2026: Oct 27, 2026 huddle calendar page and Jan 2026 press release re-checked; no 2027 dates. Family Events page fetch was blocked. Nov 23, 2026: Family Events page shows five huddle listings marked \"check back later for ticketing information\" but the fetch exposed no dates; Oct 27, 2026 huddle page lists no future dates. Still no release date. Nov 30, 2026: Searched carnegiehall.org; only 2026 huddle calendar pages turn up (Oct 27 page lists no future dates). Family Events and Family Concerts pages could not be fetched (robots/permission). Jan 8, 2026 press release re-read; nothing on 2027. Still no release date. Dec 6, 2026: Searched carnegiehall.org for 2027 huddle calendar pages; none found (only 2026 pages). Family Events page fetch not approved. Still no release date. Dec 13, 2026: Search of carnegiehall.org turns up only 2025/2026 huddle calendar pages; Jan 8, 2026 press release re-read (March 2026 run only). No 2027 dates or release date. Rechecked 2026-12-20: search of carnegiehall.org still turns up only 2025/2026 huddle calendar pages (and a Spring Fest Apr 11, 2027 page); no 2027 huddle dates or release date.",
+   "verified": "2026-12-27",
+   "sourceNote": "Ages, party cap and the Sept 28, 11 AM release confirmed on carnegiehall.org calendar pages for the Oct 22 and Oct 24, 2026 huddle shows. Free price and Oct 20–31 run from Carnegie's 2026–27 season release PDF. The Feb 23 release for the March 2026 run is from Carnegie's Jan 8, 2026 press release. No 2027 huddle dates appear on any page I could fetch, and several Carnegie pages (including Early Childhood Concerts) blocked automated access. Nov 16, 2026: Oct 27, 2026 huddle calendar page and Jan 2026 press release re-checked; no 2027 dates. Family Events page fetch was blocked. Nov 23, 2026: Family Events page shows five huddle listings marked \"check back later for ticketing information\" but the fetch exposed no dates; Oct 27, 2026 huddle page lists no future dates. Still no release date. Nov 30, 2026: Searched carnegiehall.org; only 2026 huddle calendar pages turn up (Oct 27 page lists no future dates). Family Events and Family Concerts pages could not be fetched (robots/permission). Jan 8, 2026 press release re-read; nothing on 2027. Still no release date. Dec 6, 2026: Searched carnegiehall.org for 2027 huddle calendar pages; none found (only 2026 pages). Family Events page fetch not approved. Still no release date. Dec 13, 2026: Search of carnegiehall.org turns up only 2025/2026 huddle calendar pages; Jan 8, 2026 press release re-read (March 2026 run only). No 2027 dates or release date. Rechecked 2026-12-20: search of carnegiehall.org still turns up only 2025/2026 huddle calendar pages (and a Spring Fest Apr 11, 2027 page); no 2027 huddle dates or release date. Rechecked 2026-12-27: search of carnegiehall.org still turns up only 2025/2026 huddle calendar pages; no 2027 dates or release date.",
    "addedBy": "claude",
    "city": "nyc"
   },
@@ -85,8 +85,8 @@
     "kindergarten",
     "indoor"
    ],
-   "verified": "2026-11-03",
-   "sourceNote": "Jan 16, 2027 at 12pm and 3pm in Zankel Hall confirmed on carnegiehall.org Musical Explorers program page and the 2026–27 season release PDF (which also gives the Aug 10, 11 AM public on-sale). The event page (Calendar/2027/01/16) blocked automated access, so ages and price were not confirmed.",
+   "verified": "2026-12-27",
+   "sourceNote": "Jan 16, 2027 at 12pm and 3pm in Zankel Hall confirmed on carnegiehall.org Musical Explorers program page and the 2026–27 season release PDF (which also gives the Aug 10, 11 AM public on-sale). The event page (Calendar/2027/01/16) blocked automated access, so ages and price were not confirmed. Rechecked 2026-12-27: carnegiehall.org Musical Explorers page re-fetched; Sat Jan 16, 2027 12pm and 3pm (Zankel) and May 8 unchanged. Price and availability not shown.",
    "addedBy": "claude",
    "city": "nyc"
   },
@@ -187,8 +187,8 @@
     "sensory-friendly",
     "indoor"
    ],
-   "verified": "2026-12-20",
-   "sourceNote": "Date, three showtimes, length, ages, venue, relaxed format and ticket-for-all policy confirmed on the chambermusicsociety.org event page and the CMS Family Programs page. Price and on-sale date not posted. Nov 16, 2026: event page re-fetched; still no on-sale date or price (button shows a 'Not Yet On Sale/Sold Out' placeholder). Nov 23, 2026: event page re-fetched; Feb 21, 2027 at 11am/1pm/3pm, ages 3-6, Rose Studio unchanged; still no price or on-sale date (contradictory Not Yet On Sale/Sold Out placeholder). Nov 30, 2026: Event page re-fetched; Feb 21, 2027 at 11am/1pm/3pm, ages 3-6, Rose Studio unchanged; still no price or on-sale date (Not Yet On Sale/Sold Out placeholder). Dec 6, 2026: Event page re-fetched; Feb 21, 2027 11am/1pm/3pm, ages 3-6, Rose Studio unchanged; still no price or on-sale date (Not Yet On Sale/Sold Out placeholder). Dec 13, 2026: Event page re-fetched; Feb 21, 2027 11am/1pm/3pm, ages 3-6 unchanged; still no price or on-sale date (Not Yet On Sale/Sold Out placeholder). Rechecked 2026-12-20: event page re-fetched; Feb 21, 2027 11am/1pm/3pm, ages 3-6, Rose Studio unchanged; still no price or on-sale date (Not Yet On Sale/Sold Out placeholder).",
+   "verified": "2026-12-27",
+   "sourceNote": "Date, three showtimes, length, ages, venue, relaxed format and ticket-for-all policy confirmed on the chambermusicsociety.org event page and the CMS Family Programs page. Price and on-sale date not posted. Nov 16, 2026: event page re-fetched; still no on-sale date or price (button shows a 'Not Yet On Sale/Sold Out' placeholder). Nov 23, 2026: event page re-fetched; Feb 21, 2027 at 11am/1pm/3pm, ages 3-6, Rose Studio unchanged; still no price or on-sale date (contradictory Not Yet On Sale/Sold Out placeholder). Nov 30, 2026: Event page re-fetched; Feb 21, 2027 at 11am/1pm/3pm, ages 3-6, Rose Studio unchanged; still no price or on-sale date (Not Yet On Sale/Sold Out placeholder). Dec 6, 2026: Event page re-fetched; Feb 21, 2027 11am/1pm/3pm, ages 3-6, Rose Studio unchanged; still no price or on-sale date (Not Yet On Sale/Sold Out placeholder). Dec 13, 2026: Event page re-fetched; Feb 21, 2027 11am/1pm/3pm, ages 3-6 unchanged; still no price or on-sale date (Not Yet On Sale/Sold Out placeholder). Rechecked 2026-12-20: event page re-fetched; Feb 21, 2027 11am/1pm/3pm, ages 3-6, Rose Studio unchanged; still no price or on-sale date (Not Yet On Sale/Sold Out placeholder). Rechecked 2026-12-27: event page re-fetched; Feb 21, 2027 11am/1pm/3pm, ages 3-6, Rose Studio unchanged; still no price or on-sale date (Not Yet On Sale/Sold Out placeholder).",
    "addedBy": "claude",
    "city": "nyc"
   },
@@ -388,7 +388,7 @@
     "opensAt": null,
     "closesAt": null,
     "status": "none",
-    "note": "Atrium events are free general admission. Check the event page before you go in case an RSVP is needed."
+    "note": "Free, first come, first served. Lincoln Center sometimes offers optional priority-entry reservations, so check the event page a few days before."
    },
    "url": "https://www.lincolncenter.org/series/lincoln-center-presents/v/calendar?ser=Family",
    "description": "A free afternoon of family music in the David Rubenstein Atrium, part of Lincoln Center's free public programs.",
@@ -396,8 +396,8 @@
     "free",
     "indoor"
    ],
-   "verified": "2026-11-03",
-   "sourceNote": "Title, date, 2pm time, Atrium venue, family-friendly tag and free admission confirmed on the Lincoln Center Presents family and free calendar views. Performers and details not shown.",
+   "verified": "2026-12-27",
+   "sourceNote": "Title, date, 2pm time, Atrium venue, family-friendly tag and free admission confirmed on the Lincoln Center Presents family and free calendar views. Performers and details not shown. Rechecked 2026-12-27: Lincoln Center Presents Kids, Teens, and Families listing re-fetched; Sat Jan 16, 2027 2pm, David Rubenstein Atrium, free first-come general admission confirmed. Optional Fast Track priority-entry reservations mentioned.",
    "addedBy": "claude",
    "city": "nyc"
   },
@@ -445,8 +445,8 @@
     "preschool",
     "indoor"
    ],
-   "verified": "2026-12-20",
-   "sourceNote": "2027 dates, age groupings, venue, free lobby activities and 'not yet announced' pricing confirmed on bam.org/bkff. Last year's Dec 11, 1 PM release and prices from bam.org/bkff26. This is a film event, filed under Theater for lack of a film type. Nov 16, 2026: bam.org/bkff still says to check back in 2027 for on-sale dates and prices. Nov 23, 2026: bam.org/bkff still says to check back in 2027 for on-sale dates and prices; Feb 6-7, 2027 unchanged. Nov 30, 2026: bam.org/bkff re-fetched; still says check back in 2027 for on-sale dates and prices; Feb 6-7, 2027 unchanged. Dec 6, 2026: bam.org/bkff re-fetched; still says check back in 2027 for on-sale dates and prices; Feb 6-7, 2027 unchanged. Dec 13, 2026: bam.org/bkff re-fetched; still 'Check back in 2027 for on-sale dates and ticket prices'; Feb 6-7, 2027 unchanged. Rechecked 2026-12-20: bam.org/bkff re-fetched; still 'Check back in 2027 for on-sale dates and ticket prices'; Feb 6-7, 2027 unchanged; age groups 3-5, 6-8, 9+.",
+   "verified": "2026-12-27",
+   "sourceNote": "2027 dates, age groupings, venue, free lobby activities and 'not yet announced' pricing confirmed on bam.org/bkff. Last year's Dec 11, 1 PM release and prices from bam.org/bkff26. This is a film event, filed under Theater for lack of a film type. Nov 16, 2026: bam.org/bkff still says to check back in 2027 for on-sale dates and prices. Nov 23, 2026: bam.org/bkff still says to check back in 2027 for on-sale dates and prices; Feb 6-7, 2027 unchanged. Nov 30, 2026: bam.org/bkff re-fetched; still says check back in 2027 for on-sale dates and prices; Feb 6-7, 2027 unchanged. Dec 6, 2026: bam.org/bkff re-fetched; still says check back in 2027 for on-sale dates and prices; Feb 6-7, 2027 unchanged. Dec 13, 2026: bam.org/bkff re-fetched; still 'Check back in 2027 for on-sale dates and ticket prices'; Feb 6-7, 2027 unchanged. Rechecked 2026-12-20: bam.org/bkff re-fetched; still 'Check back in 2027 for on-sale dates and ticket prices'; Feb 6-7, 2027 unchanged; age groups 3-5, 6-8, 9+. Rechecked 2026-12-27: bam.org/bkff re-fetched; Feb 6-7, 2027 unchanged; still says check back in 2027 for on-sale dates and prices.",
    "addedBy": "claude",
    "city": "nyc"
   },
@@ -539,8 +539,8 @@
     "free-for-babies",
     "sensory-friendly"
    ],
-   "verified": "2026-12-13",
-   "sourceNote": "Run dates, preview, evening-hours dates and 7:15 pm last entry: nybg.org Holiday Train Show 2026 page. Sensory morning dates and format: its Sensory Friendly Mornings subpage. Prices, under-2 free, 10 am-6 pm Tue-Sun hours: nybg.org/tickets. Address: NYBG page footer. Dec 13, 2026: nybg.org Holiday Train Show page re-fetched: Nov 14, 2026-Jan 10, 2027; evening hours to 8pm (last entry 7:15) Nov 27-29, Dec 5, 11, 12, 18-20, 26-30, Jan 2; sensory mornings Nov 21 and Jan 9, 9-11am. Sessions collapsed to one span. Prices not re-checked.",
+   "verified": "2026-12-27",
+   "sourceNote": "Run dates, preview, evening-hours dates and 7:15 pm last entry: nybg.org Holiday Train Show 2026 page. Sensory morning dates and format: its Sensory Friendly Mornings subpage. Prices, under-2 free, 10 am-6 pm Tue-Sun hours: nybg.org/tickets. Address: NYBG page footer. Dec 13, 2026: nybg.org Holiday Train Show page re-fetched: Nov 14, 2026-Jan 10, 2027; evening hours to 8pm (last entry 7:15) Nov 27-29, Dec 5, 11, 12, 18-20, 26-30, Jan 2; sensory mornings Nov 21 and Jan 9, 9-11am. Sessions collapsed to one span. Prices not re-checked. Rechecked 2026-12-27: nybg.org show page re-fetched; run Nov 14, 2026-Jan 10, 2027 confirmed; 8pm late nights include Dec 26-30 and Jan 2. Sensory-friendly morning Jan 9, 9-11am also listed.",
    "addedBy": "claude",
    "city": "nyc"
   },
@@ -806,8 +806,8 @@
     "free-for-kids",
     "indoor"
    ],
-   "verified": "2026-12-13",
-   "sourceNote": "Schedule rule, 11-11:30 time, listed dates, cancellations, ages, admission terms, address: mcny.org/tiny-tours. Series run dates: mcny.org/series. Dec 13, 2026: mcny.org Tiny Tours page re-fetched: 3rd Wed and 1st Sat each month, 11-11:30am, ages 3-5, free for kids with admission; only Dec 16 listed as an event. Jan 2, Jan 20, Feb 6, Feb 17 added from the stated rule (not individually listed).",
+   "verified": "2026-12-27",
+   "sourceNote": "Schedule rule, 11-11:30 time, listed dates, cancellations, ages, admission terms, address: mcny.org/tiny-tours. Series run dates: mcny.org/series. Dec 13, 2026: mcny.org Tiny Tours page re-fetched: 3rd Wed and 1st Sat each month, 11-11:30am, ages 3-5, free for kids with admission; only Dec 16 listed as an event. Jan 2, Jan 20, Feb 6, Feb 17 added from the stated rule (not individually listed). Rechecked 2026-12-27: mcny.org Tiny Tours page re-fetched; ages 3-5, 3rd Wed and 1st Sat, 11-11:30am unchanged. 2027 dates still from the stated rule.",
    "addedBy": "claude",
    "city": "nyc"
   },
@@ -869,63 +869,6 @@
    ],
    "verified": "2026-12-20",
    "sourceNote": "Dates, 10-5 hours, per-day ticket links, partner, 19th year, address: brooklynkids.org/programs/kwanzaa. The page gives no year, but the weekdays match 2026 and the footer reads 2026. Ages and price are not listed. Dec 13, 2026: brooklynkids.org/programs re-fetched: Celebrate Kwanzaa Dec 26-30 still listed. Rechecked 2026-12-20: brooklynkids.org/kwanzaa re-fetched: Sat Dec 26-Wed Dec 30, 10am-5pm, separate ticket link per day; no sold-out flags, no price or ages shown.",
-   "addedBy": "claude",
-   "city": "nyc"
-  },
-  {
-   "id": "nypl-67th-street-pre-k-storytime",
-   "title": "Pre-K Storytime",
-   "organizer": "New York Public Library (67th Street Library)",
-   "type": "Story time",
-   "venue": "67th Street Library",
-   "address": "328 East 67th Street, New York, NY 10065",
-   "neighborhood": "Upper East Side",
-   "borough": "Manhattan",
-   "lat": 40.7652,
-   "lng": -73.959,
-   "ageMinMonths": 36,
-   "ageMaxMonths": 60,
-   "ageLabel": "Preschoolers ages 3–5",
-   "sessions": [
-    {
-     "start": "2026-12-01T16:00:00-05:00",
-     "end": "2026-12-01T16:30:00-05:00"
-    },
-    {
-     "start": "2026-12-08T16:00:00-05:00",
-     "end": "2026-12-08T16:30:00-05:00"
-    },
-    {
-     "start": "2026-12-15T16:00:00-05:00",
-     "end": "2026-12-15T16:30:00-05:00"
-    },
-    {
-     "start": "2026-12-22T16:00:00-05:00",
-     "end": "2026-12-22T16:30:00-05:00"
-    }
-   ],
-   "schedule": "Tuesdays 4pm, weekly",
-   "recurring": true,
-   "priceMin": 0,
-   "priceMax": 0,
-   "priceLabel": "Free",
-   "registration": {
-    "required": true,
-    "method": "Free RSVP",
-    "opensAt": "2026-11-30T11:00:00-05:00",
-    "closesAt": null,
-    "status": "open",
-    "note": "December sign-up opened on Eventbrite at 11am on Mon Nov 30. Each month's sign-up opens at 11am on the last Monday of the month before, so January opens Mon Dec 28. Register under your child's name. Max 20 households, no waitlist. Strollers can't go on the wheelchair lift."
-   },
-   "url": "https://www.eventbrite.com/e/pre-k-storytime-at-67th-street-library-tickets-2002565762102",
-   "description": "Stories, songs and fingerplays for preschoolers, finished off with a craft. Spots are limited and must be booked ahead.",
-   "tags": [
-    "free",
-    "preschool",
-    "indoor"
-   ],
-   "verified": "2026-11-30",
-   "sourceNote": "The branch's own Eventbrite listing (organizer: NYPL 67th Street Library) confirmed the Tuesday 4pm sessions on Nov 3, 10, 17 and 24, ages 3-5, the 20-household cap, sold-out status and the rule 'registration opens at 11AM on the final Monday of each month for the following month'. The Nov 30 and Dec 28 dates are worked out from that rule. Nov 30, 2026: Opening time 11am Nov 30 has passed, so status set to open. Eventbrite search shows a new 67th Street Pre-K Storytime listing (event 2002667134309, 'sales end soon') for the next month, but the listing page could not be fetched, so the December Tuesday dates (Dec 1, 8, 15, 22) and the 30-minute length are worked out from the weekly pattern, not confirmed. Dec 29 left out in case of a holiday closure. opensAt left at Nov 30 11am. Dec 13, 2026: Could not find the January Eventbrite listing; sessions left at Dec 15 and 22. January sign-up expected Mon Dec 28 per the monthly pattern.",
    "addedBy": "claude",
    "city": "nyc"
   },
@@ -1371,111 +1314,6 @@
    "sourceNote": "The MMDG Registration and Tuition page confirmed the spring 2027 dates (registration Dec 8, 2026-Feb 28, 2027; classes Feb 1-Jun 14, 2027) and the tuition tiers and $30 fee. The Early Childhood page confirmed ages 18 months-4 years, live music and caregiver participation. The Class Schedule page confirmed the fall section ages. The School page confirmed the address. CORRECTION Nov 16, 2026: the MMDG Registration & Tuition page (markmorrisdancegroup.org/the_school/adults/registration and ?p=21072) says 'General Registration Opens: December 15, 2026' (no time); Dec 8 is the scholarship application opening, not registration. Spring Feb 1-Jun 14, 2027; closes Feb 28. We Dance tiers $640/$545/$450 + $30 fee. Nov 23, 2026: Registration & Tuition page re-fetched; general registration Dec 15, 2026 (no time), scholarships Dec 8, classes Feb 1-Jun 14, 2027, We Dance $640/$545/$450 unchanged. Nov 30, 2026: Registration & Tuition page re-fetched; general registration Dec 15, 2026 (still no time), scholarships Dec 8-Jan 19, classes Feb 1-Jun 14, 2027, registration closes Feb 28, tiers $640/$545/$450 + $30 fee unchanged. Dec 6, 2026: Registration & Tuition page re-fetched; general registration Dec 15, 2026 (no time), scholarships Dec 8-Jan 19, classes Feb 1-Jun 14, 2027, tiers $640/$545/$450 + $30 unchanged. Dec 13, 2026: MMDG Registration & Tuition page re-fetched: 'General Registration Opens: December 15, 2026' (no time), spring Feb 1-Jun 14, 2027, closes Feb 28, We Dance $640/$545/$450 + $30 unchanged. Rechecked 2026-12-20: MMDG Registration & Tuition page (markmorrisdancegroup.org/the_school/adults/registration) re-fetched: General Registration Opens Dec 15, 2026 (now passed), closes Feb 28, 2027; spring Feb 1-Jun 14, 2027; We Dance $640/$545/$450 + $30 unchanged. Status set to open based on the passed date; live class availability not checked.",
    "addedBy": "claude",
    "city": "nyc"
-  },
-  {
-   "id": "nyc-sight-grand-central-holiday-fair",
-   "city": "nyc",
-   "title": "Grand Central Holiday Fair",
-   "organizer": "Grand Central Terminal (MTA)",
-   "type": "Sights",
-   "venue": "Vanderbilt Hall, Grand Central Terminal",
-   "address": "89 East 42nd Street, New York, NY 10017",
-   "neighborhood": "Midtown East",
-   "borough": "Manhattan",
-   "lat": 40.7525,
-   "lng": -73.9772,
-   "ageMinMonths": 0,
-   "ageMaxMonths": 216,
-   "ageLabel": "All ages",
-   "sessions": [
-    {
-     "start": "2026-11-09T10:00:00-05:00",
-     "end": "2026-12-24T18:00:00-05:00"
-    }
-   ],
-   "schedule": "Nov 9 to Dec 24. Mon to Sat 10am to 7pm, Sun 11am to 6pm. Open until 8pm Dec 17 to 23. Dec 24 10am to 6pm. Closed Thanksgiving.",
-   "recurring": false,
-   "anytime": false,
-   "priceMin": 0,
-   "priceMax": 0,
-   "priceLabel": "Free to browse",
-   "registration": {
-    "required": false,
-    "method": "Walk-in",
-    "opensAt": null,
-    "closesAt": null,
-    "status": "none",
-    "note": null
-   },
-   "url": "https://grandcentralterminal.com/holiday-fair/",
-   "description": "An indoor holiday market inside Vanderbilt Hall, just off the Main Concourse. Local makers sell jewelry, home goods, sweets and gifts. It is a warm, dry stop on a cold day, with the famous starry ceiling steps away.",
-   "tips": [
-    "It is indoors and heated, a good pick for cold or wet days.",
-    "Weekday mornings are calmer than lunch hour and the evening rush.",
-    "Look up at the starry ceiling in the Main Concourse next door."
-   ],
-   "tags": [
-    "holiday",
-    "free",
-    "indoor",
-    "market",
-    "rainy-day"
-   ],
-   "verified": "2026-11-05",
-   "sourceNote": "2026 dates (Nov 9-Dec 24, and Nov 9, 2026 is a Monday), hours (Mon-Sat 10am-7pm, Sun 11am-6pm, closed Thanksgiving, until 8pm Dec 17-23, Christmas Eve 10am-6pm) and about 35 vendors from the Time Out New York holiday markets guide dated Oct 30, 2026. The official grandcentralterminal.com/holiday-fair page still showed 2025 dates (Nov 10-Dec 24, 2025) when fetched on 2026-11-05.",
-   "addedBy": "claude"
-  },
-  {
-   "id": "nyc-sight-union-square-holiday-market",
-   "city": "nyc",
-   "title": "Union Square Holiday Market",
-   "organizer": "Urbanspace",
-   "type": "Sights",
-   "venue": "Union Square Park",
-   "address": "Union Square Park, Broadway and East 14th Street, New York, NY 10003",
-   "neighborhood": "Union Square",
-   "borough": "Manhattan",
-   "lat": 40.7359,
-   "lng": -73.9911,
-   "ageMinMonths": 0,
-   "ageMaxMonths": 216,
-   "ageLabel": "All ages",
-   "sessions": [
-    {
-     "start": "2026-11-12T11:00:00-05:00",
-     "end": "2026-12-24T21:00:00-05:00"
-    }
-   ],
-   "schedule": "Nov 12 to Dec 24. Sun to Wed 11am to 8pm, Thu and Fri 11am to 9pm, Sat 10am to 9pm.",
-   "recurring": false,
-   "anytime": false,
-   "priceMin": 0,
-   "priceMax": 0,
-   "priceLabel": "Free to browse",
-   "registration": {
-    "required": false,
-    "method": "Walk-in",
-    "opensAt": null,
-    "closesAt": null,
-    "status": "none",
-    "note": null
-   },
-   "url": "https://urbanspacemarkets.com/pages/union-square",
-   "description": "Nearly 200 holiday stalls fill Union Square with gifts from local makers, art and treats. Strolling the lit-up aisles is a classic city holiday outing for the whole family.",
-   "tips": [
-    "Go on a weekday morning for the most room to push a stroller.",
-    "Evenings and weekends get packed, so a carrier helps.",
-    "The 4, 5, 6, L, N, Q, R and W trains all stop here."
-   ],
-   "tags": [
-    "holiday",
-    "free",
-    "outdoor",
-    "market"
-   ],
-   "verified": "2026-11-05",
-   "sourceNote": "Dates (Nov 12-Dec 24), daily hours, nearly 200 vendors and subway lines from the official urbanspacemarkets.com Union Square page. The date line shows no year, but it is the 2026 version (the 2025 run was Nov 13-Dec 24, and Nov 12, 2026 is a Thursday), and Time Out's Oct 30, 2026 guide gives the same dates and hours. The page lists no holiday exceptions, so the session end uses the posted Thursday hours for Dec 24.",
-   "addedBy": "claude"
   },
   {
    "id": "nyc-sight-bryant-park-holiday-shops",
@@ -2128,7 +1966,7 @@
    "city": "nyc",
    "recurring": true,
    "anytime": false,
-   "verified": "2026-11-16",
+   "verified": "2026-12-27",
    "addedBy": "claude",
    "id": "nyc-swedish-cottage-little-reds-hood",
    "title": "Little Red's Hood Marionette Show",
@@ -2144,7 +1982,7 @@
    "ageMaxMonths": 95,
    "ageLabel": "Ages 3 to 7. Under 2 free",
    "sessions": [],
-   "schedule": "Weekends, 11am and 1pm (about 45 min). Schedule may change during renovations.",
+   "schedule": "Weekends, 11am and 1pm (about 45 min). Extra holiday shows Dec 26 to 30. Closed Jan 1.",
    "priceMin": 10,
    "priceMax": 15,
    "priceLabel": "$10 kids, $15 adults, plus fees. Under 2 free",
@@ -2164,7 +2002,7 @@
     "central-park",
     "indoor"
    ],
-   "sourceNote": "cityparksfoundation.org/swedish-cottage-marionette-theatre (fetched Nov 16, 2026): Little Red's Hood now playing, weekends only during renovations, 40-45 min, ages 3-7, under 2 free, $10 child/$15 adult, advance online only, no walk-up, non-refundable, phone. Showtimes 11am and 1pm from Eventim listings (eventim.us/event/Little-Reds-Hood-100PM/688427), which show $12.37/$17.53 with fees. Specific dates not posted on the fetched pages."
+   "sourceNote": "cityparksfoundation.org/swedish-cottage-marionette-theatre (fetched Nov 16, 2026): Little Red's Hood now playing, weekends only during renovations, 40-45 min, ages 3-7, under 2 free, $10 child/$15 adult, advance online only, no walk-up, non-refundable, phone. Showtimes 11am and 1pm from Eventim listings (eventim.us/event/Little-Reds-Hood-100PM/688427), which show $12.37/$17.53 with fees. Specific dates not posted on the fetched pages. Rechecked 2026-12-27: cityparksfoundation.org page re-fetched; Little Red's Hood, weekends during renovation, holiday shows 11am and 1pm Dec 26-30, closed Jan 1; prices, ages, advance-online-only unchanged."
   },
   {
    "city": "nyc",
@@ -2251,70 +2089,6 @@
    "addedBy": "claude",
    "city": "nyc",
    "anytime": true
-  },
-  {
-   "city": "nyc",
-   "recurring": false,
-   "anytime": false,
-   "verified": "2026-12-13",
-   "addedBy": "claude",
-   "id": "nyc-sight-holiday-nostalgia-rides-2026",
-   "title": "Holiday Nostalgia Train Rides",
-   "organizer": "New York Transit Museum and MTA",
-   "type": "Sights",
-   "venue": "Vintage subway train on the F and Q lines (2 Av to 96 St)",
-   "address": "2 Avenue station (F), East Houston Street and 2nd Avenue, New York, NY 10002",
-   "neighborhood": "Lower East Side to Upper East Side",
-   "borough": "Manhattan",
-   "lat": 40.7234,
-   "lng": -73.9898,
-   "ageMinMonths": 0,
-   "ageMaxMonths": 216,
-   "ageLabel": "All ages, a hit with train-loving toddlers",
-   "sessions": [
-    {
-     "start": "2026-12-06T10:00:00-05:00",
-     "end": "2026-12-06T17:00:00-05:00"
-    },
-    {
-     "start": "2026-12-13T10:00:00-05:00",
-     "end": "2026-12-13T17:00:00-05:00"
-    },
-    {
-     "start": "2026-12-20T10:00:00-05:00",
-     "end": "2026-12-20T17:00:00-05:00"
-    },
-    {
-     "start": "2026-12-27T10:00:00-05:00",
-     "end": "2026-12-27T17:00:00-05:00"
-    }
-   ],
-   "schedule": "Sundays Dec 6, 13, 20 and 27, 10am to 5pm. Trains leave 2 Av at 10am, noon, 2pm and 4pm, and 96 St at 11am, 1pm, 3pm and 5pm.",
-   "priceMin": null,
-   "priceMax": null,
-   "priceLabel": "Just a regular subway fare",
-   "registration": {
-    "required": false,
-    "method": "Walk-in",
-    "opensAt": null,
-    "closesAt": null,
-    "status": "none",
-    "note": null
-   },
-   "url": "https://www.nytransitmuseum.org/holidaynostalgiarides/",
-   "description": "A 1930s subway train with rattan seats, ceiling fans and old ads runs on holiday Sundays. Kids can ride a stretch or the whole line and watch the vintage cars pull in.",
-   "tips": [
-    "Board at either end of the line for the best chance at a seat.",
-    "Use an accessible station such as Broadway-Lafayette, 34 St-Herald Sq or the 2nd Ave stops if you bring a stroller.",
-    "Rides depend on weather and the schedule can shift, so leave some slack."
-   ],
-   "tags": [
-    "holiday",
-    "trains",
-    "toddlers",
-    "indoor"
-   ],
-   "sourceNote": "Transit Museum featured-programs feed (nytransitmuseum.org/programs/featured/feed) lists the Holiday Nostalgia Train every Sunday in December, 10am-5pm, departing 2 Av-Houston (uptown F) or 96 St-2 Av (Q). The museum's holidaynostalgiarides page still shows the 2024 version but gives the same route, departure times and fare (one swipe/tap). Nov 29 start and 2026 dates from a 6sqft 2026 article (lead only). Coordinates are the 2 Av station. Nov 29 session removed at merge because only a news article gave it. Dec 13, 2026: nytransitmuseum.org Holiday Nostalgia Rides page re-fetched: Sundays Thanksgiving to New Year's, 10am-5pm, departures 2 Av 10/12/2/4 and 96 St 11/1/3/5; subway fare; weather permitting. Unchanged."
   },
   {
    "city": "nyc",
@@ -2832,7 +2606,7 @@
   {
    "city": "nyc",
    "addedBy": "claude",
-   "verified": "2026-12-06",
+   "verified": "2026-12-27",
    "id": "nyc-bbg-trees-and-saplings-spring-2027",
    "title": "Trees & Saplings (Spring 2027)",
    "organizer": "Brooklyn Botanic Garden",
@@ -2898,7 +2672,7 @@
     "outdoor",
     "nature"
    ],
-   "sourceNote": "bbg.org/learn/childrens_garden_classes (Nov 30, 2026): spring registration opens Mon Jan 25, 2027 at 9 a.m.; Trees & Saplings ages 2-3, one adult per child, Wed Mar 31-May 19 (no Apr 28) and Thu Apr 1-May 20 (no Apr 29) at 9:30-10:30 or 11-12; Fri Apr 2-May 1 4-5:30; Sat Apr 3-May 22 (no May 1) 10:30-12; $280/$255 member for 60 min, $400/$375 for 90 min. Seeds (4-5, drop-off) also listed. Sessions list the Wed 9:30 group only. Class content is a general description. No winter 2027 classes listed. Dec 6, 2026: Not re-fetched this run; Jan 25, 2027 9am opening from Nov 30 check stands."
+   "sourceNote": "bbg.org/learn/childrens_garden_classes (Nov 30, 2026): spring registration opens Mon Jan 25, 2027 at 9 a.m.; Trees & Saplings ages 2-3, one adult per child, Wed Mar 31-May 19 (no Apr 28) and Thu Apr 1-May 20 (no Apr 29) at 9:30-10:30 or 11-12; Fri Apr 2-May 1 4-5:30; Sat Apr 3-May 22 (no May 1) 10:30-12; $280/$255 member for 60 min, $400/$375 for 90 min. Seeds (4-5, drop-off) also listed. Sessions list the Wed 9:30 group only. Class content is a general description. No winter 2027 classes listed. Dec 6, 2026: Not re-fetched this run; Jan 25, 2027 9am opening from Nov 30 check stands. Rechecked 2026-12-27: bbg.org/learn/childrens_garden_classes re-fetched; spring registration Mon Jan 25, 2027 at 9am confirmed. Days, dates, times and prices unchanged."
   },
   {
    "city": "nyc",
@@ -2946,58 +2720,6 @@
     "indoor"
    ],
    "sourceNote": "Dec 6, 2026: cmom.org/experiences/cmoms-winter-metropolis: Dec 5-31, 2026, ages 0-6, Tisch Building. December at CMOM page: Tue-Sun 10-5 hours. No separate price or sign-up listed; admission ($15, infants free, timed entry) assumed from the CMOM PlayWorks listing (visit.cmom.org, Nov 23). Holiday closures (Dec 25) not listed."
-  },
-  {
-   "city": "nyc",
-   "recurring": false,
-   "anytime": false,
-   "verified": "2026-12-06",
-   "addedBy": "claude",
-   "id": "nyc-brookfield-place-selfies-with-santa-2026",
-   "title": "Selfies with Santa at Brookfield Place",
-   "organizer": "Brookfield Place New York",
-   "type": "Holiday",
-   "venue": "Winter Garden at Brookfield Place",
-   "address": "230 Vesey Street, New York, NY 10281",
-   "neighborhood": "Battery Park City",
-   "borough": "Manhattan",
-   "lat": 40.7127,
-   "lng": -74.0153,
-   "ageMinMonths": 0,
-   "ageMaxMonths": 216,
-   "ageLabel": "All ages",
-   "sessions": [
-    {
-     "start": "2026-12-05T10:00:00-05:00",
-     "end": "2026-12-24T19:00:00-05:00"
-    }
-   ],
-   "schedule": "Dec 5 to Dec 24. Tue to Sat 10am to 2pm and 4 to 7pm, Sun 10am to 2pm and 4 to 6pm. Closed Mondays.",
-   "priceMin": 0,
-   "priceMax": 0,
-   "priceLabel": "Free",
-   "registration": {
-    "required": false,
-    "method": "Walk-in",
-    "opensAt": null,
-    "closesAt": null,
-    "status": "none",
-    "note": "No booking ahead. Scan the QR code on site to join a virtual line, which opens 15 minutes before each session. You get a text when it is your turn. The line can close early when it fills up."
-   },
-   "url": "https://bfplny.com/santa",
-   "description": "Take your own photo with Santa under the palm trees of the glass Winter Garden. It is free, and you wait by text instead of standing in line.",
-   "tips": [
-    "Come right when a session starts, since the line can close early.",
-    "The Winter Garden is indoors and stroller friendly.",
-    "Take the E to World Trade Center or the 1 to WTC Cortlandt."
-   ],
-   "tags": [
-    "holiday",
-    "free",
-    "santa",
-    "indoor"
-   ],
-   "sourceNote": "Dec 6, 2026: bfplny.com/santa: Dec 5-24, 2026, hours, closed Mondays, free, virtual QR queue opening 15 min before each session, may close early; separate dog session Dec 13 5-6pm. Coordinates approximate."
   },
   {
    "city": "nyc",
@@ -3099,7 +2821,7 @@
   {
    "city": "nyc",
    "addedBy": "claude",
-   "verified": "2026-12-13",
+   "verified": "2026-12-27",
    "recurring": false,
    "anytime": false,
    "tags": [
@@ -3141,12 +2863,12 @@
    },
    "url": "https://bigapplecircus.com",
    "description": "A one-ring circus in a heated tent, so every seat is close to the acrobats, clowns and jugglers. This season the tent is pitched in East Harlem.",
-   "sourceNote": "bigapplecircus.com (Dec 13, 2026): The All New Big Apple Circus at Marx Brothers Playground, E 96th St between 1st and 2nd Ave, Nov 27, 2026-Jan 18, 2027; showtimes vary (ticketing page); 2h10m with intermission; all ages; under-2 lap children free; same price box office and online. Prices not listed. Session is one whole-day span as placeholder. 'Heated tent' description is general; lat/lng approximate."
+   "sourceNote": "bigapplecircus.com (Dec 13, 2026): The All New Big Apple Circus at Marx Brothers Playground, E 96th St between 1st and 2nd Ave, Nov 27, 2026-Jan 18, 2027; showtimes vary (ticketing page); 2h10m with intermission; all ages; under-2 lap children free; same price box office and online. Prices not listed. Session is one whole-day span as placeholder. 'Heated tent' description is general; lat/lng approximate. Rechecked 2026-12-27: bigapplecircus.com re-fetched; Nov 27-Jan 18 run, Marx Brothers Playground, under-2 lap free, no sold-out notice. Unchanged."
   },
   {
    "city": "nyc",
    "addedBy": "claude",
-   "verified": "2026-12-13",
+   "verified": "2026-12-27",
    "recurring": false,
    "anytime": false,
    "tags": [
@@ -3192,20 +2914,20 @@
    "registration": {
     "required": true,
     "method": "Tickets",
-    "opensAt": "2027-01-05T00:00:00-05:00",
+    "opensAt": "2027-01-02T00:00:00-05:00",
     "closesAt": null,
     "status": "upcoming",
-    "note": "Sign-up opens online Tue Jan 5 and spots are limited. Kids sit on the floor, and stools are available if you ask. Members, SNAP/EBT and Cool Culture families get in free.",
+    "note": "Sign-up opens online Sat Jan 2 and spots are limited. Kids sit on the floor, and stools are available if you ask. Members, SNAP/EBT and Cool Culture families get in free.",
     "timeKnown": false
    },
    "url": "https://www.moma.org/calendar/events/11947",
    "description": "A museum educator leads kids and grown-ups through the galleries to look for shapes in famous artworks. Families talk, look closely and play along together.",
-   "sourceNote": "moma.org/calendar/events/11947 (Dec 13, 2026): Family Gallery Talks: Get into Shape!, Sat Jan 9 and Jan 23, 2027, 10:15-11:15am and 12-1pm; ages 4-10; included with admission, free 16 and under; online registration opens Jan 5, 2027 (no time); meets Education Center, Floor 1, Cullman Building. Address is the Cullman Building entrance (4 W 54th St) from general knowledge."
+   "sourceNote": "moma.org/calendar/events/11947 (Dec 13, 2026): Family Gallery Talks: Get into Shape!, Sat Jan 9 and Jan 23, 2027, 10:15-11:15am and 12-1pm; ages 4-10; included with admission, free 16 and under; online registration opens Jan 5, 2027 (no time); meets Education Center, Floor 1, Cullman Building. Address is the Cullman Building entrance (4 W 54th St) from general knowledge. Rechecked 2026-12-27: moma.org/calendar/events/11947 re-fetched; registration open date now Jan 2, 2027 (was Jan 5), still no time of day. Dates, times, ages 4-10 unchanged."
   },
   {
    "city": "nyc",
    "addedBy": "claude",
-   "verified": "2026-12-13",
+   "verified": "2026-12-27",
    "recurring": false,
    "anytime": false,
    "tags": [
@@ -3241,19 +2963,19 @@
      "end": "2027-01-16T13:00:00-05:00"
     }
    ],
-   "schedule": "Sat Jan 16, 10:15am or noon (1 hour). Both tours are the same.",
+   "schedule": "Sat Jan 16, 10:15am (best for ages 4 to 6) or noon (best for ages 7 and up). Each tour is 1 hour.",
    "registration": {
     "required": true,
     "method": "Tickets",
-    "opensAt": "2027-01-05T00:00:00-05:00",
+    "opensAt": "2027-01-02T00:00:00-05:00",
     "closesAt": null,
     "status": "upcoming",
-    "note": "Sign-up opens online Tue Jan 5 and spots are limited. The tour is led in Mandarin. Members, SNAP/EBT and Cool Culture families get in free.",
+    "note": "Sign-up opens online Sat Jan 2 and spots are limited. The tour is led in Mandarin. Members, SNAP/EBT and Cool Culture families get in free.",
     "timeKnown": false
    },
    "url": "https://www.moma.org/calendar/events/11952",
    "description": "A family gallery tour in Mandarin, where kids and grown-ups look at art together and share ideas. A good fit for bilingual families.",
-   "sourceNote": "moma.org/calendar/events/11952 (Dec 13, 2026): Family Art Adventures in Mandarin, Sat Jan 16, 2027, two identical sessions 10:15am (page shows '10:15-10:15', end assumed 11:15 like other family talks) and 12-1pm; ages 4-10; included with admission, free 16 and under; online registration opens Jan 5, 2027 (no time); Education Center, Floor 1."
+   "sourceNote": "moma.org/calendar/events/11952 (Dec 13, 2026): Family Art Adventures in Mandarin, Sat Jan 16, 2027, two identical sessions 10:15am (page shows '10:15-10:15', end assumed 11:15 like other family talks) and 12-1pm; ages 4-10; included with admission, free 16 and under; online registration opens Jan 5, 2027 (no time); Education Center, Floor 1. Rechecked 2026-12-27: moma.org/calendar/events/11952 re-fetched; registration open date now Jan 2, 2027 (was Jan 5), no time given. Page now recommends 10:15-11:15 for ages 4-6 and 12-1pm for ages 7+."
   },
   {
    "city": "nyc",
@@ -3847,6 +3569,260 @@
    ],
    "verified": "2026-12-20",
    "sourceNote": "Added 2026-12-20. Musica Reginae Productions' Eventbrite registration page (retrieved Dec 9): Sat Jan 23, 2027, 4-5pm, doors 3:45pm, Church-in-the-Gardens, 50 Ascan Ave, Queens 11375; all ages; free with suggested donation; Makoto Nakura (marimba), Barbara Podgurski (host); asks attendees to reserve and cancel if not attending. Lat/lng approximate.",
+   "addedBy": "claude",
+   "city": "nyc"
+  },
+  {
+   "city": "nyc",
+   "addedBy": "claude",
+   "verified": "2026-12-27",
+   "recurring": false,
+   "anytime": false,
+   "tags": [
+    "toddlers",
+    "preschool",
+    "story-time",
+    "art",
+    "indoor"
+   ],
+   "id": "nyc-moma-family-story-time-jan-2027",
+   "title": "Family Story Time: Shapes",
+   "organizer": "The Museum of Modern Art (MoMA)",
+   "type": "Museum",
+   "venue": "Education Center, The Museum of Modern Art",
+   "address": "4 West 54th Street, New York, NY 10019",
+   "neighborhood": "Midtown",
+   "borough": "Manhattan",
+   "lat": 40.7618,
+   "lng": -73.9772,
+   "ageMinMonths": 24,
+   "ageMaxMonths": 71,
+   "ageLabel": "Ages 2 and up with an adult",
+   "priceMin": 0,
+   "priceMax": null,
+   "priceLabel": "Free for kids 16 and under, adults pay museum admission",
+   "sessions": [
+    {
+     "start": "2027-01-06T10:30:00-05:00",
+     "end": "2027-01-06T11:00:00-05:00"
+    },
+    {
+     "start": "2027-01-13T10:30:00-05:00",
+     "end": "2027-01-13T11:00:00-05:00"
+    },
+    {
+     "start": "2027-01-20T10:30:00-05:00",
+     "end": "2027-01-20T11:00:00-05:00"
+    }
+   ],
+   "schedule": "Wed Jan 6, Jan 13 and Jan 20, 10:30 to 11am",
+   "registration": {
+    "required": true,
+    "method": "Tickets",
+    "opensAt": "2027-01-02T00:00:00-05:00",
+    "closesAt": null,
+    "status": "upcoming",
+    "note": "Sign-up opens online Sat Jan 2 and spots are limited. Members, SNAP/EBT and Cool Culture families get in free.",
+    "timeKnown": false
+   },
+   "url": "https://www.moma.org/calendar/events/11946",
+   "description": "A short picture-book story in a classroom, then a hands-on activity with shapes. Afterward you get an activity sheet to explore the galleries on your own at your child's pace.",
+   "sourceNote": "moma.org/calendar/events/11946 (2026-12-27): Family Story Time, theme Shapes, Wed Jan 6, 13, 20, 2027, 10:30-11am; recommended ages 2+ with adults; Education Center, Mezzanine, Cullman Building; included with admission, free 16 and under. Page says registration opens Jan 2, '2026', taken to be a typo for 2027 (sessions are Jan 2027). No time of day. ageMax 71 is our cap, not MoMA's."
+  },
+  {
+   "city": "nyc",
+   "addedBy": "claude",
+   "verified": "2026-12-27",
+   "recurring": false,
+   "anytime": false,
+   "tags": [
+    "toddlers",
+    "preschool",
+    "story-time",
+    "art",
+    "indoor"
+   ],
+   "id": "nyc-moma-family-story-time-feb-2027",
+   "title": "Family Story Time: Movement",
+   "organizer": "The Museum of Modern Art (MoMA)",
+   "type": "Museum",
+   "venue": "Education Center, The Museum of Modern Art",
+   "address": "4 West 54th Street, New York, NY 10019",
+   "neighborhood": "Midtown",
+   "borough": "Manhattan",
+   "lat": 40.7618,
+   "lng": -73.9772,
+   "ageMinMonths": 24,
+   "ageMaxMonths": 71,
+   "ageLabel": "Ages 2 and up with an adult",
+   "priceMin": 0,
+   "priceMax": null,
+   "priceLabel": "Free for kids 16 and under, adults pay museum admission",
+   "sessions": [
+    {
+     "start": "2027-02-03T10:30:00-05:00",
+     "end": "2027-02-03T11:00:00-05:00"
+    },
+    {
+     "start": "2027-02-24T10:30:00-05:00",
+     "end": "2027-02-24T11:00:00-05:00"
+    }
+   ],
+   "schedule": "Wed Feb 3 and Wed Feb 24, 10:30 to 11am. No story time Feb 10 or Feb 17.",
+   "registration": {
+    "required": true,
+    "method": "Tickets",
+    "opensAt": "2027-02-02T00:00:00-05:00",
+    "closesAt": null,
+    "status": "upcoming",
+    "note": "Sign-up opens online Tue Feb 2 and spots are limited. Members, SNAP/EBT and Cool Culture families get in free.",
+    "timeKnown": false
+   },
+   "url": "https://www.moma.org/calendar/events/12028",
+   "description": "A story about moving bodies, followed by a wiggly hands-on activity. Then families wander the galleries with an activity sheet that links the story to the art.",
+   "sourceNote": "moma.org/calendar/events/12028 (2026-12-27): Family Story Time, theme Movement, Wed Feb 3 and Feb 24, 2027, 10:30-11am (none Feb 10, 17); ages 2+; Education Center, Mezzanine; included with admission, free 16 and under; registration opens online Feb 2, 2027, no time."
+  },
+  {
+   "city": "nyc",
+   "addedBy": "claude",
+   "verified": "2026-12-27",
+   "recurring": false,
+   "anytime": false,
+   "tags": [
+    "preschool",
+    "art",
+    "indoor"
+   ],
+   "id": "nyc-moma-family-gallery-talks-feb-2027",
+   "title": "Family Gallery Talks: Art in Motion",
+   "organizer": "The Museum of Modern Art (MoMA)",
+   "type": "Museum",
+   "venue": "Education Center, The Museum of Modern Art",
+   "address": "4 West 54th Street, New York, NY 10019",
+   "neighborhood": "Midtown",
+   "borough": "Manhattan",
+   "lat": 40.7618,
+   "lng": -73.9772,
+   "ageMinMonths": 48,
+   "ageMaxMonths": 131,
+   "ageLabel": "Ages 4 to 10 with an adult",
+   "priceMin": 0,
+   "priceMax": null,
+   "priceLabel": "Free for kids 16 and under, adults pay museum admission",
+   "sessions": [
+    {
+     "start": "2027-02-06T10:15:00-05:00",
+     "end": "2027-02-06T11:15:00-05:00"
+    },
+    {
+     "start": "2027-02-06T12:00:00-05:00",
+     "end": "2027-02-06T13:00:00-05:00"
+    }
+   ],
+   "schedule": "Sat Feb 6, 10:15am or noon (1 hour). MoMA says more dates this month will follow.",
+   "registration": {
+    "required": true,
+    "method": "Tickets",
+    "opensAt": "2027-02-02T00:00:00-05:00",
+    "closesAt": null,
+    "status": "upcoming",
+    "note": "Sign-up opens online Tue Feb 2 and spots are limited. Kids sit on the floor, and stools are available if you ask. Members, SNAP/EBT and Cool Culture families get in free.",
+    "timeKnown": false
+   },
+   "url": "https://www.moma.org/calendar/events/12029",
+   "description": "An educator leads families to three artworks to spot how art shows motion. Kids move, draw and try materials along the way.",
+   "sourceNote": "moma.org/calendar/events/12029 (2026-12-27): Family Gallery Talks: Art in Motion, Sat Feb 6, 2027, 10:15-11:15am and 12-1pm; page says same tours offered throughout the month but lists only Feb 6; ages 4-10; floor seating, stools on request; Education Center, Mezzanine; included with admission; registration opens online Feb 2, 2027, no time."
+  },
+  {
+   "city": "nyc",
+   "addedBy": "claude",
+   "verified": "2026-12-27",
+   "recurring": false,
+   "anytime": false,
+   "tags": [
+    "preschool",
+    "art",
+    "bilingual",
+    "indoor"
+   ],
+   "id": "nyc-moma-arte-en-familia-jan-2027",
+   "title": "Arte en Familia (Family Art in Spanish)",
+   "organizer": "The Museum of Modern Art (MoMA)",
+   "type": "Museum",
+   "venue": "Education Center, The Museum of Modern Art",
+   "address": "4 West 54th Street, New York, NY 10019",
+   "neighborhood": "Midtown",
+   "borough": "Manhattan",
+   "lat": 40.7618,
+   "lng": -73.9772,
+   "ageMinMonths": 48,
+   "ageMaxMonths": 83,
+   "ageLabel": "Ages 4 to 6 with an adult",
+   "priceMin": 0,
+   "priceMax": null,
+   "priceLabel": "Free for kids 16 and under, adults pay museum admission",
+   "sessions": [
+    {
+     "start": "2027-01-16T10:30:00-05:00",
+     "end": "2027-01-16T11:30:00-05:00"
+    }
+   ],
+   "schedule": "Sat Jan 16, 10:30 to 11:30am (the session for ages 4 to 6)",
+   "registration": {
+    "required": true,
+    "method": "Tickets",
+    "opensAt": "2027-01-02T00:00:00-05:00",
+    "closesAt": null,
+    "status": "upcoming",
+    "note": "Sign-up opens online Sat Jan 2 and spots are limited. The tour is led in Spanish. Members, SNAP/EBT and Cool Culture families get in free.",
+    "timeKnown": false
+   },
+   "url": "https://www.moma.org/calendar/events/11953",
+   "description": "A family gallery tour led in Spanish, this month about shapes and forms. Kids and grown-ups look, talk and make together.",
+   "sourceNote": "moma.org/calendar/events/11953 (2026-12-27): Arte en Familia, Sat Jan 16, 2027; 10:30-11:30am recommended ages 4-6; afternoon session for ages 7+ listed as 1pm in Spanish text but 12pm in English text, so only the morning session is included; theme Forma y figura; Education Center, Floor 1; included with admission; registration opens Jan 2, 2027, no time.",
+   "localName": "Arte en Familia"
+  },
+  {
+   "id": "nyc-lincoln-center-lunar-new-year-2027",
+   "title": "Lunar New Year Celebration: Year of the Goat",
+   "organizer": "Lincoln Center Presents",
+   "type": "Holiday",
+   "venue": "David Geffen Hall, Lincoln Center",
+   "address": "10 Lincoln Center Plaza, New York, NY 10023",
+   "neighborhood": "Lincoln Square",
+   "borough": "Manhattan",
+   "lat": 40.7725,
+   "lng": -73.9835,
+   "ageMinMonths": 0,
+   "ageMaxMonths": 216,
+   "ageLabel": "Family-friendly, all ages",
+   "sessions": [
+    {
+     "start": "2027-02-07T11:00:00-05:00"
+    }
+   ],
+   "schedule": "Sun Feb 7, starting at 11am",
+   "recurring": false,
+   "priceMin": null,
+   "priceMax": null,
+   "priceLabel": "Price not posted yet",
+   "registration": {
+    "required": null,
+    "method": "Tickets",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "upcoming",
+    "note": "Entry details and prices aren't posted yet. Check Lincoln Center's event page in January."
+   },
+   "url": "https://www.lincolncenter.org/series/lincoln-center-presents/lunar-new-year-celebration-933",
+   "description": "Lincoln Center's yearly family party for Lunar New Year, with music and dance to welcome the Year of the Goat. Good for little ones who love drums and lion dances.",
+   "tags": [
+    "lunar-new-year",
+    "holiday",
+    "indoor"
+   ],
+   "verified": "2026-12-27",
+   "sourceNote": "lincolncenter.org lunar-new-year-celebration-933 and the Lincoln Center Presents Kids, Teens, and Families listing (2026-12-27): Sun Feb 7, 2027, 11am, David Geffen Hall, family-friendly, dance and music, Year of the Goat. No end time, price or entry details posted; LCP events are free or choose-what-you-pay. The 2026 edition (canceled for weather) was free, first-come, no registration. Walk-in/none is assumed from that; recheck in January. lat/lng approximate. Main session 2026-12-27: status set to upcoming because entry method is not posted (the free/walk-in setting was a guess from past years).",
    "addedBy": "claude",
    "city": "nyc"
   }

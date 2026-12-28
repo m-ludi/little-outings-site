@@ -1,7 +1,7 @@
 {
  "version": 1,
  "city": "dc",
- "updatedAt": "2026-12-21T02:05:08+00:00",
+ "updatedAt": "2026-12-28T01:55:23+00:00",
  "events": [
   {
    "id": "dc-national-zoo-zoolights",
@@ -44,8 +44,8 @@
     "evening",
     "toddlers"
    ],
-   "verified": "2026-12-13",
-   "sourceNote": "From the nationalzoo.si.edu ZooLights page (2026-27 season, also served at /node/16730): run Nov 20, 2026 to Jan 3, 2027, hours Mon-Sat 5-9pm and Sun 5-8pm with last entry 30 min before close, $10 general admission, ages 3+ need a ticket and 2 and under free, parking $30 advance and $40 day-of, Member Nights Dec 8-9 ($0, up to 6 tickets), Adults-Only Night Dec 16, Saturday carolers in December, trivia nights Dec 6-22, sell-out warning, Book Your Tickets section live. No on-sale date stated and closed nights inside the run are not listed, so sessions are only opening night, closing night and nights the page names (Dec 5/12/19/26 carolers, Dec 6 and Dec 22 trivia). Extras: maze $6, train $6, carousel $6. Rechecked 2026-11-16 on nationalzoo.si.edu ZooLights page: same run, hours, $10, 2 and under free, parking $30/$40, Member Nights Dec 8-9. No sold-out dates listed. Dec 6, 2026: nationalzoo.si.edu ZooLights page: same run Nov 20-Jan 3, hours Mon-Sat 5-9pm and Sun 5-8pm, $10, 2 and under free, parking $30/$40, Member Nights Dec 8-9, Adults-Only Night Dec 16 ($19). No sold-out nights listed. Indoor animal houses closed during ZooLights. Dec 13, 2026: nationalzoo.si.edu ZooLights page: run Nov 20, 2026-Jan 3, 2027, Mon-Sat 5-9pm, Sun 5-8pm, last entry 30 min before close, $10, 2 and under free, parking $30/$40, Adults-Only Night Wed Dec 16 (21+), carolers Saturdays in Dec, trivia Sundays and some weeknights 6-7:30pm. No closed nights or sold-out nights listed. Per-night sessions replaced with one spanning session from today to closing night.",
+   "verified": "2026-12-27",
+   "sourceNote": "From the nationalzoo.si.edu ZooLights page (2026-27 season, also served at /node/16730): run Nov 20, 2026 to Jan 3, 2027, hours Mon-Sat 5-9pm and Sun 5-8pm with last entry 30 min before close, $10 general admission, ages 3+ need a ticket and 2 and under free, parking $30 advance and $40 day-of, Member Nights Dec 8-9 ($0, up to 6 tickets), Adults-Only Night Dec 16, Saturday carolers in December, trivia nights Dec 6-22, sell-out warning, Book Your Tickets section live. No on-sale date stated and closed nights inside the run are not listed, so sessions are only opening night, closing night and nights the page names (Dec 5/12/19/26 carolers, Dec 6 and Dec 22 trivia). Extras: maze $6, train $6, carousel $6. Rechecked 2026-11-16 on nationalzoo.si.edu ZooLights page: same run, hours, $10, 2 and under free, parking $30/$40, Member Nights Dec 8-9. No sold-out dates listed. Dec 6, 2026: nationalzoo.si.edu ZooLights page: same run Nov 20-Jan 3, hours Mon-Sat 5-9pm and Sun 5-8pm, $10, 2 and under free, parking $30/$40, Member Nights Dec 8-9, Adults-Only Night Dec 16 ($19). No sold-out nights listed. Indoor animal houses closed during ZooLights. Dec 13, 2026: nationalzoo.si.edu ZooLights page: run Nov 20, 2026-Jan 3, 2027, Mon-Sat 5-9pm, Sun 5-8pm, last entry 30 min before close, $10, 2 and under free, parking $30/$40, Adults-Only Night Wed Dec 16 (21+), carolers Saturdays in Dec, trivia Sundays and some weeknights 6-7:30pm. No closed nights or sold-out nights listed. Per-night sessions replaced with one spanning session from today to closing night. Rechecked 2026-12-27: nationalzoo.si.edu ZooLights page: through Jan 3, 2027, Mon-Sat 5-9pm, Sun 5-8pm, last entry 30 min before close, $10, 2 and under free, parking $30 ahead/$40 day-of. No sold-out notice.",
    "addedBy": "claude",
    "city": "dc"
   },
@@ -100,60 +100,7 @@
    "borough": "Washington",
    "recurring": false,
    "anytime": false,
-   "verified": "2026-11-23",
-   "addedBy": "claude",
-   "city": "dc",
-   "id": "dc-sight-downtowndc-holiday-market",
-   "title": "DowntownDC Holiday Market",
-   "organizer": "DowntownDC Business Improvement District",
-   "type": "Sights",
-   "venue": "F Street NW between 7th and 9th Streets",
-   "address": "F St NW between 7th St and 9th St NW, Washington, DC 20004",
-   "neighborhood": "Penn Quarter",
-   "lat": 38.8973,
-   "lng": -77.0229,
-   "ageMinMonths": 0,
-   "ageMaxMonths": 216,
-   "ageLabel": "All ages",
-   "sessions": [
-    {
-     "start": "2026-11-13T12:00:00-05:00",
-     "end": "2026-12-23T20:00:00-05:00"
-    }
-   ],
-   "schedule": "Through Dec 23. Mon to Thu noon-8pm, Fri and Sat 11am-9pm, Sun 11am-8pm. Closed Thanksgiving",
-   "priceMin": 0,
-   "priceMax": 0,
-   "priceLabel": "Free to walk around",
-   "registration": {
-    "required": false,
-    "method": "Walk-in",
-    "opensAt": null,
-    "closesAt": null,
-    "status": "none",
-    "note": "No tickets needed. Just walk in during market hours."
-   },
-   "url": "https://downtowndc.org/holiday-market/",
-   "description": "An open-air street market of holiday stalls with live music on a small stage. Little ones can burn off energy in the reindeer games play corner next to the stage.",
-   "tags": [
-    "free",
-    "holiday",
-    "market",
-    "outdoor"
-   ],
-   "tips": [
-    "Take Metro to Gallery Place-Chinatown and use the 7th and F Street exit.",
-    "Weekday afternoons are calmer for strollers than Friday and Saturday evenings.",
-    "Restrooms are on 8th Street behind the Winter Chalet bar.",
-    "The market is closed on Thanksgiving Day."
-   ],
-   "sourceNote": "downtowndc.org/holiday-market and its FAQ page (read 2026-11-23): Nov 13-Dec 23, 2026 (meta description still says Nov 21), hours Mon-Thu 12-8pm, Fri-Sat 11am-9pm, Sun 11am-8pm, closed Thanksgiving, free entry, Rudolph Reindeer Games play area by the stage, restrooms on 8th St, Gallery Place Metro exits. Coordinates approximate (F St at 8th St)."
-  },
-  {
-   "borough": "Washington",
-   "recurring": false,
-   "anytime": false,
-   "verified": "2026-12-20",
+   "verified": "2026-12-27",
    "addedBy": "claude",
    "city": "dc",
    "id": "dc-nbm-winter-skate-spectacular",
@@ -194,7 +141,7 @@
     "holiday",
     "winter-break"
    ],
-   "sourceNote": "nbm.org/skate-spectacular (read 2026-11-23): rink Dec 17, 2026-Jan 10, 2027, museum hours Thu-Mon 10am-5pm, closed Christmas, 45-min sessions, adults $15, youth/seniors $12, rental $5, children 6 and under need a ticketed chaperone in skates, waiver, tickets via orders.nbm.org, Noon Year's Eve Bash Dec 31 (time not given). Skating session times not listed. No minimum age stated; 36 months is a placeholder. Rechecked 2026-12-20: nbm.org/skate-spectacular and nbm.org holiday press page: now called Great Hall Roller Rink (roller skates, not ice), Dec 17, 2026-Jan 10, 2027; open Dec 22, 23, 28, 29 in addition to usual Thu-Mon; $15 adults, $12 youth/seniors, $5 rental; 45-min session per ticket; kids 6 and under need a ticketed adult in skates; Noon Year's Eve Bash Dec 31 10am-1pm (added as its own event)."
+   "sourceNote": "nbm.org/skate-spectacular (read 2026-11-23): rink Dec 17, 2026-Jan 10, 2027, museum hours Thu-Mon 10am-5pm, closed Christmas, 45-min sessions, adults $15, youth/seniors $12, rental $5, children 6 and under need a ticketed chaperone in skates, waiver, tickets via orders.nbm.org, Noon Year's Eve Bash Dec 31 (time not given). Skating session times not listed. No minimum age stated; 36 months is a placeholder. Rechecked 2026-12-20: nbm.org/skate-spectacular and nbm.org holiday press page: now called Great Hall Roller Rink (roller skates, not ice), Dec 17, 2026-Jan 10, 2027; open Dec 22, 23, 28, 29 in addition to usual Thu-Mon; $15 adults, $12 youth/seniors, $5 rental; 45-min session per ticket; kids 6 and under need a ticketed adult in skates; Noon Year's Eve Bash Dec 31 10am-1pm (added as its own event). Rechecked 2026-12-27: nbm.org/skate-spectacular: Dec 17, 2026-Jan 10, 2027, Thu-Mon 10am-5pm, adults $15, youth $12, rental $5, 45-min sessions, kids 6 and under need a ticketed adult in skates. No extension posted."
   },
   {
    "id": "dc-sight-national-christmas-tree-2026",
@@ -513,8 +460,8 @@
     "preschool",
     "indoor"
    ],
-   "verified": "2026-12-20",
-   "sourceNote": "Dec 13, 2026: thepuppetco.org homepage (stored copy 2026-12-13): Peter and the Wolf Jan 16-Feb 15, 2027, ages 4+, about 40 min, $18 card incl. fees / $16 cash, tickets via SimpleTix. /mainstage-2026 page shows the run as \"Jan 16-Feb 15, 2026\" (likely a typo) with tickets available now. Showtimes not listed; session is one span with placeholder times. Rechecked 2026-12-20: thepuppetco.org home page: Peter and the Wolf Jan 16-Feb 15, 2027, ages 4+, about 40 min, $18 card incl. fees / $16 cash, tickets available. No change.",
+   "verified": "2026-12-27",
+   "sourceNote": "Dec 13, 2026: thepuppetco.org homepage (stored copy 2026-12-13): Peter and the Wolf Jan 16-Feb 15, 2027, ages 4+, about 40 min, $18 card incl. fees / $16 cash, tickets via SimpleTix. /mainstage-2026 page shows the run as \"Jan 16-Feb 15, 2026\" (likely a typo) with tickets available now. Showtimes not listed; session is one span with placeholder times. Rechecked 2026-12-20: thepuppetco.org home page: Peter and the Wolf Jan 16-Feb 15, 2027, ages 4+, about 40 min, $18 card incl. fees / $16 cash, tickets available. No change. Rechecked 2026-12-27: glenechopark.org children's theater page: Peter and the Wolf (Puppet Co.) Jan 16-Feb 15, 2027, ages 4+, about 40 min, tickets via SimpleTix. Confirms the 2027 run.",
    "addedBy": "claude"
   },
   {
@@ -856,7 +803,7 @@
    "recurring": false,
    "anytime": false,
    "addedBy": "claude",
-   "verified": "2026-12-20",
+   "verified": "2026-12-27",
    "city": "dc",
    "id": "dc-nmnh-play-date-investigating-insects-2027",
    "title": "Play Date at Natural History: Investigating Insects",
@@ -900,7 +847,7 @@
     "preschool",
     "indoor"
    ],
-   "sourceNote": "Added 2026-12-20. naturalhistory.si.edu event page: Play Date at NMNH: Investigating Insects, Tue Jan 5, 2027, 10:30am-12pm EST, early learners ages 0-5 with caregivers, free, drop-in, Q?rius (ground floor, Constitution Ave entrance, on the right). Past Play Dates note they may reach capacity. Description of activities is general. Coordinates approximate."
+   "sourceNote": "Added 2026-12-20. naturalhistory.si.edu event page: Play Date at NMNH: Investigating Insects, Tue Jan 5, 2027, 10:30am-12pm EST, early learners ages 0-5 with caregivers, free, drop-in, Q?rius (ground floor, Constitution Ave entrance, on the right). Past Play Dates note they may reach capacity. Description of activities is general. Coordinates approximate. Rechecked 2026-12-27: Smithsonian trumba calendar (Natural History Museum one-time events): Play Date at NMNH: Investigating Insects Tue Jan 5, 2027, 10:30am-12pm, free. No change."
   },
   {
    "recurring": false,
@@ -1051,6 +998,123 @@
     "evening"
    ],
    "sourceNote": "Added 2026-12-20. imaginationstage.org event page: Second Annual Disability in the Arts Festival, Jan 21, 2027, 6-8pm, \"Great for the Whole Family\", Omnium Circus workshops, MindShift Gym parkour, ArtStream players, balloon animals, resource fair, Rosetta Bakery and Max's Best Ice Cream for sale; ASL, large print/Braille guides, quiet space, sensory cart; Buy Tickets link with 6pm showtime, will-call pickup; price not stated (site says tickets from $16 dynamic, may not apply)."
+  },
+  {
+   "id": "dc-nmnh-play-dates-winter-2027",
+   "city": "dc",
+   "title": "Play Date at Natural History (winter Tuesdays)",
+   "organizer": "Smithsonian National Museum of Natural History",
+   "type": "Museum",
+   "venue": "National Museum of Natural History",
+   "address": "10th St and Constitution Ave NW, Washington, DC 20560",
+   "neighborhood": "National Mall",
+   "borough": "Washington",
+   "lat": 38.8913,
+   "lng": -77.0261,
+   "ageMinMonths": 0,
+   "ageMaxMonths": 71,
+   "ageLabel": "Birth to 5, with a grown-up",
+   "sessions": [
+    {
+     "start": "2027-01-12T10:30:00-05:00",
+     "end": "2027-01-12T12:00:00-05:00"
+    },
+    {
+     "start": "2027-01-19T10:30:00-05:00",
+     "end": "2027-01-19T12:00:00-05:00"
+    },
+    {
+     "start": "2027-01-26T10:30:00-05:00",
+     "end": "2027-01-26T12:00:00-05:00"
+    },
+    {
+     "start": "2027-02-09T10:30:00-05:00",
+     "end": "2027-02-09T12:00:00-05:00"
+    },
+    {
+     "start": "2027-02-16T10:30:00-05:00",
+     "end": "2027-02-16T12:00:00-05:00"
+    }
+   ],
+   "schedule": "Tuesdays 10:30am to noon: Jan 12 (Bison), Jan 19 (Prehistoric Sea Creatures), Jan 26 (Mineral Rainbow), Feb 9 (Backyard Bird Count), Feb 16 (Lights, Color, Action!)",
+   "recurring": true,
+   "anytime": false,
+   "priceMin": 0,
+   "priceMax": 0,
+   "priceLabel": "Free",
+   "registration": {
+    "required": false,
+    "method": "Walk-in",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "none",
+    "note": "Just drop in. The room changes week to week and can fill up, so come early. Use the Constitution Avenue entrance."
+   },
+   "url": "https://www.trumba.com/events-calendar/dc/washington/natural-history-museum-one-time-events",
+   "description": "A free weekday morning of hands-on play for babies, toddlers and preschoolers, with a new nature or science theme each week. Kids can touch real specimens, do simple crafts and play with their grown-ups.",
+   "tags": [
+    "museum",
+    "science",
+    "free",
+    "babies",
+    "toddlers",
+    "preschool",
+    "indoor",
+    "weekday"
+   ],
+   "verified": "2026-12-27",
+   "addedBy": "claude",
+   "sourceNote": "Added 2026-12-27. Smithsonian events calendar (trumba, Natural History Museum one-time events, stored copy 2026-12-27): Play Date at NMNH Tue Jan 12 (Animal Spotlight - Bison!), Jan 19 (Prehistoric Sea Creatures), Jan 26 (Mineral Rainbow), Feb 9 (Backyard Bird Count!), Feb 16 (Lights, Color, Action!), all 10:30am-12pm, free. Jan 5 session is the separate entry dc-nmnh-play-date-investigating-insects-2027. naturalhistory.si.edu individual pages still show the 2026 editions; drop-in format, early-learner focus and changing room location taken from the 2026 bison page. Room for each date not confirmed."
+  },
+  {
+   "id": "dc-nmah-story-time-dcpl-jan-2027",
+   "city": "dc",
+   "title": "Story Time with DC Public Library at American History",
+   "organizer": "Smithsonian National Museum of American History",
+   "type": "Story time",
+   "venue": "National Museum of American History, Coulter Performance Plaza (1st floor West)",
+   "address": "1300 Constitution Ave NW, Washington, DC 20560",
+   "neighborhood": "National Mall",
+   "borough": "Washington",
+   "lat": 38.8912,
+   "lng": -77.03,
+   "ageMinMonths": 0,
+   "ageMaxMonths": 60,
+   "ageLabel": "Ages 5 and under, all welcome",
+   "sessions": [
+    {
+     "start": "2027-01-27T10:30:00-05:00",
+     "end": "2027-01-27T11:00:00-05:00"
+    }
+   ],
+   "schedule": "Wed Jan 27, 10:30am to 11am",
+   "recurring": false,
+   "anytime": false,
+   "priceMin": 0,
+   "priceMax": 0,
+   "priceLabel": "Free",
+   "registration": {
+    "required": false,
+    "method": "Walk-in",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "none",
+    "note": "Free, just come. It meets on the first floor, west side, at the performance plaza."
+   },
+   "url": "https://www.smithsonianmag.com/blogs/national-museum-american-history/2026/12/18/free-things-to-do-this-january-at-the-national-museum-of-american-history/",
+   "description": "A short, free story time led by DC Public Library librarians inside the museum. This month the books are about Martin Luther King Jr., Lunar New Year and Valentine's Day.",
+   "tags": [
+    "free",
+    "story time",
+    "museum",
+    "toddlers",
+    "preschool",
+    "indoor",
+    "weekday"
+   ],
+   "verified": "2026-12-27",
+   "addedBy": "claude",
+   "sourceNote": "Added 2026-12-27. National Museum of American History blog post \"Free things to do this January\" (Dec 18, 2026, on smithsonianmag.com): Story Time with D.C. Public Library Wed Jan 27, 10:30-11am, Wallace H. Coulter Performance Plaza, First Floor West, for ages 5 and under, all welcome; themes MLK, Lunar New Year, Valentine's Day. Coordinates approximate."
   }
  ]
 }

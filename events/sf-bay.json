@@ -1,7 +1,7 @@
 {
  "version": 1,
  "city": "sf-bay",
- "updatedAt": "2026-12-21T02:05:08+00:00",
+ "updatedAt": "2026-12-28T01:55:23+00:00",
  "events": [
   {
    "id": "sf-bay-oakland-zoo-glowfari-2026",
@@ -45,8 +45,8 @@
     "evening",
     "all-ages"
    ],
-   "verified": "2026-12-13",
-   "sourceNote": "Run Nov 6 to Jan 31, closed Nov 9, 10, 16, 17, 26, Dec 24, 25 and Jan 4, 5, 11, 12, 18, 19, 25, 26, entry 4:30-6:30pm, exit by 9pm, Rides Area 5-9pm, timed tickets for all guests, 10% member discount, non-refundable, photosensitivity note, and 'Tickets go on each day exactly 28 days before each visit date at 9:00AM' from oaklandzoo.org/glowfari. The page's own example (Nov 28 tickets on sale Nov 1) is off by a day from that rule. Season year inferred from the closure calendar (Nov 26 = Thanksgiving 2026, Jan 4 2027 = Monday). Prices not on the page. General zoo admission is free under 2 per the Hours and Pricing page, but this is not stated for Glowfari. Sessions are the first 12 open nights. Rechecked 2026-11-16 on oaklandzoo.org/glowfari: Nov 6-Jan 31, closed Nov 9,10,16,17,26, Dec 24,25, Jan 4,5,11,12,18,19,25,26; entry 4:30-6:30pm, exit by 9pm; tickets on sale 28 days ahead at 9am. Prices still not on the page. Sessions moved forward to the next 12 open nights. Rechecked 2026-11-23: oaklandzoo.org/glowfari unchanged: Nov 6-Jan 31, same closed nights, first ticket 4:30pm, last 6:30pm, tickets on sale 28 days ahead at 9am. The page now also says last entry 7pm while the FAQ says entrances close 7:30pm. Prices still not listed. Sessions moved to the next 12 open nights. Nov 30, 2026: oaklandzoo.org Glowfari 2026-27 page: Nov 6-Jan 31, closed Nov 9, 10, 16, 17, 26, Dec 24, 25, Jan 4, 5, 11, 12, 18, 19, 25, 26; entry 4:30-6:30pm, exit by 9pm; tickets on sale 9am 28 days ahead. Prices still not listed; no sold-out notice. Sessions moved to the next 12 open nights. Dec 6, 2026: oaklandzoo.org Glowfari 2026-27 page: Nov 6-Jan 31; closed Dec 24, 25 and Jan 4, 5, 11, 12, 18, 19, 25, 26 (plus Nov closures); ticket times 4:30-6:30pm; members 10% off; tickets on sale 9am 28 days ahead. Prices still not on page. Dec 13, 2026: oaklandzoo.org/glowfari: runs through Jan 31, 2027; 'adding Monday and Tuesday nights in January'; first ticket 4:30pm, last 6:30pm, last entry 7pm, exit by 9pm; tickets on sale 9am 28 days ahead; Santa nightly Nov 20-Dec 23. Updated Ticket Sales Schedule PDF (Dec 2026) lists every night Dec 13-Jan 31 except Dec 24-25 (closed) and Jan 18 (missing, not marked closed - unclear). Prices still not listed. Restored as one spanning session.",
+   "verified": "2026-12-27",
+   "sourceNote": "Run Nov 6 to Jan 31, closed Nov 9, 10, 16, 17, 26, Dec 24, 25 and Jan 4, 5, 11, 12, 18, 19, 25, 26, entry 4:30-6:30pm, exit by 9pm, Rides Area 5-9pm, timed tickets for all guests, 10% member discount, non-refundable, photosensitivity note, and 'Tickets go on each day exactly 28 days before each visit date at 9:00AM' from oaklandzoo.org/glowfari. The page's own example (Nov 28 tickets on sale Nov 1) is off by a day from that rule. Season year inferred from the closure calendar (Nov 26 = Thanksgiving 2026, Jan 4 2027 = Monday). Prices not on the page. General zoo admission is free under 2 per the Hours and Pricing page, but this is not stated for Glowfari. Sessions are the first 12 open nights. Rechecked 2026-11-16 on oaklandzoo.org/glowfari: Nov 6-Jan 31, closed Nov 9,10,16,17,26, Dec 24,25, Jan 4,5,11,12,18,19,25,26; entry 4:30-6:30pm, exit by 9pm; tickets on sale 28 days ahead at 9am. Prices still not on the page. Sessions moved forward to the next 12 open nights. Rechecked 2026-11-23: oaklandzoo.org/glowfari unchanged: Nov 6-Jan 31, same closed nights, first ticket 4:30pm, last 6:30pm, tickets on sale 28 days ahead at 9am. The page now also says last entry 7pm while the FAQ says entrances close 7:30pm. Prices still not listed. Sessions moved to the next 12 open nights. Nov 30, 2026: oaklandzoo.org Glowfari 2026-27 page: Nov 6-Jan 31, closed Nov 9, 10, 16, 17, 26, Dec 24, 25, Jan 4, 5, 11, 12, 18, 19, 25, 26; entry 4:30-6:30pm, exit by 9pm; tickets on sale 9am 28 days ahead. Prices still not listed; no sold-out notice. Sessions moved to the next 12 open nights. Dec 6, 2026: oaklandzoo.org Glowfari 2026-27 page: Nov 6-Jan 31; closed Dec 24, 25 and Jan 4, 5, 11, 12, 18, 19, 25, 26 (plus Nov closures); ticket times 4:30-6:30pm; members 10% off; tickets on sale 9am 28 days ahead. Prices still not on page. Dec 13, 2026: oaklandzoo.org/glowfari: runs through Jan 31, 2027; 'adding Monday and Tuesday nights in January'; first ticket 4:30pm, last 6:30pm, last entry 7pm, exit by 9pm; tickets on sale 9am 28 days ahead; Santa nightly Nov 20-Dec 23. Updated Ticket Sales Schedule PDF (Dec 2026) lists every night Dec 13-Jan 31 except Dec 24-25 (closed) and Jan 18 (missing, not marked closed - unclear). Prices still not listed. Restored as one spanning session. Rechecked 2026-12-27: oaklandzoo.org/glowfari: runs through Jan 31, 2027, Monday and Tuesday nights added in January; ticket times 4:30-6:30pm, last entry 7pm, closes 9pm; tickets on sale 28 days before each date; plan-ahead pricing. No change.",
    "addedBy": "claude"
   },
   {
@@ -157,8 +157,8 @@
     "animals",
     "class"
    ],
-   "verified": "2026-12-20",
-   "sourceNote": "Ages 2.5-5, Tue/Thu/Sat 9:30-11am, 90-minute lessons, spring session dates (S1 Jan 19-Feb 20, S2 Feb 23-Apr 3 with no classes Mar 23-27, S3 Apr 5-May 5, 2027), $175 per 5-week session or $150 members, and 'Spots go fill up quickly, register today' from the SF Zoo Little Learners page. Sessions list the first class of each weekday option for Spring S1 and S2. The page does not state when spring registration opens. Status 'open' reflects the page's current register-now link. Rechecked 2026-11-16 on sfzoo.org/little-learners: spring session dates unchanged (S1 Jan 19-Feb 20, S2 Feb 23-Apr 3, S3 Apr 5-May 5). Spring days/times/prices still taken from the fall listing. Rechecked 2026-12-20: sfzoo.org/little-learners: Spring Session 1 Jan 19-Feb 20 2027 (Tue/Thu/Sat 9:30-11am, letters K-O), Session 2 Feb 23-Apr 3 (no class Mar 23-27); ages 2.5-5; $175 per 5-week session, $150 members (code LLABC), $40 single class. Register link live; no sold-out notice.",
+   "verified": "2026-12-27",
+   "sourceNote": "Ages 2.5-5, Tue/Thu/Sat 9:30-11am, 90-minute lessons, spring session dates (S1 Jan 19-Feb 20, S2 Feb 23-Apr 3 with no classes Mar 23-27, S3 Apr 5-May 5, 2027), $175 per 5-week session or $150 members, and 'Spots go fill up quickly, register today' from the SF Zoo Little Learners page. Sessions list the first class of each weekday option for Spring S1 and S2. The page does not state when spring registration opens. Status 'open' reflects the page's current register-now link. Rechecked 2026-11-16 on sfzoo.org/little-learners: spring session dates unchanged (S1 Jan 19-Feb 20, S2 Feb 23-Apr 3, S3 Apr 5-May 5). Spring days/times/prices still taken from the fall listing. Rechecked 2026-12-20: sfzoo.org/little-learners: Spring Session 1 Jan 19-Feb 20 2027 (Tue/Thu/Sat 9:30-11am, letters K-O), Session 2 Feb 23-Apr 3 (no class Mar 23-27); ages 2.5-5; $175 per 5-week session, $150 members (code LLABC), $40 single class. Register link live; no sold-out notice. Rechecked 2026-12-27: sfzoo.org/little-learners: Spring 2027 Session 1 Jan 19-Feb 20 (K-O), Session 2 Feb 20-Apr 3 (P-T, no class Mar 23-27), Session 3 Apr 6-May 8; Tue/Thu/Sat 9:30-11am; ages 2.5-5; $175, members $150, $40 single class. No sold-out notes. No change.",
    "addedBy": "claude"
   },
   {
@@ -245,15 +245,11 @@
    "ageLabel": "Families with kids of all ages",
    "sessions": [
     {
-     "start": "2026-12-31T12:00:00-08:00",
-     "end": null
-    },
-    {
-     "start": "2026-12-31T15:00:00-08:00",
-     "end": null
+     "start": "2026-12-31T10:00:00-08:00",
+     "end": "2026-12-31T16:00:00-08:00"
     }
    ],
-   "schedule": "Thu Dec 31, ball drops at noon and 3pm",
+   "schedule": "Thu Dec 31, 10am to 4pm. Ball drops at noon and 3pm",
    "recurring": false,
    "priceMin": null,
    "priceMax": null,
@@ -274,8 +270,8 @@
     "toddlers",
     "preschool"
    ],
-   "verified": "2026-12-06",
-   "sourceNote": "Thursday Dec 31, 2026, ball drops at 12pm and 3pm, activities, White Rabbit cameo, 'Included with General Admission' and a Get Tickets link from the Fairyland Winter Events page. General admission price, event hours and whether advance tickets are required not stated. Session times are the two ball-drop times. Rechecked 2026-11-16 on fairyland.org/winter-fun: Thu Dec 31, 2026, ball drops 12pm and 3pm, included with general admission. Dec 6, 2026: fairyland.org winter-fun: Dec 31 ball drops 12pm and 3pm, included with general admission. Unchanged.",
+   "verified": "2026-12-27",
+   "sourceNote": "Thursday Dec 31, 2026, ball drops at 12pm and 3pm, activities, White Rabbit cameo, 'Included with General Admission' and a Get Tickets link from the Fairyland Winter Events page. General admission price, event hours and whether advance tickets are required not stated. Session times are the two ball-drop times. Rechecked 2026-11-16 on fairyland.org/winter-fun: Thu Dec 31, 2026, ball drops 12pm and 3pm, included with general admission. Dec 6, 2026: fairyland.org winter-fun: Dec 31 ball drops 12pm and 3pm, included with general admission. Unchanged. Rechecked 2026-12-27: fairyland.org Countdown in Wonderland page (stored copy 2026-12-27): Dec 31, 2026, 10am-4pm, ball drops at noon and 3pm, included with general admission, members free. Changed to one session 10am-4pm and updated schedule.",
    "addedBy": "claude"
   },
   {
@@ -360,8 +356,8 @@
     "indoor",
     "play"
    ],
-   "verified": "2026-12-20",
-   "sourceNote": "Open Gym Thursdays 10-11:30am, ages 6-42 months, Winter/Spring Jan 14 to May 13, 2027 (no class Apr 22), $22 public drop-in, $374 17-week pass, register ahead advice, drop-ins by capacity, caregiver must stay, from the JCCSF Playdate page. Sessions are the Thursdays in that range through March 31. Registration open date not stated. Status 'open' reflects the page's register-ahead guidance. Rechecked 2026-11-16 on jccsf.org Playdate page: dates, times, prices unchanged, registration open. Rechecked 2026-12-20: jccsf.org/program/playdate: Thursdays 10-11:30am, Jan 14-May 13 2027, no class Apr 22, ages 6 months to 3.5 years, $22 drop-in or $374 17-week pass; registration open.",
+   "verified": "2026-12-27",
+   "sourceNote": "Open Gym Thursdays 10-11:30am, ages 6-42 months, Winter/Spring Jan 14 to May 13, 2027 (no class Apr 22), $22 public drop-in, $374 17-week pass, register ahead advice, drop-ins by capacity, caregiver must stay, from the JCCSF Playdate page. Sessions are the Thursdays in that range through March 31. Registration open date not stated. Status 'open' reflects the page's register-ahead guidance. Rechecked 2026-11-16 on jccsf.org Playdate page: dates, times, prices unchanged, registration open. Rechecked 2026-12-20: jccsf.org/program/playdate: Thursdays 10-11:30am, Jan 14-May 13 2027, no class Apr 22, ages 6 months to 3.5 years, $22 drop-in or $374 17-week pass; registration open. Rechecked 2026-12-27: jccsf.org/program/playdate: Thursdays 10-11:30am, Jan 14-May 13, 2027, no class Apr 22; $22 drop-in, $374 pass; registration open. No change.",
    "addedBy": "claude"
   },
   {
@@ -446,8 +442,8 @@
     "class",
     "movement"
    ],
-   "verified": "2026-12-20",
-   "sourceNote": "Wednesdays 10-11:20am, 'Ages 6 weeks to pre-crawling', blocks 1/13-2/17, 3/3-4/7, 4/21-5/26, $180 per block or $35 drop-in, register the adult, from the JCCSF Playdate page. The page header reads 'January 13 - May 26, 2026', which looks like a typo for 2027 given the winter/spring 2027 semester context. Sessions are block 1 and block 2 Wednesdays through March 31. ageMaxMonths 8 approximates 'pre-crawling'. Registration open date not stated. Rechecked 2026-11-16 on jccsf.org Playdate page: dates, times, prices unchanged, registration open. Rechecked 2026-12-20: jccsf.org/program/playdate: Wednesdays 10-11:20am, ages 6 weeks to pre-crawling, 6-week sessions $180 (1/13-2/17, 3/3-4/7, 4/21-5/26), $35 drop-in; registration open. Page header says 2027 but one date line still reads 2026 (typo on their side).",
+   "verified": "2026-12-27",
+   "sourceNote": "Wednesdays 10-11:20am, 'Ages 6 weeks to pre-crawling', blocks 1/13-2/17, 3/3-4/7, 4/21-5/26, $180 per block or $35 drop-in, register the adult, from the JCCSF Playdate page. The page header reads 'January 13 - May 26, 2026', which looks like a typo for 2027 given the winter/spring 2027 semester context. Sessions are block 1 and block 2 Wednesdays through March 31. ageMaxMonths 8 approximates 'pre-crawling'. Registration open date not stated. Rechecked 2026-11-16 on jccsf.org Playdate page: dates, times, prices unchanged, registration open. Rechecked 2026-12-20: jccsf.org/program/playdate: Wednesdays 10-11:20am, ages 6 weeks to pre-crawling, 6-week sessions $180 (1/13-2/17, 3/3-4/7, 4/21-5/26), $35 drop-in; registration open. Page header says 2027 but one date line still reads 2026 (typo on their side). Rechecked 2026-12-27: jccsf.org/program/playdate: Baby & Me Yoga Wednesdays 10-11:20am, 6-week blocks 1/13-2/17, 3/3-4/7, 4/21-5/26; $180 per block, $35 drop-in; ages 6 weeks to pre-crawling. No change.",
    "addedBy": "claude"
   },
   {
@@ -500,7 +496,7 @@
   {
    "recurring": true,
    "addedBy": "claude",
-   "verified": "2026-12-20",
+   "verified": "2026-12-27",
    "id": "sf-bay-alameda-winter-tots-2027",
    "city": "sf-bay",
    "title": "Winter Tots Preschool Program",
@@ -557,7 +553,7 @@
     "class",
     "outdoor"
    ],
-   "sourceNote": "Winter 2027: Jan 4-Apr 9 (no class Jan 18, Feb 15-19), 9am-12pm, MWF or TTh at Godfrey (281 Beach Rd), McKinley (2165 Buena Vista Ave) or Woodstock (355 Cypress St) parks, ages 3-5, $1,112/$741 full pay, registration opens Dec 7, 2026 with fall priority, via Active Communities, from alamedaca.gov Winter Tots page. Opening time not posted. Activity description (circle time, crafts) is generic; McKinley lat/lng approximate. Rechecked 2026-11-23: alamedaca.gov Winter Tots page unchanged: registration opens Dec 7, 2026, no time posted, Fall 2026 students get priority; Jan 4-Apr 9, 2027, no class Jan 18 and Feb 15-19; fees unchanged. Status kept upcoming, timeKnown false. Nov 30, 2026: alamedaca.gov Winter Tots page unchanged: registration opens Dec 7, 2026, no time posted; Fall 2026 students get priority; Jan 4-Apr 9, no class Jan 18, Feb 15-19; fees $1,112 MWF / $741 TTh. Status kept upcoming, timeKnown false. Dec 6, 2026: alamedaca.gov Winter Tots page still says registration opens Dec 7, 2026, no time posted; Fall 2026 priority; Jan 4-Apr 9, no class Jan 18, Feb 15-19; $1,112 MWF / $741 TTh (2- and 3-payment plans listed). Per brief, opensAt set to 09:00 local with timeKnown false. Status kept upcoming. Dec 13, 2026: alamedaca.gov Winter Tots page: registration opened Dec 7, 2026 (no time posted), Fall 2026 priority; no full/waitlist notice. Jan 4-Apr 9, no class Jan 18, Feb 15-19; 9am-12pm; Godfrey (#34006/34007), McKinley (#34008/34009), Woodstock (#34010/34011); $1,112 MWF / $741 TTh, 2- and 3-payment plans. Status set to open; spots per class not checked in Active Communities. Rechecked 2026-12-20: alamedaca.gov page: Jan 4-Apr 9 2027, 9am-noon, MWF or TTh at Godfrey, McKinley and Woodstock parks; no class Jan 18 or Feb 15-19; MWF $1,112 (or 2x$571 / 3x$381), TTh $741 (or 2x$386 / 3x$257); registration opened Dec 7 with fall students first; no refunds for absences. No spot or waitlist info shown."
+   "sourceNote": "Winter 2027: Jan 4-Apr 9 (no class Jan 18, Feb 15-19), 9am-12pm, MWF or TTh at Godfrey (281 Beach Rd), McKinley (2165 Buena Vista Ave) or Woodstock (355 Cypress St) parks, ages 3-5, $1,112/$741 full pay, registration opens Dec 7, 2026 with fall priority, via Active Communities, from alamedaca.gov Winter Tots page. Opening time not posted. Activity description (circle time, crafts) is generic; McKinley lat/lng approximate. Rechecked 2026-11-23: alamedaca.gov Winter Tots page unchanged: registration opens Dec 7, 2026, no time posted, Fall 2026 students get priority; Jan 4-Apr 9, 2027, no class Jan 18 and Feb 15-19; fees unchanged. Status kept upcoming, timeKnown false. Nov 30, 2026: alamedaca.gov Winter Tots page unchanged: registration opens Dec 7, 2026, no time posted; Fall 2026 students get priority; Jan 4-Apr 9, no class Jan 18, Feb 15-19; fees $1,112 MWF / $741 TTh. Status kept upcoming, timeKnown false. Dec 6, 2026: alamedaca.gov Winter Tots page still says registration opens Dec 7, 2026, no time posted; Fall 2026 priority; Jan 4-Apr 9, no class Jan 18, Feb 15-19; $1,112 MWF / $741 TTh (2- and 3-payment plans listed). Per brief, opensAt set to 09:00 local with timeKnown false. Status kept upcoming. Dec 13, 2026: alamedaca.gov Winter Tots page: registration opened Dec 7, 2026 (no time posted), Fall 2026 priority; no full/waitlist notice. Jan 4-Apr 9, no class Jan 18, Feb 15-19; 9am-12pm; Godfrey (#34006/34007), McKinley (#34008/34009), Woodstock (#34010/34011); $1,112 MWF / $741 TTh, 2- and 3-payment plans. Status set to open; spots per class not checked in Active Communities. Rechecked 2026-12-20: alamedaca.gov page: Jan 4-Apr 9 2027, 9am-noon, MWF or TTh at Godfrey, McKinley and Woodstock parks; no class Jan 18 or Feb 15-19; MWF $1,112 (or 2x$571 / 3x$381), TTh $741 (or 2x$386 / 3x$257); registration opened Dec 7 with fall students first; no refunds for absences. No spot or waitlist info shown. Rechecked 2026-12-27: alamedaca.gov Winter Tots page: Jan 4-Apr 9, 2027, 9am-noon, no class Jan 18 and Feb 15-19; Godfrey, McKinley or Woodstock Park; M/W/F $1,112, T/Th $741, payment plans; registration opened Dec 7, 2026. Spots left not shown. No change."
   },
   {
    "id": "sf-bay-filoli-holidays-2026",
@@ -602,8 +598,8 @@
     "evening",
     "all-ages"
    ],
-   "verified": "2026-12-13",
-   "sourceNote": "Holidays at Filoli Nov 13 2026-Jan 10 2027; Holiday Daytime Nov 14-Jan 10, 10am-3:30pm; Holiday Lights 4-10pm, Nov 14-Dec 11 and Dec 13-Jan 10 (no Dec 12); Thistlewyck at the Family Farm included with daytime admission; member daytime admission, from filoli.org Thistlewyck and Holiday Lights pages. Prices, under-age free policy and timed-entry rules were not on those pages (tickets page not reachable), so prices are null. Lat/lng approximate. Dec 6, 2026: filoli.org holidays page: Nov 14-Jan 10, daytime 10am-3:30pm (from $40), Holiday Lights 4-10pm, last entry 8pm (from $45); Thistlewyck Village closes Jan 3; members free daytime with reservation. Unchanged. Dec 13, 2026: filoli.org Holiday Lights page: Holiday Lights 4-10pm through Jan 10; Holiday Daytime Nov 14-Jan 10, 10am-3:30pm. Prices not on the page. Unchanged.",
+   "verified": "2026-12-27",
+   "sourceNote": "Holidays at Filoli Nov 13 2026-Jan 10 2027; Holiday Daytime Nov 14-Jan 10, 10am-3:30pm; Holiday Lights 4-10pm, Nov 14-Dec 11 and Dec 13-Jan 10 (no Dec 12); Thistlewyck at the Family Farm included with daytime admission; member daytime admission, from filoli.org Thistlewyck and Holiday Lights pages. Prices, under-age free policy and timed-entry rules were not on those pages (tickets page not reachable), so prices are null. Lat/lng approximate. Dec 6, 2026: filoli.org holidays page: Nov 14-Jan 10, daytime 10am-3:30pm (from $40), Holiday Lights 4-10pm, last entry 8pm (from $45); Thistlewyck Village closes Jan 3; members free daytime with reservation. Unchanged. Dec 13, 2026: filoli.org Holiday Lights page: Holiday Lights 4-10pm through Jan 10; Holiday Daytime Nov 14-Jan 10, 10am-3:30pm. Prices not on the page. Unchanged. Rechecked 2026-12-27: filoli.org Holiday Lights page (stored copy 2026-12-27): Holiday Lights Dec 13, 2026-Jan 10, 2027, 4-10pm; Holiday Daytime Nov 14-Jan 10, 10am-3:30pm. Prices not on page. No change.",
    "addedBy": "claude",
    "tips": [
     "Go in the daytime with toddlers to see Thistlewyck at the Family Farm, which is included with daytime entry.",
@@ -614,7 +610,7 @@
   {
    "recurring": true,
    "addedBy": "claude",
-   "verified": "2026-12-13",
+   "verified": "2026-12-27",
    "id": "sf-bay-fairyland-toddler-storytime",
    "city": "sf-bay",
    "title": "Toddler Storytime at Fairyland",
@@ -687,12 +683,12 @@
     "preschool",
     "outdoor"
    ],
-   "sourceNote": "Fridays 10:30am and 3pm, included in park admission, from fairyland.org/toddler-storytime. Nov 20 and 27 dates seen on the Fairyland park calendar; no December storytimes visible in the calendar through Dec 5. Ages approximate. Nov 30, 2026: fairyland.org Toddler Storytime page: Fridays 10:30am and 3pm, included in park admission, no age range. fairyland.org/visit: park open Fri-Sun 10am-4pm weather permitting; admission under 1 free, kids 1-17 $18, adults $20. Restored with Fridays Dec 4-Jan 22, skipping Dec 25 and Jan 1 as likely holiday closures (not confirmed). Specific winter dates are derived from the weekly schedule. Dec 6, 2026: fairyland.org calendar (Dec 6-12) lists Toddler Storytime Fri Dec 11 10:30am only; park closes 3pm that day for a 21+ event, so removed Dec 11 3pm session and past Dec 4 sessions. Dec 13, 2026: fairyland.org Toddler Storytime page: every Friday 10:30am and 3pm, included with admission; no winter break listed. Sessions unchanged."
+   "sourceNote": "Fridays 10:30am and 3pm, included in park admission, from fairyland.org/toddler-storytime. Nov 20 and 27 dates seen on the Fairyland park calendar; no December storytimes visible in the calendar through Dec 5. Ages approximate. Nov 30, 2026: fairyland.org Toddler Storytime page: Fridays 10:30am and 3pm, included in park admission, no age range. fairyland.org/visit: park open Fri-Sun 10am-4pm weather permitting; admission under 1 free, kids 1-17 $18, adults $20. Restored with Fridays Dec 4-Jan 22, skipping Dec 25 and Jan 1 as likely holiday closures (not confirmed). Specific winter dates are derived from the weekly schedule. Dec 6, 2026: fairyland.org calendar (Dec 6-12) lists Toddler Storytime Fri Dec 11 10:30am only; park closes 3pm that day for a 21+ event, so removed Dec 11 3pm session and past Dec 4 sessions. Dec 13, 2026: fairyland.org Toddler Storytime page: every Friday 10:30am and 3pm, included with admission; no winter break listed. Sessions unchanged. Rechecked 2026-12-27: fairyland.org/toddler-storytime: Fridays 10:30am and 3pm, included with park admission. No Jan-Feb dates listed on the page; sessions kept."
   },
   {
    "recurring": false,
    "addedBy": "claude",
-   "verified": "2026-12-20",
+   "verified": "2026-12-27",
    "city": "sf-bay",
    "id": "sf-bay-badm-noon-years-eve-2026",
    "title": "Noon Year's Eve at the Discovery Museum",
@@ -734,12 +730,12 @@
     "toddlers",
     "preschool"
    ],
-   "sourceNote": "Nov 30, 2026: bayareadiscoverymuseum.org Noon Years Eve page: Thu Dec 31 2026, 9am-2pm, no Member Hour, $35 general, $10 members, Discovery Circle free, EBT/WIC $10 at event (limit 4), under 1 free, tickets required for members, limited capacity, non-refundable, free parking. Age range not stated; ageMaxMonths approximate. Dec 6, 2026: BADM Noon Years Eve page unchanged: Dec 31, 9am-2pm, $35 / members $10 / under 1 free, limited capacity, tickets still on sale. Dec 13, 2026: bayareadiscoverymuseum.org Noon Year's Eve: Thu Dec 31, 9am-2pm, no member hour; $35 GA, members $10, Discovery Circle free, EBT/WIC $10 at the door (limit 4), under 1 free; capacity limited; all sales final. No sold-out notice. Rechecked 2026-12-20: bayareadiscoverymuseum.org event page: Thu Dec 31 9am-2pm, doors 9am for all (no member hour), countdown to noon ball drop, $35 general, members $10, Discovery Circle free, EBT/WIC $10 in person (limit 4), under 1 free; members need tickets; advance reservations recommended, capacity limited. Not sold out."
+   "sourceNote": "Nov 30, 2026: bayareadiscoverymuseum.org Noon Years Eve page: Thu Dec 31 2026, 9am-2pm, no Member Hour, $35 general, $10 members, Discovery Circle free, EBT/WIC $10 at event (limit 4), under 1 free, tickets required for members, limited capacity, non-refundable, free parking. Age range not stated; ageMaxMonths approximate. Dec 6, 2026: BADM Noon Years Eve page unchanged: Dec 31, 9am-2pm, $35 / members $10 / under 1 free, limited capacity, tickets still on sale. Dec 13, 2026: bayareadiscoverymuseum.org Noon Year's Eve: Thu Dec 31, 9am-2pm, no member hour; $35 GA, members $10, Discovery Circle free, EBT/WIC $10 at the door (limit 4), under 1 free; capacity limited; all sales final. No sold-out notice. Rechecked 2026-12-20: bayareadiscoverymuseum.org event page: Thu Dec 31 9am-2pm, doors 9am for all (no member hour), countdown to noon ball drop, $35 general, members $10, Discovery Circle free, EBT/WIC $10 in person (limit 4), under 1 free; members need tickets; advance reservations recommended, capacity limited. Not sold out. Rechecked 2026-12-27: bayareadiscoverymuseum.org Noon Year's Eve page (stored copy 2026-12-27): Dec 31, 2026, 9am-2pm; $35, members $10, under 1 free, EBT/WIC $10; capacity limited. No sold-out notice. No change."
   },
   {
    "recurring": true,
    "addedBy": "claude",
-   "verified": "2026-12-20",
+   "verified": "2026-12-27",
    "city": "sf-bay",
    "id": "sf-bay-badm-snow-days-2026",
    "title": "Snow Days at the Discovery Museum",
@@ -826,7 +822,7 @@
     "weekend",
     "holiday"
    ],
-   "sourceNote": "Nov 30, 2026: bayareadiscoverymuseum.org Winter page: Snow Days December-February, Sat and Sun 11am-12pm and 2-3pm; iceless skating, Tot Spot (42 inches and under), All Aboard; open Wed-Sun 10am-4pm. Admission price not listed on that page. Sessions are the first six December weekend days. Christmas-week weekend hours not checked. Dec 6, 2026: BADM winter events page: Snow Days Sat/Sun Dec-Feb, 11am-12pm and 2-3pm. Unchanged. Dec 13, 2026: bayareadiscoverymuseum.org Winter page: Snow Days Saturdays and Sundays, December to February, 11am-12pm and 2-3pm; no specific dates listed. Sessions moved to the next 12 weekend slots. Rechecked 2026-12-20: BADM winter page now describes Winter Wonderlab (included with admission) with 'Snow Play in the Bay' on weekends only, but no times or end date; events page lists Winter Wonderlab Nov 21-Jan 3. Session times kept from the earlier check; a person should confirm whether snow play continues after Jan 3."
+   "sourceNote": "Nov 30, 2026: bayareadiscoverymuseum.org Winter page: Snow Days December-February, Sat and Sun 11am-12pm and 2-3pm; iceless skating, Tot Spot (42 inches and under), All Aboard; open Wed-Sun 10am-4pm. Admission price not listed on that page. Sessions are the first six December weekend days. Christmas-week weekend hours not checked. Dec 6, 2026: BADM winter events page: Snow Days Sat/Sun Dec-Feb, 11am-12pm and 2-3pm. Unchanged. Dec 13, 2026: bayareadiscoverymuseum.org Winter page: Snow Days Saturdays and Sundays, December to February, 11am-12pm and 2-3pm; no specific dates listed. Sessions moved to the next 12 weekend slots. Rechecked 2026-12-20: BADM winter page now describes Winter Wonderlab (included with admission) with 'Snow Play in the Bay' on weekends only, but no times or end date; events page lists Winter Wonderlab Nov 21-Jan 3. Session times kept from the earlier check; a person should confirm whether snow play continues after Jan 3. Rechecked 2026-12-27: bayareadiscoverymuseum.org Winter page: Snow Play runs on weekends; no per-date list. Events page shows Winter Wonderlab Nov 21, 2026-Jan 3, 2027. Snow Play dates after Jan 3 not confirmed; existing sessions end Jan 3 anyway."
   },
   {
    "recurring": false,
@@ -1149,6 +1145,326 @@
    ],
    "verified": "2026-12-20",
    "sourceNote": "cdm.org/event/noon-years-eve (Dec 20 2026): Thu Dec 31 2026, doors 9:30am, countdowns with confetti at 12, 1 and 2pm, Choo Choo Soul live, DJ dance party, glitter tattoos, crown decorating; tickets via Blackbaud. Event page does not say whether it costs extra over admission. cdm.org/hours-pricing: adults and kids 1-17 $22, seniors $20, under 1 free, members free; holiday hours Dec 26-Jan 3 9:30am-4:30pm. End time is museum closing. Coordinates approximate.",
+   "addedBy": "claude"
+  },
+  {
+   "id": "sf-bay-jccsf-cantamos-2027",
+   "city": "sf-bay",
+   "title": "Cantamos: Latin and Jewish Music for Little Ones",
+   "organizer": "Jewish Community Center of San Francisco (JCCSF)",
+   "type": "Music",
+   "venue": "JCCSF",
+   "address": "3200 California Street, San Francisco, CA 94118",
+   "neighborhood": "Laurel Heights",
+   "borough": "San Francisco",
+   "lat": 37.7866,
+   "lng": -122.4469,
+   "ageMinMonths": 1,
+   "ageMaxMonths": 42,
+   "ageLabel": "6 weeks to 3½ years with a caregiver",
+   "sessions": [
+    {
+     "start": "2027-01-22T09:45:00-08:00",
+     "end": "2027-01-22T10:45:00-08:00"
+    },
+    {
+     "start": "2027-01-29T09:45:00-08:00",
+     "end": "2027-01-29T10:45:00-08:00"
+    },
+    {
+     "start": "2027-02-05T09:45:00-08:00",
+     "end": "2027-02-05T10:45:00-08:00"
+    },
+    {
+     "start": "2027-02-12T09:45:00-08:00",
+     "end": "2027-02-12T10:45:00-08:00"
+    },
+    {
+     "start": "2027-02-19T09:45:00-08:00",
+     "end": "2027-02-19T10:45:00-08:00"
+    },
+    {
+     "start": "2027-02-26T09:45:00-08:00",
+     "end": "2027-02-26T10:45:00-08:00"
+    },
+    {
+     "start": "2027-03-05T09:45:00-08:00",
+     "end": "2027-03-05T10:45:00-08:00"
+    },
+    {
+     "start": "2027-03-12T09:45:00-07:00",
+     "end": "2027-03-12T10:45:00-07:00"
+    }
+   ],
+   "schedule": "Fridays, 9:45 to 10:45am, Jan 22 to Mar 12",
+   "recurring": true,
+   "priceMin": 18,
+   "priceMax": 144,
+   "priceLabel": "$144 for the 8-week session, or $20 drop-in ($18 members)",
+   "registration": {
+    "required": true,
+    "method": "Enrollment",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "open",
+    "note": "Sign up for the full 8 weeks or a single drop-in on the JCCSF registration site. A caregiver stays for the class."
+   },
+   "url": "https://www.jccsf.org/program/playdate/",
+   "description": "A music class where babies and toddlers sing, clap and play along to Latin American and Jewish songs with their grown-ups.",
+   "tags": [
+    "music",
+    "class",
+    "babies",
+    "toddlers",
+    "indoor",
+    "morning"
+   ],
+   "verified": "2026-12-27",
+   "sourceNote": "Dec 27, 2026: jccsf.org Playdate page, Winter/Spring 2027: Cantamos Latin & Jewish Music, ages 6 weeks to 3.5 years, Fridays 9:45-10:45am, Jan 22-Mar 12, 2027, 8-week session $144, drop-in $20 or $18 members; registration open via jccsf.my.site.com.",
+   "addedBy": "claude"
+  },
+  {
+   "id": "sf-bay-alameda-wee-play-2027",
+   "city": "sf-bay",
+   "title": "Wee Play Drop-In Playgroup",
+   "organizer": "City of Alameda Recreation and Parks",
+   "type": "Play",
+   "venue": "Veterans Memorial Building, Room 120",
+   "address": "2203 Central Avenue, Alameda, CA 94501",
+   "neighborhood": "Central Alameda",
+   "borough": "Alameda",
+   "lat": 37.7656,
+   "lng": -122.2416,
+   "ageMinMonths": 6,
+   "ageMaxMonths": 36,
+   "ageLabel": "6 months to 3 years with a caregiver",
+   "sessions": [
+    {
+     "start": "2027-01-04T10:00:00-08:00",
+     "end": "2027-02-26T13:00:00-08:00"
+    }
+   ],
+   "schedule": "Mondays, Wednesdays and Fridays, 10am to 1pm. Music time Wednesdays at 11am. Closed on holidays",
+   "recurring": true,
+   "priceMin": 6,
+   "priceMax": 60,
+   "priceLabel": "$6 per child per visit, or $60 for 12 visits",
+   "registration": {
+    "required": true,
+    "method": "Walk-in",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "none",
+    "note": "Drop in any open day. Register once for free online or fill out a form on your first visit, and sign in each time. A grown-up must stay and play."
+   },
+   "url": "https://www.alamedaca.gov/Departments/Recreation-Parks/Wee-Play",
+   "description": "An indoor playroom with toys, crafts, music and books where babies and toddlers play at their own pace. Wednesdays add a short music session.",
+   "tags": [
+    "play",
+    "indoor",
+    "babies",
+    "toddlers",
+    "drop-in"
+   ],
+   "verified": "2026-12-27",
+   "sourceNote": "Dec 27, 2026: alamedaca.gov Wee Play page: ages 6 months-3 years with caregiver, Mon/Wed/Fri 10am-1pm, Wed 11-11:30am Ozzy's Music Academy, Veterans Memorial Building 2203 Central Ave Room 120, $6 per child per day or $60 for 12, free registration online or paper form on arrival; closed holidays and occasional staff training. Ongoing program; one session spans Jan 4-Feb 26 so it stays listed. Lat/lng approximate.",
+   "addedBy": "claude"
+  },
+  {
+   "id": "sf-bay-lindsay-tiny-tuesday-puddles-2027",
+   "city": "sf-bay",
+   "title": "Tiny Tuesday: Puddles and Plants",
+   "organizer": "Lindsay Wildlife Experience",
+   "type": "Museum",
+   "venue": "Lindsay Wildlife Experience",
+   "address": "1931 First Avenue, Walnut Creek, CA 94597",
+   "neighborhood": "Larkey Park",
+   "borough": "Walnut Creek",
+   "lat": 37.904,
+   "lng": -122.0703,
+   "ageMinMonths": 24,
+   "ageMaxMonths": 60,
+   "ageLabel": "Ages 2 to 5 with an adult",
+   "sessions": [
+    {
+     "start": "2027-01-12T10:00:00-08:00",
+     "end": "2027-01-12T12:00:00-08:00"
+    }
+   ],
+   "schedule": "Tue Jan 12, 10am to noon",
+   "recurring": false,
+   "priceMin": 10,
+   "priceMax": 17,
+   "priceLabel": "$15 ahead, $17 at the door. Members $10 ahead, $12 at the door",
+   "registration": {
+    "required": true,
+    "method": "Tickets",
+    "opensAt": null,
+    "closesAt": "2027-01-10T23:59:00-08:00",
+    "status": "open",
+    "note": "Buy tickets ahead online until Sunday, January 10, or pay a little more at the door. Everyone 2 and older needs a ticket."
+   },
+   "url": "https://lindsaywildlife.org/events/tiny-tuesday-puddles-and-plants-2/",
+   "description": "A morning just for little kids at the wildlife museum before it opens to everyone. They meet live animals up close, watch a puppet show, sing, do crafts and hear a library storytime. Wetland animals are the theme.",
+   "tags": [
+    "animals",
+    "museum",
+    "toddlers",
+    "preschool",
+    "indoor",
+    "morning"
+   ],
+   "verified": "2026-12-27",
+   "sourceNote": "Dec 27, 2026: lindsaywildlife.org event page: 2027-01-12 10am-12pm, ages 2-5 with adult caregiver, tickets for everyone 2+, pre-registration $15 / members $10 until Sunday, January 10, walk-up $17 / members $12; animal encounters, puppet show, sing-along, crafts, games, Contra Costa County Library storytime. closesAt is end of the pre-registration day (walk-up still possible). Lat/lng approximate.",
+   "addedBy": "claude"
+  },
+  {
+   "id": "sf-bay-lindsay-tiny-tuesday-valentine-2027",
+   "city": "sf-bay",
+   "title": "Tiny Tuesday: Be My Valentine",
+   "organizer": "Lindsay Wildlife Experience",
+   "type": "Museum",
+   "venue": "Lindsay Wildlife Experience",
+   "address": "1931 First Avenue, Walnut Creek, CA 94597",
+   "neighborhood": "Larkey Park",
+   "borough": "Walnut Creek",
+   "lat": 37.904,
+   "lng": -122.0703,
+   "ageMinMonths": 24,
+   "ageMaxMonths": 60,
+   "ageLabel": "Ages 2 to 5 with an adult",
+   "sessions": [
+    {
+     "start": "2027-02-09T10:00:00-08:00",
+     "end": "2027-02-09T12:00:00-08:00"
+    }
+   ],
+   "schedule": "Tue Feb 9, 10am to noon",
+   "recurring": false,
+   "priceMin": 10,
+   "priceMax": 17,
+   "priceLabel": "$15 ahead, $17 at the door. Members $10 ahead, $12 at the door",
+   "registration": {
+    "required": true,
+    "method": "Tickets",
+    "opensAt": null,
+    "closesAt": "2027-02-07T23:59:00-08:00",
+    "status": "open",
+    "note": "Buy tickets ahead online until Sunday, February 7, or pay a little more at the door. Everyone 2 and older needs a ticket."
+   },
+   "url": "https://lindsaywildlife.org/events/tiny-tuesday-be-my-valentine-5/",
+   "description": "A morning just for little kids at the wildlife museum before it opens to everyone. They meet live animals up close, watch a puppet show, sing, do crafts and hear a library storytime. Valentine crafts are the theme.",
+   "tags": [
+    "animals",
+    "museum",
+    "toddlers",
+    "preschool",
+    "indoor",
+    "morning"
+   ],
+   "verified": "2026-12-27",
+   "sourceNote": "Dec 27, 2026: lindsaywildlife.org event page: 2027-02-09 10am-12pm, ages 2-5 with adult caregiver, tickets for everyone 2+, pre-registration $15 / members $10 until Sunday, February 7, walk-up $17 / members $12; animal encounters, puppet show, sing-along, crafts, games, Contra Costa County Library storytime. closesAt is end of the pre-registration day (walk-up still possible). Lat/lng approximate.",
+   "addedBy": "claude"
+  },
+  {
+   "id": "sf-bay-omca-lunar-new-year-2027",
+   "city": "sf-bay",
+   "title": "Lunar New Year Celebration at OMCA",
+   "organizer": "Oakland Museum of California",
+   "type": "Holiday",
+   "venue": "Oakland Museum of California",
+   "address": "1000 Oak Street, Oakland, CA 94607",
+   "neighborhood": "Lake Merritt",
+   "borough": "Oakland",
+   "lat": 37.7985,
+   "lng": -122.264,
+   "ageMinMonths": 0,
+   "ageMaxMonths": 216,
+   "ageLabel": "All ages",
+   "sessions": [
+    {
+     "start": "2027-02-13T11:00:00-08:00",
+     "end": "2027-02-13T16:00:00-08:00"
+    }
+   ],
+   "schedule": "Sat Feb 13, 11am to 4pm",
+   "recurring": false,
+   "priceMin": 10,
+   "priceMax": 10,
+   "priceLabel": "$10",
+   "registration": {
+    "required": true,
+    "method": "Tickets",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "open",
+    "note": "Get tickets on the museum's website."
+   },
+   "url": "https://museumca.org/event/26th-annual-lunar-new-year-celebration-year-of-the-goat/",
+   "description": "The museum's yearly Lunar New Year party welcomes the Year of the Goat with performances, storytelling and hands-on activities for families.",
+   "tags": [
+    "lunar new year",
+    "festival",
+    "museum",
+    "indoor",
+    "all-ages"
+   ],
+   "verified": "2026-12-27",
+   "sourceNote": "Dec 27, 2026: museumca.org events list (page 2): 26th Annual Lunar New Year Celebration: Year of the Goat, Feb 13, 2027, 11am-4pm, OMCA Great Hall, family-friendly with storytelling, performances and activities, $10. The event's own page could not be fetched this run, so whether $10 is per person or kids' pricing is not confirmed; ticket sale status assumed open. Lat/lng approximate.",
+   "addedBy": "claude"
+  },
+  {
+   "id": "sf-bay-chinese-new-year-parade-2027",
+   "city": "sf-bay",
+   "title": "Chinese New Year Parade",
+   "organizer": "Chinese Chamber of Commerce (San Francisco)",
+   "type": "Sights",
+   "venue": "Downtown parade route",
+   "address": "Market Street at 2nd Street, San Francisco, CA 94105",
+   "neighborhood": "Union Square and Chinatown",
+   "borough": "San Francisco",
+   "lat": 37.7887,
+   "lng": -122.4012,
+   "ageMinMonths": 0,
+   "ageMaxMonths": 216,
+   "ageLabel": "All ages",
+   "sessions": [
+    {
+     "start": "2027-02-20T17:15:00-08:00",
+     "end": "2027-02-20T19:45:00-08:00"
+    }
+   ],
+   "schedule": "Sat Feb 20, starts 5:15pm and runs about 2½ hours",
+   "recurring": false,
+   "priceMin": 0,
+   "priceMax": null,
+   "priceLabel": "Free along the route. Bleacher seats cost extra",
+   "registration": {
+    "required": false,
+    "method": "Walk-in",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "none",
+    "note": "Watching from the street is free. Bleacher seats are sold online through the parade website. Kids 2 and under can sit on a lap but still need a seat ticket holder with them."
+   },
+   "url": "https://chineseparade.com/faq/",
+   "description": "One of the biggest Lunar New Year parades in the country, with dragons, lion dancers, floats and firecrackers lighting up downtown at night. It starts near Market Street, loops by Union Square and ends in Chinatown.",
+   "tips": [
+    "Take Muni or BART. Streets start closing around 3pm.",
+    "Watch near the start on Market Street to see the floats before little ones get tired.",
+    "Bring layers and ear protection. It is a chilly evening and the firecrackers are loud.",
+    "It runs rain or shine, so pack rain covers for the stroller."
+   ],
+   "tags": [
+    "lunar new year",
+    "parade",
+    "evening",
+    "outdoor",
+    "free",
+    "all-ages"
+   ],
+   "verified": "2026-12-27",
+   "sourceNote": "Dec 27, 2026: chineseparade.com FAQ (stored copy 2026-12-27): Sat Feb 20, 2027, 5:15pm start at 2nd and Market, around Union Square, ends Kearny and Columbus, about 1.3 miles and 2.5 hours; free along route; bleacher tickets via Eventeny only, 2 and under free on lap with ticketed adult; street closures from about 3pm; transit advised; rain or shine. Bleacher price not shown. End time approximate. Watch-near-start and ear tips are general advice.",
    "addedBy": "claude"
   }
  ]

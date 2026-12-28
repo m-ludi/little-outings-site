@@ -1,7 +1,7 @@
 {
  "version": 1,
  "city": "philadelphia",
- "updatedAt": "2026-12-21T02:05:08+00:00",
+ "updatedAt": "2026-12-28T01:55:23+00:00",
  "events": [
   {
    "id": "philadelphia-orchestra-sound-all-around-percussion",
@@ -91,63 +91,9 @@
     "lights",
     "evening"
    ],
-   "verified": "2026-12-20",
-   "sourceNote": "Season Nov 19, 2026 to Jan 9, 2027, select nights 5-9 PM, closed Dec 24, 25 and Jan 1, open Dec 31, advance online reservations required, prices (general $27-31, anytime $29-34, members 10-20% off, parking $22) and highlights confirmed on philadelphiazoo.org/luminature. The page names no year for Nov 19, but its Dec 31, 2026 and Sat Dec 5 cocktail walk dates fix the season. The nightly calendar lives on the ticketing site, which was not reachable, so sessions list only opening night and Dec 31. Child and under-2 pricing are not stated. The LumiNature FAQ page still shows 2025-26 dates. Rechecked 2026-11-16: same dates, hours, prices and closures. Member value nights ($16) Nov 19-22, 24, Dec 2, 7-9, Jan 2-3. Rechecked 2026-12-20: philadelphiazoo.org/luminature: through Jan 9, 2027, select nights 5-9pm, closed Dec 24, 25 and Jan 1, Dec 31 open; general now $27-33, anytime $29-34, members 10-20% off; advance online reservations required; parking $22, free for members. Sessions replaced with one span Nov 19-Jan 9 (only Dec 31 was left after pruning).",
+   "verified": "2026-12-27",
+   "sourceNote": "Season Nov 19, 2026 to Jan 9, 2027, select nights 5-9 PM, closed Dec 24, 25 and Jan 1, open Dec 31, advance online reservations required, prices (general $27-31, anytime $29-34, members 10-20% off, parking $22) and highlights confirmed on philadelphiazoo.org/luminature. The page names no year for Nov 19, but its Dec 31, 2026 and Sat Dec 5 cocktail walk dates fix the season. The nightly calendar lives on the ticketing site, which was not reachable, so sessions list only opening night and Dec 31. Child and under-2 pricing are not stated. The LumiNature FAQ page still shows 2025-26 dates. Rechecked 2026-11-16: same dates, hours, prices and closures. Member value nights ($16) Nov 19-22, 24, Dec 2, 7-9, Jan 2-3. Rechecked 2026-12-20: philadelphiazoo.org/luminature: through Jan 9, 2027, select nights 5-9pm, closed Dec 24, 25 and Jan 1, Dec 31 open; general now $27-33, anytime $29-34, members 10-20% off; advance online reservations required; parking $22, free for members. Sessions replaced with one span Nov 19-Jan 9 (only Dec 31 was left after pruning). Rechecked 2026-12-27: philadelphiazoo.org/luminature: through Jan 9, 2027, select nights 5-9pm, closed Dec 24, 25 and Jan 1, general $27-33, anytime $29-34, member value nights $16 incl. Jan 2-3, parking $22. No change.",
    "addedBy": "claude"
-  },
-  {
-   "id": "philadelphia-sight-christmas-village",
-   "city": "philadelphia",
-   "title": "Christmas Village in LOVE Park",
-   "organizer": "Christmas Village in Philadelphia",
-   "type": "Sights",
-   "venue": "LOVE Park and City Hall",
-   "address": "1500 Arch Street, Philadelphia, PA 19102",
-   "neighborhood": "Center City",
-   "borough": "Philadelphia",
-   "lat": 39.9543,
-   "lng": -75.1656,
-   "ageMinMonths": 0,
-   "ageMaxMonths": 216,
-   "ageLabel": "All ages",
-   "sessions": [
-    {
-     "start": "2026-11-21T12:00:00-05:00",
-     "end": "2026-12-27T20:00:00-05:00"
-    }
-   ],
-   "schedule": "Nov 21 to Dec 27. Sun to Thu noon to 8pm, Fri and Sat noon to 9pm. Closed Nov 23 to 25 and Dec 25",
-   "recurring": true,
-   "anytime": false,
-   "priceMin": 0,
-   "priceMax": 0,
-   "priceLabel": "Free to walk around",
-   "registration": {
-    "required": false,
-    "method": "Walk-in",
-    "opensAt": null,
-    "closesAt": null,
-    "status": "none",
-    "note": "No tickets needed to walk around. Rides and food cost extra."
-   },
-   "url": "https://philachristmas.com/",
-   "description": "A German-style holiday market of wooden huts by City Hall, with twinkly lights and treats. A two-level vintage carousel in the City Hall courtyard is a hit with little ones.",
-   "tags": [
-    "holiday",
-    "market",
-    "outdoor",
-    "carousel",
-    "free"
-   ],
-   "verified": "2026-11-16",
-   "sourceNote": "Nov 21-Dec 27, 2026, Sun-Thu 12-8pm, Fri-Sat 12-9pm, Thanksgiving 9am-5pm, Christmas Eve 12-5pm, closed Nov 23-25 and Dec 25, free admission, carousel in City Hall courtyard, kids under 12 ride SEPTA free, from philachristmas.com.",
-   "addedBy": "claude",
-   "tips": [
-    "Weekday afternoons are calmer than weekend evenings.",
-    "Look for the two-tier carousel in the City Hall courtyard.",
-    "Closed Nov 23 to 25. Thanksgiving hours are 9am to 5pm.",
-    "Kids under 12 ride SEPTA free. Suburban Station and 15th St are steps away."
-   ]
   },
   {
    "id": "philadelphia-sight-dilworth-park-wintergarden",
@@ -257,53 +203,6 @@
    ]
   },
   {
-   "id": "philadelphia-ballet-sensory-friendly-nutcracker",
-   "city": "philadelphia",
-   "title": "Sensory-Friendly Nutcracker",
-   "organizer": "Philadelphia Ballet",
-   "type": "Theater",
-   "venue": "Academy of Music",
-   "address": "240 S Broad Street, Philadelphia, PA 19102",
-   "neighborhood": "Avenue of the Arts",
-   "borough": "Philadelphia",
-   "lat": 39.9478,
-   "lng": -75.165,
-   "ageMinMonths": 0,
-   "ageMaxMonths": 216,
-   "ageLabel": "Families, relaxed rules for all ages",
-   "sessions": [
-    {
-     "start": "2026-12-26T12:00:00-05:00",
-     "end": null
-    }
-   ],
-   "schedule": "Sat Dec 26, noon",
-   "recurring": false,
-   "anytime": false,
-   "priceMin": null,
-   "priceMax": null,
-   "priceLabel": "See the official page for prices",
-   "registration": {
-    "required": true,
-    "method": "Tickets",
-    "opensAt": null,
-    "closesAt": null,
-    "status": "open",
-    "note": "Buy through the ticket link on the ballet's sensory-friendly page. Pre-visit guides are posted there."
-   },
-   "url": "https://philadelphiaballet.org/season-tickets/sensory-friendly-performances/",
-   "description": "Balanchine's Nutcracker with softer sound, low house lights on and freedom to talk or move around. A quiet room is available if a little one needs a break.",
-   "tags": [
-    "ballet",
-    "holiday",
-    "sensory-friendly",
-    "indoor"
-   ],
-   "verified": "2026-12-20",
-   "sourceNote": "Sat Dec 26, 2026 at 12pm, adjusted lighting and sound, house lights low, movement and talking OK, quiet area on the lower level of the Academy of Music, loaner headphones, pre-visit materials, from philadelphiaballet.org sensory-friendly page. Venue inferred from the quiet-area note. No price or age policy shown, so 0-216 is a placeholder. Dec 6, 2026: philadelphiaballet.org sensory-friendly page still says Sat Dec 26, 2026 at 12pm. No prices or sold-out notice. Dec 13, 2026: philadelphiaballet.org sensory-friendly page (stored copy 2026-12-10): still Sat Dec 26, 2026 at 12pm, quiet area in the Academy of Music Canteen, tickets via performance 59919. No prices or sold-out notice. Rechecked 2026-12-20: philadelphiaballet.org sensory-friendly page (stored copy 2026-12-20): still Sat Dec 26, 2026 at 12pm, tickets via performance 59919, 215-893-1999. No prices or sold-out notice.",
-   "addedBy": "claude"
-  },
-  {
    "id": "philadelphia-arden-wizard-of-oz",
    "city": "philadelphia",
    "title": "The Wonderful Wizard of Oz",
@@ -346,8 +245,8 @@
     "indoor",
     "kids"
    ],
-   "verified": "2026-12-20",
-   "sourceNote": "Run Nov 25, 2026-Jan 17, 2027, listed times 12pm, 4pm, 7pm plus 10:30am on Nov 25, 'most enjoyed by families with children ages 5 and older', box office 215-922-1122, group offer, from ardentheatre.org production page. Day-by-day schedule and single-ticket prices not shown; the Children's Theatre page lists a two-show bundle at $22.50 kids / $30.50 adults / $25.50 seniors per show. Nov 30, 2026: Restored after prune as one session spanning the run. ardentheatre.org production page: Nov 25, 2026-Jan 17, 2027, public shows at 12pm, 4pm, 7pm, ages 5+, group code $25 for 10-19, ASL Jan 14 10:30am (student) and Jan 16 4pm, caption glasses from Dec 12, box office 215-922-1122 daily 10-6. No sold-out notice. Single-ticket prices not shown. End time approximate. Rechecked 2026-12-20: ardentheatre.org production page: Nov 25, 2026-Jan 17, 2027, 12pm/4pm/7pm shows, about 1h30 with intermission, most enjoyed by ages 5+, group code GROUPOZ $25 for 10-19. No sold-out notice.",
+   "verified": "2026-12-27",
+   "sourceNote": "Run Nov 25, 2026-Jan 17, 2027, listed times 12pm, 4pm, 7pm plus 10:30am on Nov 25, 'most enjoyed by families with children ages 5 and older', box office 215-922-1122, group offer, from ardentheatre.org production page. Day-by-day schedule and single-ticket prices not shown; the Children's Theatre page lists a two-show bundle at $22.50 kids / $30.50 adults / $25.50 seniors per show. Nov 30, 2026: Restored after prune as one session spanning the run. ardentheatre.org production page: Nov 25, 2026-Jan 17, 2027, public shows at 12pm, 4pm, 7pm, ages 5+, group code $25 for 10-19, ASL Jan 14 10:30am (student) and Jan 16 4pm, caption glasses from Dec 12, box office 215-922-1122 daily 10-6. No sold-out notice. Single-ticket prices not shown. End time approximate. Rechecked 2026-12-20: ardentheatre.org production page: Nov 25, 2026-Jan 17, 2027, 12pm/4pm/7pm shows, about 1h30 with intermission, most enjoyed by ages 5+, group code GROUPOZ $25 for 10-19. No sold-out notice. Rechecked 2026-12-27: ardentheatre.org production page: run through Jan 17, 2027, ages 5+, about 1h30 with intermission, ASL Jan 14 10:30am and Jan 16 4pm. No sold-out notice, no extension.",
    "addedBy": "claude"
   },
   {
@@ -400,9 +299,9 @@
     "Strollers can be rented on site.",
     "It is about an hour by car from Center City."
    ],
-   "verified": "2026-11-30",
+   "verified": "2026-12-27",
    "addedBy": "claude",
-   "sourceNote": "Nov 30, 2026: longwoodgardens.org Longwood Christmas page (Nov 20, 2026-Jan 10, 2027, 10am-11pm daily, timed tickets, member reservations, Garden Railway, Open Air Theatre fountain shows 10:15am and every 15 min from 12pm) and /visit page (Christmas non-peak adults $45 youth 5-15 $25, peak $52/$32, 4 and under free, stroller rentals listed under Accessibility). Coordinates approximate."
+   "sourceNote": "Nov 30, 2026: longwoodgardens.org Longwood Christmas page (Nov 20, 2026-Jan 10, 2027, 10am-11pm daily, timed tickets, member reservations, Garden Railway, Open Air Theatre fountain shows 10:15am and every 15 min from 12pm) and /visit page (Christmas non-peak adults $45 youth 5-15 $25, peak $52/$32, 4 and under free, stroller rentals listed under Accessibility). Coordinates approximate. Rechecked 2026-12-27: longwoodgardens.org Longwood Christmas page: Nov 20, 2026-Jan 10, 2027, daily 10am-11pm, fountain shows 10:15am then every 15 min from noon. Prices not on this page (kept from earlier check). No sold-out notice."
   },
   {
    "id": "philadelphia-sesame-place-very-furry-christmas",
@@ -504,8 +403,8 @@
     "Leave the stroller in the car. Space is tight.",
     "The gated lot is $20 and can fill up. Free street parking is out front."
    ],
-   "verified": "2026-12-20",
-   "sourceNote": "pleasetouchmuseum.org countdown2noon page and ptm.ticketapp.org products 163 (GA) and 164 (ACCESS) (read 2026-12-06): Thu Dec 31, 2026, sessions 9-11:30am and 1-3:30pm, ball drop 11am / 3pm, DJ Neeek Nyce, Johnny Shortcake, Give and Take Jugglers, Philly Elmo Band; registration only, no walk-ins; ACCESS/EBT up to 4 tickets per card; Member VIP add-on; strollers discouraged; gated lot $20 (free for members). Prices not shown on any page; no sold-out notice. Ages not stated. Rechecked 2026-12-20: pleasetouchmuseum.org signature events page still lists this date (Countdown to New Year Dec 31 with two timed sessions; Rubber Ducky Day Jan 9; Beary Winter Day Jan 30). No sold-out notice shown.",
+   "verified": "2026-12-27",
+   "sourceNote": "pleasetouchmuseum.org countdown2noon page and ptm.ticketapp.org products 163 (GA) and 164 (ACCESS) (read 2026-12-06): Thu Dec 31, 2026, sessions 9-11:30am and 1-3:30pm, ball drop 11am / 3pm, DJ Neeek Nyce, Johnny Shortcake, Give and Take Jugglers, Philly Elmo Band; registration only, no walk-ins; ACCESS/EBT up to 4 tickets per card; Member VIP add-on; strollers discouraged; gated lot $20 (free for members). Prices not shown on any page; no sold-out notice. Ages not stated. Rechecked 2026-12-20: pleasetouchmuseum.org signature events page still lists this date (Countdown to New Year Dec 31 with two timed sessions; Rubber Ducky Day Jan 9; Beary Winter Day Jan 30). No sold-out notice shown. Rechecked 2026-12-27: ptm.ticketapp.org Countdown to 2027 GA page: Thu Dec 31, 2026, 9am and 1pm sessions, registration only, no walk-ins, members can add VIP, gated parking $20. No sold-out notice.",
    "addedBy": "claude"
   },
   {
@@ -716,19 +615,31 @@
    "ageLabel": "Babies and toddlers up to 2, all welcome",
    "sessions": [
     {
-     "start": "2026-12-14T11:30:00-05:00",
-     "end": null
-    },
-    {
-     "start": "2026-12-21T11:30:00-05:00",
-     "end": null
-    },
-    {
      "start": "2026-12-28T11:30:00-05:00",
+     "end": null
+    },
+    {
+     "start": "2027-01-04T11:30:00-05:00",
+     "end": null
+    },
+    {
+     "start": "2027-01-11T11:30:00-05:00",
+     "end": null
+    },
+    {
+     "start": "2027-01-25T11:30:00-05:00",
+     "end": null
+    },
+    {
+     "start": "2027-02-01T11:30:00-05:00",
+     "end": null
+    },
+    {
+     "start": "2027-02-08T11:30:00-05:00",
      "end": null
     }
    ],
-   "schedule": "Mondays at 11:30am",
+   "schedule": "Mondays at 11:30am, except library holidays",
    "recurring": true,
    "anytime": false,
    "priceMin": 0,
@@ -742,7 +653,7 @@
     "status": "none",
     "note": "Free, just come. In cold weather it meets on the third floor, reached by stairs or elevator. Questions go to 215-685-9990."
    },
-   "url": "https://libwww.freelibrary.org/calendar/event/184788",
+   "url": "https://libwww.freelibrary.org/calendar/event/184790",
    "description": "Stories and songs with a librarian, then free playtime with other babies and toddlers.",
    "tags": [
     "free",
@@ -751,8 +662,8 @@
     "library",
     "indoor"
    ],
-   "verified": "2026-12-20",
-   "sourceNote": "Dec 13, 2026: freelibrary.org event 184788: Read, Baby, Read Storytime, Fishtown Community Library, Mon Dec 14, 2026, 11:30am, ages 0-2 but all welcome, playtime after, indoors on 3rd floor in cold weather (outdoors at Fishtown Rec Center in warm weather), phone 215-685-9990. Dec 21 (184789) and Dec 28 (184790) from the Free Library calendar search. End time not given. Coordinates approximate. Rechecked 2026-12-20: freelibrary.org event 184789 still Mon Dec 21, 11:30am, playtime after. No January 2027 Fishtown dates found in the calendar listings I could reach; may need a person to check after the holidays.",
+   "verified": "2026-12-27",
+   "sourceNote": "Dec 13, 2026: freelibrary.org event 184788: Read, Baby, Read Storytime, Fishtown Community Library, Mon Dec 14, 2026, 11:30am, ages 0-2 but all welcome, playtime after, indoors on 3rd floor in cold weather (outdoors at Fishtown Rec Center in warm weather), phone 215-685-9990. Dec 21 (184789) and Dec 28 (184790) from the Free Library calendar search. End time not given. Coordinates approximate. Rechecked 2026-12-20: freelibrary.org event 184789 still Mon Dec 21, 11:30am, playtime after. No January 2027 Fishtown dates found in the calendar listings I could reach; may need a person to check after the holidays. Rechecked 2026-12-27: freelibrary.org event 184790: Mon Dec 28, 2026, 11:30am, ages 0-2 but all welcome, description says it repeats Monday mornings at 11:30am, 3rd floor in cold weather. Jan-Feb sessions added from that weekly pattern (skipping MLK Day Jan 18 and Presidents Day Feb 15); individual 2027 event pages not yet posted, so a person may want to confirm after the holidays.",
    "addedBy": "claude"
   },
   {
@@ -1096,6 +1007,150 @@
    "verified": "2026-12-20",
    "sourceNote": "Dec 20, 2026: freelibrary.org event 187265: Toddler Storytime, Philadelphia City Institute, Tuesdays 11:15am Jan 5-Apr 27, 2027, downstairs meeting room, songs/stories/rhymes then toddler playtime; no end time; registration not mentioned. PCI calendar lists Jan 5 (187265), Jan 12 (187266), Jan 19 (187267); Feb 16 (187271) in the storytimes listing. Other dates follow the stated weekly series. Age range approximates 'Toddler'. lat/lng approximate.",
    "addedBy": "claude"
+  },
+  {
+   "id": "philadelphia-penn-museum-culturefest-lunar-new-year-2027",
+   "city": "philadelphia",
+   "title": "CultureFest! Lunar New Year",
+   "organizer": "Penn Museum",
+   "type": "Holiday",
+   "venue": "Penn Museum",
+   "address": "3260 South Street, Philadelphia, PA 19104",
+   "neighborhood": "University City",
+   "borough": "Philadelphia",
+   "lat": 39.9493,
+   "lng": -75.1914,
+   "ageMinMonths": 0,
+   "ageMaxMonths": 216,
+   "ageLabel": "All ages",
+   "sessions": [
+    {
+     "start": "2027-01-30T10:00:00-05:00",
+     "end": "2027-01-30T16:00:00-05:00"
+    }
+   ],
+   "schedule": "Sat Jan 30, 10am to 4pm. Lion Dance to close the day",
+   "recurring": false,
+   "anytime": false,
+   "priceMin": null,
+   "priceMax": null,
+   "priceLabel": "Included with museum admission. Members free",
+   "registration": {
+    "required": true,
+    "method": "Tickets",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "open",
+    "note": "Buy museum admission online ahead or at the door. The festival is included. Members get in free."
+   },
+   "url": "https://penn.museum/calendar/kids-families/1719/culturefest",
+   "description": "A full day of Lunar New Year fun with stories, lantern crafts, music and dance. It ends with a lion dance on the big stage, which toddlers love but may find loud.",
+   "tags": [
+    "holiday",
+    "lunar-new-year",
+    "museum",
+    "indoor",
+    "weekend"
+   ],
+   "verified": "2026-12-27",
+   "addedBy": "claude",
+   "sourceNote": "Added 2026-12-27. penn.museum/calendar/kids-families/1719/culturefest: CultureFest! (Lunar New Year) Sat Jan 30, 2027, 10am-4pm, storytelling, artmaking (lanterns), music and dance, Lion Dance finale in Harrison Auditorium; included with museum admission, free for members, PennCard holders, Penn Medicine. No age range given (\"bring the whole family\"). Admission price not on the event page, so left null. Address/coords are the museum entrance on South St (approximate)."
+  },
+  {
+   "id": "philadelphia-orchestra-peter-and-the-wolf-2027",
+   "city": "philadelphia",
+   "title": "Peter and the Wolf",
+   "organizer": "The Philadelphia Orchestra (Ensemble Arts Philly)",
+   "type": "Music",
+   "venue": "Marian Anderson Hall, Kimmel Center",
+   "address": "300 South Broad Street, Philadelphia, PA 19102",
+   "neighborhood": "Avenue of the Arts",
+   "borough": "Philadelphia",
+   "lat": 39.9466,
+   "lng": -75.1652,
+   "ageMinMonths": 36,
+   "ageMaxMonths": 144,
+   "ageLabel": "Families, best for kids who can sit for an hour",
+   "sessions": [
+    {
+     "start": "2027-02-20T11:30:00-05:00",
+     "end": "2027-02-20T12:30:00-05:00"
+    }
+   ],
+   "schedule": "Sat Feb 20, 11:30am. Pre-concert activities from 10:30am",
+   "recurring": false,
+   "anytime": false,
+   "priceMin": null,
+   "priceMax": null,
+   "priceLabel": "See the official page for prices. Packages of several family shows start at $24 a show",
+   "registration": {
+    "required": true,
+    "method": "Tickets",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "open",
+    "note": "Buy online, call 215-893-1999, or go to the Academy of Music box office. Come at 10:30am for free activities on Commonwealth Plaza first."
+   },
+   "url": "https://www.ensembleartsphilly.org/series-and-subscriptions/family-discovery-series/peter-and-the-wolf",
+   "description": "The full orchestra plays the story of Peter and the Wolf, with two narrators, in about an hour. Kids can hear each instrument stand in for a character, and there are hands-on activities in the lobby before the show.",
+   "tags": [
+    "music",
+    "orchestra",
+    "preschool",
+    "indoor",
+    "weekend"
+   ],
+   "verified": "2026-12-27",
+   "addedBy": "claude",
+   "sourceNote": "Added 2026-12-27. ensembleartsphilly.org Peter and the Wolf page: Feb 20, 2027, 11:30am, Pre-Concert Fun on Commonwealth Plaza from 10:30am, Marian Anderson Hall, about 1 hour (Grieg, Maxfield, Prokofiev), conductor Sara Aldana, narrators Sara Valentine and Michael Boudewyns. Price is a template placeholder on the page; Family Discovery Series press release says packages from $24 a show. No age guidance on the page (\"all ages\"), so ageMin 36 is a judgment call. End time approximate."
+  },
+  {
+   "id": "philadelphia-penn-live-arts-gruffalo-2027",
+   "city": "philadelphia",
+   "title": "The Gruffalo",
+   "organizer": "Penn Live Arts (Tall Stories Theatre Company)",
+   "type": "Theater",
+   "venue": "Zellerbach Theatre, Annenberg Center",
+   "address": "3680 Walnut Street, Philadelphia, PA 19104",
+   "neighborhood": "University City",
+   "borough": "Philadelphia",
+   "lat": 39.9532,
+   "lng": -75.1964,
+   "ageMinMonths": 24,
+   "ageMaxMonths": 96,
+   "ageLabel": "Made for little kids",
+   "sessions": [
+    {
+     "start": "2027-02-13T14:00:00-05:00",
+     "end": null
+    }
+   ],
+   "schedule": "Sat Feb 13, 2pm",
+   "recurring": false,
+   "anytime": false,
+   "priceMin": null,
+   "priceMax": null,
+   "priceLabel": "See the ticket page for prices",
+   "registration": {
+    "required": true,
+    "method": "Tickets",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "open",
+    "note": "Buy tickets on the Penn Live Arts site. Subscribers save on a bundle of shows."
+   },
+   "url": "https://pennlivearts.org/event/Gruffalo",
+   "description": "The picture book about a clever mouse and a big, hungry monster, acted out with songs and silly moments. A short, lively show that suits preschoolers who know the book.",
+   "tags": [
+    "theater",
+    "preschool",
+    "books",
+    "indoor",
+    "weekend"
+   ],
+   "verified": "2026-12-27",
+   "addedBy": "claude",
+   "sourceNote": "Added 2026-12-27. pennlivearts.org/event/Gruffalo: Tall Stories Theatre Company, The Gruffalo, Sat Feb 13, 2027, 2pm, Zellerbach Theatre, for \"littles\"; ages, run time and prices not on the page, so ageMin/Max are a judgment call and prices null. Annenberg Center address/coords approximate."
   }
  ]
 }

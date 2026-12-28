@@ -1,55 +1,8 @@
 {
  "version": 1,
  "city": "austin",
- "updatedAt": "2026-12-21T02:05:08+00:00",
+ "updatedAt": "2026-12-28T01:55:23+00:00",
  "events": [
-  {
-   "id": "austin-trail-of-lights",
-   "title": "Austin Trail of Lights",
-   "organizer": "Austin Trail of Lights",
-   "type": "Holiday",
-   "venue": "Zilker Park (Grand Entrance on Barton Springs Rd)",
-   "address": "2100 Barton Springs Rd, Austin, TX 78704",
-   "neighborhood": "Zilker",
-   "borough": "Austin",
-   "lat": 30.2669,
-   "lng": -97.7729,
-   "ageMinMonths": 0,
-   "ageMaxMonths": 216,
-   "ageLabel": "All ages. Kids 11 and under free",
-   "sessions": [
-    {
-     "start": "2026-12-13T19:00:00-06:00",
-     "end": "2026-12-23T22:00:00-06:00"
-    }
-   ],
-   "schedule": "Nightly through Dec 23, 7 to 10pm. Free nights Dec 13 to 17. Paid nights Dec 18 to 23",
-   "recurring": false,
-   "priceMin": 0,
-   "priceMax": 8,
-   "priceLabel": "Free on 7 nights. Other nights $8 ages 12+. Kids 11 and under free",
-   "registration": {
-    "required": false,
-    "method": "Tickets",
-    "opensAt": null,
-    "closesAt": null,
-    "status": "open",
-    "note": "No ticket is needed on free nights. Paid nights are Dec 12 and 18 to 23. Parking must be bought online in advance, even on free nights. ZIP passes add 6pm early entry and are limited. On paid nights a shuttle runs from the Toney Burger Center."
-   },
-   "url": "https://austintrailoflights.org/calendar",
-   "description": "Holiday light displays fill Zilker Park for two weeks. Strollers and small wagons are welcome. Weeknights in the first week usually draw the smallest crowds.",
-   "tags": [
-    "holiday",
-    "outdoor",
-    "evening",
-    "free",
-    "stroller-friendly"
-   ],
-   "verified": "2026-12-13",
-   "sourceNote": "'The Trail of Lights runs December 10th - 23rd, 2026 from 7:00pm to 10:00 pm', $8 GA for ages 12+ on Dec 12 and 18-23, free GA Dec 10, 11 and 13-17 with 'No advance ticket is required for GA entry', ZIP/Platinum 6pm early entry with limited supply, prepaid online parking only ('No parking will be sold onsite'), strollers and small wagons allowed, accessibility early entry at 6pm via the Lou Neff Rd ADA entrance, Zilker Park address and the smallest-crowds tip (weekday in the week of 12/10) confirmed on austintrailoflights.org event FAQs, the free-night FAQ and the ticket types page. 'Children 11 and under are always free to enter with a ticketed adult' from the ticket types page. Passes went on sale 'the beginning of October' (no exact date). Sessions list Dec 10-21. Dec 22 and 23 also run. Rechecked 2026-11-23 on austintrailoflights.org/event-faqs: Dec 10-23 7-10pm, free GA Dec 10, 11, 13-17, $8 GA ages 12+ on Dec 12 and 18-23, ZIP early entry 6pm, prepaid parking only, strollers allowed. Unchanged. Nov 30, 2026: CultureMap 2026 article rechecked (official site not fetched this run): Dec 10-23, free nights Dec 10-11 and 13-17, $8 paid nights, kids under 12 free, parking $25 prepaid. Unchanged. Dec 6, 2026: austintrailoflights.org/guide: Dec 10-23, 7-10pm; free GA Dec 10, 11, 13-17; paid Dec 12 and 18-23; parking lots 5:30-10pm with prepaid online pass only; shuttles from Toney Burger Center on paid nights; accessible early entry from 6pm; ZIP Fast Pass sold separately. Prices not on guide page (not rechecked). Note: austintexas.gov/ace/events/trail-lights shows Dec 4-23, 6-10pm, which looks like template text; kept the organizer site dates. Dec 13, 2026: CBS Austin article (official site austintrailoflights.org blocked this run): Dec 10-23, 7-10pm, free GA Dec 10, 11, 13-17, $8 ages 12+ on Dec 12 and 18-23, kids 11 and under free, early entry 6pm for ZIP/Platinum/ADA, prepaid parking $25-35 only, Toney Burger shuttle $10 paid nights. Unchanged. Converted per-night sessions to one spanning session Dec 13-23.",
-   "addedBy": "claude",
-   "city": "austin"
-  },
   {
    "id": "austin-wildflower-center-luminations",
    "title": "Luminations",
@@ -93,7 +46,7 @@
     "under-3-free"
    ],
    "verified": "2026-12-20",
-   "sourceNote": "'Nov. 20 - Dec. 31, 2026' with listed nights Nov 20-22, 27-29, Dec 3-6, 10-13, 17-23, 26-31, entry 5:45-7:45pm, exhibit ends 9pm, closed Dec 24-25, prices ($30/$23 member adults, $20/$13 member youth 3-12, children 2 and under free), 'Tickets must be purchased in advance', 15-minute early-arrival rule, strollers and wagons allowed, nightly live music, free offsite parking at St. Augustine's University (5401 La Crosse Ave) with shuttle every 15 minutes, $25 onsite parking and address confirmed on wildflower.org/luminations. Per-date event pages exist on the family-events calendar. No on-sale date or sold-out notice is printed. Status open is inferred from the Tickets link. Dec 3 is billed as UT Night. Rechecked 2026-11-16 on wildflower.org/luminations: same nights, entry 5:45-7:45pm, prices $30/$23 adult, $20/$13 youth 3-12, 2 and under free, advance purchase required, no sold-out dates shown. Rechecked 2026-11-23 on wildflower.org/luminations: Nov 20-Dec 31, closed Dec 24-25, entry 5:45-7:45pm, ends 9pm, same prices, advance tickets, no sold-out nights shown. Sessions now list the next 12 open nights (Nov 27 to Dec 17) from the night list recorded earlier; later nights Dec 18-23 and 26-31 also run. Dec 6, 2026: wildflower.org/luminations: Nov 20-Dec 31, closed Dec 24-25; December nights Dec 3-6, 10-13, 17-23, 26-31; entry 5:45-7:45pm, closes 9pm; adults $30 ($23 members), ages 3-12 $20 ($13), 2 and under free; free parking and shuttle at St. Augustine's University, onsite parking $25. No sold-out notes. Past sessions pruned. Dec 13, 2026: wildflower.org/luminations: Nov 20-Dec 31, December nights Dec 3-6, 10-13, 17-23, 26-31, closed Dec 24-25, entry 5:45-7:45pm, ends 9pm; adults $30 ($23 members), youth 3-12 $20 ($13), 2 and under free; free parking with shuttle at St. Augustine's University, onsite $25. No sold-out nights shown. Converted per-night sessions to one spanning session Dec 13-31 with open nights in schedule. Rechecked 2026-12-20: wildflower.org/luminations: runs to Dec 31, closed Dec 24-25, entry 5:45-7:45pm, ends 9pm; adults $30 ($23 members), ages 3-12 $20 ($13 members), 2 and under free; timed advance tickets. Unchanged.",
+   "sourceNote": "'Nov. 20 - Dec. 31, 2026' with listed nights Nov 20-22, 27-29, Dec 3-6, 10-13, 17-23, 26-31, entry 5:45-7:45pm, exhibit ends 9pm, closed Dec 24-25, prices ($30/$23 member adults, $20/$13 member youth 3-12, children 2 and under free), 'Tickets must be purchased in advance', 15-minute early-arrival rule, strollers and wagons allowed, nightly live music, free offsite parking at St. Augustine's University (5401 La Crosse Ave) with shuttle every 15 minutes, $25 onsite parking and address confirmed on wildflower.org/luminations. Per-date event pages exist on the family-events calendar. No on-sale date or sold-out notice is printed. Status open is inferred from the Tickets link. Dec 3 is billed as UT Night. Rechecked 2026-11-16 on wildflower.org/luminations: same nights, entry 5:45-7:45pm, prices $30/$23 adult, $20/$13 youth 3-12, 2 and under free, advance purchase required, no sold-out dates shown. Rechecked 2026-11-23 on wildflower.org/luminations: Nov 20-Dec 31, closed Dec 24-25, entry 5:45-7:45pm, ends 9pm, same prices, advance tickets, no sold-out nights shown. Sessions now list the next 12 open nights (Nov 27 to Dec 17) from the night list recorded earlier; later nights Dec 18-23 and 26-31 also run. Dec 6, 2026: wildflower.org/luminations: Nov 20-Dec 31, closed Dec 24-25; December nights Dec 3-6, 10-13, 17-23, 26-31; entry 5:45-7:45pm, closes 9pm; adults $30 ($23 members), ages 3-12 $20 ($13), 2 and under free; free parking and shuttle at St. Augustine's University, onsite parking $25. No sold-out notes. Past sessions pruned. Dec 13, 2026: wildflower.org/luminations: Nov 20-Dec 31, December nights Dec 3-6, 10-13, 17-23, 26-31, closed Dec 24-25, entry 5:45-7:45pm, ends 9pm; adults $30 ($23 members), youth 3-12 $20 ($13), 2 and under free; free parking with shuttle at St. Augustine's University, onsite $25. No sold-out nights shown. Converted per-night sessions to one spanning session Dec 13-31 with open nights in schedule. Rechecked 2026-12-20: wildflower.org/luminations: runs to Dec 31, closed Dec 24-25, entry 5:45-7:45pm, ends 9pm; adults $30 ($23 members), ages 3-12 $20 ($13 members), 2 and under free; timed advance tickets. Unchanged. Rechecked 2026-12-27: wildflower.org/luminations could not be fetched this run (blocked). Details kept from the Dec 20 check. verified not updated.",
    "addedBy": "claude",
    "city": "austin"
   },
@@ -113,10 +66,6 @@
    "ageLabel": "Ages 4 and under",
    "sessions": [
     {
-     "start": "2026-12-14T09:30:00-06:00",
-     "end": null
-    },
-    {
      "start": "2027-01-11T09:30:00-06:00",
      "end": null
     },
@@ -129,7 +78,7 @@
      "end": null
     }
    ],
-   "schedule": "Monthly on Mondays at 9:30am, Nov 9 to Mar 8",
+   "schedule": "Monthly on Mondays at 9:30am: Jan 11, Feb 8 and Mar 8",
    "recurring": true,
    "priceMin": 0,
    "priceMax": 0,
@@ -151,8 +100,8 @@
     "preschool",
     "drop-in"
    ],
-   "verified": "2026-12-06",
-   "sourceNote": "'Free drop-in story time designed for ages 4 and under; no registration required', Mondays 9:30am, dates Nov 9 and Dec 14 2026 and Jan 11, Feb 8 and Mar 8 2027 confirmed on the austintexas.gov ANSC camps, events and community programs page. End time not stated. Street address 2389 Stratford Dr is the ANSC parking address given on the city's Nature's Way Preschool page. Rechecked 2026-11-23 on the same ANSC page: Dec 14, Jan 11 and Feb 8 still listed at 9:30am, free drop-in, ages 4 and under, no registration. Mar 8 not shown in this fetch's summary but kept from the earlier check. Dec 6, 2026: Same page: Science Storytime Mondays 9:30am Dec 14, Jan 11, Feb 8, Mar 8; free drop-in, ages 4 and under.",
+   "verified": "2026-12-27",
+   "sourceNote": "'Free drop-in story time designed for ages 4 and under; no registration required', Mondays 9:30am, dates Nov 9 and Dec 14 2026 and Jan 11, Feb 8 and Mar 8 2027 confirmed on the austintexas.gov ANSC camps, events and community programs page. End time not stated. Street address 2389 Stratford Dr is the ANSC parking address given on the city's Nature's Way Preschool page. Rechecked 2026-11-23 on the same ANSC page: Dec 14, Jan 11 and Feb 8 still listed at 9:30am, free drop-in, ages 4 and under, no registration. Mar 8 not shown in this fetch's summary but kept from the earlier check. Dec 6, 2026: Same page: Science Storytime Mondays 9:30am Dec 14, Jan 11, Feb 8, Mar 8; free drop-in, ages 4 and under. Rechecked 2026-12-27: austintexas.gov/parks/austin-nature-science-center-camps-events-and-community-programs (stored copy Dec 27): Science Storytime, free drop-in, ages 4 and under, Mondays 9:30am, 2027 dates Jan 11, Feb 8, Mar 8. Past Dec 14 session pruned.",
    "addedBy": "claude",
    "city": "austin"
   },
@@ -263,15 +212,11 @@
    "ageLabel": "Ages 3 to 5 by Oct 1, potty-trained",
    "sessions": [
     {
-     "start": "2026-12-14T14:00:00-06:00",
-     "end": "2026-12-14T14:30:00-06:00"
-    },
-    {
      "start": "2027-01-08T14:00:00-06:00",
      "end": "2027-01-08T14:30:00-06:00"
     }
    ],
-   "schedule": "Tours Dec 14 and Jan 8 at 2pm (30 min)",
+   "schedule": "Last tour Fri Jan 8 at 2pm (about 30 min)",
    "recurring": false,
    "priceMin": null,
    "priceMax": null,
@@ -293,8 +238,8 @@
     "nature",
     "class"
    ],
-   "verified": "2026-12-20",
-   "sourceNote": "Tour dates Nov 13, Nov 30, Dec 14 2026 and Jan 8 2027 (October dates past), 2:00pm start, about 30 minutes plus discussion, 10 families per tour, Tour Registration link, 'Public registration typically takes place in late January for the following school year', tour attendees emailed the registration date and time, ages 3-5 by Oct 1, potty-trained, 2026-27 class sections and Trailhouse location (parking at 2389 Stratford Dr under the Mopac bridge) confirmed on austintexas.gov/parks/natures-way-preschool. Tuition tables are images that could not be read. No confirmed 2027-28 registration date, so opensAt is null. Rechecked 2026-11-16: 2027-28 registration date still not posted ('typically late January'); tours still list Nov 30, Dec 14 and Jan 8. Rechecked 2026-11-23: still 'Public registration typically takes place in late January for the following school year'; no exact date posted. Tours Nov 30, Dec 14, Jan 8 at 2pm still listed. Nov 30, 2026: austintexas.gov/parks/natures-way-preschool rechecked: still \"Public registration typically takes place in late January for the following school year\", no date or time posted; tours Nov 30, Dec 14, Jan 8 at 2pm (~30 min plus discussion); ages 3-5 by Oct 1. Past Nov 13 tour removed. opensAt still null. Dec 6, 2026: austintexas.gov/parks/natures-way-preschool rechecked: still \"Public registration typically takes place in late January for the following school year\"; no 2027-28 date or time posted. Tours listed through Jan 8, 2pm, ~30 min plus discussion; ages 3-5 by Oct 1. Past Nov 30 tour pruned. opensAt still null. Dec 13, 2026: austintexas.gov/parks/natures-way-preschool (stored copy Dec 7): still \"Public registration typically takes place in late January for the following school year\"; no 2027-28 date or time posted. Tours Dec 14 and Jan 8 at 2pm still listed. opensAt still null. Rechecked 2026-12-20: austintexas.gov/parks/natures-way-preschool still says public registration \"typically takes place in late January for the following school year\"; no 2027-28 date or time posted. Tours Dec 14 and Jan 8 at 2pm still listed. opensAt still null.",
+   "verified": "2026-12-27",
+   "sourceNote": "Tour dates Nov 13, Nov 30, Dec 14 2026 and Jan 8 2027 (October dates past), 2:00pm start, about 30 minutes plus discussion, 10 families per tour, Tour Registration link, 'Public registration typically takes place in late January for the following school year', tour attendees emailed the registration date and time, ages 3-5 by Oct 1, potty-trained, 2026-27 class sections and Trailhouse location (parking at 2389 Stratford Dr under the Mopac bridge) confirmed on austintexas.gov/parks/natures-way-preschool. Tuition tables are images that could not be read. No confirmed 2027-28 registration date, so opensAt is null. Rechecked 2026-11-16: 2027-28 registration date still not posted ('typically late January'); tours still list Nov 30, Dec 14 and Jan 8. Rechecked 2026-11-23: still 'Public registration typically takes place in late January for the following school year'; no exact date posted. Tours Nov 30, Dec 14, Jan 8 at 2pm still listed. Nov 30, 2026: austintexas.gov/parks/natures-way-preschool rechecked: still \"Public registration typically takes place in late January for the following school year\", no date or time posted; tours Nov 30, Dec 14, Jan 8 at 2pm (~30 min plus discussion); ages 3-5 by Oct 1. Past Nov 13 tour removed. opensAt still null. Dec 6, 2026: austintexas.gov/parks/natures-way-preschool rechecked: still \"Public registration typically takes place in late January for the following school year\"; no 2027-28 date or time posted. Tours listed through Jan 8, 2pm, ~30 min plus discussion; ages 3-5 by Oct 1. Past Nov 30 tour pruned. opensAt still null. Dec 13, 2026: austintexas.gov/parks/natures-way-preschool (stored copy Dec 7): still \"Public registration typically takes place in late January for the following school year\"; no 2027-28 date or time posted. Tours Dec 14 and Jan 8 at 2pm still listed. opensAt still null. Rechecked 2026-12-20: austintexas.gov/parks/natures-way-preschool still says public registration \"typically takes place in late January for the following school year\"; no 2027-28 date or time posted. Tours Dec 14 and Jan 8 at 2pm still listed. opensAt still null. Rechecked 2026-12-27: austintexas.gov/parks/natures-way-preschool (stored copy Dec 21) still says public registration 'typically takes place in late January for the following school year'; no 2027-28 date or time posted. Tours listed through Jan 8 at 2pm. Past Dec 14 tour pruned. opensAt still null, status upcoming. (naturecenter.org/preschoolenrollment 'Feb 10, 2027 at noon' is a different nature center, Michigan, not this program.)",
    "addedBy": "claude",
    "city": "austin"
   },
@@ -302,7 +247,7 @@
    "recurring": false,
    "anytime": false,
    "addedBy": "claude",
-   "verified": "2026-11-23",
+   "verified": "2026-12-27",
    "city": "austin",
    "id": "austin-zilker-holiday-tree",
    "title": "Zilker Holiday Tree",
@@ -349,13 +294,13 @@
     "outdoor",
     "evening"
    ],
-   "sourceNote": "austintexas.gov Zilker Holiday Tree page (fetched 2026-11-16): 2026 season Nov 29 - Jan 1; lighting ceremony Sunday Nov 29, 2026 with pre-event music 5:15pm and lighting 6pm, free first-come parking for the ceremony, entry via eastbound Barton Springs Rd; drive-up nights 6-10pm park curfew, parking first come on paved lots only; Trail of Lights nights need prepaid parking passes; address Zilker Park, 2100 Barton Springs Road. 'Before Dec 10' tip combines this with the Trail of Lights dates (Dec 10-23) in the existing feed. Rechecked 2026-11-23 on the same page: lighting Sun Nov 29, music 5:15pm, lighting 6pm, open nightly Nov 29-Jan 1 6-10pm. Unchanged."
+   "sourceNote": "austintexas.gov Zilker Holiday Tree page (fetched 2026-11-16): 2026 season Nov 29 - Jan 1; lighting ceremony Sunday Nov 29, 2026 with pre-event music 5:15pm and lighting 6pm, free first-come parking for the ceremony, entry via eastbound Barton Springs Rd; drive-up nights 6-10pm park curfew, parking first come on paved lots only; Trail of Lights nights need prepaid parking passes; address Zilker Park, 2100 Barton Springs Road. 'Before Dec 10' tip combines this with the Trail of Lights dates (Dec 10-23) in the existing feed. Rechecked 2026-11-23 on the same page: lighting Sun Nov 29, music 5:15pm, lighting 6pm, open nightly Nov 29-Jan 1 6-10pm. Unchanged. Rechecked 2026-12-27: austintexas.gov/parks/programs/zilker-holiday-tree: lit Nov 29, 2026 to Jan 1, 2027, 6-10pm. Unchanged."
   },
   {
    "recurring": true,
    "anytime": false,
    "addedBy": "claude",
-   "verified": "2026-12-20",
+   "verified": "2026-12-27",
    "city": "austin",
    "borough": "Austin",
    "id": "austin-central-library-pajama-storytime",
@@ -372,14 +317,6 @@
    "ageLabel": "Babies, toddlers and preschoolers",
    "sessions": [
     {
-     "start": "2026-12-10T18:30:00-06:00",
-     "end": "2026-12-10T19:00:00-06:00"
-    },
-    {
-     "start": "2026-12-17T18:30:00-06:00",
-     "end": "2026-12-17T19:00:00-06:00"
-    },
-    {
      "start": "2027-01-07T18:30:00-06:00",
      "end": "2027-01-07T19:00:00-06:00"
     },
@@ -388,7 +325,7 @@
      "end": "2027-01-14T19:00:00-06:00"
     }
    ],
-   "schedule": "Thursdays, 6:30 to 7pm. No sessions Dec 24 or Dec 31",
+   "schedule": "Thursdays, 6:30 to 7pm. Back Jan 7 after the holiday break",
    "priceMin": 0,
    "priceMax": 0,
    "priceLabel": "Free",
@@ -410,13 +347,13 @@
     "toddlers",
     "preschool"
    ],
-   "sourceNote": "Central Library Pajama Storytime, Thu Dec 3, 10, 17 2026 and Jan 7, 14 (also 21, 28 and later) 2027, 6:30-7pm, Children's Area (3rd Floor South), audiences Babies (0-1), Toddlers (1-3), Preschoolers (3-5), 'stories, songs, rhymes, games, crafts' and pajamas welcome, confirmed on library.austintexas.gov/events/pajama-storytime on 2026-11-23. No Dec 24/31 sessions listed. Registration not mentioned; free per APL program wording. Rechecked 2026-12-20: library.austintexas.gov storytimes listing shows Central Library Pajama Storytime Thu Jan 7 and Jan 14, 6:30-7pm, and continuing Thursdays in Feb (Feb 4, 11, 18). Unchanged."
+   "sourceNote": "Central Library Pajama Storytime, Thu Dec 3, 10, 17 2026 and Jan 7, 14 (also 21, 28 and later) 2027, 6:30-7pm, Children's Area (3rd Floor South), audiences Babies (0-1), Toddlers (1-3), Preschoolers (3-5), 'stories, songs, rhymes, games, crafts' and pajamas welcome, confirmed on library.austintexas.gov/events/pajama-storytime on 2026-11-23. No Dec 24/31 sessions listed. Registration not mentioned; free per APL program wording. Rechecked 2026-12-20: library.austintexas.gov storytimes listing shows Central Library Pajama Storytime Thu Jan 7 and Jan 14, 6:30-7pm, and continuing Thursdays in Feb (Feb 4, 11, 18). Unchanged. Rechecked 2026-12-27: library.austintexas.gov/events/storytimes pages 2 and 4: Pajama Storytime at Central Thu Jan 7 and Jan 14, 6:30-7pm. Past December sessions pruned."
   },
   {
    "recurring": true,
    "anytime": false,
    "addedBy": "claude",
-   "verified": "2026-12-20",
+   "verified": "2026-12-27",
    "city": "austin",
    "borough": "Austin",
    "id": "austin-windsor-park-toddler-music-movement",
@@ -433,19 +370,19 @@
    "ageLabel": "Toddlers 1 to 3",
    "sessions": [
     {
-     "start": "2026-12-14T14:00:00-06:00",
-     "end": "2026-12-14T14:30:00-06:00"
-    },
-    {
      "start": "2027-01-11T14:00:00-06:00",
      "end": "2027-01-11T14:30:00-06:00"
     },
     {
      "start": "2027-01-25T14:00:00-06:00",
      "end": "2027-01-25T14:30:00-06:00"
+    },
+    {
+     "start": "2027-02-08T14:00:00-06:00",
+     "end": "2027-02-08T14:30:00-06:00"
     }
    ],
-   "schedule": "Some Mondays, 2 to 2:30pm: Dec 14, Jan 11 and Jan 25",
+   "schedule": "Some Mondays, 2 to 2:30pm: Jan 11, Jan 25 and Feb 8",
    "priceMin": 0,
    "priceMax": 0,
    "priceLabel": "Free",
@@ -465,13 +402,13 @@
     "toddlers",
     "afternoon"
    ],
-   "sourceNote": "Music and Movement at Windsor Park Branch, Mon Nov 23, Dec 14, Jan 11 and Jan 25, 2-2:30pm, audience Toddlers (1-3), confirmed on library.austintexas.gov/events/music-movement on 2026-11-23. Nov 23 (today) left out. Address from APL Pajama Storytime listing. Coordinates approximate. Rechecked 2026-12-20: library.austintexas.gov storytimes listing shows Music and Movement at Windsor Park Mon Jan 11, 2-2:30pm, and Mon Feb 8. Unchanged."
+   "sourceNote": "Music and Movement at Windsor Park Branch, Mon Nov 23, Dec 14, Jan 11 and Jan 25, 2-2:30pm, audience Toddlers (1-3), confirmed on library.austintexas.gov/events/music-movement on 2026-11-23. Nov 23 (today) left out. Address from APL Pajama Storytime listing. Coordinates approximate. Rechecked 2026-12-20: library.austintexas.gov storytimes listing shows Music and Movement at Windsor Park Mon Jan 11, 2-2:30pm, and Mon Feb 8. Unchanged. Rechecked 2026-12-27: storytimes listing pages 2 and 9: Music and Movement at Windsor Park Mon Jan 11 and Mon Feb 8, 2-2:30pm. Added Feb 8. Past Dec 14 pruned."
   },
   {
    "recurring": false,
    "anytime": false,
    "addedBy": "claude",
-   "verified": "2026-12-06",
+   "verified": "2026-12-27",
    "city": "austin",
    "id": "austin-mozarts-festival-of-lights",
    "title": "Mozart's Lake Austin Festival of Lights",
@@ -517,13 +454,13 @@
     "evening",
     "music"
    ],
-   "sourceNote": "Dec 6, 2026: mozartscoffee.com/pages/annual-christmas-light-show: Nov 21, 2026-Jan 3, 2027 (final night), shows start 6pm and run through 9 or 10pm nightly (exact times on festival calendar), GA $8 from Nov 21 (early bird $7 ended), under 18 months free, tickets via FareHarbor, LED dance floor, Santa and Mrs. Claus select nights, Santa's Tavern 21+. Parking not mentioned. Coordinates approximate."
+   "sourceNote": "Dec 6, 2026: mozartscoffee.com/pages/annual-christmas-light-show: Nov 21, 2026-Jan 3, 2027 (final night), shows start 6pm and run through 9 or 10pm nightly (exact times on festival calendar), GA $8 from Nov 21 (early bird $7 ended), under 18 months free, tickets via FareHarbor, LED dance floor, Santa and Mrs. Claus select nights, Santa's Tavern 21+. Parking not mentioned. Coordinates approximate. Rechecked 2026-12-27: mozartscoffee.com/pages/annual-christmas-light-show: Nov 21, 2026 to Jan 3, 2027, shows from 6pm until 9 or 10pm, $8 general admission, under 18 months free, FareHarbor booking. No sold-out notes. Unchanged."
   },
   {
    "recurring": true,
    "anytime": false,
    "addedBy": "claude",
-   "verified": "2026-12-20",
+   "verified": "2026-12-27",
    "city": "austin",
    "id": "austin-windsor-park-books-and-babies",
    "title": "Books and Babies at Windsor Park",
@@ -540,19 +477,19 @@
    "ageLabel": "Non-walking babies, 0 to 12 months",
    "sessions": [
     {
-     "start": "2026-12-11T12:30:00-06:00",
-     "end": "2026-12-11T13:30:00-06:00"
-    },
-    {
-     "start": "2026-12-18T12:30:00-06:00",
-     "end": "2026-12-18T13:30:00-06:00"
-    },
-    {
      "start": "2027-01-08T12:30:00-06:00",
      "end": "2027-01-08T13:30:00-06:00"
+    },
+    {
+     "start": "2027-01-15T12:30:00-06:00",
+     "end": "2027-01-15T13:30:00-06:00"
+    },
+    {
+     "start": "2027-02-05T12:30:00-06:00",
+     "end": "2027-02-05T13:30:00-06:00"
     }
    ],
-   "schedule": "Fridays Dec 11, Dec 18 and Jan 8, 12:30 to 1:30pm",
+   "schedule": "Fridays Jan 8, Jan 15 and Feb 5, 12:30 to 1:30pm",
    "priceMin": 0,
    "priceMax": 0,
    "priceLabel": "Free",
@@ -572,13 +509,13 @@
     "story time",
     "library"
    ],
-   "sourceNote": "Dec 6, 2026: library.austintexas.gov/events/books-and-babies (page 1 of 5): Windsor Park Branch, 5833 Westminster Dr., Books and Babies Fri Dec 11, Dec 18, Jan 8, 12:30-1:30pm, ages 0-1, lapsit for non-walking babies 0-12 months. No registration mentioned. Coordinates from existing Windsor Park event. Rechecked 2026-12-20: library.austintexas.gov storytimes listing shows Books and Babies at Windsor Park Fri Jan 8 and Jan 15, 12:30-1:30pm, and Feb 5. Unchanged."
+   "sourceNote": "Dec 6, 2026: library.austintexas.gov/events/books-and-babies (page 1 of 5): Windsor Park Branch, 5833 Westminster Dr., Books and Babies Fri Dec 11, Dec 18, Jan 8, 12:30-1:30pm, ages 0-1, lapsit for non-walking babies 0-12 months. No registration mentioned. Coordinates from existing Windsor Park event. Rechecked 2026-12-20: library.austintexas.gov storytimes listing shows Books and Babies at Windsor Park Fri Jan 8 and Jan 15, 12:30-1:30pm, and Feb 5. Unchanged. Rechecked 2026-12-27: storytimes listing pages 2, 4 and 9: Books and Babies at Windsor Park Fri Jan 8, Jan 15 and Feb 5, 12:30-1:30pm. Added Jan 15 and Feb 5. Past December sessions pruned."
   },
   {
    "recurring": true,
    "anytime": false,
    "addedBy": "claude",
-   "verified": "2026-12-20",
+   "verified": "2026-12-27",
    "city": "austin",
    "id": "austin-twin-oaks-baby-social-hour",
    "title": "Baby Social Hour at Twin Oaks",
@@ -595,18 +532,6 @@
    "ageLabel": "Non-walking babies, 0 to 12 months",
    "sessions": [
     {
-     "start": "2026-12-08T12:30:00-06:00",
-     "end": "2026-12-08T13:30:00-06:00"
-    },
-    {
-     "start": "2026-12-15T12:30:00-06:00",
-     "end": "2026-12-15T13:30:00-06:00"
-    },
-    {
-     "start": "2026-12-22T12:30:00-06:00",
-     "end": "2026-12-22T13:30:00-06:00"
-    },
-    {
      "start": "2026-12-29T12:30:00-06:00",
      "end": "2026-12-29T13:30:00-06:00"
     },
@@ -615,11 +540,19 @@
      "end": "2027-01-05T13:30:00-06:00"
     },
     {
+     "start": "2027-01-12T12:30:00-06:00",
+     "end": "2027-01-12T13:30:00-06:00"
+    },
+    {
      "start": "2027-01-19T12:30:00-06:00",
      "end": "2027-01-19T13:30:00-06:00"
+    },
+    {
+     "start": "2027-02-09T12:30:00-06:00",
+     "end": "2027-02-09T13:30:00-06:00"
     }
    ],
-   "schedule": "Tuesdays, 12:30 to 1:30pm. Dec 22, 29, Jan 5 and Jan 19",
+   "schedule": "Tuesdays, 12:30 to 1:30pm: Dec 29, Jan 5, 12, 19 and Feb 9",
    "priceMin": 0,
    "priceMax": 0,
    "priceLabel": "Free",
@@ -639,7 +572,7 @@
     "play",
     "library"
    ],
-   "sourceNote": "Dec 6, 2026: library.austintexas.gov/events/books-and-babies listing: Baby Social Hour at Twin Oaks Branch, 1800 S. Fifth St., Tue Dec 8, 15, 22, 29, Jan 5, 12:30-1:30pm, non-walking 0-12 months. Description on page is for Books and Babies; Baby Social Hour has no separate description, so the parent text is general. Coordinates approximate. Rechecked 2026-12-20: library.austintexas.gov storytimes listing shows Baby Social Hour at Twin Oaks Tue Jan 19, 12:30-1:30pm (non-walking 0-12 months); added that session. Dec 22/29 pages not re-read this run."
+   "sourceNote": "Dec 6, 2026: library.austintexas.gov/events/books-and-babies listing: Baby Social Hour at Twin Oaks Branch, 1800 S. Fifth St., Tue Dec 8, 15, 22, 29, Jan 5, 12:30-1:30pm, non-walking 0-12 months. Description on page is for Books and Babies; Baby Social Hour has no separate description, so the parent text is general. Coordinates approximate. Rechecked 2026-12-20: library.austintexas.gov storytimes listing shows Baby Social Hour at Twin Oaks Tue Jan 19, 12:30-1:30pm (non-walking 0-12 months); added that session. Dec 22/29 pages not re-read this run. Rechecked 2026-12-27: storytimes listing: Twin Oaks non-walking babies hour Tue Dec 29 (Baby Social Hour), Jan 5 and Jan 12 (listed as Books and Babies, ages 0-12 months), Jan 19 (Baby Social Hour), Feb 9 (Books and Babies, non-walking 0-12 months), all 12:30-1:30pm. Added Jan 12 and Feb 9. Past sessions pruned."
   },
   {
    "id": "austin-thinkery-new-years-eve",
@@ -688,8 +621,8 @@
     "toddlers",
     "babies"
    ],
-   "verified": "2026-12-20",
-   "sourceNote": "Dec 13, 2026: thinkeryaustin.org/program/nye: Dec 31 sessions 9-11am or 1-3pm, arrive 10 min early; all guests including adults and children over 11 months need a ticket; $35 standard, $30 members; scarf drop for babies in Story Nook, 'Let's Grow' balloon drop for early walkers; balloon drops 10:30am and 2:30pm; non-refundable. Year inferred (page current Dec 2026, Dec 31 2026 is a Thursday). Sold-out status not shown. Coordinates approximate. Rechecked 2026-12-20: thinkeryaustin.org/program/nye: Dec 31, 9-11am or 1-3pm, $35 standard, $30 members, scarf drop for babies, Let's Grow balloon drop for early walkers. No sold-out notice. Unchanged.",
+   "verified": "2026-12-27",
+   "sourceNote": "Dec 13, 2026: thinkeryaustin.org/program/nye: Dec 31 sessions 9-11am or 1-3pm, arrive 10 min early; all guests including adults and children over 11 months need a ticket; $35 standard, $30 members; scarf drop for babies in Story Nook, 'Let's Grow' balloon drop for early walkers; balloon drops 10:30am and 2:30pm; non-refundable. Year inferred (page current Dec 2026, Dec 31 2026 is a Thursday). Sold-out status not shown. Coordinates approximate. Rechecked 2026-12-20: thinkeryaustin.org/program/nye: Dec 31, 9-11am or 1-3pm, $35 standard, $30 members, scarf drop for babies, Let's Grow balloon drop for early walkers. No sold-out notice. Unchanged. Rechecked 2026-12-27: thinkeryaustin.org/program/nye: Dec 31, 9-11am or 1-3pm, balloon drops 10:30am and 2:30pm, $35 / $30 members, tickets for everyone over 11 months, buy online, non-refundable. No sold-out notice. Unchanged.",
    "addedBy": "claude",
    "city": "austin"
   },
@@ -735,10 +668,10 @@
     "toddlers",
     "library"
    ],
-   "sourceNote": "library.austintexas.gov event 7789930 (read 2026-12-20): Noon Year's Eve Party!, Twin Oaks Branch, 1800 S. Fifth St., Thursday Dec 31, 11am-12pm, recommended ages 5 and under, crown and noisemaker crafts at 11, dance party 11:40, noon countdown with juice toast and balloon drop, free and open to the public. Similar parties listed the same day at Little Walnut Creek (11am-noon, 0-10) and Howson (11:30am-12:30pm). Coordinates approximate (copied from the Twin Oaks event in this feed).",
+   "sourceNote": "library.austintexas.gov event 7789930 (read 2026-12-20): Noon Year's Eve Party!, Twin Oaks Branch, 1800 S. Fifth St., Thursday Dec 31, 11am-12pm, recommended ages 5 and under, crown and noisemaker crafts at 11, dance party 11:40, noon countdown with juice toast and balloon drop, free and open to the public. Similar parties listed the same day at Little Walnut Creek (11am-noon, 0-10) and Howson (11:30am-12:30pm). Coordinates approximate (copied from the Twin Oaks event in this feed). Rechecked 2026-12-27: library.austintexas.gov event 7789930 (stored copy Dec 27): Thu Dec 31, 11am-noon, Twin Oaks, ages 5 and under, crafts at 11, dance party 11:40, balloon drop at noon, free. Unchanged.",
    "addedBy": "claude",
    "city": "austin",
-   "verified": "2026-12-20",
+   "verified": "2026-12-27",
    "recurring": false,
    "anytime": false
   },
@@ -829,10 +762,10 @@
     "play",
     "morning"
    ],
-   "sourceNote": "thinkeryaustin.org/program/baby-bloomers (read 2026-12-20): ages 0-36 months with caregivers, Fridays and Saturdays 8-10am, second floor and backyard, $7 members / $9 standard / $3 Museums for All, reserve ahead via Book Now, not included in memberships. The page gives the weekly pattern but no dated calendar; sessions listed are the Fri/Sat dates Jan 8-Feb 13 based on that pattern (booking page my.thinkeryaustin.org could not be fetched). A person may want to check holiday-week closures. Coordinates copied from the Thinkery NYE event.",
+   "sourceNote": "thinkeryaustin.org/program/baby-bloomers (read 2026-12-20): ages 0-36 months with caregivers, Fridays and Saturdays 8-10am, second floor and backyard, $7 members / $9 standard / $3 Museums for All, reserve ahead via Book Now, not included in memberships. The page gives the weekly pattern but no dated calendar; sessions listed are the Fri/Sat dates Jan 8-Feb 13 based on that pattern (booking page my.thinkeryaustin.org could not be fetched). A person may want to check holiday-week closures. Coordinates copied from the Thinkery NYE event. Rechecked 2026-12-27: thinkeryaustin.org/program/baby-bloomers and /baby-bloomers: ages 0-3, Fri and Sat 8-10am, $9 / $7 members / $3 Museums for All, reserve ahead. Page still shows only Nov-Dec activities (last modified Dec 7); January and February dates remain projected from the weekly pattern. Needs a human check of the booking calendar.",
    "addedBy": "claude",
    "city": "austin",
-   "verified": "2026-12-20",
+   "verified": "2026-12-27",
    "anytime": false
   },
   {
@@ -850,6 +783,10 @@
    "ageMaxMonths": 71,
    "ageLabel": "Babies, toddlers and preschoolers",
    "sessions": [
+    {
+     "start": "2027-01-05T10:00:00-06:00",
+     "end": "2027-01-05T10:30:00-06:00"
+    },
     {
      "start": "2027-01-12T10:00:00-06:00",
      "end": "2027-01-12T10:30:00-06:00"
@@ -886,10 +823,10 @@
     "preschool",
     "library"
    ],
-   "sourceNote": "library.austintexas.gov/events/storytimes listing pages (read 2026-12-20): All Ages Storytime, Central Library, Tue Jan 12, Jan 19 and Feb 9, 10-10:30am, ages 0-5 (also Mar 9). Other Tuesdays in between were on listing pages not read, so only seen dates are listed. Address and coordinates copied from the Central Library pajama storytime event in this feed.",
+   "sourceNote": "library.austintexas.gov/events/storytimes listing pages (read 2026-12-20): All Ages Storytime, Central Library, Tue Jan 12, Jan 19 and Feb 9, 10-10:30am, ages 0-5 (also Mar 9). Other Tuesdays in between were on listing pages not read, so only seen dates are listed. Address and coordinates copied from the Central Library pajama storytime event in this feed. Rechecked 2026-12-27: storytimes listing pages 1, 2, 5 and 9: All Ages Storytime at Central Tue Jan 5, Jan 12, Jan 19 and Feb 9, 10-10:30am. Added Jan 5.",
    "addedBy": "claude",
    "city": "austin",
-   "verified": "2026-12-20",
+   "verified": "2026-12-27",
    "anytime": false
   },
   {
@@ -907,6 +844,14 @@
    "ageMaxMonths": 12,
    "ageLabel": "Babies up to 12 months",
    "sessions": [
+    {
+     "start": "2027-01-05T13:30:00-06:00",
+     "end": "2027-01-05T14:00:00-06:00"
+    },
+    {
+     "start": "2027-01-07T13:30:00-06:00",
+     "end": "2027-01-07T14:00:00-06:00"
+    },
     {
      "start": "2027-01-12T13:30:00-06:00",
      "end": "2027-01-12T14:00:00-06:00"
@@ -965,10 +910,10 @@
     "story time",
     "library"
    ],
-   "sourceNote": "library.austintexas.gov/events/storytimes listing pages (read 2026-12-20): Books and Babies, Central Library (Children's Area, 3rd Floor South), Tue/Thu 1:30-2pm, ages 0-1; dates seen Jan 12, 14, 19, Feb 2, 4, 9, 11, 16, 18. Listing pages for late Jan not read, so those dates are not included.",
+   "sourceNote": "library.austintexas.gov/events/storytimes listing pages (read 2026-12-20): Books and Babies, Central Library (Children's Area, 3rd Floor South), Tue/Thu 1:30-2pm, ages 0-1; dates seen Jan 12, 14, 19, Feb 2, 4, 9, 11, 16, 18. Listing pages for late Jan not read, so those dates are not included. Rechecked 2026-12-27: storytimes listing pages 1-5, 9 and 11: Books and Babies at Central Tue Jan 5, Thu Jan 7, Tue Jan 12, Thu Jan 14, Tue Jan 19, Feb 9, Feb 16, Feb 18, 1:30-2pm. Added Jan 5 and Jan 7 (sessions capped at 12, so the latest February dates may drop off).",
    "addedBy": "claude",
    "city": "austin",
-   "verified": "2026-12-20",
+   "verified": "2026-12-27",
    "anytime": false
   },
   {
@@ -1029,10 +974,10 @@
     "movement",
     "library"
    ],
-   "sourceNote": "library.austintexas.gov/events/storytimes listing pages (read 2026-12-20): 'Toddler Yoga Storytime with ATX Yoga Girl', Central Library, Fri Jan 8 and Jan 15, 10-10:30am, toddlers 1-3; 'Toddler Music Circle', Central Library, Fri Feb 5, 12, 19 (and Mar 5), 10-10:30am, toddlers 1-3. Fridays Jan 22/29 not seen. Activity details are general (listing titles only).",
+   "sourceNote": "library.austintexas.gov/events/storytimes listing pages (read 2026-12-20): 'Toddler Yoga Storytime with ATX Yoga Girl', Central Library, Fri Jan 8 and Jan 15, 10-10:30am, toddlers 1-3; 'Toddler Music Circle', Central Library, Fri Feb 5, 12, 19 (and Mar 5), 10-10:30am, toddlers 1-3. Fridays Jan 22/29 not seen. Activity details are general (listing titles only). Rechecked 2026-12-27: storytimes listing pages 2, 4, 9 and 11: Toddler Yoga Storytime at Central Fri Jan 8 and Jan 15, Toddler Music Circle Fri Feb 5 and Feb 19, 10-10:30am. Unchanged.",
    "addedBy": "claude",
    "city": "austin",
-   "verified": "2026-12-20",
+   "verified": "2026-12-27",
    "anytime": false
   },
   {
@@ -1091,10 +1036,10 @@
     "preschool",
     "library"
    ],
-   "sourceNote": "library.austintexas.gov/events/storytimes listing pages (read 2026-12-20): All Ages Storytime, Twin Oaks, Sat Jan 9, Jan 16, Feb 6, Feb 20 (and Mar 6), 10:15-11:15am, ages 0-5. Other Saturdays were on pages not read. Coordinates copied from the Twin Oaks event in this feed.",
+   "sourceNote": "library.austintexas.gov/events/storytimes listing pages (read 2026-12-20): All Ages Storytime, Twin Oaks, Sat Jan 9, Jan 16, Feb 6, Feb 20 (and Mar 6), 10:15-11:15am, ages 0-5. Other Saturdays were on pages not read. Coordinates copied from the Twin Oaks event in this feed. Rechecked 2026-12-27: storytimes listing pages 2, 4, 9 and 11: All Ages Storytime at Twin Oaks Sat Jan 9, Jan 16, Feb 6, Feb 20, 10:15-11:15am. Unchanged.",
    "addedBy": "claude",
    "city": "austin",
-   "verified": "2026-12-20",
+   "verified": "2026-12-27",
    "anytime": false
   },
   {
@@ -1150,10 +1095,10 @@
     "music",
     "library"
    ],
-   "sourceNote": "library.austintexas.gov/events/storytimes listing pages (read 2026-12-20): Toddler Music Circle, Milwood Branch, Fri Jan 8 and Feb 19 (also Mar 5), 9:30-10:10am and 10:30-11:10am, toddlers 1-3. Other Fridays not seen. Branch address 12500 Amherst Dr confirmed on library.austintexas.gov event and voting-location pages; coordinates approximate.",
+   "sourceNote": "library.austintexas.gov/events/storytimes listing pages (read 2026-12-20): Toddler Music Circle, Milwood Branch, Fri Jan 8 and Feb 19 (also Mar 5), 9:30-10:10am and 10:30-11:10am, toddlers 1-3. Other Fridays not seen. Branch address 12500 Amherst Dr confirmed on library.austintexas.gov event and voting-location pages; coordinates approximate. Rechecked 2026-12-27: storytimes listing pages 2 and 11: Toddler Music Circle at Milwood Fri Jan 8 and Feb 19 at 9:30-10:10am and 10:30-11:10am; page 9 also shows Fri Feb 5 at 10:30am. Unchanged.",
    "addedBy": "claude",
    "city": "austin",
-   "verified": "2026-12-20",
+   "verified": "2026-12-27",
    "anytime": false
   },
   {
@@ -1198,10 +1143,59 @@
     "preschool",
     "weekly"
    ],
-   "sourceNote": "balletaustin.org/academy/young-childrens-division (read 2026-12-20): session Sept 8, 2026 to May 30, 2027; enrollment open now; ages by Sept 1, 2026; 45-min weekly classes. Downtown times: Dance with Me (15 mo-2) Wed 9:45, Sat 9:30, Sun 10:00; Next Steps (2) Wed/Thu 10:45, Sat 10:30, Sun 11:00; Creative Dance 3, Creative Dance 4, Creative Ballet 5 at various weekday afternoon and weekend times. Also @ The J, 7300 Hart Ln. Tuition on a separate page (not read). Session start shown as Jan 6 for joining mid-year; mid-year proration not confirmed. Coordinates approximate.",
+   "sourceNote": "balletaustin.org/academy/young-childrens-division (read 2026-12-20): session Sept 8, 2026 to May 30, 2027; enrollment open now; ages by Sept 1, 2026; 45-min weekly classes. Downtown times: Dance with Me (15 mo-2) Wed 9:45, Sat 9:30, Sun 10:00; Next Steps (2) Wed/Thu 10:45, Sat 10:30, Sun 11:00; Creative Dance 3, Creative Dance 4, Creative Ballet 5 at various weekday afternoon and weekend times. Also @ The J, 7300 Hart Ln. Tuition on a separate page (not read). Session start shown as Jan 6 for joining mid-year; mid-year proration not confirmed. Coordinates approximate. Rechecked 2026-12-27: balletaustin.org/academy/young-childrens-division: classes Sep 8, 2026 to May 30, 2027, 'Now enrolling', Dance With Me 15 mo-2, Next Steps 2, Creative Dance 3 and 4, Creative Ballet 5; Downtown and JCC. Tuition on separate page. Unchanged.",
    "addedBy": "claude",
    "city": "austin",
-   "verified": "2026-12-20",
+   "verified": "2026-12-27",
+   "anytime": false
+  },
+  {
+   "id": "austin-little-walnut-creek-noon-years",
+   "title": "Noon Years Celebration at Little Walnut Creek Library",
+   "organizer": "Austin Public Library",
+   "type": "Holiday",
+   "venue": "Little Walnut Creek Branch",
+   "address": "835 W. Rundberg Ln., Austin, TX 78758",
+   "neighborhood": "North Lamar",
+   "borough": "Austin",
+   "lat": 30.3605,
+   "lng": -97.6975,
+   "ageMinMonths": 0,
+   "ageMaxMonths": 120,
+   "ageLabel": "Babies to age 10",
+   "sessions": [
+    {
+     "start": "2026-12-31T11:00:00-06:00",
+     "end": "2026-12-31T12:00:00-06:00"
+    }
+   ],
+   "schedule": "Thu Dec 31, 11am to noon",
+   "priceMin": 0,
+   "priceMax": 0,
+   "priceLabel": "Free",
+   "registration": {
+    "required": false,
+    "method": "Walk-in",
+    "opensAt": null,
+    "closesAt": null,
+    "status": "none",
+    "note": "Free. Just come to the branch. No sign-up needed."
+   },
+   "url": "https://library.austintexas.gov/event/celebrations/noon-years-celebration-7790073",
+   "description": "A north Austin library party that rings in the new year at noon. Kids hear a special story, make a craft, dance, then count down to a balloon drop and a sparkling juice toast.",
+   "tags": [
+    "holiday",
+    "new-years",
+    "free",
+    "indoor",
+    "toddlers",
+    "library"
+   ],
+   "sourceNote": "library.austintexas.gov event 7790073 (read 2026-12-27): Noon Years Celebration, Little Walnut Creek Branch, 835 W. Rundberg Ln., Thursday Dec 31, 11am-12pm, special storytime, crafts, dance party, countdown, balloon drop, sparkling juice toast, free and open to the public. Celebrations listing tags it Babies, Toddlers, Preschoolers, Kids (6-10). Coordinates approximate.",
+   "addedBy": "claude",
+   "city": "austin",
+   "verified": "2026-12-27",
+   "recurring": false,
    "anytime": false
   }
  ]
